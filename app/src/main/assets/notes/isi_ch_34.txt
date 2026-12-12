@@ -1,0 +1,212 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 34 — Full Textbook Notes
+CHAPTER 34
+Curve Sketching
+6-Step Sketching Protocol, Vertical/Horizontal/Oblique Asymptotes & Parameter Root Counting
+Vector Diagram • 9-Part Sequence • 2 Must-Do UGB Proofs • 2 ISI Master Problems • 6 Graded Exercises
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Sketching y = g(x) accurately is the cleanest way in ISI to count the exact number of real roots of
+parameter equations like xe-x = k or ln x x = k for every k ∈ R.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Domain, Even/Odd Symmetry & Graph
+Transformations (Chapter 04), Limits at Infinity (Chapter 31), and Monotonicity/Extrema/Concavity
+(Chapter 33).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy:
+• UGA Speed: To count real roots of F(x, k) = 0 where k appears linearly, isolate k on one side to
+get g(x) = k. Sketch y = g(x) using its asymptotes and local extrema, then sweep a horizontal
+line y = k from -∞ to +∞.
+• UGB Rigor: Always verify all six steps explicitly (Domain/Symmetry, Intercepts, Asymptotes, f ′
+sign chart, f ′′ sign chart with sign-change check for inflection points, and final horizontal-slice
+case table covering every boundary value of k).
+
+@@SECTION@@THEOREM@@Theorem 34.1 (Theorem 34.1 — Systematic 6-Step Curve Sketching). To sketch any smooth curve
+y = f (x) and count roots of f (x) = k:
+1. Domain & Symmetry: Identify the natural domain and check whether f is even ( f (-x) = f (x)),
+odd ( f (-x) = - f (x)), or periodic.
+2. Intercepts: Find the y-intercept (x = 0) and x-intercepts ( f (x) = 0).
+3. Asymptotes:
+• Vertical: x = a where limx→a+ f (x) = ±∞ or limx→a- f (x) = ±∞.
+• Horizontal: y = L where limx→±∞ f (x) = L.
+• Oblique (Slant): y = mx + c where m = limx→±∞
+f (x)
+x (m ̸= 0) and c = limx→±∞( f (x) -
+mx).
+4. 1st Derivative ( f ′): Build the sign chart of f ′ to locate intervals of increase/decrease and all
+local/global extrema.
+5. 2nd Derivative ( f ′′): Build the sign chart of f ′′ to determine concavity ( f ′′ > 0 up, f ′′ < 0 down)
+and inflection points (where concavity strictly changes sign).
+6. Assemble & Slice: Plot the skeleton and sweep the horizontal line y = k across all ranges of k to
+count the exact number of real roots of f (x) = k.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). A horizontal line y = k swept smoothly from -∞ to
++∞ across your sketch of y = g(x) instantly reads off the exact number of real solutions of g(x) = k
+for every single value of k!
+-1 0 1 2 3 4 5 6
+x
+-1.25
+-1.00
+-0.75
+-0.50
+-0.25
+0.00
+0.25
+0.50
+y
+Global Max (1; 1=e)
+Inflection (2; 2=e2)
+Asymptote y ! 0 +
+Complete Curve Sketch: f(x) = xe¡x (Extrema, Inflection & Asymptote)
+f(x) = xe¡x
+Figure 34.1: Complete Curve Sketch & Horizontal-Line Parameter Root Counting for xe-x = k.
+Easy Warm-Up Example 34.1 (Example 34.1 — Horizontal & Vertical Asymptotes of a Rational Curve).
+Problem. Find all asymptotes and intercepts of f (x) = 2x2 - 2 x2 - 4 .
+Solution.
+• Domain & Symmetry: R \ {-2, 2}; even function ( f (-x) = f (x)).
+• Intercepts: y-intercept (0, 1 2 ); x-intercepts (±1, 0).
+• Asymptotes: Vertical asymptotes at x = -2 and x = 2; horizontal asymptote y = limx→±∞ 2-2/x2 1-4/x2 =
+2.
+Standard Example (UGA Level) 34.1 (Example 34.2 — UGA Level: Root Counting for a Cubic). Problem.
+Find the set of all real k for which x3 - 3x = k has three distinct real roots.
+Solution. Let g(x) = x3 - 3x. Then g′(x) = 3x2 - 3 = 0 =⇒ x = ±1. Local max at (-1, 2) and local
+min at (1, -2), with g(x) → ±∞ as x → ±∞. Sweeping y = k cuts the curve three times iff k lies
+strictly between the local minimum and local maximum: k ∈ (-2, 2).
+Challenging Example (UGB Bridge) 34.1 (Example 34.3 — UGB Bridge: Oblique Asymptote of a Radical
+Curve). Problem. Find all oblique asymptotes of f (x) =
+√
+x2 + 4x + 5 as x → +∞ and x → -∞.
+Solution. Complete the square: f (x) =
+√
+(x + 2)2 + 1.
+• As x → +∞: f (x) = (x + 2)
+√
+1 + 1 (x+2)2 = (x + 2) + O ( 1 x ) , so y = x + 2 is the oblique asymp-
+tote as x → +∞.
+• As x → -∞: since x + 2 < 0,
+√
+(x + 2)2 = -(x + 2), so y = -x - 2 is the oblique asymptote as
+x → -∞.
+
+@@SECTION@@PROOF@@UGB Proof 34.1 (UGB Proof 34.1 — Complete Analysis & Root Count of xe-x = k). Sketch f (x) = xe-x
+on R and determine the exact number of real roots of xe-x = k for every k ∈ R.
+1. Domain, Intercept & Limits: Domain is R; unique intercept at (0, 0). End behavior:
+lim
+x→-∞
+xe-x = -∞, lim
+x→+∞
+xe-x = lim
+x→+∞
+x
+ex = 0+
+(so y = 0 is a horizontal asymptote as x → +∞).
+2. 1st Derivative: f ′(x) = (1 - x)e-x. Since e-x > 0, f ′(x) > 0 on (-∞, 1) and f ′(x) < 0 on (1, ∞).
+Thus f is strictly increasing on (-∞, 1] and strictly decreasing on [1, ∞), attaining a unique
+global maximum at
+(
+1, 1 e ) .
+3. 2nd Derivative: f ′′(x) = (x - 2)e-x, which is < 0 on (-∞, 2) (concave down) and > 0 on (2, ∞)
+(concave up). Because f ′′ strictly changes sign at x = 2, ( 2, 2 e2 ) is the unique inflection point.
+4. Exact Root Count of xe-x = k (by IVT + strict monotonicity on each branch):
+• k > 1 e : 0 real roots.
+• k = 1 e : 1 real root (x = 1).
+• 0 < k < 1 e : 2 real roots (one in (0, 1), one in (1, ∞)).
+• k ≤ 0: 1 real root (in (-∞, 0]).
+■
+
+@@SECTION@@PROOF@@UGB Proof 34.2 (UGB Proof 34.2 — Oblique Asymptote & Range of y = x2+1 x ). Analyze the curve
+y = x2+1 x completely, prove it has an oblique asymptote, and find its exact range.
+1. Rewrite y = x + 1 x . Its domain is R \ {0}, it is odd ( f (-x) = - f (x)), and x = 0 is a vertical
+asymptote (limx→0± y = ±∞).
+2. Oblique Asymptote: As |x| → ∞, y - x = 1 x → 0, proving that y = x is an oblique asymptote in
+both directions.
+3. Extrema & Range: y′ = 1 - 1 x2 = 0 =⇒ x = ±1, and y′′ = 2 x3 . At x = 1, y′′(1) = 2 > 0 gives
+local min (1, 2); at x = -1, y′′(-1) = -2 < 0 gives local max (-1, -2). Since y is continuous on
+(0, ∞) and (-∞, 0), its exact range is (-∞, -2] ∪ [2, ∞).
+■
+ISI Past-Year Pattern Master Problem 34.1 (ISI Past-Year Pattern Master Problem 34.1 — Exact Root Count
+of ex = kx2). Problem. Determine the exact number of real roots of ex = kx2 for every real parameter
+k ∈ R.
+Solution. Note x = 0 is never a root since e0 = 1 ̸= 0. Divide by x2 > 0 to isolate k: g(x) = ex
+x2 = k on
+R \ {0}.
+1. Limits: limx→-∞ g(x) = 0+; limx→0± g(x) = +∞ (vertical asymptote x = 0); limx→+∞ g(x) =
++∞.
+2. 1st Derivative: g′(x) = ex(x - 2) x3 . Sign chart:
+• x < 0: x - 2 < 0 and x3 < 0 =⇒ g′(x) > 0 (strictly increasing from 0+ to +∞).
+• 0 < x < 2: g′(x) < 0 (strictly decreasing from +∞ to g(2) = e2 4 ).
+• x > 2: g′(x) > 0 (strictly increasing from e2 4 to +∞).
+3. Exact Root Count:
+• k ≤ 0: 0 roots.
+• 0 < k < e2 4 : 1 root (negative).
+• k = e2 4 : 2 roots (one negative, plus x = 2).
+• k > e2 4 : 3 roots (one negative, one in (0, 2), one in (2, ∞)).
+ISI Past-Year Pattern Master Problem 34.2 (ISI Past-Year Pattern Master Problem 34.2 — Parameter Root
+Count of ln x = kx). Problem. Determine the number of positive real roots of ln x = kx for every k ∈ R.
+Solution. Divide by x > 0 to obtain f (x) = ln x x = k on (0, ∞).
+• Limits: limx→0+ f (x) = -∞ and limx→+∞ f (x) = 0+.
+• From UGB Proof 33.1, f ′(x) = 1-ln x x2 is positive on (0, e) and negative on (e, ∞), with unique
+global maximum f (e) = 1 e .
+• Root Count: k > 1 e =⇒ 0 roots; k = 1 e =⇒ 1 root (x = e); 0 < k < 1 e =⇒ 2 roots (one in
+(1, e), one in (e, ∞)); k ≤ 0 =⇒ 1 root (in (0, 1]).
+ISI Exam Trap 34.1 (Trap 34.1 — Assuming f ′′(c) = 0 Automatically Means Inflection Point). For y = x4,
+f ′′(0) = 0, yet concavity NEVER changes ( f ′′(x) = 12x2 ≥ 0 everywhere), so x = 0 is NOT an
+inflection point! Always verify a strict sign change in f ′′ across c.
+
+@@SECTION@@EXERCISE@@Quick Practice 34.1 (Quick Practice 34.1). 1. For what values of k does x 1 + x2 = k have two distinct
+real roots?
+(Answer: Local max 1 2 at x = 1, local min - 1 2 at x = -1, and y → 0 as |x| → ∞, so k ∈ ( - 1 2 , 0 ) ∪ ( 0, 1 2 ) .)
+
+@@SECTION@@THEOREM@@34.2 Chapter 34 Graded Exercises & Complete Solutions
+Easy
+1. Find all asymptotes of y = x2 - 3x + 5 x - 1 .
+2. Find all inflection points of f (x) = x3 - 6x2 + 9x + 1.
+Medium (ISI UGA Level)
+3. Find all real values of k for which x4 - 4x + k = 0 has exactly two distinct real roots.
+4. Sketch y = x2e-x and find its local extrema and inflection points.
+Hard (ISI UGB Level)
+5. Prove that the equation x ln x = k has two distinct positive real roots iff - 1 e < k < 0.
+6. Show that f (x) = x3
+x2 - 1 has an oblique asymptote y = x, find all its local extrema, and
+determine the number of real roots of x3 = k(x2 - 1) for every k ∈ R.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 34 Exercises
+1. Polynomial division gives y = x - 2 + 3 x-1 . Vertical asymptote: x = 1; oblique asymptote:
+y = x - 2.
+2. f ′′(x) = 6x - 12 = 0 =⇒ x = 2. Since f ′′ changes sign from - to + at x = 2, the unique
+inflection point is (2, 3).
+3. Rewrite x4 - 4x = -k. For g(x) = x4 - 4x, g′(x) = 4(x3 - 1) = 0 =⇒ x = 1 (unique global
+min g(1) = -3, with g(x) → +∞ as x → ±∞). Two distinct roots iff -k > -3 ⇐⇒ k < 3.
+4. y′ = x(2 - x)e-x = 0 =⇒ x = 0 (local min (0, 0)) and x = 2 (local max (2, 4/e2)). y′′ =
+(x2 - 4x + 2)e-x = 0 =⇒ x = 2 ± √ 2 (both sign changes =⇒ two inflection points).
+5. Let f (x) = x ln x on (0, ∞). limx→0+ f (x) = 0- and limx→∞ f (x) = +∞. f ′(x) = 1 + ln x =
+0 =⇒ x = 1/e, where f strictly decreases on (0, 1/e] from 0- to -1/e and strictly increases on
+[1/e, ∞) from -1/e to +∞. Sweeping y = k gives 2 roots iff -1/e < k < 0.
+6. f (x) = x + x x2-1 is odd with vertical asymptotes x = ±1 and oblique asymptote y = x. f ′(x) =
+x2(x2-3)
+(x2-1)2 = 0 =⇒ x = 0 (inflection point, no sign change) and x = ±
+√
+3: local min at
+(√
+3, 3
+√
+)
+and local max at
+(
+-
+√
+3, - 3
+√
+)
+. Root count of f (x) = k: for |k| < 3
+√
+2 , 1 root; for |k| = 3
+√
+2 , 2
+roots; for |k| > 3
+√
+2 , 3 roots.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• 6-Step Checklist: Domain/Symmetry → Intercepts → Asymptotes (V, H, O) → f ′ extrema → f ′′
+concavity/inflection (must change sign!) → horizontal sweep y = k.
+• Root-Counting Trick: Always isolate the parameter k as g(x) = k before differentiating!

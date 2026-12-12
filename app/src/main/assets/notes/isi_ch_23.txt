@@ -1,0 +1,266 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 23 — Full Textbook Notes
+CHAPTER 23
+Straight Lines
+Parametric Form, Perpendicular Distance, Foot/Mirror Image, Angle Bisectors & Concurrency
+Exact Vector Diagram · 9-Part Sequence · 3 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Straight lines are the workhorse of 2D analytic geometry. Mastering the parametric form (x1 +
+r cos θ, y1 + r sin θ), perpendicular distance, foot/reflection shortcuts, angle bisectors, and family of
+lines L1 + λL2 = 0 solves ISI UGA and UGB problems in seconds.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Coordinate distance and section formulas
+(Chapter 22), trigonometric identities (Chapter 15), and 3 × 3 determinants (previewed here, mastered
+in Chapter 28).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Whenever a problem asks for the distance along a given line from a point (x1, y1) to a
+curve or another line, immediately switch to the parametric form (x1 + r cos θ, y1 + r sin θ) so r directly
+represents signed distance! For variable-line problems, isolate the parameter λ as L1 + λL2 = 0 to
+read off the fixed concurrency point in two lines.
+
+@@SECTION@@THEOREM@@Theorem 23.1 (Essential Straight Line Formulas). 1. Forms: Slope–intercept y = mx + c; Intercept
+x
+a + y b = 1; Normal x cos α + y sin α = p (p > 0); Parametric: x - x1 cos θ = y - y1 sin θ = r =⇒
+(x1 + r cos θ, y1 + r sin θ).
+2. Angle & Distance: tan θ =
+⏐⏐⏐⏐ m1 - m2 1 + m1m2 ⏐⏐⏐⏐; Point-to-line d = |ax1 + by1 + c|√ a2 + b2 ; Parallel lines ax +
+by + c1 = 0 and ax + by + c2 = 0: d = |c1 - c2|√ a2 + b2 .
+3. Foot (h, k) & Mirror Image (x2, y2) of (x1, y1) in ax + by + c = 0:
+h - x1
+a = k - y1 b = - ax1 + by1 + c a2 + b2 , x2 - x1 a = y2 - y1 b = -2 ax1 + by1 + c a2 + b2 .
+4. Angle Bisectors & Family: a1x + b1y + c1√
+a2 1 + b2 1
+= ± a2x + b2y + c2√
+a2 2 + b2 2
+; Family through L1 ∩ L2: L1 +
+λL2 = 0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. The perpendicular distance from (x1, y1) to ax + by + c = 0 is just plugging
+the point into the line equation and dividing by the length
+√
+a2 + b2 of its normal vector (a, b)!
+ISI B.Stat & B.Math — Phase 5 Official Textbook Chapter 23: Straight Lines
+0 1 2 3 4
+P(x1, y1)
+Foot F
+Image Q
+Distance d = |ax1 + by1 + c|
+a2 + b2
+Perpendicular Distance, Foot of Perpendicular & Mirror Image in a Line
+Line L : ax + by + c = 0
+Figure 23.1: Perpendicular Distance, Foot of Perpendicular & Mirror Image of a Point in a Line.
+Easy Warm-Up Example (Example 23.1)
+Problem: Find the distance between the parallel lines 3x - 4y + 7 = 0 and 6x -
+8y - 11 = 0.
+Solution: Match coefficients first! Divide the second line by 2: 3x - 4y - 5.5 = 0.
+Distance = |7 - (-5.5)|√
+32 + (-4)2 = 12.5 5 = 2.5.
+Standard Example (Example 23.2 — UGA Level: Image & Reflection)
+Problem: Find the mirror image of P (1, 2) in the line x - 3y + 4 = 0.
+Solution: x2-1 1 = y2-2 -3 = -2 1-6+4 1+9 = 2 10 = 1 5 =⇒ x2 = 6 5 , y2 = 7 5 .
+Challenging Example & Line-by-Line Proof (UGB Proof 23.1 — Angle Bisectors
+Are Perpendicular)
+
+@@SECTION@@PROOF@@Proof:
+1. The locus of points (x, y) equidistant from intersecting lines L1 = a1x + b1y +
+c1 = 0 and L2 = a2x + b2y + c2 = 0 is |L1| N1 = |L2| N2 (Ni = √ a2 i + b2 i ).
+2. This gives two lines:
+(
+a1
+N1 - a2 N2
+)
+x +
+(
+b1
+N1 - b2 N2
+)
+y + · · · = 0 and
+(
+a1
+N1 + a2 N2
+)
+x +(
+b1
+N1 + b2 N2
+)
+y + · · · = 0.
+3. Dot product of their normal vectors:
+( a2 1
+N 2 1 - a2 2 N 2 2 ) + ( b2 1 N 2 1 - b2 2 N 2 2 ) = a2 1+b2 1 N 2 1 - a2 2+b2 2 N 2 2 =
+1 - 1 = 0. Hence the two bisectors are always perpendicular! ■
+Figure 23.1: Perpendicular Distance, Foot of Perpendicular & Mirror Image of a Point in a Line.
+Easy Warm-Up Example 23.1. Problem. Find the distance between the parallel lines 3x - 4y + 7 = 0
+and 6x - 8y - 11 = 0.
+Solution. Match coefficients first! Divide the second line by 2: 3x - 4y - 5.5 = 0. Then
+Distance = |7 - (-5.5)|√
+32 + (-4)2 = 12.5 5 = 2.5.
+Standard Example (UGA Level) 23.1. Problem. Find the mirror image of P(1, 2) in the line x - 3y + 4 = 0.
+Solution. Applying the mirror-image formula with (x1, y1) = (1, 2) and (a, b, c) = (1, -3, 4):
+x2 - 1
+1 = y2 - 2 -3 = -2 1 - 6 + 4 1 + 9 = 2 10 = 1 5 =⇒ x2 = 6 5, y2 = 7 5.
+Challenging Example (UGB Bridge) 23.1. Problem. A ray of light starts from A(1, 2), reflects off the
+x-axis at a point P, and passes through B(5, 3). Find the coordinates of P and the shortest path length
+AP + PB.
+Solution. Reflect A(1, 2) across the mirror line y = 0 to obtain A′(1, -2). For any point P on the
+x-axis, PA = PA′, so by the Triangle Inequality PA + PB = PA′ + PB ≥ A′ B, with equality (and equal
+incidence/reflection angles) iff P lies on segment A′ B. The line A′ B has equation
+y + 2 = 3 - (-2) 5 - 1 (x - 1) = 5 4 (x - 1).
+Setting y = 0 gives 2 = 5 4 (x - 1) =⇒ x = 13 5 , so P = ( 13 5 , 0 ) and the shortest path length is
+A′ B = √ (5 - 1)2 + (3 + 2)2 = √ 41.
+ISI Past-Year Pattern Master Problem 23.1 (ISI B.Stat/B.Math UGA Pattern — Parametric Distance Along a
+Line). Problem. A straight line through P(2, 3) inclined at an angle of 60◦ to the positive x-axis meets
+the line x + y = 7 at Q. Find the distance PQ.
+Solution. Write Q in parametric form along the line through P(2, 3) with θ = 60◦:
+Q = (2 + r cos 60◦, 3 + r sin 60◦) =
+(
+2 + r 2, 3 + r
+√
+)
+.
+Since Q lies on x + y = 7:
+(
+2 + r 2 ) + ( 3 + r √ 3 2 ) = 7 =⇒ r ( 1 + √ 3 2 ) = 2 =⇒ r = 4√ 3 + 1 = 2( √ 3 - 1).
+Hence PQ = |r| = 2(
+√
+3 - 1).
+ISI Past-Year Pattern Master Problem 23.2 (ISI B.Math UGB Pattern — Variable Line Family & Concurrency).
+Problem. If real numbers a, b, c satisfy 3a + 2b + 4c = 0, prove that the family of straight lines ax +
+by + c = 0 always passes through a fixed point, and find that point.
+Solution. From 3a + 2b + 4c = 0, divide by 4 to obtain 3 4 a + 1 2 b + c = 0, i.e.,
+a
+( 3
+)
++ b
+( 1
+)
++ c = 0.
+Comparing directly with the line equation ax + by + c = 0, every line in the family is satisfied by
+(x, y) =
+( 3
+4 , 1 2 ) regardless of a, b, c (as long as (a, b) ̸= (0, 0)). Equivalently, substituting c = - 3a+2b 4
+gives a
+(
+x - 3 4 ) + b ( y - 1 2 ) = 0, a pencil of lines concurrent at ( 3 4 , 1 2 ) .
+
+@@SECTION@@PROOF@@UGB Proof 23.1 (Perpendicular Distance Formula from a Point to a Line). Statement: Prove that the per-
+pendicular distance from P(x1, y1) to the line L : ax + by + c = 0 ((a, b) ̸= (0, 0)) is d = |ax1 + by1 + c|√ a2 + b2 .
+1. Let F(h, k) be the foot of the perpendicular from P(x1, y1) onto L. The vector -→PF = (h - x1, k - y1)
+is parallel to the normal vector ⃗n = (a, b) of L, so there exists a unique scalar t ∈ R such that
+h - x1 = at, k - y1 = bt.
+2. Since F(h, k) lies on L, we have ah + bk + c = 0. Substituting h = x1 + at and k = y1 + bt:
+a(x1 + at) + b(y1 + bt) + c = 0 =⇒ t(a2 + b2) = -(ax1 + by1 + c) =⇒ t = - ax1 + by1 + c a2 + b2 .
+3. (Notice this simultaneously proves the Foot of Perpendicular formula h-x1 a = k-y1 b = - ax1+by1+c a2+b2 !)
+4. The perpendicular distance is the length of -→PF:
+d =
+√
+(h - x1)2 + (k - y1)2 =
+√
+(at)2 + (bt)2 = |t| √ a2 + b2 = |ax1 + by1 + c|√
+a2 + b2 .
+■
+
+@@SECTION@@PROOF@@UGB Proof 23.2 (Angle Bisectors of Two Intersecting Lines Are Perpendicular). 1. The locus of points
+(x, y) equidistant from two intersecting lines L1 : a1x + b1y + c1 = 0 and L2 : a2x + b2y + c2 = 0
+is |L1| N1 = |L2| N2 , where Ni = √ a2 i + b2 i > 0.
+2. Removing absolute values yields the two bisector lines:
+( a1
+N1
+- a2
+N2
+)
+x +
+( b1
+N1
+- b2
+N2
+)
+y +
+( c1
+N1
+- c2
+N2
+)
+= 0,
+( a1
+N1
++ a2
+N2
+)
+x +
+( b1
+N1
++ b2
+N2
+)
+y +
+( c1
+N1
++ c2
+N2
+)
+= 0.
+3. Compute the dot product of their normal vectors:
+( a2 1
+N2 1 - a2 2 N2 2 ) + ( b2 1 N2 1 - b2 2 N2 2 ) = a2 1 + b2 1 N2 1 - a2 2 + b2 2 N2 2 = 1 - 1 = 0.
+4. Since the normal vectors are orthogonal, the two angle bisectors are always perpendicular.
+■
+
+@@SECTION@@PROOF@@UGB Proof 23.3 (Concurrency Determinant Criterion for Three Lines). Statement: If three lines Li :
+aix + biy + ci = 0 (i = 1, 2, 3) are concurrent at a point (x0, y0), then ∆ =
+⏐⏐⏐⏐⏐⏐⏐ a1 b1 c1 a2 b2 c2 a3 b3 c3 ⏐⏐⏐⏐⏐⏐⏐ = 0.
+1. Suppose (x0, y0) lies on all three lines, so aix0 + biy0 + ci = 0 for i = 1, 2, 3.
+2. Apply the column operation C3 → C3 + x0C1 + y0C2 to ∆ (which leaves the determinant un-
+changed):
+∆ =
+⏐⏐⏐⏐⏐⏐⏐ a1 b1 a1x0 + b1y0 + c1 a2 b2 a2x0 + b2y0 + c2 a3 b3 a3x0 + b3y0 + c3 ⏐⏐⏐⏐⏐⏐⏐ = ⏐⏐⏐⏐⏐⏐⏐ a1 b1 0 a2 b2 0 a3 b3 0 ⏐⏐⏐⏐⏐⏐⏐ = 0.
+3. Conversely, if ∆ = 0 and no two of the lines are parallel, solving any two lines gives a unique
+intersection (x0, y0) which must also satisfy the third (since C3 is a linear combination of C1, C2),
+so the three lines concur. (Note: ∆ = 0 also holds if all three lines are parallel!)
+■
+ISI Exam Trap 23.1 (Unmatched Coefficients in Parallel Line Distance). Never use |c1 - c2|√
+a2 + b2 on 3x - 4y +
+7 = 0 and 6x - 8y - 11 = 0 without scaling both lines to identical (a, b) first!
+
+@@SECTION@@EXERCISE@@Quick Practice 23.1. 1. Find the fixed point through which the family (1 + 2λ)x + (1 - λ)y + (2 -
+5λ) = 0 always passes.
+(Answer: Rewrite (x + y + 2) + λ(2x - y - 5) = 0; intersect x + y + 2 = 0 and 2x - y - 5 = 0 =⇒
+(1, -3).)
+
+@@SECTION@@THEOREM@@23.2 Chapter 23 Graded Exercises & Complete Solutions
+Easy
+1. Find the acute angle between the lines y = 2x + 3 and y = -3x + 1.
+2. Find the foot of the perpendicular from (2, -1) to the line 3x + 4y - 12 = 0.
+Medium (ISI UGA Level)
+3. Find the equations of the angle bisectors of 3x + 4y - 7 = 0 and 12x - 5y + 2 = 0, and identify
+which bisector contains the origin.
+4. Find the value of k for which the lines 2x + y - 3 = 0, 5x + ky - 3 = 0, and 3x - y - 2 = 0 are
+concurrent.
+Hard (ISI UGB Level)
+5. Find the image of the line 2x - y + 1 = 0 when reflected across the line x + y - 3 = 0.
+6. Prove that the equation ax2 + 2hxy + by2 = 0 represents a pair of perpendicular straight lines
+through the origin if and only if a + b = 0 (assuming h2 - ab > 0).
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 23 Exercises:
+1. m1 = 2, m2 = -3 =⇒ tan θ =
+⏐⏐⏐⏐ 2 - (-3) 1 + 2(-3) ⏐⏐⏐⏐ = ⏐⏐⏐⏐ 5 -5 ⏐⏐⏐⏐ = 1 =⇒ ` = 45◦.
+2. h - 2 3 = k + 1 4 = - 3(2) + 4(-1) - 12 9 + 16 = 10 25 = 2 5 =⇒ h = 16 5 , k = 3 5. Foot is ( 16 5 , 3 5 ) .
+3. Rewrite with positive constant terms: -3x - 4y + 7 = 0 and 12x - 5y + 2 = 0. Bisectors:
+-3x - 4y + 7
+5 = ± 12x - 5y + 2 13 . The ‘+’ sign gives the origin-containing bisector: -39x -
+52y + 91 = 60x - 25y + 10 =⇒ 99x + 27y - 81 = 0 (i.e., 11x + 3y - 9 = 0); the ‘-’ sign gives
+21x - 77y + 101 = 0.
+4. Intersect 2x + y = 3 and 3x - y = 2: adding gives 5x = 5 =⇒ x = 1, y = 1. Substituting (1, 1)
+into 5x + ky - 3 = 0 yields 5 + k - 3 = 0 =⇒ k = -2.
+5. Reflection across x + y = 3 swaps x ↔ 3 - y and y ↔ 3 - x (check: midpoint is on x + y = 3
+and slope of join is +1). Substituting into 2x - y + 1 = 0 gives 2(3 - y) - (3 - x) + 1 = 0 =⇒
+x - 2y + 4 = 0.
+6. If b ̸= 0, divide by b: (y/x)2 + 2h b (y/x) + a b = 0, whose roots are the slopes m1, m2 of the two lines.
+By Vieta, m1m2 = a b . The lines are perpendicular iff m1m2 = -1 ⇐⇒ a b = -1 ⇐⇒ a + b = 0.
+(If b = 0, the equation is x(ax + 2hy) = 0; the lines x = 0 and ax + 2hy = 0 are perpendicular iff
+a = 0, which again matches a + b = 0.)
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: Parametric (x1 + r cos θ, y1 + r sin θ); Distance d = |ax1+by1+c|√ a2+b2 ; Foot/Image factor -1
+vs. -2; Bisectors L1 N1 = ± L2 N2 ; Family L1 + λL2 = 0.
+• UGB Habit: Always normalize (a, b) before computing parallel-line distance, and check for parallel
+lines when ∆ = 0 in concurrency tests.

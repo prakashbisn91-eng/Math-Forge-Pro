@@ -1,0 +1,364 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 19 — Full Textbook Notes
+CHAPTER 19
+Complex Numbers
+Conjugate, Modulus, Euler Form, De Moivre, n-th Roots of Unity, Rotation & Argand Loci
+2 Vector Diagrams · 9-Part Sequence · 5 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Complex numbers turn 2D geometry into effortless algebra: addition is vector translation, multipli-
+cation by eiθ is rotation by angle θ, and zn = 1 inscribes a regular n-gon inside the unit circle! In ISI
+B.Stat and B.Math, Complex Numbers is a premier UGB proof chapter.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Polynomial factorization and Vieta’s formulas
+(Ch. 7), Mathematical Induction (Ch. 3), and unit-circle trigonometry (Ch. 15).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Treat complex numbers on two parallel tracks: (1) Algebraic / Roots of Unity
+(zn - 1 = ∏(z - ωk) for trigonometric products and power sums), and (2) Geometric / Argand
+Plane (modulus as distance, |z1 + z2|2 = |z1|2 + |z2|2 + 2 Re(z1 ¯z2), and Coni’s Rotation Theorem for
+equilateral triangles, perpendicularity, and concyclicity). Never expand z = x + iy prematurely when
+a 3-line conjugate or rotation argument works!
+
+@@SECTION@@THEOREM@@Theorem 19.1 (Algebra, Euler Form, De Moivre & Roots of Unity). For z = x + iy (x, y ∈ R, i2 = -1):
+1. Conjugate & Modulus: ¯z = x - iy, z ¯z = |z|2 = x2 + y2, z + ¯z = 2 Re(z), z - ¯z = 2i Im(z).
+2. Modulus Identities: |z1 + z2|2 = |z1|2 + |z2|2 + 2 Re(z1 ¯z2); Triangle Inequality: ⏐⏐|z1| - |z2| ⏐⏐ ≤
+|z1 + z2| ≤ |z1| + |z2|.
+3. Polar & Euler Form: z = r(cos θ + i sin θ) = reiθ , with principal argument Arg(z) ∈ (-π, π].
+4. De Moivre’s Theorem: For every integer n ∈ Z, (cos θ + i sin θ)n = cos(nθ) + i sin(nθ).
+5. n-th Roots of Unity (zn = 1): ωk = e2πik/n (k = 0, . . . , n - 1), forming vertices of a regular
+n-gon on |z| = 1. Sum of p-th powers: ∑n-1 k=0 ωp k = n if n | p, else 0. Factorization: zn - 1 =
+∏n-1 k=0 (z - ωk).
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Never treat i = √-1 as a mystery: multiplying any
+vector in the 2D plane by i simply rotates it 90◦ counter-clockwise! Multiplying by i twice rotates it
+180◦, which is -1 — hence i2 = -1!
+ISI B.Stat & B.Math — Phase 4 Official Textbook Chapter 19: Complex Numbers
+6-th Roots of Unity (z6 = 1)
+Regular Hexagon on |z| = 1
+z1
+z2
+z3
+z3 z1
+z2 z1 = |z3 z1| |z2 z1| ei
+Rotation Theorem (Coni's Method)
+Figure 19.1: 6-th Roots of Unity (z6 = 1) on |z| = 1 & Rotation Theorem (Coni’s Method).
+Easy Warm-Up Example (Example 19.1)
+Problem: If ω is a non-real cube root of unity (1 + ω + ω2 = 0, ω3 = 1), evaluate
+(1 - ω + ω2)5 + (1 + ω - ω2)5.
+Solution: Since 1 + ω2 = -ω and 1 + ω = -ω2: (-2ω)5 + (-2ω2)5 = -32(ω5 + ω10) =
+-32(ω2 + ω) = -32(-1) = 32.
+Standard Example (Example 19.2 — UGA Level)
+Problem: If |z - 4 + 3i| ≤ 2, find the maximum and minimum values of |z|.
+Solution: Center is z0 = 4 - 3i, with |z0| =
+√
+42 + (-3)2 = 5. By Triangle Inequality:
+||z| - |z0|| ≤ |z - z0| ≤ 2 =⇒ 5 - 2 ≤ |z| ≤ 5 + 2 =⇒ min |z| = 3, max |z| = 7.
+Figure 19.1: 6-th Roots of Unity (z6 = 1) on |z| = 1 & Rotation Theorem (Coni’s Method).
+Easy Warm-Up Example 19.1. Problem. If ω is a non-real cube root of unity (1 + ω + ω2 = 0, ω3 = 1),
+evaluate (1 - ω + ω2)5 + (1 + ω - ω2)5.
+Solution. Since 1 + ω2 = -ω and 1 + ω = -ω2:
+(-2ω)5 + (-2ω2)5 = -32(ω5 + ω10) = -32(ω2 + ω) = -32(-1) = 32.
+Standard Example (UGA Level) 19.1. Problem. If |z - 4 + 3i| ≤ 2, find the maximum and minimum
+values of |z|.
+Solution. Center is z0 = 4 - 3i, with |z0| =
+√
+42 + (-3)2 = 5. By the Triangle Inequality:
+⏐⏐|z| - |z0| ⏐⏐ ≤ |z - z0| ≤ 2 =⇒ 5 - 2 ≤ |z| ≤ 5 + 2 =⇒ min |z| = 3, max |z| = 7.
+
+@@SECTION@@PROOF@@UGB Proof 19.1 (Triangle Inequality & Parallelogram Law). 1. Expand |z1 + z2|2 = (z1 + z2)( ¯z1 + ¯z2) =
+|z1|2 + |z2|2 + 2 Re(z1 ¯z2). · · · (1)
+2. Since Re(w) ≤ |w| for all w ∈ C, Re(z1 ¯z2) ≤ |z1 ¯z2| = |z1||z2|.
+3. Thus |z1 + z2|2 ≤ |z1|2 + |z2|2 + 2|z1||z2| = (|z1| + |z2|)2 =⇒ |z1 + z2| ≤ |z1| + |z2| (equality iff
+Arg z1 = Arg z2 or one is 0).
+4. Parallelogram Law: Replacing z2 by -z2 in (1) gives |z1 - z2|2 = |z1|2 + |z2|2 - 2 Re(z1 ¯z2).
+Adding both equations cancels 2 Re(z1 ¯z2), giving |z1 + z2|2 + |z1 - z2|2 = 2(|z1|2 + |z2|2).
+■
+
+@@SECTION@@PROOF@@UGB Proof 19.2 (De Moivre’s Theorem for All n ∈ Z). 1. Positive integers (n ∈ N): Base n = 1 is
+trivial. Assume (cos θ + i sin θ)k = cos kθ + i sin kθ.
+2. Step k + 1: (cos kθ + i sin kθ)(cos θ + i sin θ) = (cos kθ cos θ - sin kθ sin θ) + i(sin kθ cos θ + cos kθ sin θ) =
+cos(k + 1)θ + i sin(k + 1)θ. By PMI, true for all n ∈ N.
+3. n = 0: (cos θ + i sin θ)0 = 1 = cos 0 + i sin 0.
+4. Negative integers (n = -m, m ∈ N):
+(cos θ + i sin θ)-m = 1 cos mθ + i sin mθ = cos mθ - i sin mθ cos2 mθ + sin2 mθ = cos(-mθ) + i sin(-mθ).
+■
+
+@@SECTION@@PROOF@@UGB Proof 19.3 (Classic ISI Proof: Product of Chords ∏n-1 k=1 sin kπ n = n 2n-1 ). 1. Factor zn - 1 = (z -
+1) ∏n-1 k=1 (z - ωk), where ωk = e2πik/n.
+2. Divide both sides by (z - 1): 1 + z + z2 + · · · + zn-1 = ∏n-1 k=1 (z - ωk).
+3. Set z = 1: n = ∏n-1 k=1 (1 - ωk). Take modulus of both sides: n = ∏n-1 k=1 ⏐⏐1 - e2πik/n⏐⏐.
+4. Compute
+⏐⏐1 - eiα⏐⏐ = ⏐⏐eiα/2(e-iα/2 - eiα/2) ⏐⏐ = |-2i sin(α/2)| = 2 sin(α/2) for α ∈ (0, 2π).
+5. Substituting α = 2πk n gives n = ∏n-1 k=1
+(
+2 sin kπ n
+)
+= 2n-1 ∏n-1 k=1 sin kπ n =⇒ ∏n-1 k=1 sin kπ n = n 2n-1 .
+■
+ISI Exam Trap 19.1 (Writing Inequalities on Non-Real Complex Numbers). Never write z1 < z2 for
+complex numbers! Only their moduli (|z1| < |z2|) or real/imaginary parts can be compared with <.
+
+@@SECTION@@EXERCISE@@Quick Practice 19.1. 1. Evaluate sin π 5 sin 2π 5 sin 3π 5 sin 4π 5 using UGB Proof 19.3.
+(Answer: 5 24 = 5 16.)
+
+@@SECTION@@THEOREM@@Theorem 19.2 (Coni’s Rotation Method & Loci). 1. Rotation Theorem: Rotating vector z2 - z1 counter-
+clockwise by angle θ around z1 to reach z3:
+z3 - z1
+z2 - z1
+= |z3 - z1| |z2 - z1| eiθ .
+2. Standard Loci: Circle |z - z0| = r; Apollonius circle
+⏐⏐⏐ z-z1 z-z2 ⏐⏐⏐ = k ̸= 1; Perpendicular bisector
+|z - z1| = |z - z2|; Ellipse |z - z1| + |z - z2| = 2a; Circular arc arg
+(
+z-z1
+z-z2
+)
+= α.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Because arg
+(
+z3-z1
+z2-z1
+)
+is literally the directed angle
+∠z2z1z3, testing collinearity (θ = 0, π) just means checking if the ratio is purely real, and testing
+perpendicularity (θ = ± π 2 ) just means checking if it is purely imaginary!
+Easy Warm-Up Example 19.2. Problem. Identify the locus of z satisfying |z - 2| = |z + 4i|.
+Solution. Perpendicular bisector of the segment joining A(2, 0) and B(0, -4): midpoint (1, -2), slope
+of AB is 2 =⇒ bisector slope - 1 2 , equation x + 2y + 3 = 0.
+ISI B.Stat & B.Math — Phase 4 Official Textbook Chapter 19: Complex Numbers
+z0
+Circle: |z z0| = r
+z1 z2
+Perp. Bisector: |z z1| = |z z2|
+z1 z2
+Ellipse: |z z1| + |z z2| = 2a
+Figure 19.2: Standard Complex Loci in the Argand Plane: Circle, Perpendicular Bisector &
+Ellipse.
+Standard Example & Line-by-Line Proofs (UGB Proofs 19.4–19.5)
+
+@@SECTION@@PROOF@@Proof:
+1. ∆z1z2z3 is equilateral iff rotating z2 - z1 by ±60◦ gives z3 - z1, AND rotating
+z3 - z2 by the same ±60◦ gives z1 - z2:
+z3 - z1
+z2 - z1
+= e±iπ/3 = z1 - z2
+z3 - z2
+.
+1. Cross-multiplying: (z3 - z1)(z3 - z2) = (z2 - z1)(z1 - z2) = -(z1 - z2)2.
+2. Expanding: z2 3 - z1z3 - z2z3 + z1z2 = -z2 1 + 2z1z2 - z2 2 .
+3. Rearranging yields z2 1 + z2 2 + z2 3 = z1z2 + z2z3 + z3z1. ■
+
+@@SECTION@@PROOF@@Proof:
+1. Collinearity: z1, z2, z3 are collinear ⇐⇒ arg
+(
+z3-z1
+z2-z1
+)
+= 0 or π ⇐⇒
+z3 - z1
+z2 - z1
+∈ R.
+2. Concyclicity: Four distinct points z1, z2, z3, z4 lie on a circle (or line) ⇐⇒
+the angles subtended by chord z1z2 at z3 and z4 are equal (same side) or
+supplementary (opposite sides):
+arg
+( z1 - z3
+z2 - z3
+)
+- arg
+( z1 - z4
+z2 - z4
+)
+≡ 0 (mod π) ⇐⇒ (z1 - z3)(z2 - z4) (z2 - z3)(z1 - z4) ∈ R. ■
+Figure 19.2: Standard Complex Loci in the Argand Plane: Circle, Perpendicular Bisector & Ellipse.
+
+@@SECTION@@PROOF@@UGB Proof 19.4 (Equilateral Triangle Condition: z2 1 + z2 2 + z2 3 = z1z2 + z2z3 + z3z1). 1. △z1z2z3 is equi-
+lateral iff rotating z2 - z1 by ±60◦ gives z3 - z1, AND rotating z3 - z2 by the same ±60◦ gives
+z1 - z2: z3 - z1
+z2 - z1
+= e±iπ/3 = z1 - z2
+z3 - z2
+.
+2. Cross-multiplying: (z3 - z1)(z3 - z2) = (z2 - z1)(z1 - z2) = -(z1 - z2)2.
+3. Expanding: z2 3 - z1z3 - z2z3 + z1z2 = -z2 1 + 2z1z2 - z2 2.
+4. Rearranging yields z2 1 + z2 2 + z2 3 = z1z2 + z2z3 + z3z1.
+■
+UGB Proof 19.5 (Collinearity & Concyclicity (Cross-Ratio Criterion)). 1. Collinearity: z1, z2, z3 are collinear
+⇐⇒ arg
+( z3 - z1
+z2 - z1
+)
+= 0 or π ⇐⇒ z3 - z1
+z2 - z1
+∈ R.
+2. Concyclicity: Four distinct points z1, z2, z3, z4 lie on a circle (or line) ⇐⇒ the angles subtended
+by chord z1z2 at z3 and z4 are equal (same side) or supplementary (opposite sides):
+arg
+( z1 - z3
+z2 - z3
+)
+- arg
+( z1 - z4
+z2 - z4
+)
+≡ 0 (mod π) ⇐⇒ (z1 - z3)(z2 - z4) (z2 - z3)(z1 - z4) ∈ R.
+■
+ISI Past-Year Pattern Master Problem 19.1 (Regular n-Gon Distance Sum & Chord Geometry — ISI UGB
+Pattern). Problem. Let A0, A1, . . . , An-1 (n ≥ 3) be the vertices of a regular n-gon inscribed in a circle
+of radius R centered at the origin, and let P be any point on the circle at distance dk = PAk from vertex
+Ak. Prove that:
+1. ∑n-1 k=0 d2 k = 2nR2 (independent of the position of P on the circle!).
+2. ∏n-1 k=0 dk ≤ 2Rn, with equality when P is the midpoint of an arc Ak Ak+1.
+Solution.
+Part 1 (Complex Coordinate Representation). Without loss of generality, scale/rotate so that the vertices
+are ak = Rωk (k = 0, . . . , n - 1), where ω = e2πi/n, and P corresponds to z = Reiθ (|z| = R). Then
+d2 k = |z - Rωk|2 = (z - Rωk)( ¯z - R ¯ωk) = |z|2 + R2|ωk|2 - R(z ¯ωk + ¯zωk) = 2R2 - R ( zω-k + ¯zωk) .
+Summing from k = 0 to n - 1 and using ∑n-1 k=0 ωk = ∑n-1 k=0 ω-k = 0 (since n ≥ 2):
+n-1
+∑
+k=0
+d2 k =
+n-1
+∑
+k=0
+2R2 - Rz
+n-1
+∑
+k=0
+ω-k - R ¯z
+n-1
+∑
+k=0
+ωk = 2nR2.
+Part 2 (Factorization of zn - Rn). Using zn - Rn = ∏n-1 k=0 (z - Rωk) and taking moduli:
+n-1
+∏
+k=0
+dk =
+n-1
+∏
+k=0
+|z - Rωk| = |zn - Rn| = Rn
+⏐⏐⏐einθ - 1 ⏐⏐⏐ = 2Rn ⏐⏐⏐⏐sin ( nθ 2 )⏐⏐⏐⏐ ≤ 2Rn.
+Equality holds iff |sin(nθ/2)| = 1 ⇐⇒ θ = (2m+1)π n , which is precisely the midpoint of each arc
+Am Am+1. ■
+ISI Past-Year Pattern Master Problem 19.2 (Roots of (z + 1)n = (z - 1)n on the Imaginary Axis — ISI
+UGA/UGB Pattern). Problem. Solve the equation (z + 1)n = (z - 1)n (n ≥ 2) in C, and prove that all
+n - 1 roots are purely imaginary and symmetric about the origin.
+Solution.
+Step 1 (Reduce to n-th Roots of Unity). Clearly z = 1 is not a solution (since 2n ̸= 0). Dividing by (z - 1)n:
+( z + 1
+z - 1
+)n
+= 1 =⇒ z + 1 z - 1 = e2πik/n, k ∈ {0, 1, . . . , n - 1}.
+The case k = 0 gives z+1 z-1 = 1 =⇒ 1 = -1 (no finite root, reflecting the degree drop from n to n - 1
+when expanding (z + 1)n - (z - 1)n = 0).
+Step 2 (Solve for zk via Half-Angle Euler Factorization). For k = 1, 2, . . . , n - 1, let αk = πk n ∈ (0, π). Then:
+zk = e2iαk + 1 e2iαk - 1 = eiαk (eiαk + e-iαk ) eiαk (eiαk - e-iαk ) = 2 cos αk 2i sin αk = -i cot ( kπ n ) .
+Step 3 (Verify Purity & Symmetry). Since cot(kπ/n) ∈ R for all k = 1, . . . , n - 1, every root zk =
+-i cot(kπ/n) is purely imaginary (zero real part). Moreover,
+zn-k = -i cot
+(
+π - kπ n ) = +i cot ( kπ n ) = -zk,
+confirming exact symmetry about the origin (with z = 0 appearing iff n is even, at k = n/2). ■
+ISI Exam Trap 19.2 (arg
+(
+z-z1
+z-z2
+)
+= α Is an ARC, Not a Full Circle). Fixing the directed angle α ∈ (0, π)
+keeps z on ONE side of chord z1z2 (a single circular arc, excluding endpoints z1, z2)!
+
+@@SECTION@@EXERCISE@@Quick Practice 19.2. 1. What locus is given by Re
+( z - 1
+z + 1
+)
+= 0?
+(Answer: Ratio is purely imaginary =⇒ ∠ at z is 90◦ =⇒ circle |z| = 1 excluding ±1.)
+
+@@SECTION@@THEOREM@@19.3 Chapter 19 Graded Exercises & Complete Solutions
+Easy
+1. Find the modulus and principal argument of z = -1 - i
+√
+3.
+Medium (ISI UGA Level)
+1. If |z1| = |z2| = |z3| = 1 and z1 + z2 + z3 = 0, prove z1, z2, z3 form an equilateral triangle.
+Hard (ISI UGB Level)
+1. Find the sum ∑n-1 k=1 ⏐⏐1 - e2πik/n⏐⏐2 using n-th roots of unity.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 19 Exercises
+1. |z| = 2; Q3 angle Arg(z) = - 2π 3 .
+2. |z1 + z2| = | - z3| = 1 =⇒ |z1|2 + |z2|2 + 2 Re(z1 ¯z2) = 1 =⇒ Re(z1 ¯z2) = - 1 2 =⇒
+|z1 - z2|2 = 1 + 1 - 2 ( - 1 2 ) = 3 =⇒ |z1 - z2| = |z2 - z3| = |z3 - z1| = √ 3. ■
+3. |1 - ωk|2 = (1 - ωk)(1 - ¯ωk) = 2 - ωk - ω-1 k . Summing over k = 1, . . . , n - 1: 2(n - 1) -
+(-1) - (-1) = 2n.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Algebra & Roots of Unity: z = reiθ , De Moivre (cos θ + i sin θ)n = cos nθ + i sin nθ, Parallelogram
+Law |z1 + z2|2 + |z1 - z2|2 = 2(|z1|2 + |z2|2), and Chord Product ∏n-1 k=1 sin kπ n = n 2n-1 .
+• Argand Geometry: Coni’s Rotation z3-z1 z2-z1 = |z3-z1| |z2-z1| eiθ ; equilateral iff ∑ z2 i = ∑ zizj; concyclic iff the
+cross-ratio is real.
+Phase 4 Master Formula Sheet & Must-Do UGB Proof List
+Complete Quick-Reference Summary Across Chapters 15–19
+All High-Yield Identities & 22 Must-Do UGB Proofs
+A. Complete Phase 4 Formula Sheet (Chapters 15–19)
+Chapter
+High-Yield Formulas & Identities
+Ch. 15: Trig Identities |a sin θ + b cos θ| ≤
+√
+a2 + b2; sin 18◦ =
+√
+5-1
+4 ; cos 36◦ =
+√
+5+1
+4 ;
+∏n-1 k=0 cos(2kθ) = sin(2nθ) 2n sin θ .
+Ch. 16: Trig Equations sin θ = sin α =⇒ nπ + (-1)nα; cos θ = cos α =⇒ 2nπ ± α;
+tan θ = tan α =⇒ nπ + α; a cos θ + b sin θ = c solvable ⇐⇒ c2 ≤ a2 + b2.
+Ch. 17: Inverse Trig sin-1 x + cos-1 x = π 2 ; cos-1(-x) = π - cos-1 x; tan-1 x + tan-1 y adds
++π when xy > 1 (x, y > 0); 2 tan-1 x = π - sin-1
+(
+2x
+1+x2
+)
+(x > 1).
+Ch. 18: Triangles a sin A = 2R; a2 = b2 + c2 - 2bc cos A;
+∆ =
+√
+s(s - a)(s - b)(s - c) = rs = abc 4R ; r = 4R sin A 2 sin B 2 sin C 2 ; ∑ 1 ri = 1 r ;
+R ≥ 2r.
+Ch. 19: Complex z = reiθ ; (cos θ + i sin θ)n = cos nθ + i sin nθ;
+|z1 + z2|2 + |z1 - z2|2 = 2(|z1|2 + |z2|2); ∏n-1 k=1 sin kπ n = n 2n-1 ; Equilateral
+⇐⇒ ∑ z2 i = ∑ zizj.
+B. Complete Phase 4 Must-Do UGB Proof List (22 Core Proofs)
+Ch.
+
+@@SECTION@@PROOF@@Proof Targets Covered Primary Technique
+15 sin 18◦ =
+√
+5-1
+4 ; |a sin x + b cos x| ≤
+√
+a2 + b2;
+∑ tan A = ∏ tan A; Telescoping Sine Series; Cosine Product
+2θ = 90◦ - 3θ,
+Cauchy–Schwarz,
+Telescoping
+16 General Solutions from Unit Circle; Solvability c2 ≤ a2 + b2;
+Boundedness Proof (cos(sin x) = sin(cos x))
+Auxiliary Angle,
+Extreme-Value Bounds
+17 sin-1 x + cos-1 x = π 2 ; tan-1 x + tan-1 y Case Split; 2 tan-1 x
+Split; ∑ tan-1 1 k2+k+1
+Principal Branch Tracking,
+Telescoping
+18 Extended Sine Rule (2R); Cosine Rule & Heron’s Formula;
+r = 4R ∏ sin A 2 ; Euler R ≥ 2r; ∑ 1 ri = 1 r
+Circumcircle Diameter, Ravi
+Substitution + AM–GM
+19 Triangle Ineq. & Parallelogram Law; De Moivre (∀n ∈ Z);
+Equilateral ∑ z2 i = ∑ zizj; ∏ sin kπ n = n 2n-1 ;
+Collinearity/Concyclicity
+Induction, Roots of Unity,
+Rotation Theorem

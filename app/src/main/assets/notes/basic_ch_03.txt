@@ -1,0 +1,407 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 03 — Full Textbook Notes
+Chapter 3
+Fractions, Decimals, Percentages, Ratios,
+Proportions, and Averages
+Priority: [ESSENTIAL] Difficulty: Beginner Study Time: 8 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Operate fluently on fractions and decimals; convert repeating decimals; solve
+percentage, ratio, direct/inverse proportion, and weighted-average problems.
+Mastery Requirement: Score ≥ 85% on Mastery Test with zero fraction-addition or percentage-base
+errors.
+Higher Mathematics Connection: Algebraic fractions, rational functions, probability ratios, and
+statistical means.
+
+@@SECTION@@THEOREM@@3.1 Chapter Introduction
+Whole numbers cannot measure half a litre, a 15% growth rate, or a probability of 3 8 . Fractions,
+decimals, percentages, and ratios are four different costumes worn by the exact same idea: comparing
+a part to a whole (or one quantity to another). Fluency with fractions is mandatory before touching
+algebraic fractions or probability.
+
+@@SECTION@@THEOREM@@3.2 Prerequisite Knowledge
+HCF (to simplify fractions to lowest terms) and LCM (to find the least common denominator when
+adding or subtracting fractions) from Chapter 2.
+
+@@SECTION@@THEOREM@@3.3 Conceptual Explanation
+3.3.1 Fractions and Their Operations
+A fraction p q (q ̸= 0) has numerator p and denominator q. It is proper if |p| < |q|, improper if |p| ≥ |q|,
+and in lowest terms if HCF(|p|, |q|) = 1.
+• Addition/Subtraction: Convert to a common denominator (LCM(b, d)): a b ± c d = ad±bc bd .
+• Multiplication: Multiply straight across: a b × c d = ac bd (cancel common factors before multiplying!).
+• Division: Multiply by the reciprocal: a b ÷ c d = a b × d c (c ̸= 0).
+3.3.2 Decimals and Fraction–Decimal Conversion
+A fraction p q in lowest terms produces a terminating decimal if and only if q has no prime factors other
+than 2 and 5 (e.g., 3 8 = 0.375). Otherwise it produces a non-terminating repeating decimal (e.g., 1 3 =
+0.3). To convert x = 0.27 back to a fraction, multiply by 102 = 100: 100x - x = 27 =⇒ x = 27 99 = 3 11 .
+3.3.3 Percentages, Ratios, Direct/Inverse Proportion, and Averages
+• Percentage: “Per hundred”, so p% = p 100 . Always check what base the percentage is taken of!
+Increasing by r% multiplies by (1 + r 100 ); decreasing by r% multiplies by (1 - r 100 ).
+• Ratio & Proportion: a : b means a b . Four numbers are in proportion a : b :: c : d iff ad = bc.
+• Direct Proportion (y ∝ x): y x = k (constant). Doubling x doubles y.
+• Inverse Proportion (y ∝ 1 x ): xy = k (constant). Doubling x halves y (e.g., workers and days).
+• Average (Arithmetic Mean): ¯x = Sum of observations Number of observations . For groups of sizes n1, n2 with means
+¯x1, ¯x2, the combined mean is the weighted average n1 ¯x1+n2 ¯x2 n1+n2 .
+
+@@SECTION@@THEOREM@@3.4 Visual Learning
+= 1/2
+= 2/4
+= 3/6
+Equivalent Fractions Represent the Same Length
+0 1 2 3 4 5
+x
+6y
+Direct vs. Inverse Proportion
+Direct: y = kx
+Inverse: y = k/x
+Figure 3.1: Visual fraction equivalence ( 1 2 = 2 4 = 3 6 ) and graphs of direct (y = kx) vs. inverse (y = k/x)
+proportion.
+
+@@SECTION@@THEOREM@@3.5 Formula and Rule Boxes
+Formula / Rule: Successive Percentage Multiplier
+Final Value = Initial Value ×
+(
+1 + r1 100 ) ( 1 + r2 100 )
+Symbols: r1, r2 are signed percentage changes (+ for increase, - for decrease).
+Why It Works: Each change applies to the updated value, not the original value.
+When to Use: Discounts, compound growth, and chained percentage changes.
+Quick Example: +20% then -20%: 1.20 × 0.80 = 0.96 =⇒ 4% net decrease.
+Formula / Rule: Average Speed for Equal Distances
+vavg = 2uv u+v
+Symbols: u, v are speeds over two equal legs of distance d.
+Why It Works: Total distance = 2d; total time = d u + d v = d(u+v) uv .
+When to Use: Round-trip speed problems (Harmonic Mean).
+Quick Example: 60 km/h out and 40 km/h back: 2(60)(40) 100 = 48 km/h.
+
+@@SECTION@@EXAMPLE@@Example 3.1 (Easy — Adding Fractions)
+Problem: Compute 5 12 + 7 18 .
+Solution: LCM(12, 18) = 36: 15 36 + 14 36 = 29 36 .
+Method & Rule: Common denominator via LCM. Watch Out / Alternative: Never add numerators and
+denominators separately ( 5+7 12+18 is WRONG). Example 3.2 (Easy — Dividing Fractions)
+Problem: Compute 8 15 ÷ 4 9 .
+Solution: 8 15 × 9 4 = 2 5 × 3 1 = 6 5 .
+Method & Rule: Invert the second fraction and cancel before multiplying. Watch Out / Alternative: Only
+invert the divisor, never the first fraction. Example 3.3 (Easy — Percentage Change)
+Problem: A book rises from 200 to 250. Find the percentage increase.
+Solution: 250-200 200 × 100% = 25%.
+Method & Rule: Always divide change by the ORIGINAL value. Watch Out / Alternative: Dividing by 250
+gives 20%, which is wrong. Example 3.4 (Easy — Splitting by Ratio)
+Problem: Divide 560 in the ratio 3 : 5.
+Solution: Total parts = 8; one part = 70; shares are 210 and 350.
+Method & Rule: Unitary method on total parts. Watch Out / Alternative: Check: 210 + 350 = 560. Example
+3.5 (Easy — Simple Average)
+Problem: Find the average of 12, 15, 18, 21, 24.
+Solution: Sum = 90; average = 90/5 = 18.
+Method & Rule: Arithmetic mean formula. Watch Out / Alternative: For symmetric evenly spaced numbers,
+the average is the middle number!
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 3.6 (Moderate — Repeating Decimal)
+Problem: Convert 0.23 to a fraction.
+Solution: Let x = 0.2333 . . . . Then 10x = 2.3 and 100x = 23.3. Subtract: 90x = 21 =⇒ x = 21 90 = 7 30 .
+Method & Rule: Shift repeating block to align decimal tails. Watch Out / Alternative: Verify: 7 ÷ 30 =
+0.2333 . . . . Example 3.7 (Moderate — Merging Ratios)
+Problem: If A : B = 3 : 4 and B : C = 6 : 7, find A : B : C.
+Solution: Make B equal to LCM(4, 6) = 12: A : B = 9 : 12 and B : C = 12 : 14, so A : B : C = 9 : 12 :
+14.
+Method & Rule: Scale each ratio to match the bridge variable B. Watch Out / Alternative: Never add ratios
+directly. Example 3.8 (Moderate — Inverse Proportion)
+Problem: If 8 machines complete a job in 15 hours, how long will 12 machines take?
+Solution: 8 × 15 = 12 × t =⇒ t = 120 12 = 10 hours.
+Method & Rule: Constant total work xy = k. Watch Out / Alternative: More machines means LESS
+time—always sanity-check direction. Example 3.9 (Moderate — Weighted Average)
+Problem: Class A has 20 students averaging 75; Class B has 30 students averaging 85. Find the
+combined average.
+Solution: 20(75)+30(85) 50 = 1500+2550 50 = 81.
+Method & Rule: Weighted mean. Watch Out / Alternative: Do not take (75 + 85)/2 = 80, because the classes
+have different sizes. Example 3.10 (Moderate — Complex Fraction)
+Problem: Simplify
+2 + 1 3
+2 - 1 3 .
+Solution: Multiply top and bottom by 6: 3+2 3-2 = 5.
+Method & Rule: Clearing mini-denominators by their LCM. Watch Out / Alternative: Faster and cleaner than
+separate fraction division.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 3.11 (Challenging — Telescoping Fraction Sum)
+Problem: Evaluate 1 1·2 + 1 2·3 + · · · + 1 99·100 .
+Solution: Write 1 k(k+1) = 1 k - 1 k+1 . Every middle term cancels, leaving 1 - 1 100 = 99 100 .
+Method & Rule: Partial-fraction telescoping. Watch Out / Alternative: A signature trick in ISI sequences and
+series. Example 3.12 (Challenging — Harmonic Mean Speed)
+Problem: A cyclist climbs a hill at 12 km/h and descends the same hill at 36 km/h. Find the average
+speed.
+Solution: vavg = 2(12)(36) 12+36 = 864 48 = 18 km/h.
+Method & Rule: Harmonic mean formula. Watch Out / Alternative: Notice 18 < 24 = 12+36 2 because the
+cyclist spends 3 times longer climbing! Example 3.13 (Challenging — Comparing Large Fractions)
+Problem: Without a calculator, determine which is larger: 100 101 or 101 102 .
+Solution: 100 101 = 1 - 1 101 and 101 102 = 1 - 1 102 . Since 1 102 < 1 101 , subtracting less leaves more, so 101 102 > 100 101 .
+Method & Rule: Distance from 1. Watch Out / Alternative: General rule: for 0 < a < b, a+1 b+1 > a b . Example
+3.14 (Challenging — Egyptian Fractions)
+Problem: Find all pairs of positive integers (x, y) with x ≤ y such that 1 x + 1 y = 1 6 .
+Solution: Multiply by 6xy: 6y + 6x = xy =⇒ xy - 6x - 6y + 36 = 36 =⇒ (x - 6)(y -
+6) = 36. Positive factor pairs of 36 with x - 6 ≤ y - 6 are (1, 36), (2, 18), (3, 12), (4, 9), (6, 6), giving
+(7, 42), (8, 24), (9, 18), (10, 15), (12, 12).
+Method & Rule: Simon’s Favorite Factoring Trick. Watch Out / Alternative: Appears directly in ISI Number
+Theory! Example 3.15 (Challenging — Mixture Replacement)
+Problem: A 40 L tank is full of pure milk. 4 L is drawn out and replaced by water. This is done twice in
+total. How much milk remains?
+Solution: Each step retains 36 40 = 0.9 of the milk. After two steps: 40 × (0.9)2 = 32.4 L.
+Method & Rule: Multiplicative retention factor. Watch Out / Alternative: Never subtract 4 + 4 = 8 L because
+the second draw already contains water!
+
+@@SECTION@@THEOREM@@3.7 Concept Connection
+Fractions -→ Algebraic Fractions (Ch. 7) -→ Rational Functions & Limits (Class 11–12) -→ Classical
+Probability (Ch. 25).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Adding denominators: Writing 1 2 + 1 3 = 2 5 . Fix: Always unify denominators first ( 5 6 ).
+• Reversing percentage changes symmetrically: Thinking +25% followed by -25% returns to
+100%. Fix: 1.25 × 0.75 = 0.9375 (6.25% loss).
+• Unweighted averaging of averages: Averaging two class means without weighting by class
+sizes.
+
+@@SECTION@@THEOREM@@3.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Key Rules: a b ± c d = ad±bc bd ; a b ÷ c d = ad bc ; terminating decimals ⇐⇒ q = 2a5b; direct y = kx vs. inverse
+xy = k; weighted mean
+∑ ni ¯xi∑ ni .
+Concept Map: Fractions ↔ Decimals ↔ Percentages → Ratios & Proportions → Averages & Probability.
+Chapter 3 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Compute 2 3 + 1 4 in lowest terms.
+2. Compute 5 6 - 3 8 in lowest terms.
+3. Compute 7 12 + 5 18 in lowest terms.
+4. Compute 9 10 - 4 15 in lowest terms.
+5. Compute 4 9 × 3 8 in lowest terms.
+6. Compute 5 7 × 14 15 in lowest terms.
+7. Compute 3 5 ÷ 9 10 in lowest terms.
+8. Compute 8 9 ÷ 4 3 in lowest terms.
+9. Convert 7 8 into a decimal.
+10. Convert 0.36 into a fraction in lowest terms.
+11. Convert 0.7 into a fraction.
+12. Express 3 5 as a percentage.
+13. Find 15% of 240.
+14. Simplify the ratio 45 : 75.
+15. Find x if 4 : 9 = x : 27.
+16. Find the average of 14, 18, 22, 26, and 30.
+17. Compare 5 7 and 8 11 . Which is larger?
+18. Compute 2.4 × 0.15.
+19. Compute 4.8 ÷ 0.12.
+20. Divide $120 in the ratio 2 : 3.
+Level B — Concept Application (20 Questions)
+21. Convert 0.27 to a fraction in lowest terms.
+22. Convert 0.16 to a fraction in lowest terms.
+23. A price rises from 250 to 300. Find the percentage increase.
+24. A price drops from 300 to 250. Find the percentage decrease.
+25. If A : B = 2 : 3 and B : C = 4 : 5, find A : B : C.
+26. If 6 workers build a wall in 10 days, how many days will 15 workers take (inverse proportion)?
+27. If 5 kg of rice costs 325, what is the cost of 8 kg (direct proportion)?
+28. The average of 6 numbers is 15. When one number is removed, the average becomes 14. Find the
+removed number.
+29. Evaluate
+3 + 1 6
+6 - 1 2 .
+30. If 25% of x equals 45, find x.
+31. A student scores 54 out of 75. Express this as a percentage.
+32. Simplify 1 2 3 ÷ 2 1 2 × 1 1 5 .
+33. Find the mean proportional between 9 and 16.
+34. If x is directly proportional to y and x = 18 when y = 6, find x when y = 11.
+35. If p is inversely proportional to q and p = 8 when q = 9, find p when q = 12.
+36. Increase 400 by 15% and then decrease the result by 15%.
+37. Find the average of the first 10 positive odd numbers.
+38. A mixture of 45 L has milk and water in ratio 4 : 1. How much water is in it?
+39. Express 35 minutes as a fraction of 2 hours.
+40. Find a fraction equivalent to 4 7 whose denominator is 63.
+Level C — Moderate Problems (15 Questions)
+41. A car travels 120 km at 60 km/h and returns the same 120 km at 40 km/h. Find the average
+speed.
+42. If A’s salary is 25% more than B’s, by what percent is B’s salary less than A’s?
+43. Simplify the continued fraction 1 + 1 1+ 1 1+ 1 2 .
+44. A tank is filled by pipe A in 6 h and pipe B in 12 h. How long do both pipes take together?
+45. In a class of 30 boys (avg score 70) and 20 girls (avg score 80), find the combined class average.
+46. A shopkeeper gives two successive discounts of 20% and 10%. Find the single equivalent discount.
+47. Find 1 1·2 + 1 2·3 + 1 3·4 + · · · + 1 9·10 .
+48. Three partners invest in the ratio 3 : 4 : 5 and share a profit of 72,000. Find the largest share.
+49. If a b = 3 4 , find the value of 2a+3b 5a-2b .
+50. A 40 L milk-water mixture has ratio 3 : 1. How much water must be added to make the ratio
+3 : 2?
+51. The average of 5 consecutive even integers is 24. Find the largest of them.
+52. Express 2.345 as a fraction in lowest terms.
+53. If x% of y is 100 and y% of z is 200, find the ratio z : x.
+54. After spending 1 3 of her money and then 1 4 of the remainder, Meera has 600 left. How much did
+she start with?
+55. For what positive integer n does 1 n + 1 6 = 1 4 ?
+Level D — Challenging Problems (10 Questions)
+56. Compare 2024 2025 and 2025 2026 without a calculator.
+57. Prove that for positive a, b, c, d with a b < c d , the mediant a+c b+d lies strictly between them.
+58. Find all pairs of positive integers (x, y) with x ≤ y such that 1 x + 1 y = 1 4 .
+59. A fraction becomes 1 2 when 1 is added to the numerator, and 1 3 when 1 is added to the denominator.
+Find the fraction.
+60. If a b = c d = e f = k, prove that pa+qc+re pb+qd+rf = k (assuming denominator ̸= 0).
+61. Evaluate
+(
+1 - 1 22 ) ( 1 - 1 32 ) · · · ( 1 - 1 102 ) .
+62. A population grows by 10% in year 1, 20% in year 2, and falls by 25% in year 3. Find the net
+percentage change.
+63. The average of 10 numbers is m. If each number is multiplied by 3 and then increased by 5, what
+is the new average?
+64. Which fractions p q in lowest terms have terminating decimal expansions?
+65. If x = 1 2 + 1 4 + 1 8 + · · · + 1 210 , find 1 - x.
+Level E — Mathematical Reasoning (5 Questions)
+66. Why does increasing a number by 20% and then decreasing the result by 20% NOT return to the
+original number?
+67. Why is the average speed for two equal distances at speeds u and v the harmonic mean 2uv u+v
+rather than u+v 2 ?
+68. Explain why 0.9 = 1 rigorously.
+69. Why is a+c b+c generally NOT equal to a b ?
+70. When can two quantities have an arithmetic mean equal to their harmonic mean?
+Chapter 3: Answer Key & Detailed Solutions
+1. Ans: 11 12 . Apply fraction operation and reduce to
+lowest terms: 11 12 .
+2. Ans: 11 24 . Apply fraction operation and reduce to
+lowest terms: 11 24 .
+3. Ans: 31 36 . Apply fraction operation and reduce to
+lowest terms: 31 36 .
+4. Ans: 19 30 . Apply fraction operation and reduce to
+lowest terms: 19 30 .
+5. Ans: 1 6 . Apply fraction operation and reduce to
+lowest terms: 1 6 .
+6. Ans: 2 3 . Apply fraction operation and reduce to
+lowest terms: 2 3 .
+7. Ans: 2 3 . Apply fraction operation and reduce to
+lowest terms: 2 3 .
+8. Ans: 2 3 . Apply fraction operation and reduce to
+lowest terms: 2 3 .
+9. Ans: 0.875. 7 ÷ 8 = 0.875.
+10. Ans: 9 25 . 36 100 = 9 25 .
+11. Ans: 7 9 . Let x = 0.777 . . . ; 10x - x = 7 =⇒ x =
+9 .
+12. Ans: 60%. 3 5 × 100% = 60%.
+13. Ans: 36. 0.15 × 240 = 36.
+14. Ans: 3 : 5. Divide both terms by HCF(45, 75) =
+15.
+15. Ans: x = 12. x = 4×27 9 = 12.
+16. Ans: 22. Sum = 110, divide by 5 gives 22.
+17. Ans: 8 11 . Cross-multiply: 5 × 11 = 55 < 56 =
+8 × 7.
+18. Ans: 0.36. 24 × 15 = 360; shift decimal 3 places
+left → 0.36.
+19. Ans: 40. Multiply top and bottom by 100:
+480 ÷ 12 = 40.
+20. Ans: $48 and $72. Total 5 parts: each part is $24;
+2 × 24 = 48, 3 × 24 = 72.
+21. Ans: 3 11 . 100x - x = 27 =⇒ x = 27 99 = 3 11 .
+22. Ans: 1 6 . 10x = 1.6, 100x = 16.6 =⇒ 90x =
+15 =⇒ x = 1 6 .
+23. Ans: 20%. 50 250 × 100% = 20%.
+24. Ans: 16 2 3 %. 50 300 × 100% = 50 3 % = 16 2 3 %.
+25. Ans: 8 : 12 : 15. Scale B to LCM(3, 4) = 12:
+A : B = 8 : 12, B : C = 12 : 15.
+26. Ans: 4 days. 6 × 10 = 15 × d =⇒ d = 4.
+27. Ans: 520. Unit price = 65; 8 × 65 = 520.
+28. Ans: 20. Total before = 90, total after = 5 × 14 =
+70; removed = 20.
+29. Ans: 5 2 . Numerator = 5 6 , denominator = 1 3 ; quo-
+tient = 5 6 × 3 = 5 2 .
+30. Ans: 180. 0.25x = 45 =⇒ x = 180.
+31. Ans: 72%. 54 75 × 100% = 72%.
+32. Ans: 4 5 . 5 3 × 2 5 × 6 5 = 4 5 .
+33. Ans: 12. √9 × 16 = 12.
+34. Ans: 33. k = x/y = 3, so x = 3(11) = 33.
+35. Ans: 6. pq = 72, so p = 72/12 = 6.
+36. Ans: 391. 400 × 1.15 × 0.85 = 391.
+37. Ans: 10. Sum = 102 = 100; average = 100/10 =
+10.
+38. Ans: 9 L. 1 5 × 45 = 9 L.
+39. Ans: 7 24 . 35 120 = 7 24 .
+40. Ans: 36 63 . Multiply numerator and denominator
+by 9.
+41. Ans: 48 km/h. Total distance = 240 km; total
+time = 2 + 3 = 5 h; speed = 240/5 = 48 km/h.
+42. Ans: 20%. Let B = 100, A = 125; 25 125 × 100% =
+20%.
+43. Ans: 8 5 . Work bottom up: 1 + 1 2 = 3 2 → 1 + 2 3 = 5
+3 → 1 + 3 5 = 8 5 .
+44. Ans: 4 hours. Combined rate = 1 6 + 1 12 = 1 4
+tank/hour.
+45. Ans: 74. 30(70)+20(80) 50 = 3700 50 = 74.
+46. Ans: 28%. 1 - (0.8)(0.9) = 1 - 0.72 = 0.28 =
+28%.
+47. Ans: 9 10 . Telescoping: (1 - 1 2 ) + ( 1 2 - 1 3 ) + · · · +
+( 1 9 - 1 10 ) = 1 - 1 10 = 9 10 .
+48. Ans: 30,000. 5 12 × 72000 = 30000.
+49. Ans: 18 7 . Set a = 3k, b = 4k: 6k+12k 15k-8k = 18 7 .
+50. Ans: 10 L. Milk = 30 L, water = 10 L. For 3 : 2,
+need 20 L water, so add 10 L.
+51. Ans: 28. Middle integer is 24; integers are
+20, 22, 24, 26, 28.
+52. Ans: 129 55 . 1000x - 10x = 2345 - 23 = 2322 =⇒
+x = 2322 990 = 129 55 .
+53. Ans: 2 : 1. xy/100 = 100 and yz/100 = 200;
+divide to get z/x = 2.
+54. Ans: 1,200. Remaining fraction = 2 3 × 3 4 = 1 2 , so
+original = 1200.
+55. Ans: n = 12. 1 n = 1 4 - 1 6 = 1 12 =⇒ n = 12.
+56. Ans: 2025 2026 is larger. 1 - 1 2025 < 1 - 1 2026 since 1
+2025 > 1 2026 .
+57. Ans: a b < a+c b+d < c d . ad < bc =⇒ a(b + d) <
+b(a + c) and (a + c)d < (b + d)c.
+58. Ans: (5, 20), (6, 12), (8, 8). Rewrite as (x -
+4)(y - 4) = 16; factor pairs of 16 give
+(1, 16), (2, 8), (4, 4).
+59. Ans: 3 8 . From n+1 d = 1 2 and n d+1 = 1 3 , we get
+d = 2n + 2 and 3n = d + 1 = 2n + 3 =⇒ n =
+3, d = 8.
+60. Ans: Equal to k. Substitute a = kb, c = kd, e =
+kf and factor k out of the numerator.
+61. Ans: 11 20 . Factor each as (k-1)(k+1) k2 ; telescoping
+product gives 1 2 · 11 10 = 11 20 .
+62. Ans: -1% (1% decrease). 1.10 × 1.20 × 0.75 =
+0.99, a 1% net decrease.
+63. Ans: 3m + 5. Linear scaling shifts the mean iden-
+tically: 1 10 ∑(3xi + 5) = 3m + 5.
+64. Ans: q = 2a5b only. A decimal terminates iff
+p
+q = m 10k , which requires q to have no prime fac-
+tors other than 2 and 5.
+65. Ans: 1 1024 . Each partial sum is 1 - 1 2n , so
+1 - x = 1 210 = 1 1024 .
+66. Ans: Different base values. The 20% de-
+crease applies to the larger base 1.20x, giving
+0.80(1.20x) = 0.96x < x.
+67. Ans: More time spent at slower speed. Total time
+is d u + d v , so average speed = 2d d/u+d/v = 2uv u+v .
+68. Ans: No number fits between them. Let x = 0.9;
+10x - x = 9 =⇒ x = 1. Also 0.9 = 3 × 0.3 =
+3 × 1 3 = 1.
+69. Ans: Adding a constant changes the ratio. Only
+multiplying numerator and denominator by the
+same nonzero factor preserves a ratio; a+c b+c = a b
+holds only if a = b or c = 0.
+70. Ans: Only when they are equal. a+b 2 = 2ab a+b ⇐⇒
+(a + b)2 = 4ab ⇐⇒ (a - b)2 = 0 ⇐⇒ a = b.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Simplify 7 12 - 5 18 + 1 4 .
+2. Convert 0.145 into a fraction in lowest terms.
+3. A value rises 20% and then falls 10%. Find the net percentage change.
+4. If A : B = 2 : 5 and B : C = 3 : 4, find A : B : C.
+5. If 9 workers finish a task in 12 days, how many days will 6 workers take?
+6. A car travels 60 km at 30 km/h and 60 km at 60 km/h. Find its average speed.
+7. The average of 7 numbers is 16. Adding an 8th number raises the average to 18. Find the 8th
+number.
+8. (Mixed Review, Ch. 2) Find the smallest number divisible by 12, 18, and 20.
+9. Evaluate 1 2·3 + 1 3·4 + · · · + 1 19·20 .
+10. Explain why a b < a+c b+d < c d for positive a, b, c, d with a b < c d .
+Mastery Key: (1) 5 9 ; (2) 8 55 ; (3) +8%; (4) 6 : 15 : 20; (5) 18 days; (6) 40 km/h; (7) 32; (8) 180; (9) 9 20 ; (10)
+Cross-multiply ad < bc.
+MATHEMATICAL THINKING LAB
+The Mediant Magic (Farey Fractions): Normally adding tops and bottoms of fractions ( 1 2 and 2 3 → 3 5 )
+is WRONG for addition—yet 3 5 = 0.6 sits neatly between 0.5 and 0.667! Why? Because if a batter gets
+1 hit in 2 games and then 2 hits in 3 games, their overall average is 1+2 2+3 = 3 5 , which MUST lie between
+the two rates!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Ratios, telescoping sums, harmonic means, and Egyptian fraction equations
+( 1 x + 1 y = 1 n ) directly prepare you for ISI Algebra, Number Theory, and Probability. You cannot handle
+rational functions or conditional probabilities cleanly without effortless fraction speed.

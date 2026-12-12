@@ -1,0 +1,494 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 15 — Full Textbook Notes
+Chapter 15
+Circles, Circle Theorems, and Euclidean
+
+@@SECTION@@PROOF@@Proofs
+Priority: [ESSENTIAL] Difficulty: Intermediate–Advanced Study Time: 10 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Master chord, arc, tangent, secant, inscribed angle, cyclic quadrilateral,
+alternate segment, and power-of-a-point theorems, and write formal Euclidean proofs.
+Mastery Requirement: Score ≥ 85% on Mastery Test and spot cyclic quadrilaterals quickly.
+Higher Mathematics Connection: One of the highest-yield pillars of ISI Geometry and Coordinate
+Circles (Ch. 18).
+
+@@SECTION@@THEOREM@@15.1 Chapter Introduction
+A circle is the set of all points at constant distance r (radius) from a fixed center O. Because every
+radius has the exact same length, circles overflow with hidden isosceles triangles, right angles, and
+equal angles. In ISI geometry, spotting a hidden circle (four concyclic points) is often the magic key
+that unlocks an entire proof.
+
+@@SECTION@@THEOREM@@15.2 Prerequisite Knowledge
+Isosceles triangles, AA similarity, and Pythagoras (Chapter 13).
+
+@@SECTION@@THEOREM@@15.3 Conceptual Explanation
+15.3.1 Core Circle Theorems
+1. Perpendicular from Center to Chord: The perpendicular from O to chord AB bisects AB (and
+conversely). Equal chords are equidistant from O.
+2. Central Angle Theorem: The angle subtended by an arc at the center is twice the inscribed angle
+subtended at any point on the remaining circumference: ∠AOB = 2∠AP B.
+3. Angles in the Same Segment: All inscribed angles standing on the same arc are equal.
+4. Thales’ Theorem (Semicircle): The angle in a semicircle is 90◦.
+5. Cyclic Quadrilateral: A quadrilateral is cyclic (all 4 vertices on a circle) ⇐⇒ opposite angles
+sum to 180◦ ⇐⇒ exterior angle equals interior opposite angle.
+6. Tangent–Radius Property: The radius to the point of tangency is perpendicular to the tangent
+(OT ⊥ tangent). Tangents from an external point P have equal lengths (P A = P B).
+7. Alternate Segment Theorem: The angle between a tangent and a chord equals the inscribed
+angle in the alternate segment.
+8. Power of a Point: For two intersecting chords AP · P B = CP · P D; for tangent P T and secant
+P AB, P T 2 = P A · P B.
+
+@@SECTION@@THEOREM@@15.4 Visual Learning
+O
+A B
+P
+Central Angle = 2 ×  Inscribed Angle
+O
+r
+Point of Tangency T (OT  tangent)
+Radius Is Perpendicular to Tangent
+Figure 15.1: Left: Central Angle Theorem (∠AOB = 2∠AP B). Right: Radius is strictly perpendicular
+to the tangent at T .
+
+@@SECTION@@THEOREM@@15.5 Formula and Rule Boxes
+Formula / Rule: Power of a Point (Chords, Secants, Tangents)
+AP · P B = CP · P D (interior/exterior), P T 2 = P A · P B = d2 - R2
+Symbols: P is a point at distance d from center O of a circle of radius R.
+Why It Works: Follows directly from AA similarity of triangles formed by inscribed angles in the same
+segment (or alternate segment).
+When to Use: Finding chord segments, tangent lengths, and proving four points concyclic.
+Quick Example: If P A = 4, AB = 5, then P T = √4 × 9 = 6.
+Formula / Rule: Common Tangents Between Two Circles
+Direct:
+√
+d2 - (r1 - r2)2, Transverse: √ d2 - (r1 + r2)2
+Symbols: r1, r2 are radii and d is the distance between centers.
+Why It Works: Slide the tangent parallel to itself until it passes through one center, forming a right
+triangle with hypotenuse d.
+When to Use: Two-circle geometry problems in Class 10–12 and ISI.
+Quick Example: For r1 = 5, r2 = 3, d = 10: transverse tangent = √100 - 64 = 6.
+
+@@SECTION@@EXAMPLE@@Example 15.1 (Easy — Chord Distance)
+Problem: A chord of length 24 cm is 5 cm from the center. Find the radius.
+Solution: Half-chord = 12 cm; r =
+√
+122 + 52 = 13 cm.
+Method & Rule: Perpendicular bisects chord + Pythagoras. Watch Out / Alternative: Always halve the chord
+length before using Pythagoras! Example 15.2 (Easy — Central & Inscribed Angle)
+Problem: Arc AB subtends 130◦ at the center. Find the inscribed angle on the major arc and minor arc.
+Solution: Major arc: 130◦/2 = 65◦. Minor arc (cyclic supplement): 180◦ - 65◦ = 115◦.
+Method & Rule: Central Angle + Cyclic Quadrilateral. Watch Out / Alternative: Notice 65◦ + 115◦ = 180◦.
+
+@@SECTION@@EXAMPLE@@Example 15.3 (Easy — External Tangents)
+Problem: From P , tangents P A, P B touch circle (O, 6) with OP = 10. Find P A.
+Solution: P A =
+√
+102 - 62 = 8.
+Method & Rule: Tangent ⊥ radius + Pythagoras. Watch Out / Alternative: P B = 8 as well. Example 15.4
+(Easy — Intersecting Chords)
+Problem: Chords AB, CD meet at P with AP = 3, P B = 8, CP = 4. Find P D.
+Solution: 3 × 8 = 4 × P D =⇒ P D = 6.
+Method & Rule: Power of a point. Watch Out / Alternative: Watch out: multiply segments of the SAME
+chord! Example 15.5 (Easy — Pitot’s Theorem)
+Problem: A circle is inscribed in quadrilateral ABCD with AB = 6, BC = 8, CD = 9. Find DA.
+Solution: AB + CD = BC + DA =⇒ 15 = 8 + DA =⇒ DA = 7.
+Method & Rule: Equal tangent segments from each of the 4 vertices. Watch Out / Alternative: Sum of
+opposite sides are equal.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 15.6 (Moderate — Parallel Chords)
+Problem: Two parallel chords of lengths 10 and 24 lie in a circle of radius 13. Find the possible
+distances between them.
+Solution: Distances from center are √169 - 25 = 12 and √169 - 144 = 5. Same side: 12 - 5 = 7;
+opposite sides: 12 + 5 = 17.
+Method & Rule: Two geometric configurations! Watch Out / Alternative: Always check BOTH same-side and
+opposite-side cases. Example 15.7 (Moderate — Tangent-Secant)
+Problem: From P , tangent P T = 12 and secant P AB has P A = 8. Find chord AB.
+Solution: 122 = 8(8 + AB) =⇒ 144 = 64 + 8 AB =⇒ AB = 10.
+Method & Rule: P T 2 = P A · P B (where P B = P A + AB). Watch Out / Alternative: Common trap: writing
+P T 2 = P A · AB instead of P A · P B! Example 15.8 (Moderate — Proving Concyclic Points)
+Problem: In △ABC, altitudes BE and CF meet at H. Prove B, C, E, F are concyclic.
+Solution: ∠BEC = 90◦ = ∠BF C. Since BC subtends equal right angles at E and F on the same side
+of BC, B, C, E, F lie on the circle with diameter BC!
+Method & Rule: Converse of Thales’ Theorem. Watch Out / Alternative: This single circle unlocks orthocenter
+geometry. Example 15.9 (Moderate — Alternate Segment)
+Problem: Tangent P T meets chord AB at A with ∠BAT = 62◦. If O is the center, find ∠AOB.
+Solution: By Alternate Segment Theorem, inscribed ∠ACB = 62◦, so central ∠AOB = 2(62◦) = 124◦.
+Method & Rule: Alternate Segment + Central Angle. Watch Out / Alternative: Alternative: ∠OAB =
+90◦ - 62◦ = 28◦, isosceles △OAB =⇒ ∠AOB = 180◦ - 56◦ = 124◦. Example 15.10 (Moderate — Cyclic
+Parallelogram)
+Problem: Prove that any cyclic parallelogram is a rectangle.
+Solution: In a parallelogram ∠A = ∠C; in a cyclic quadrilateral ∠A + ∠C = 180◦. Hence 2∠A =
+180◦ =⇒ ∠A = 90◦, forcing a rectangle.
+Method & Rule: Combining two definitions algebraically. Watch Out / Alternative: Similarly, a cyclic
+trapezium is always isosceles.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 15.11 (Challenging — Tangent Circles Right Angle)
+Problem: Two circles touch externally at A, and a direct common tangent touches them at B and C.
+Prove ∠BAC = 90◦.
+Solution: Draw the common internal tangent at A, meeting BC at M . Equal tangents from M give
+M B = M A and M C = M A, so M A = M B = M C. Thus A lies on the circle with diameter BC,
+forcing ∠BAC = 90◦!
+Method & Rule: Equal tangents + converse of Thales. Watch Out / Alternative: An ISI/Olympiad classic!
+
+@@SECTION@@EXAMPLE@@Example 15.12 (Challenging — Three Mutually Tangent Circles)
+Problem: Three circles of radii 1, 4, 9? Better: two circles of radii 4 and 9 rest on a flat floor touching
+externally. Find the radius r of the small circle tucked between them and the floor.
+Solution: Direct common tangent length between two touching circles of radii a, b is
+√
+(a + b)2 - (a - b)2 =
+√
+ab. Along the floor: 2
+√
+4r + 2
+√
+9r = 2
+√
+4 · 9 =⇒ 2√r + 3√r = 6 =⇒ √r = 6 5 =⇒ r = 36 25 .
+Method & Rule: Additivity of tangent contact distances: 1√r = 1√r1 + 1√r2 ! Watch Out / Alternative: Stunning
+formula to remember! Example 15.13 (Challenging — Extended Sine Rule)
+Problem: Prove that in any △ABC with circumradius R, a sin A = 2R.
+Solution: Draw diameter BD of the circumcircle. Then ∠BCD = 90◦ and ∠D = ∠A (same segment;
+or 180◦ - A if obtuse, same sine). In right △BCD, sin D = BC BD = a 2R =⇒ a sin A = 2R.
+Method & Rule: Diameter auxiliary line + Thales’ Theorem. Watch Out / Alternative: Bridges Euclidean
+Geometry straight to Trigonometry! Example 15.14 (Challenging — Ptolemy’s Application)
+Problem: Point P lies on minor arc BC of the circumcircle of equilateral △ABC. Prove P A =
+P B + P C.
+Solution: By Ptolemy’s Theorem on cyclic quadrilateral ABP C: P A · BC = P B · AC + P C · AB. Since
+AB = BC = CA, divide through to get P A = P B + P C.
+Method & Rule: Ptolemy’s Theorem on equilateral symmetry. Watch Out / Alternative: Zero trigonometry
+needed! Example 15.15 (Challenging — Circle Touching Square)
+Problem: A circle passes through adjacent vertices A, B of a square of side 10 and is tangent to opposite
+side CD. Find its radius.
+Solution: The center lies on the perpendicular bisector of AB at distance r from CD, hence (10 - r)
+from AB. By Pythagoras: r2 = 52 + (10 - r)2 =⇒ 20r = 125 =⇒ r = 6.25.
+Method & Rule: Symmetry + Pythagoras. Watch Out / Alternative: Note r > 5, as expected!
+
+@@SECTION@@THEOREM@@15.7 Concept Connection
+Circle Theorems -→ Coordinate Circles (Ch. 18) -→ Unit Circle Trigonometry (Ch. 20) -→ Olympiad
+& ISI Synthetic Geometry.
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Confusing P T 2 = P A · P B with P A · AB: Always measure BOTH segments from the external
+point P !
+• Using Central Angle Theorem on the wrong arc: The inscribed angle on the minor arc
+corresponds to half the reflex central angle, not the acute one.
+• Assuming 4 points are concyclic without proof: Always verify opposite angles = 180◦ or
+equal subtended angles first.
+
+@@SECTION@@THEOREM@@15.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Theorems: Perpendicular bisects chord; Central = 2× Inscribed; Semicircle = 90◦; Cyclic ⇐⇒
+opposite angles 180◦; Radius ⊥ Tangent; Alternate Segment; Power of a Point AP · P B = CP · P D =
+P T 2.
+Chapter 15 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. A circle has radius 7 cm. Find its diameter.
+2. What is the longest chord of a circle?
+3. An arc subtends 110◦ at the center. Find the inscribed angle subtended on the remaining arc.
+4. What is the angle subtended by a diameter at any point on the circle?
+5. In a cyclic quadrilateral ABCD, ∠A = 78◦. Find ∠C.
+6. A tangent meets a circle of radius 5 cm at T . Point P on the tangent is 13 cm from center O. Find
+P T .
+7. A chord of length 16 cm is at distance 6 cm from the center. Find the radius.
+8. Two tangents from external point P touch a circle at A and B. If P A = 9 cm, find P B.
+9. In the previous setup, if ∠AP B = 70◦, find ∠AOB.
+10. Two chords AB and CD are equal. If AB is 4 cm from the center, how far is CD from the center?
+11. What is a secant of a circle?
+12. Two inscribed angles stand on the same arc AB. One is 42◦. Find the other.
+13. A radius is 10 cm and a chord is 8 cm from the center. Find the chord length.
+14. How many tangents can be drawn to a circle from a point strictly inside it?
+15. How many tangents can be drawn from a point on the circle?
+16. Two circles of radii 5 cm and 3 cm touch externally. Find the distance between their centers.
+17. If the same two circles touch internally, find the distance between their centers.
+18. In cyclic quadrilateral ABCD, side BC is extended to E. If ∠A = 84◦, find exterior ∠DCE.
+19. What is a minor sector vs a major sector?
+20. Two concentric circles have radii 10 cm and 6 cm. Find the length of a chord of the outer circle
+tangent to the inner circle.
+Level B — Concept Application (20 Questions)
+21. Two chords AB and CD intersect inside a circle at P . If AP = 4, P B = 9, CP = 6, find P D.
+22. A tangent P T and secant P AB are drawn from P . If P A = 4, AB = 5, find P T .
+23. Two secants P AB and P CD meet outside at P . If P A = 3, AB = 9, P C = 4, find CD.
+24. By the Alternate Segment Theorem, tangent AT makes angle 58◦ with chord AB. Find the angle
+subtended by AB in the alternate segment.
+25. A circle is inscribed in quadrilateral ABCD. If AB = 7, BC = 9, CD = 8, find DA.
+26. Two parallel chords of lengths 12 cm and 16 cm lie on the same side of the center of a circle of
+radius 10 cm. Find the distance between them.
+27. If the two parallel chords in Q26 lie on opposite sides of the center, find the distance between
+them.
+28. Prove that a cyclic parallelogram must be a rectangle.
+29. Two circles of radii 5 and 3 have centers 10 units apart. Find the length of their direct common
+tangent.
+30. For the same two circles (r1 = 5, r2 = 3, d = 10), find the length of their transverse common
+tangent.
+31. In a circle, chord AB equals the radius r. Find the angle AB subtends on the major arc and minor
+arc.
+32. Prove that tangents drawn at the endpoints of a diameter are parallel.
+33. A circle is inscribed in △ABC with sides 8, 10, 12. Find the lengths of the tangent segments from
+each vertex.
+34. In cyclic ABCD, ∠DBC = 55◦ and ∠BAC = 45◦. Find ∠BCD.
+35. How many common tangents do two externally touching circles have?
+36. How many common tangents do two disjoint (non-intersecting, exterior) circles have?
+37. A chord of a circle is 24 cm long and its midpoint is 5 cm from the center. Find the radius.
+38. In △ABC inscribed in a circle, AB is a diameter and ∠ABC = 35◦. Find ∠BAC.
+39. Prove that the perpendicular bisector of any chord passes through the center of the circle.
+40. Prove that a cyclic trapezium is always isosceles.
+Level C — Moderate Problems (15 Questions)
+41. Prove the Central Angle Theorem (∠AOB = 2∠AP B) by drawing diameter P Q.
+42. Prove the Alternate Segment Theorem using a diameter from the point of tangency.
+43. Prove the Intersecting Chords Theorem (AP · P B = CP · P D) via similar triangles.
+44. Two circles of radii 5 and 12 intersect orthogonally (tangents at intersection are perpendicular).
+Find the distance between their centers and the length of their common chord.
+45. In △ABC, altitudes BE and CF meet at H. Prove that B, C, E, F are concyclic.
+46. In the previous setup, prove that A, E, H, F are concyclic.
+47. Two circles touch externally at P . A line through P cuts them at A and B. Prove that tangents at
+A and B are parallel.
+48. A circle passes through two adjacent vertices A, B of a square of side 8 and is tangent to side CD.
+Find its radius.
+49. Prove Ptolemy’s Theorem statement verification on a rectangle with sides a, b: AC · BD =
+AB · CD + BC · DA.
+50. Find the radius of the circle inscribed in an equilateral triangle of side 6
+√
+3.
+51. Two tangents from P touch a circle of radius r at A, B with OP = 2r. Prove △P AB is equilateral.
+52. From a point P outside a circle, secants P AB and P CD are drawn. If ∠AOC = 80◦ and
+∠BOD = 30◦ (with B, D closer to P ), find ∠AP C.
+53. Two chords AB, CD meet inside at P . If arcs AC and BD measure 70◦ and 50◦, find ∠AP C.
+54. A circle has center O and radius R. Point P lies at distance d > R from O. Express the length of
+tangent P T in terms of d and R.
+55. Prove that the angle bisector of ∠A and the perpendicular bisector of BC in △ABC intersect on
+the circumcircle.
+Level D — Challenging Problems (10 Questions)
+56. Three circles of radii 1, 2, 3 are mutually externally tangent. Find the area of the triangle formed
+by their centers.
+57. Prove that the radical axis (set of points with equal tangent lengths to two circles) is a straight
+line perpendicular to the line of centers.
+58. A point P lies on the circumcircle of equilateral △ABC on minor arc BC. Using Ptolemy’s
+
+@@SECTION@@THEOREM@@Theorem, prove P A = P B + P C.
+59. Two circles touch externally at A, and a direct common tangent touches them at B and C. Prove
+∠BAC = 90◦.
+60. In △ABC with circumradius R and side a, prove the Extended Sine Rule a sin A = 2R geometrically.
+61. Two circles of radii 4 and 9 touch externally and both rest on a flat floor. Find the radius r of the
+smaller circle wedged between them and the floor.
+62. Prove that if ABCD is a cyclic quadrilateral, then the four angle bisectors of its interior angles
+form another cyclic quadrilateral.
+63. A chord AB of length 10 is divided by a point P into AP = 4, P B = 6. If the radius is 7, find OP .
+64. Prove Simson’s Line setup: the feet of perpendiculars from a point P on the circumcircle to the
+sides of △ABC create three cyclic quadrilaterals.
+65. Prove that no straight line can intersect a circle in 3 distinct points.
+Level E — Mathematical Reasoning (5 Questions)
+66. Why is proving four points concyclic one of the most powerful strategies in Olympiad and ISI
+geometry?
+67. Explain why a tangent is the limiting position of a secant.
+68. Why does a circle uniquely pass through any three non-collinear points?
+69. What is the geometric meaning of the ’power of a point’ d2 - R2?
+70. Why can you NOT assume a quadrilateral is cyclic just because its diagonals intersect?
+Chapter 15: Answer Key & Detailed Solutions
+1. Ans: 14 cm. d = 2r = 14 cm.
+2. Ans: Diameter. Any chord passing through the
+center has maximum length 2r.
+3. Ans: 55◦. Inscribed angle = 1 2 central angle.
+4. Ans: 90◦. Thales’ Theorem: half of 180◦.
+5. Ans: 102◦. Opposite angles of a cyclic quadrilat-
+eral sum to 180◦.
+6. Ans: 12 cm. OT ⊥ P T =⇒ P T =
+√
+132 - 52 =
+12 cm.
+7. Ans: 10 cm. Perpendicular bisects chord into
+8 cm: r =
+√
+82 + 62 = 10 cm.
+8. Ans: 9 cm. Tangents from an external point are
+equal in length.
+9. Ans: 110◦. ∠AP B + ∠AOB = 180◦.
+10. Ans: 4 cm. Equal chords are equidistant from
+the center.
+11. Ans: A line intersecting the circle at 2 distinct
+points. A tangent meets at 1 point; a secant meets
+at 2.
+12. Ans: 42◦. Angles in the same segment are equal.
+13. Ans: 12 cm. Half-chord =
+√
+102 - 82 = 6; full
+chord = 12 cm.
+14. Ans: 0. Every line through an interior point cuts
+the circle twice.
+15. Ans: 1. Unique line perpendicular to the radius
+at that point.
+16. Ans: 8 cm. d = r1 + r2 = 8 cm.
+17. Ans: 2 cm. d = |r1 - r2| = 2 cm.
+18. Ans: 84◦. Exterior angle equals interior opposite
+angle.
+19. Ans: Central angle < 180◦ vs > 180◦. A semicir-
+cle divides them at 180◦.
+20. Ans: 16 cm. Half-chord =
+√
+102 - 62 = 8; full
+chord = 16 cm.
+21. Ans: 6. Intersecting Chords Theorem: AP ·P B =
+CP · P D =⇒ 36 = 6 P D =⇒ P D = 6.
+22. Ans: 6. P T 2 = P A · P B = 4 × 9 = 36 =⇒
+P T = 6.
+23. Ans: 5. P A · P B = P C · P D =⇒ 3(12) =
+4(4 + CD) =⇒ CD = 5.
+24. Ans: 58◦. Angle between tangent and chord
+equals inscribed angle in alternate segment.
+25. Ans: 6. Pitot’s Theorem: AB + CD = BC +
+DA =⇒ 15 = 9 + DA =⇒ DA = 6.
+26. Ans: 2 cm. Distances from center are√100 - 36 = 8 and √100 - 64 = 6; difference
+= 2 cm.
+27. Ans: 14 cm. Sum of distances: 8 + 6 = 14 cm.
+28. Ans: 2∠A = 180◦ =⇒ ∠A = 90◦. Opposite
+angles are both equal (parallelogram) and sup-
+plementary (cyclic).
+29. Ans: 4
+√
+6.
+√
+d2 - (r1 - r2)2 = √100 - 4 =√
+96 = 4
+√
+6.
+30. Ans: 6.
+√
+d2 - (r1 + r2)2 = √100 - 64 = 6.
+31. Ans: 30◦ (major), 150◦ (minor). Central trian-
+gle OAB is equilateral (60◦); major arc gets 30◦,
+minor arc gets 180 - 30 = 150◦.
+32. Ans: Both are ⊥ to the diameter. Co-interior
+angles are 90◦ + 90◦ = 180◦.
+33. Ans: 5, 3, 7. Semiperimeter s = 15; segments are
+s - a = 7, s - b = 5, s - c = 3.
+34. Ans: 80◦. ∠DAC = ∠DBC = 55◦, so ∠DAB =
+100◦, hence ∠BCD = 80◦.
+35. Ans: 3. Two direct and one transverse common
+tangent.
+36. Ans: 4. Two direct and two transverse.
+37. Ans: 13 cm.
+√
+122 + 52 = 13 cm.
+38. Ans: 55◦. ∠C = 90◦ =⇒ ∠BAC = 55◦.
+39. Ans: Center is equidistant from chord endpoints.
+Since OA = OB, O must lie on the perpendicular
+bisector of AB.
+40. Ans: Equal base angles. Parallel sides give
+∠A + ∠D = 180◦; cyclic gives ∠A + ∠C =
+180◦ =⇒ ∠C = ∠D.
+41. Ans: Exterior angle of two isosceles tri-
+angles. △OAP and △OBP are isosceles;
+adding/subtracting their exterior angles at O
+yields 2∠AP B.
+42. Ans: 90◦ - α in both right triangles. Draw di-
+ameter AD: ∠DAT = 90◦ and ∠ABD = 90◦, so
+∠BAT = 90◦ - ∠DAB = ∠ADB.
+43. Ans: △AP C ∼ △DP B (AA). Angles in the same
+segment and vertical angles give AA similarity.
+44. Ans: d = 13, chord = 120 13 . d = √ 52 + 122 = 13;
+half-chord is altitude of 5–12–13 triangle = 60 13 .
+45. Ans: ∠BEC = ∠BF C = 90◦. Both right angles
+subtend BC, so BC is the diameter of the circle
+through B, C, E, F .
+46. Ans: ∠AEH + ∠AF H = 180◦. Opposite angles
+are both 90◦, so AH is a diameter.
+47. Ans: Equal alternate angles with AB. Isosceles
+triangles O1P A and O2P B show O1A ∥ O2B,
+hence perpendicular tangents are parallel.
+48. Ans: 5. Center at distance r from CD and (8 - r)
+from AB: r2 = 42 + (8 - r)2 =⇒ 16r = 80 =⇒
+r = 5.
+49. Ans: d2 = a2 + b2. Both diagonals are √ a2 + b2,
+so AC · BD = a2 + b2 = a · a + b · b.
+50. Ans: 3. h = 9, inradius r = h/3 = 3.
+51. Ans: ∠AP B = 60◦ and P A = P B.
+sin(∠AP O) = r/(2r) = 1/2 =⇒ ∠AP O =
+30◦ =⇒ ∠AP B = 60◦.
+52. Ans: 25◦. Exterior secant angle = 1 2 (80◦ -30◦) =
+25◦.
+53. Ans: 60◦. Interior chord angle = 1 2 (70◦ + 50◦) =
+60◦.
+54. Ans:
+√
+d2 - R2. Power of point P is d2 - R2 =
+P T 2.
+55. Ans: Both pass through midpoint of arc BC. The
+midpoint M of arc BC has equal arcs BM =
+CM , so it lies on both bisectors.
+56. Ans: 6. Side lengths are 1 + 2 = 3, 1 + 3 = 4,
+2 + 3 = 5: a right triangle of area 1 2 (3)(4) = 6.
+57. Ans: d2 1 - r2 1 = d2 2 - r2 2 . In coordinates, x2 + y2
+cancels leaving a linear equation perpendicular
+to the center line.
+58. Ans: P A · s = P B · s + P C · s. Cancel side length
+s from Ptolemy’s relation.
+59. Ans: Common tangent at A meets BC at mid-
+point M . M A = M B = M C, so A lies on the
+circle with diameter BC, hence ∠BAC = 90◦.
+60. Ans: Draw diameter BD. ∠BCD = 90◦ and
+∠D = ∠A (or 180 - A), so sin A = a/(2R).
+61. Ans: 36 25 . Using 2√r1r2 tangent lengths: 1√r =
+1√
+4 + 1√ 9 = 5 6 =⇒ r = 36 25 .
+62. Ans: Opposite angles sum to 180◦. Compute op-
+posite angles in terms of (A + B + C + D)/2 =
+180◦.
+63. Ans: 5. Power of point: R2 - OP 2 = AP ·
+P B =⇒ 49 - OP 2 = 24 =⇒ OP = 5.
+64. Ans: Pairs of 90◦ angles. Each vertex with two
+perpendicular feet forms a cyclic quadrilateral
+with P .
+65. Ans: At most 2 points at distance r from O.
+Drop perpendicular OH to the line; OH 2 +
+HP 2 = r2 has at most two solutions for HP =
+±
+√
+r2 - OH 2.
+66. Ans: Unlocks angle-chasing across the figure.
+Once four points lie on a circle, equal inscribed
+angles and cyclic supplements transfer angles
+effortlessly.
+67. Ans: Two intersection points merge into one. As
+the second intersection Q approaches P along
+the circle, chord P Q rotates toward the tangent
+at P .
+68. Ans: Unique intersection of two perpendicular
+bisectors. Non-collinearity ensures the bisectors
+of AB and BC are not parallel, giving a unique
+center O.
+69. Ans: Positive outside, 0 on circle, negative inside.
+Outside it equals P T 2; inside its negative equals
+AP · P B for any chord through P .
+70. Ans: Requires opposite angles summing to 180◦.
+A circle through 3 vertices does not automatically
+pass through the 4th unless the angle criterion
+holds.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. A chord of length 16 is 6 units from the center. Find the radius.
+2. In cyclic ABCD, ∠A = 72◦ and ∠B = 105◦. Find ∠C and ∠D.
+3. Tangent P T and secant P AB have P A = 5, AB = 15. Find P T .
+4. Two chords AB, CD meet inside at P with AP = 6, P B = 4, CP = 3. Find P D.
+5. Two circles of radii 6 and 2 have centers 10 apart. Find the length of their transverse common
+tangent.
+6. Tangent AT makes 54◦ with chord AB. Find the central angle ∠AOB.
+7. A circle is inscribed in quadrilateral ABCD with AB = 9, BC = 11, CD = 7. Find DA.
+8. (Mixed Review, Ch. 14) Find the interior angle of a regular 12-gon.
+9. Two circles of radii 9 and 16 touch externally on a flat floor. Find the radius of the small circle
+between them and the floor.
+10. Prove that a cyclic trapezium must be isosceles.
+Mastery Key: (1) 10; (2) 108◦, 75◦; (3) 10; (4) 8; (5) 6; (6) 108◦; (7) 5; (8) 150◦; (9) 144 49 ; (10) Parallel + cyclic
+forces base angles equal.
+MATHEMATICAL THINKING LAB
+Why Manhole Covers Are Round: A square manhole cover can fall into its own hole if turned
+diagonally (diagonal = a
+√
+2 > a). A circle has constant width 2r in every direction, so it can NEVER
+fall through its own opening!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Circle theorems, power of a point, and spotting concyclic points are the
+single highest-yield skill in ISI UGA/UGB geometry. Practice proving every theorem from scratch until
+angle-chasing feels automatic.

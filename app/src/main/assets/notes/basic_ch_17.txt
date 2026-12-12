@@ -1,0 +1,414 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 17 — Full Textbook Notes
+Chapter 17
+Straight Lines: Slope, Equations,
+Intersections, and Distance
+Priority: [ESSENTIAL] Difficulty: Intermediate Study Time: 10 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Compute slopes; convert between all forms of a straight line; test paral-
+lel/perpendicular conditions; find intersections, angles, reflections, and point-to-line distances.
+Mastery Requirement: Score ≥ 85% on Mastery Test and switch effortlessly between line forms.
+Higher Mathematics Connection: Direct prerequisite for tangent lines in calculus, linear algebra,
+and 2D conic sections.
+
+@@SECTION@@THEOREM@@17.1 Chapter Introduction
+Every linear equation ax + by + c = 0 (not both a, b = 0) draws a straight line. Its defining feature is
+a constant steepness called slope. Learning to read a line’s slope, intercepts, normal direction, and
+distance from a point gives you the exact geometric intuition behind derivatives in Class 11–12 calculus.
+
+@@SECTION@@THEOREM@@17.2 Prerequisite Knowledge
+Solving 2 × 2 linear systems (Chapter 8) and Cartesian distance/midpoints (Chapter 16).
+
+@@SECTION@@THEOREM@@17.3 Conceptual Explanation
+17.3.1 Slope and Equations of Straight Lines
+The slope m of the non-vertical line through (x1, y1) and (x2, y2) is
+m = y2 - y1
+x2 - x1
+= tan θ,
+where θ ∈ [0◦, 180◦) is the inclination with the positive x-axis. Horizontal lines have m = 0; vertical
+lines have undefined slope (x = k). Five standard forms:
+1. Slope-Intercept: y = mx + c.
+2. Point-Slope: y - y1 = m(x - x1).
+3. Two-Point: y - y1 = y2-y1 x2-x1 (x - x1).
+4. Intercept Form: x a + y b = 1 (a, b ̸= 0).
+5. General Form: ax + by + c = 0 (slope m = -a/b when b ̸= 0).
+17.3.2 Parallel, Perpendicular, Intersections, and Point-to-Line Distance
+For two lines with slopes m1, m2:
+• Parallel: m1 = m2 (or a1b2 = a2b1).
+• Perpendicular: m1m2 = -1 (or a1a2 + b1b2 = 0, which works even for vertical/horizontal lines!).
+• Acute Angle ϕ: tan ϕ =
+⏐⏐⏐ m1-m2 1+m1m2 ⏐⏐⏐.
+• Distance from (x0, y0) to ax + by + c = 0: d = |ax0+by0+c|√ a2+b2 .
+• Distance between parallel lines ax + by + c1 = 0 and ax + by + c2 = 0: d = |c1-c2|√ a2+b2 .
+
+@@SECTION@@THEOREM@@17.4 Visual Learning
+0 2 4
+Parallel (m1 = m2) and Perpendicular (m1m2 = 1) Lines
+L1 : y = 1 2 x + 1 (m = 1 2 )
+L2 L1 : y = 1 2 x 1
+L3 L1 : y = 2x + 6 (m = 2)
+Figure 17.1: Parallel lines share identical slope (m1 = m2 = 1 2 ), while perpendicular lines satisfy
+m1m3 = ( 1 2 )(-2) = -1.
+
+@@SECTION@@THEOREM@@17.5 Formula and Rule Boxes
+Formula / Rule: Perpendicular Distance from a Point to a Line
+d = |ax0+by0+c|√ a2+b2
+Symbols: Point P (x0, y0) and line ax + by + c = 0.
+Why It Works: Translating P to the origin and computing the altitude of the right triangle formed
+with the axes gives |ax0+by0+c|√ a2+b2 .
+When to Use: Tangent tests for circles (Ch. 18), triangle altitudes, and distance between parallel
+lines.
+Quick Example: Distance from (1, -2) to 3x - 4y + 4 = 0 is |3+8+4|√9+16 = 15 5 = 3.
+
+@@SECTION@@EXAMPLE@@Example 17.1 (Easy — Point-Slope Form)
+Problem: Find the line through (2, -3) with slope 4.
+Solution: y - (-3) = 4(x - 2) =⇒ y = 4x - 11.
+Method & Rule: Point-slope form. Watch Out / Alternative: Check (2, -3): 4(2) - 11 = -3. Example 17.2
+(Easy — Intercept Form)
+Problem: Find the line with x-intercept 5 and y-intercept -3.
+Solution: x 5 + y -3 = 1 =⇒ 3x - 5y = 15.
+Method & Rule: Intercept form. Watch Out / Alternative: Check: y = 0 =⇒ x = 5; x = 0 =⇒ y = -3.
+
+@@SECTION@@EXAMPLE@@Example 17.3 (Easy — Parallel Line Shortcut)
+Problem: Find the line through (4, -1) parallel to 3x + 2y = 7.
+Solution: Keep 3x + 2y and plug in (4, -1): 3(4) + 2(-1) = 10, so 3x + 2y = 10.
+Method & Rule: Parallel lines share identical (a, b). Watch Out / Alternative: Saves computing slope and
+converting back! Example 17.4 (Easy — Perpendicular Line Shortcut)
+Problem: Find the line through (4, -1) perpendicular to 3x + 2y = 7.
+Solution: Swap a, b and flip one sign (2x-3y), then plug in (4, -1): 2(4)-3(-1) = 11, so 2x-3y = 11.
+Method & Rule: a1a2 + b1b2 = 3(2) + 2(-3) = 0. Watch Out / Alternative: Fastest perpendicular shortcut in
+coordinate geometry. Example 17.5 (Easy — Distance Between Parallel Lines)
+Problem: Find the distance between 4x + 3y = 10 and 8x + 6y = 45.
+Solution: Divide the second by 2 to match coefficients: 4x+3y = 22.5. Distance = |22.5-10|√ 42+32 = 12.5 5 = 2.5.
+Method & Rule: Normalize (a, b) before subtracting c’s! Watch Out / Alternative: Forgetting to divide by 2 is
+the #1 error on parallel-line distance.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 17.6 (Moderate — Perpendicular Bisector)
+Problem: Find the perpendicular bisector of A(2, 1) and B(6, 5).
+Solution: Midpoint M (4, 3). Slope of AB = 4 4 = 1, so perpendicular slope = -1. Line: y - 3 =
+-(x - 4) =⇒ x + y = 7.
+Method & Rule: Midpoint + negative reciprocal slope. Watch Out / Alternative: Alternative: equate
+(x - 2)2 + (y - 1)2 = (x - 6)2 + (y - 5)2. Example 17.7 (Moderate — Foot and Image)
+Problem: Find the foot of the perpendicular and mirror image of P (1, 2) in x - y + 3 = 0.
+Solution: Perpendicular through P is x + y = 3. Intersecting with x - y = -3 gives foot F (0, 3). Since
+F is midpoint of P and P ′, P ′ = 2F - P = (-1, 4).
+Method & Rule: Perpendicular intersection + midpoint reflection. Watch Out / Alternative: Check distance
+P F =
+√
+2 = F P ′. Example 17.8 (Moderate — Concurrency)
+Problem: Find k if x + y = 4, 2x - y = 5, and kx + 2y = 11 are concurrent.
+Solution: First two meet at 3x = 9 =⇒ x = 3, y = 1. Plugging into the third: 3k + 2 = 11 =⇒ k = 3.
+Method & Rule: Intersect two lines and substitute into the third. Watch Out / Alternative: Concurrency
+means all three pass through one point. Example 17.9 (Moderate — Angle Between Lines)
+Problem: Find the acute angle between y = 2x + 1 and y = -3x + 5.
+Solution: tan ϕ =
+⏐⏐⏐ 2-(-3) 1+2(-3) ⏐⏐⏐ = ⏐⏐⏐ 5 -5 ⏐⏐⏐ = 1 =⇒ ϕ = 45◦.
+Method & Rule: Angle formula tan ϕ =
+⏐⏐⏐ m1 -m2 1+m1 m2 ⏐⏐⏐. Watch Out / Alternative: Absolute value automatically
+gives the acute angle. Example 17.10 (Moderate — Family of Lines)
+Problem: Prove that (2x + y - 3) + λ(x - y) = 0 passes through a fixed point for every real λ, and find
+it.
+Solution: Solve 2x + y = 3 and x - y = 0: x = 1, y = 1. At (1, 1), 0 + λ(0) = 0 identically!
+Method & Rule: Pencil of lines L1 + λL2 = 0. Watch Out / Alternative: Incredibly useful for finding lines
+through an intersection without even solving for it!
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 17.11 (Challenging — Minimum Triangle Area)
+Problem: A line through (3, 2) meets the positive x- and y-axes at A(a, 0) and B(0, b). Find the
+minimum possible area of △OAB.
+Solution: 3 a + 2 b = 1. By AM–GM: 1 = 3 a + 2 b ≥ 2 √ 6 ab =⇒ ab ≥ 24, so Area = 1 2 ab ≥ 12 (attained at
+a = 6, b = 4).
+Method & Rule: Intercept form + AM–GM! Watch Out / Alternative: Notice (3, 2) is the exact midpoint of
+(6, 0) and (0, 4)! Example 17.12 (Challenging — Fixed Point from AP Coefficients)
+Problem: If a, b, c are in AP, find the fixed point through which ax + by + c = 0 always passes.
+Solution: Since 2b = a + c, rewrite as a - 2b + c = 0. Comparing with ax + by + c = 0 immediately
+gives (x, y) = (1, -2)!
+Method & Rule: Match coefficient relation directly! Watch Out / Alternative: Zero algebra needed once you
+spot a(1) + b(-2) + c = 0. Example 17.13 (Challenging — Diamond Area)
+Problem: Find the area of the region |2x| + |3y| ≤ 12.
+Solution: Intercepts are (±6, 0) and (0, ±4)—a rhombus with diagonals 12 and 8. Area = 1 2 (12)(8) =
+48.
+Method & Rule: Symmetry across both axes + rhombus area. Watch Out / Alternative: Check: 4 identical QI
+right triangles of area 1 2 (6)(4) = 12. Example 17.14 (Challenging — Lines at 45◦)
+Problem: Find the slopes of the two lines making 45◦ with y = 2x + 3.
+Solution:
+⏐⏐⏐ m-2 1+2m ⏐⏐⏐ = 1. Case +1: m-2 = 1+2m =⇒ m = -3. Case -1: m-2 = -1-2m =⇒ m = 1 3 .
+Method & Rule: Both branches of ±1. Watch Out / Alternative: Notice (-3)
+( 1
+)
+= -1: the two lines are
+perpendicular! Example 17.15 (Challenging — Angle Bisectors)
+Problem: Find the equations of the two angle bisectors of 3x + 4y = 5 and 4x - 3y = 10.
+Solution: Equate distances: 3x+4y-5 5 = ± 4x-3y-10 5 , giving x - 7y = 5 and 7x + y = 15.
+Method & Rule: Every point on an angle bisector is equidistant from both lines. Watch Out / Alternative:
+Verify their slopes 1 7 and -7 are perpendicular!
+
+@@SECTION@@THEOREM@@17.7 Concept Connection
+Straight Lines -→ Circles & Parabolas (Ch. 18) -→ Tangent/Normal Lines in Calculus -→ Linear
+Algebra & Hyperplanes.
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Forgetting vertical lines when using y = mx + c: If a problem asks for lines through (2, 3)
+at distance 2 from (0, 0), solving for m gives only ONE line because the second line is vertical
+(x = 2)!
+• Unnormalized parallel line distance: Always match (a, b) before computing |c1-c2|√ a2+b2 .
+
+@@SECTION@@THEOREM@@17.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: m = ∆y ∆x = tan θ; Parallel m1 = m2; Perpendicular m1m2 = -1 (a1a2 + b1b2 = 0);
+Point-line distance |ax0+by0+c|√ a2+b2 ; Pencil L1 + λL2 = 0.
+Chapter 17 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Find the slope of the line through (1, 2) and (4, 8).
+2. Find the slope of the line through (-2, 5) and (3, -5).
+3. What is the slope of a horizontal line y = 7?
+4. What is the slope of a vertical line x = -3?
+5. Identify the slope and y-intercept of y = -3x + 5.
+6. Find the slope of 4x - 2y + 7 = 0.
+7. Write the equation of the line with slope 3 and y-intercept -4.
+8. Write the equation of the line through (2, 5) with slope -1.
+9. Write the equation of the line through (0, 3) and (6, 0).
+10. Are y = 2x + 1 and y = 2x - 5 parallel, perpendicular, or neither?
+11. Are y = 3x + 2 and y = - 1 3 x + 4 parallel, perpendicular, or neither?
+12. Find the slope of a line making 45◦ with the positive x-axis.
+13. Find the slope of a line making 135◦ with the positive x-axis.
+14. Find the intersection of x + y = 5 and x - y = 1.
+15. Find the distance from (0, 0) to 3x + 4y - 10 = 0.
+16. Find the distance from (2, 1) to 3x + 4y - 25 = 0.
+17. Write the equation of the x-axis and the y-axis.
+18. Find the x- and y-intercepts of 5x - 3y = 15.
+19. Find the slope of a line perpendicular to 2x + 5y = 9.
+20. Check if (3, 4) lies on 2x - y = 2.
+Level B — Concept Application (20 Questions)
+21. Find the equation of the line through (1, -2) and (4, 7).
+22. Find the line through (3, 4) parallel to 2x - 5y + 1 = 0.
+23. Find the line through (3, 4) perpendicular to 2x - 5y + 1 = 0.
+24. Find the perpendicular bisector of the segment joining (1, 3) and (5, 7).
+25. Find the distance between parallel lines 3x - 4y + 7 = 0 and 3x - 4y - 8 = 0.
+26. Find the intersection of 2x + 3y = 12 and 4x - y = 10.
+27. Find the acute angle between y = x + 1 and y =
+√
+3x - 2.
+28. Find k so that kx + 3y = 5 and 2x - 4y = 7 are perpendicular.
+29. Find the foot of the perpendicular from (2, 3) to x + y = 7.
+30. Find the reflection (image) of (2, 3) across the line x + y = 7.
+31. Find the area of the triangle bounded by 3x + 4y = 12 and the coordinate axes.
+32. Check if x + y = 3, 2x - y = 0, and 3x + y = 5 are concurrent.
+33. Find the line with equal nonzero intercepts passing through (2, 5).
+34. Find the distance between 6x + 8y = 10 and 3x + 4y = 20.
+35. Write x +
+√
+3y = 6 in normal form x cos α + y sin α = p.
+36. Find the line through (2, 1) whose x-intercept is twice its y-intercept.
+37. Find the angle between 2x - y + 3 = 0 and x + 3y - 1 = 0.
+38. Show that the line y - 3 = m(x + 2) always passes through a fixed point for every real m.
+39. Find the vertices of the triangle formed by x = 0, y = 0, and 2x + 3y = 6.
+40. Find k if the distance from (k, 2) to 3x - 4y + 2 = 0 is 2.
+Level C — Moderate Problems (15 Questions)
+41. Find the equations of the two lines through (1, 2) making an angle of 45◦ with y = 3x + 1.
+42. Find the equation of the line passing through the intersection of x + 2y = 5 and 3x - y = 1 that
+is parallel to 2x + y = 7.
+43. A ray of light along x - 2y + 5 = 0 reflects off the x-axis. Find the equation of the reflected ray.
+44. Find the equations of the angle bisectors of 3x + 4y = 5 and 12x - 5y = 13.
+45. A line passes through (3, 4) and forms a triangle of area 24 with the positive coordinate axes.
+Find its equation.
+46. Find the area of the parallelogram formed by y = mx, y = mx + c, y = nx, y = nx + d.
+47. If (a, b) is the midpoint of the portion of a line intercepted between the coordinate axes, prove its
+equation is x a + y b = 2.
+48. Prove that (x1, y1) and (x2, y2) lie on the same side of ax + by + c = 0 iff (ax1 + by1 + c)(ax2 +
+by2 + c) > 0.
+49. Find the circumcenter of the triangle formed by x = 0, y = 0, and 3x + 4y = 12.
+50. Find the reflection of the line 2x - y = 3 across the line y = x.
+51. Find the shortest distance from the origin to the line x cos θ + y sin θ = 5.
+52. For what value of k do the lines x + y = 1, 2x - y = 2, and kx + 3y = 5 enclose zero area?
+53. Find the points on y = x + 3 whose perpendicular distance from x + 2y = 5 is
+√
+5.
+54. If the lines a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 are perpendicular, state the condition on
+coefficients.
+55. Find the equation of the line through (2, 3) at distance 2 from the origin.
+Level D — Challenging Problems (10 Questions)
+56. Derive the point-to-line distance formula d = |ax0+by0+c|√ a2+b2 using a right triangle with the axes.
+57. Find the locus of the midpoint of the segment of x cos α + y sin α = p intercepted between the
+axes as α varies.
+58. A variable line passes through (2, 3) and meets the positive axes at A and B. Find the minimum
+possible area of △OAB.
+59. For the same variable line through (2, 3), find the minimum value of OA + OB.
+60. Find the image of the point (1, 2) across the line 3x + 4y - 1 = 0.
+61. If a, b, c are in AP, prove that the family of lines ax + by + c = 0 passes through a fixed point and
+find it.
+62. Find the area of the region |x| + |y| ≤ 4.
+63. Find the equations of the sides of a square whose opposite vertices are (1, 2) and (5, 6).
+64. Show that the orthocenter of the triangle formed by x + y = 1, 2x + 3y = 6, and 4x - y = -4 lies
+at the intersection of two altitudes.
+65. Find all lines passing through (1, 1) whose intercepts on the axes are both positive integers.
+Level E — Mathematical Reasoning (5 Questions)
+66. Why does the general form ax+by+c = 0 cover ALL straight lines in the plane whereas y = mx+c
+misses vertical lines?
+67. Why is the product of slopes of perpendicular non-axis lines equal to -1?
+68. Why must we scale both parallel lines to have the SAME (a, b) before applying |c1-c2|√ a2+b2 ?
+69. How does the slope of a straight line connect directly to derivatives in Class 11–12 calculus?
+70. Why does ax + by + c = 0 divide the plane into two half-planes?
+Chapter 17: Answer Key & Detailed Solutions
+1. Ans: 2. m = 8-2 4-1 = 2.
+2. Ans: -2. m = -5-5 3-(-2) = -2.
+3. Ans: 0. ∆y = 0.
+4. Ans: Undefined. ∆x = 0, division by zero.
+5. Ans: m = -3, c = 5. Read from y = mx + c.
+6. Ans: 2. Rewrite as y = 2x + 3.5.
+7. Ans: y = 3x - 4. Slope-intercept form.
+8. Ans: x + y = 7. y - 5 = -1(x - 2).
+9. Ans: x + 2y = 6. Intercept form x 6 + y 3 = 1.
+10. Ans: Parallel. Same slope m = 2, different inter-
+cepts.
+11. Ans: Perpendicular. m1m2 = 3(-1/3) = -1.
+12. Ans: 1. m = tan 45◦ = 1.
+13. Ans: -1. m = tan 135◦ = -1.
+14. Ans: (3, 2). Add: 2x = 6 =⇒ x = 3, y = 2.
+15. Ans: 2. |-10|√ 32 +42 = 10 5 = 2.
+16. Ans: 3. |6+4-25| 5 = 15 5 = 3.
+17. Ans: y = 0 and x = 0. Standard coordinate axes.
+18. Ans: x-int 3, y-int -5. Divide by 15: x 3 + y -5 = 1.
+19. Ans: 5 2 . Original slope -2/5, negative reciprocal
+5/2.
+20. Ans: Yes. 2(3) - 4 = 2.
+21. Ans: 3x - y = 5. m = 3; y + 2 = 3(x - 1).
+22. Ans: 2x - 5y + 14 = 0. Keep 2x - 5y =
+2(3) - 5(4) = -14.
+23. Ans: 5x + 2y = 23. Swap coeffs and flip sign:
+5x + 2y = 5(3) + 2(4) = 23.
+24. Ans: x + y = 8. Midpoint (3, 5), segment slope 1,
+perp slope -1.
+25. Ans: 3. |7-(-8)|√9+16 = 15 5 = 3.
+26. Ans: (3, 2). y = 4x - 10 =⇒ 14x = 42 =⇒
+x = 3, y = 2.
+27. Ans: 15◦. Inclinations 60◦ and 45◦; difference
+15◦.
+28. Ans: k = 6. Slopes (-k/3)(1/2) = -1 =⇒ k =
+6.
+29. Ans: (3, 4). Perp line y - x = 1 meets x + y = 7
+at (3, 4).
+30. Ans: (4, 5). Foot (3, 4) is midpoint of (2, 3) and
+image (4, 5).
+31. Ans: 6. Intercepts 4 and 3; area = 1 2 (4)(3) = 6.
+32. Ans: Yes, at (1, 2). First two meet at (1, 2), which
+satisfies 3(1) + 2 = 5.
+33. Ans: x+y = 7. x/a+y/a = 1 =⇒ a = 2+5 = 7.
+34. Ans: 3. Normalize first to 3x + 4y = 5; d =
+|20 - 5|/5 = 3.
+35. Ans: x cos 60◦ + y sin 60◦ = 3. Divide by√1 + 3 = 2.
+36. Ans: x+2y = 4. x 2b + y b = 1 =⇒ x+2y = 2b = 4.
+37. Ans: tan-1(7)? Check: ⏐⏐⏐ 2-(-1/3) 1+2(-1/3) ⏐⏐⏐ = 7. m1 =
+2, m2 = -1/3; tan θ =
+⏐⏐⏐ 7/3 1/3 ⏐⏐⏐ = 7.
+38. Ans: (-2, 3). At x = -2, y = 3, 0 = m(0) holds
+for all m.
+39. Ans: (0, 0), (3, 0), (0, 2). Pairwise intersections.
+40. Ans: k = 16 3 or k = - 4 3 . |3k - 6| = 10 =⇒ 3k =
+16 or -4.
+41. Ans: y - 2 = -2(x - 1) and y - 2 = 1 2 (x - 1).⏐⏐⏐ m-3 1+3m ⏐⏐⏐ = 1 =⇒ m = -2 or m = 1/2.
+42. Ans: 2x + y = 4. Intersection is (1, 2); parallel
+line is 2x + y = 2(1) + 2 = 4.
+43. Ans: x + 2y + 5 = 0. Hits x-axis at (-5, 0); slope
+flips from + 1 2 to - 1 2 .
+44. Ans: 21x + 77y = 0 and 99x - 27y = 130. Equate
+distances: 3x+4y-5 5 = ± 12x-5y-13 13 .
+45. Ans: 4x + 3y = 24. 3 a + 4 b = 1 and ab = 48 =⇒
+4a + 3b = 48 gives a = 6, b = 8.
+46. Ans: |cd| |m-n| . Intersection vertices yield determi-
+nant |cd|/|m - n|.
+47. Ans: Intercepts are 2a and 2b. x 2a + y 2b = 1 =⇒ x
+a + y b = 2.
+48. Ans: Linear expression changes sign only when
+crossing the line. By continuity, the sign is con-
+stant on each open half-plane.
+49. Ans: (2, 1.5). Right triangle with hypotenuse
+endpoints (4, 0) and (0, 3); midpoint is (2, 1.5).
+50. Ans: 2y - x = 3. Swap x and y directly.
+51. Ans: 5. |-5|√
+cos2 θ+sin2 θ = 5, independent of θ.
+52. Ans: k = 5. Concurrent at (1, 0): k(1) + 0 =
+5 =⇒ k = 5.
+53. Ans:
+( 4
+3 , 13 3 ) and (-2, 1). |x+2(x+3)-5|√ 5 =√
+5 =⇒ |3x + 1| = 5 =⇒ x = 4 3 or x = -2.
+54. Ans: a1a2+b1b2 = 0. Handles vertical/horizontal
+lines cleanly without division by zero.
+55. Ans: x = 2 and 5x - 12y + 26 = 0. Line
+y - 3 = m(x - 2) at distance 2 from (0, 0) gives
+(3 - 2m)2 = 4(1 + m2) =⇒ m = 5/12, plus
+vertical line x = 2.
+56. Ans: Similar right triangles. Translate (x0, y0) to
+origin; line becomes aX + bY = -(ax0 + by0 + c);
+altitude of intercept triangle gives d.
+57. Ans: 1 x2 + 1 y2 = 4 p2 . Midpoint is
+(p/(2 cos α), p/(2 sin α)); use cos2 α + sin2 α = 1.
+58. Ans: 12. 2 a + 3 b = 1 ≥ 2 √ 6 ab =⇒ ab ≥ 24 =⇒
+Area = 1 2 ab ≥ 12.
+59. Ans: 5 + 2
+√
+6. (a + b)( 2 a + 3 b ) = 5 + 2b a + 3a b ≥
+5 + 2
+√
+6 by AM–GM.
+60. Ans:
+(
+- 7 5 , - 6 5 ) . Formula x-1 3 = y-2 4 =
+-2(3+8-1)
+25 = - 4 5 .
+61. Ans: (1, -2). Substitute b = (a + c)/2: a(x +
+y/2) + c(y/2 + 1) = 0 =⇒ y = -2, x = 1.
+62. Ans: 32. Rotated square with vertices
+(±4, 0), (0, ±4); diagonals 8, 8 =⇒ Area =
+2 (8)(8) = 32.
+63. Ans: x = 1, x = 5, y = 2, y = 6. Diagonal has
+slope 1, so sides are axis-aligned through (1, 2)
+and (5, 6).
+64. Ans:
+( 3
+7 , 22 7 ) . Find vertices (-3/5, 8/5), (-3, 4), (3/5, 16/5)
+and intersect two perpendicular altitudes.
+65. Ans: x + y = 2 (only? Check!). Need 1 a + 1 b =
+1 =⇒ (a - 1)(b - 1) = 1 =⇒ a = b = 2; unique
+line x + y = 2.
+66. Ans: Vertical lines have b = 0. y = mx + c
+requires solving for y, which fails when b = 0
+(undefined slope).
+67. Ans: Rotation by 90◦ maps (1, m) to (-m, 1).
+Slope of (-m, 1) is 1/(-m) = -1/m, so
+m(-1/m) = -1.
+68. Ans: Scaling an equation changes c proportion-
+ally. 6x+8y = 10 and 3x+4y = 20 have different
+scales; divide the first by 2 first.
+69. Ans: Derivative is the slope of the tangent line.
+Calculus replaces constant ∆y ∆x of a line with the
+limit lim∆x→0 ∆y ∆x .
+70. Ans: Continuous linear function changes sign
+across its zero set. On one side ax + by + c > 0;
+on the other side ax + by + c < 0.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the equation of the line through (-1, 4) and (3, -4).
+2. Find lines through (2, 5) parallel and perpendicular to 3x - 4y = 7.
+3. Find the distance from (3, -1) to 5x - 12y + 7 = 0.
+4. Find the distance between 3x + 4y = 5 and 6x + 8y = 35.
+5. Find the reflection of (3, 4) across x + y = 9.
+6. Find the acute angle between y = 3x + 1 and y = 1 2 x - 4.
+7. Find the fixed point of ax + by + c = 0 if 3a + 2b - c = 0.
+8. (Mixed Review, Ch. 16) Find the centroid of (1, 3), (4, -1), (7, 4).
+9. A line through (4, 3) cuts positive axes at A, B. Find the minimum area of △OAB.
+10. Explain why a1a2 + b1b2 = 0 is safer than m1m2 = -1 for perpendicularity.
+Mastery Key: (1) 2x + y = 2; (2) 3x - 4y = -14 and 4x + 3y = 23; (3) 34 13 ; (4) 2.5; (5) (5, 6); (6) 45◦; (7)
+(-3, -2); (8) (4, 2); (9) 24; (10) Works even when one line is vertical (b = 0).
+MATHEMATICAL THINKING LAB
+How Many Pieces Can a Pizza Be Cut Into? In Chapter 12 we saw n straight lines create at most
+1 + n(n+1) 2 regions. Now test it with equations: x = 0, y = 0, and x + y = 1 split the plane into 7
+regions—every single region is uniquely labeled by the signs (+, -) of the three linear expressions!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Straight-line families (L1 + λL2 = 0), reflections, perpendicular distances,
+and AM–GM intercept optimization are directly tested in ISI UGA and serve as the foundation for
+tangents in calculus and conic sections.

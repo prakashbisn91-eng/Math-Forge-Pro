@@ -1,0 +1,291 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 31 — Full Textbook Notes
+CHAPTER 31
+Limits & Continuity
+Indeterminate Forms, 1∞ Shortcut, Maclaurin Series, Continuity, IVT & Extreme Value Theorem
+Vector Diagram • 9-Part Sequence • 4 Must-Do UGB Proofs • 2 ISI Master Problems • 6 Graded Exercises
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Limits and Continuity are the gateway to differential calculus. ISI UGA tests rapid evaluation via 1∞
+shortcuts and Maclaurin series, while UGB loves Intermediate Value Theorem (IVT) existence proofs
+(Fixed-Point & Antipodal Theorems) and sequential discontinuity arguments using the density of Q
+and R \ Q.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Density of Q and R \ Q in R (Chapter 02),
+Special Functions ⌊x⌋ , {x} , sgn(x) (Chapter 04), Logarithms (Chapter 05), and Sequence Limits
+(Chapter 30).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy:
+• UGA Speed: Avoid blind 3-round L’Hôpital algebra! Expand sin x, cos x, ex, ln(1 + x), tan x to
+the lowest surviving power via Maclaurin series, and use lim f g = exp(lim g( f - 1)) immedi-
+ately for every 1∞ form.
+• UGB Rigor: Whenever a UGB problem asks “prove there exists c ∈ [a, b] such that LHS(c) =
+RHS(c),” define g(x) = LHS(x) - RHS(x), verify continuity on the closed interval, check
+opposite signs at endpoints (or at a pair of shifted points), and invoke IVT explicitly.
+
+@@SECTION@@THEOREM@@Theorem 31.1 (Theorem 31.1 — Standard Limits, 1∞ Shortcut, IVT & EVT). 1. Standard Limits:
+lim
+x→0
+sin x
+x = lim x→0
+tan x
+x = lim x→0
+ln(1 + x)
+x = 1, lim x→0
+1 - cos x
+x2 = 1 2, lim x→0 ax - 1 x = ln a.
+For any 1∞ indeterminate form ( f (x) → 1 and g(x) → ±∞):
+lim[ f (x)]g(x) = exp ( lim g(x) ( f (x) - 1 )) .
+2. Maclaurin Expansions (UGA Speed):
+ex = 1 + x + x2
+2! + x3 3! + · · · , sin x = x - x3 3! + x5 5! - · · · ,
+cos x = 1 - x2
+2! + x4 4! - · · · , ln(1 + x) = x - x2 2 + x3 3 - · · · (-1 < x ≤ 1).
+3. Intermediate Value Theorem (IVT): If f is continuous on [a, b] and k lies between f (a) and f (b),
+then ∃c ∈ (a, b) with f (c) = k. (Bolzano’s Corollary: f (a) f (b) < 0 =⇒ at least one root in (a, b).)
+4. Extreme Value Theorem (EVT): Every continuous function on a closed, bounded interval [a, b]
+is bounded and attains its global maximum and minimum on [a, b].
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). A continuous curve on [a, b] is drawn without lifting
+your pen—so if it starts below height k and ends above height k, it is physically forced to cross the
+horizontal line y = k somewhere in between!
+ISI B.Stat & B.Math — Phase 6 Official Textbook Chapter 31: Limits & Continuity
+0.0 0.2 0.4 0.6 0.8 1.0
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+IVT Fixed-Point Theorem on [0, 1]
+y = x
+y = f(x)
+Fixed Point f(c) = c
+sin x
+tan x
+sin x < x < tan x limx 0 sin x x = 1
+Unit Circle Area Squeeze
+Figure 31.1: IVT Fixed-Point Theorem on [0, 1] & Unit Circle Area Squeeze (limx→0 sin x x = 1).
+Easy Warm-Up Example (Example 31.1)
+Problem: Evaluate limx→0
+( 1 + 3x
+1 + x
+)1/x
+.
+Solution: 1∞ form: exp ( limx→0 1 x ( 1+3x 1+x - 1 )) = exp ( limx→0 2 1+x ) = e2.
+Figure 31.1: IVT Fixed-Point Theorem on [0, 1] & Unit Circle Area Squeeze (limx→0 sin x x = 1).
+Easy Warm-Up Example 31.1 (Example 31.1 — 1∞ Shortcut). Problem. Evaluate lim
+x→0
+( 1 + 3x
+1 + x
+)1/x
+.
+Solution. This is a 1∞ indeterminate form. Applying the shortcut:
+exp
+(
+lim
+x→0
+x
+( 1 + 3x
+1 + x - 1
+))
+= exp
+(
+lim
+x→0
+1 + x
+)
+= e2.
+Standard Example (UGA Level) 31.1 (Example 31.2 — UGA Level: Maclaurin Cancellation). Problem.
+Evaluate lim
+x→0
+ex - 1 - x - x2 2
+x - sin x .
+Solution. Expand both numerator and denominator to O(x3):
+(
+1 + x + x2 2 + x3 6 + O(x4) ) - 1 - x - x2 2
+x -
+(
+x - x3 6 + O(x5) ) =
+x3
+6 + O(x4)
+x3
+6 + O(x5) -→ 1.
+Challenging Example (UGB Bridge) 31.1 (Example 31.3 — UGB Bridge: One-Sided Limits with Floor &
+Exponential). Problem. Determine the points of discontinuity of f (x) = limn→∞
+x2n - 1
+x2n + 1 for x ∈ R.
+Solution. Evaluate f (x) piecewise:
+• If |x| < 1: x2n → 0 =⇒ f (x) = -1.
+• If |x| = 1: x2n = 1 =⇒ f (x) = 0.
+• If |x| > 1: divide by x2n, x-2n → 0 =⇒ f (x) = +1.
+Thus f has jump discontinuities at x = -1 and x = 1, and is continuous on R \ {-1, 1}.
+
+@@SECTION@@PROOF@@UGB Proof 31.1 (UGB Proof 31.1 — Unit Circle Squeeze: limx→0 sin x x = 1). Prove geometrically and
+rigorously that limx→0 sin x x = 1.
+1. For x ∈ (0, π/2) on the unit circle centered at O with A = (1, 0), P = (cos x, sin x), and tangent
+point T = (1, tan x), compare areas:
+Area(△OAP) < Area(sector OAP) < Area(△OAT).
+2. Substituting the exact area formulas gives 1 2 sin x < 1 2 x < 1 2 tan x =⇒ sin x < x < sin x cos x .
+3. Dividing by sin x > 0 and taking reciprocals reverses the inequalities: cos x < sin x x < 1.
+4. Since both sin x x and cos x are even functions, cos x < sin x x < 1 holds for all 0 < |x| < π/2. As
+x → 0, cos x → 1, so by the Squeeze Theorem limx→0 sin x x = 1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 31.2 (UGB Proof 31.2 — Fixed-Point Theorem on [0, 1] via IVT). Let f : [0, 1] → [0, 1] be
+continuous. Prove there exists c ∈ [0, 1] such that f (c) = c.
+1. Define g(x) = f (x) - x on [0, 1]. Since f and x are continuous on [0, 1], g is continuous on [0, 1].
+2. Because f (x) ∈ [0, 1] for all x ∈ [0, 1], we have g(0) = f (0) ≥ 0 and g(1) = f (1) - 1 ≤ 0.
+3. If g(0) = 0 or g(1) = 0, then c = 0 or c = 1 is a fixed point. Otherwise g(0) > 0 > g(1), so by
+IVT there exists c ∈ (0, 1) such that g(c) = 0 =⇒ f(c) = c.
+■
+
+@@SECTION@@PROOF@@UGB Proof 31.3 (UGB Proof 31.3 — Antipodal Chord Theorem on [0, 1] via IVT). Let f : [0, 1] → R be
+continuous with f (0) = f (1). Prove there exists c ∈ [0, 1 2 ] such that f (c) = f ( c + 1 2 ) .
+1. Define h(x) = f
+(
+x + 1 2 ) - f (x) on [ 0, 1 2 ] . Since f is continuous on [0, 1], h is continuous on [ 0, 1 2 ] .
+2. Compute the sum of endpoint values:
+h(0) + h
+( 1
+)
+=
+[
+f
+( 1
+)
+- f (0)
+]
++
+[
+f (1) - f
+( 1
+)]
+= f (1) - f (0) = 0.
+3. Thus h
+( 1
+)
+= -h(0), which implies h(0) · h
+( 1
+)
+= -[h(0)]2 ≤ 0.
+4. If h(0) = 0, take c = 0. Otherwise h(0) and h
+( 1
+)
+have opposite signs, so by IVT there exists
+c ∈
+(
+0, 1 2 ) with h(c) = 0 =⇒ f(c) = f ( c + 1 2 ) .
+■
+
+@@SECTION@@PROOF@@UGB Proof 31.4 (UGB Proof 31.4 — Continuity Only at x = 0 for the Modified Dirichlet Function). Let
+f : R → R be defined by f (x) = x if x ∈ Q, and f (x) = 0 if x /∈ Q. Prove that f is continuous at x = 0
+and discontinuous at every a ̸= 0.
+1. Continuity at x = 0: For all x ∈ R, | f (x) - f (0)| = | f (x)| ≤ |x|. Given any ε > 0, choosing
+δ = ε gives |x - 0| < δ =⇒ | f (x) - f (0)| < ε. Hence f is continuous at x = 0.
+2. Discontinuity at a ̸= 0: By the density of Q and R \ Q in R, choose a rational sequence qn → a
+and an irrational sequence rn → a.
+3. Then f (qn) = qn → a ̸= 0, whereas f (rn) = 0 → 0. Because the two sequential limits disagree,
+limx→a f (x) does not exist, so f is discontinuous at every a ̸= 0.
+■
+ISI Past-Year Pattern Master Problem 31.1 (ISI Past-Year Pattern Master Problem 31.1 — Continuous
+Function with f ( f (x)) = -x). Problem. Prove that there does not exist a continuous function f : R →
+R such that f ( f (x)) = -x for all x ∈ R.
+Solution. Suppose for contradiction that such a continuous f : R → R exists.
+1. Injectivity: If f (x1) = f (x2), applying f gives -x1 = f ( f (x1)) = f ( f (x2)) = -x2 =⇒ x1 = x2.
+Thus f is injective.
+2. Strict Monotonicity: Every continuous injective function on R is strictly monotonic (otherwise,
+if a < b < c with f (b) not between f (a) and f (c), IVT produces two distinct inputs with the
+same output, contradicting injectivity).
+3. Contradiction: The composition of two strictly increasing functions is strictly increasing, and
+the composition of two strictly decreasing functions is also strictly increasing! Therefore f ◦ f
+must be strictly increasing on R. Yet f ( f (x)) = -x is strictly decreasing on R—contradiction!
+Hence no such continuous f exists.
+ISI Past-Year Pattern Master Problem 31.2 (ISI Past-Year Pattern Master Problem 31.2 — Generalized 1∞
+Parameter Limit). Problem. Find all values of a, b ∈ R such that lim
+x→0
+a sin x - bx + x3
+x5 is finite, and
+evaluate the limit.
+Solution. Expand sin x = x - x3 6 + x5 120 + O(x7):
+a sin x - bx + x3 = (a - b)x + ( 1 - a 6 ) x3 + a 120 x5 + O(x7).
+For the quotient by x5 to have a finite limit as x → 0, the coefficients of x and x3 must both vanish:
+1 - a 6 = 0 =⇒ a = 6, a - b = 0 =⇒ b = 6.
+With a = b = 6, the limit equals 6 120 = 1 20.
+ISI Exam Trap 31.1 (Trap 31.1 — Using L’Hôpital When Not 0/0 or ∞/∞). Never differentiate numerator
+and denominator unless BOTH tend to 0 or BOTH tend to ±∞! For instance, applying L’Hôpital
+blindly to limx→1 x2+1 x+1 gives 2 1 = 2, whereas direct substitution gives the true value 2 2 = 1.
+
+@@SECTION@@EXERCISE@@Quick Practice 31.1 (Quick Practice 31.1). 1. Evaluate lim
+x→0
+sin x - x
+x3 using Maclaurin series.
+(Answer: limx→0 (x-x3/6+··· )-x x3 = - 1 6 .)
+
+@@SECTION@@THEOREM@@31.2 Chapter 31 Graded Exercises & Complete Solutions
+Easy
+1. Evaluate lim
+x→0
+1 - cos 4x
+x sin 2x .
+2. Evaluate lim
+x→∞
+( x + 5
+x - 2
+)3x
+.
+Medium (ISI UGA Level)
+3. Evaluate lim
+x→0
+( sin x
+x
+)1/x2
+.
+4. Find the value of k that makes f (x) =
+√
+1 + kx -
+√
+1 - kx
+x (x ̸= 0), f (0) = 5, continuous at x = 0.
+Hard (ISI UGB Level)
+5. Let f : [0, 1] → R be continuous with f (0) = f (1) = 0, and suppose f (x) > 0 for some x ∈ (0, 1).
+Prove that for every integer n ≥ 2, there exists c ∈ [0, 1 - 1/n] such that f (c) = f (c + 1/n).
+6. Suppose f : R → R is continuous and satisfies limx→+∞ f (x) = limx→-∞ f (x) = +∞. Prove
+that f attains a global minimum on R.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 31 Exercises
+1. Write 2 sin2(2x) x sin(2x) = 2 sin(2x) x = 4 · sin(2x) 2x → 4.
+2. 1∞ form: exp ( limx→∞ 3x · 7 x-2 ) = e21.
+3. 1∞ form using sin x x = 1 - x2 6 + O(x4):
+exp
+(
+lim
+x→0
+x2
+( sin x
+x - 1
+))
+= exp
+(
+- 1 6 ) = e-1/6.
+4. Rationalize: f (x) = (1+kx)-(1-kx) x( √ 1+kx+ √ 1-kx) = 2k√ 1+kx+ √ 1-kx → k as x → 0. Continuity requires k = 5.
+5. Define g(x) = f (x + 1/n) - f (x) on [0, 1 - 1/n]. Summing over k = 0, 1, . . . , n - 1 telescopes:
+n-1
+∑
+k=0
+g
+( k
+n
+)
+= f (1) - f (0) = 0.
+If g(k/n) = 0 for some k, take c = k/n. Otherwise the n numbers g(k/n) cannot all have the
+same sign, so there exist i, j with g(i/n) < 0 < g(j/n). By IVT on the interval between i/n and
+j/n, ∃c ∈ [0, 1 - 1/n] with g(c) = 0 =⇒ f (c) = f (c + 1/n).
+6. Pick M = f (0) + 1. Since limx→±∞ f (x) = +∞, there exists R > 0 such that f (x) > M whenever
+|x| > R. By EVT on the compact interval [-R, R], f attains a minimum at some x0 ∈ [-R, R].
+Since 0 ∈ [-R, R], f (x0) ≤ f (0) < M < f (x) for all |x| > R. Thus f (x0) ≤ f (x) for all x ∈ R.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Evaluation Hierarchy: Direct substitution → algebraic/trig simplification → 1∞ shortcut → Maclau-
+rin expansion (faster and safer than repeated L’Hôpital).
+• IVT & EVT Blueprint: Continuous on [a, b] gives existence of roots/fixed points/chords via IVT and
+attainment of global extrema via EVT.

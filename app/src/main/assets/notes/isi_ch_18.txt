@@ -1,0 +1,194 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 18 — Full Textbook Notes
+CHAPTER 18
+
+@@SECTION@@THEOREM@@Properties of Triangles & Heights–Distances
+Extended Sine Rule, Cosine Rule, Heron’s Formula, Incircle/Excircle Radii & Euler’s R ≥ 2r
+2 Vector Diagrams · 9-Part Sequence · 5 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Every triangle △ABC links its side lengths (a, b, c), angles (A, B, C), area ∆, circumradius R, inradius
+r, and exradii (r1, r2, r3) through remarkably symmetric laws—culminating in Euler’s Inequality
+R ≥ 2r.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: AM–GM and Cauchy–Schwarz inequalities
+(Ch. 9), compound and half-angle trig identities (Ch. 15).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Two master transformations unlock almost every triangle inequality or identity
+in ISI UGB: (1) the Sine Rule swap a = 2R sin A to turn side relations into pure trigonometry, and
+(2) the Ravi substitution a = y + z, b = z + x, c = x + y (x, y, z > 0) to erase the triangle-inequality
+constraints and expose pure AM–GM / Cauchy–Schwarz!
+
+@@SECTION@@THEOREM@@Theorem 18.1 (Fundamental Laws & Triangle Radii). For △ABC with semi-perimeter s = a + b + c 2 and
+area ∆:
+1. Extended Sine Rule: a sin A = b sin B = c sin C = 2R.
+2. Cosine Rule & Projection: a2 = b2 + c2 - 2bc cos A; a = b cos C + c cos B.
+3. Half-Angles & Area: sin A 2 =
+√
+(s - b)(s - c)
+bc , cos A 2 =
+√
+s(s - a)
+bc ; ∆ = 1 2bc sin A = √
+s(s - a)(s - b)(s - c) = abc 4R = rs.
+4. Radii Relations: r = ∆ s = 4R sin A 2 sin B 2 sin C 2 ; r1 = ∆ s - a; 1 r1 + 1 r2 + 1 r3 = 1 r ; r1 + r2 + r3 - r =
+4R; Euler’s Inequality: R ≥ 2r.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). The Sine Rule lets you swap any side a for 2R sin A—
+turning messy side-angle equations into pure trigonometry in one line!
+Easy Warm-Up Example 18.1. Problem. Find R and r for a triangle with sides a = 5, b = 12, c = 13.
+Solution. Right-angled (52 + 122 = 132), so ∆ = 1 2 (5)(12) = 30 and s = 15.
+ISI B.Stat & B.Math — Phase 4 Official TextbookChapter 18: Properties of Triangles & Heights–Distances
+A
+B C
+D
+O
+a = BC
+BDC = A
+BCD = 90
+sin A = a 2R
+Geometric Proof of Extended Sine Rule: a sinA = 2R
+Figure 18.1: Geometric Proof of the Extended Sine Rule a sin A = 2R via Circumcircle Diameter.
+R
+r
+Euler's Inequality:
+R 2r
+(Equality  Equilateral)
+Circumradius R, Inradius r, and Euler's Inequality (R 2r)
+Circumcircle (radius R)
+Incircle (radius r)
+Figure 18.2: Circumradius R, Inradius r, and Euler’s Inequality (R ≥ 2r).
+Figure 18.1: Geometric Proof of the Extended Sine Rule a sin A = 2R via Circumcircle Diameter.
+ISI B.Stat & B.Math — Phase 4 Official TextbookChapter 18: Properties of Triangles & Heights–Distances
+A
+B C
+D
+O
+a = BC
+BDC = A
+BCD = 90
+sin A = a 2R
+Geometric Proof of Extended Sine Rule: a sinA = 2R
+Figure 18.1: Geometric Proof of the Extended Sine Rule a sin A = 2R via Circumcircle Diameter.
+R
+r
+Euler's Inequality:
+R 2r
+(Equality  Equilateral)
+Circumradius R, Inradius r, and Euler's Inequality (R 2r)
+Circumcircle (radius R)
+Incircle (radius r)
+Figure 18.2: Circumradius R, Inradius r, and Euler’s Inequality (R ≥ 2r).
+Figure 18.2: Circumradius R, Inradius r, and Euler’s Inequality (R ≥ 2r).
+• Circumradius R = c 2 = 6.5 (midpoint of hypotenuse!).
+• Inradius r = ∆ s = 30 15 = 2. (Check Euler: 6.5 ≥ 2(2) = 4!)
+Standard Example (UGA Level) 18.1 (Heights & Distances). Problem. From the top of a 60 m tower, the
+angles of depression of the top and bottom of a pole are 30◦ and 60◦. Find the height of the pole.
+Solution. Horizontal distance d = 60 tan 60◦ = 20 √ 3 m. Vertical drop to top of pole = d tan 30◦ =
+√
+3 · 1√ 3 = 20 m. Height of pole = 60 - 20 = 40 m.
+
+@@SECTION@@PROOF@@UGB Proof 18.1 (Extended Sine Rule: a sin A = 2R). 1. Draw the circumcircle of △ABC with center
+O and radius R. Draw diameter BD (BD = 2R) and join CD.
+2. Since BD is a diameter, ∠BCD = 90◦ (angle in a semicircle).
+3. Acute A: ∠BDC = ∠A (angles in the same segment). In right △BCD, sin A = sin(∠BDC) =
+BC
+BD = a 2R =⇒ a sin A = 2R.
+4. Obtuse A: ABCD is cyclic, so ∠BDC = π - A =⇒ sin(π - A) = sin A = a 2R . Right A:
+BC = 2R and sin 90◦ = 1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 18.2 (Ex-Radius Identity: 1 r1 + 1 r2 + 1 r3 = 1 r ). 1. Substitute r1 = ∆ s - a, r2 = ∆ s - b, r3 =
+∆
+s - c:
+r1
++ 1 r2 + 1 r3 = (s - a) + (s - b) + (s - c) ∆ = 3s - (a + b + c) ∆ = 3s - 2s ∆ = s ∆ = 1 r .
+■
+
+@@SECTION@@PROOF@@UGB Proof 18.3 (Euler’s Inequality: R ≥ 2r (With Equality Iff Equilateral)). 1. Ravi Substitution: Let
+s = a+b+c 2 , and set x = s - a, y = s - b, z = s - c. By the Triangle Inequality, x, y, z > 0. Solving
+back gives a = y + z, b = z + x, c = x + y, and s = x + y + z.
+2. Express ∆, R, and r in (x, y, z): By Heron’s formula, ∆2 = s(s - a)(s - b)(s - c) = xyz(x + y + z).
+Using R = abc 4∆ and r = ∆ s , form the ratio:
+R
+2r = abc/(4∆) 2∆/s = abc · s 8∆2 = (x + y)(y + z)(z + x)(x + y + z) 8 xyz(x + y + z) = (x + y)(y + z)(z + x) 8xyz .
+3. Apply AM–GM: Since x, y, z > 0, AM–GM gives x + y ≥ 2√xy, y + z ≥ 2√yz, and z + x ≥
+2√zx. Multiplying these three positive inequalities yields
+(x + y)(y + z)(z + x) ≥ 8xyz,
+with equality if and only if x = y = z ⇐⇒ a = b = c (equilateral triangle).
+4. Conclusion: Dividing by 8xyz > 0 gives R 2r ≥ 1 =⇒ R ≥ 2r, with equality iff △ABC is
+equilateral.
+■
+
+@@SECTION@@THEOREM@@Corollary 18.2 (Half-Angle Sine Product Bound). In every triangle △ABC,
+sin A 2 sin B 2 sin C 2 ≤ 1 8,
+with equality if and only if △ABC is equilateral.
+
+@@SECTION@@PROOF@@Proof. From Theorem 18.1 (proved in Exercise 3 below), r = 4R sin A 2 sin B 2 sin C 2 . Dividing by 4R > 0
+and applying Euler’s Inequality R ≥ 2r immediately gives
+sin A 2 sin B 2 sin C 2 = r 4R ≤ r 8r = 1 8,
+with equality iff R = 2r, i.e., iff △ABC is equilateral.
+ISI Past-Year Pattern Master Problem 18.1 (Ravi Substitution Triangle Inequality — ISI UGB Pattern).
+Problem. For any triangle with sides a, b, c and inradius r, prove that:
+1. a b + c - a + b c + a - b + c a + b - c ≥ 3, with equality iff the triangle is equilateral.
+2. 1 s - a + 1 s - b + 1 s - c ≥ 9 s , and deduce r1 + r2 + r3 ≥ 9r.
+Solution.
+Part 1 (Ravi Substitution). Set x = s - a, y = s - b, z = s - c (x, y, z > 0). Then a = y + z, b = z + x,
+c = x + y, and b + c - a = 2x, c + a - b = 2y, a + b - c = 2z. Substituting into the LHS:
+LHS = y + z 2x + z + x 2y + x + y 2z = 1 2 [( y x + x y ) + ( z y + y z ) + ( x z + z x )] .
+By AM–GM, u v + v u ≥ 2 for all u, v > 0. Hence
+LHS ≥ 1 2 (2 + 2 + 2) = 3,
+with equality iff x = y = z ⇐⇒ a = b = c.
+Part 2 (Exradius Sum Lower Bound r1 + r2 + r3 ≥ 9r). Since r1 = ∆ s-a , r2 = ∆ s-b , r3 = ∆ s-c , and r = ∆ s ,
+dividing r1 + r2 + r3 ≥ 9r by ∆ > 0 reduces it to
+x + 1 y + 1 z ≥ 9 x + y + z ⇐⇒ (x + y + z) ( 1 x + 1 y + 1 z ) ≥ 9,
+which holds immediately by AM–HM (or Cauchy–Schwarz) for x, y, z > 0, with equality iff x = y =
+z ⇐⇒ a = b = c. ■
+ISI Past-Year Pattern Master Problem 18.2 (Triangle Cosine Sum Identity & Upper Bound — ISI UGA/UGB
+Pattern). Problem. Prove that in every triangle △ABC,
+cos A + cos B + cos C = 1 + r R,
+and deduce that 1 < cos A + cos B + cos C ≤ 3 2.
+Solution.
+Step 1 (Trigonometric Transformation). Since A + B + C = π, we have A+B 2 = π 2 - C 2 , so cos A+B 2 = sin C 2
+and sin A+B 2 = cos C 2 . Apply sum-to-product to cos A + cos B and the half-angle identity cos C =
+1 - 2 sin2 C 2 :
+cos A + cos B + cos C = 2 cos A + B 2 cos A - B 2 + 1 - 2 sin2 C 2
+= 1 + 2 sin C 2 ( cos A - B 2 - sin C 2 )
+= 1 + 2 sin C 2 ( cos A - B 2 - cos A + B 2 )
+= 1 + 4 sin A 2 sin B 2 sin C 2 .
+Step 2 (Connect to r/R and Apply Euler’s Inequality). Using r = 4R sin A 2 sin B 2 sin C 2 , we obtain r R =
+4 sin A 2 sin B 2 sin C 2 , so
+cos A + cos B + cos C = 1 + r R.
+Because r > 0 and R > 0, we immediately have r R > 0, while Euler’s Inequality R ≥ 2r gives r R ≤ 1 2 .
+Therefore
+1 < cos A + cos B + cos C ≤ 3 2,
+with equality on the right if and only if △ABC is equilateral. ■
+ISI Exam Trap 18.1 (Ambiguous Case of the Sine Rule). sin B = 1 2 yields TWO possible angles in a
+triangle: B = 30◦ or B = 150◦! Always check whether A + B < 180◦.
+
+@@SECTION@@EXERCISE@@Quick Practice 18.1. 1. In △ABC, if a = 7, b = 8, c = 9, find cos A.
+(Answer: 64 + 81 - 49 2(8)(9) = 96 144 = 2 3.)
+
+@@SECTION@@THEOREM@@18.2 Chapter 18 Graded Exercises & Complete Solutions
+Easy
+1. Prove Heron’s Formula ∆ =
+√
+s(s - a)(s - b)(s - c) from ∆ = 1 2 bc sin A and the Cosine Rule.
+Medium (ISI UGA Level)
+1. In △ABC, if r1 = 2, r2 = 3, r3 = 6, find the inradius r.
+Hard (ISI UGB Level)
+1. Prove r = 4R sin A 2 sin B 2 sin C 2 .
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 18 Exercises
+1. 16∆2 = 4b2c2(1 - cos2 A) = (2bc)2 - (b2 + c2 - a2)2 = [(b + c)2 - a2][a2 - (b - c)2] = (a + b +
+c)(b + c - a)(a + c - b)(a + b - c) = 16s(s - a)(s - b)(s - c). Taking the positive square root
+gives Heron’s formula. ■
+2. 1 r = 1 2 + 1 3 + 1 6 = 1 =⇒ r = 1.
+3. From a = r
+(
+cot B 2 + cot C 2 ) = r sin ( B+C 2 ) sin B 2 sin C 2 = r cos A 2 sin B 2 sin C 2 and a = 2R sin A = 4R sin A 2 cos A 2 ,
+canceling cos A 2 > 0 yields r = 4R sin A 2 sin B 2 sin C 2 . ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Triangle Laws: a sin A = 2R; a2 = b2 + c2 - 2bc cos A; ∆ = √ s(s - a)(s - b)(s - c) = rs = abc 4R .
+• Radii & Inequalities: r = 4R sin A 2 sin B 2 sin C 2 , ∑ 1 ri = 1 r , and Euler’s Inequality R ≥ 2r (via Ravi
+substitution + AM–GM), which immediately yields ∏ sin A 2 ≤ 1 8 and ∑ cos A ≤ 3 2 .

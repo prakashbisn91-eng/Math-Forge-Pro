@@ -1,0 +1,511 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 25 — Full Textbook Notes
+Chapter 25
+Foundations of Probability
+Priority: [ESSENTIAL] Difficulty: Intermediate–Advanced Study Time: 10 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Construct sample spaces and events; compute classical probabilities; apply
+complement, addition, multiplication, and conditional probability rules; distinguish mutually exclusive
+vs. independent events.
+Mastery Requirement: Score ≥ 85% on Mastery Test and never confuse independence with mutual
+exclusivity.
+Higher Mathematics Connection: Direct launchpad into ISI B.Stat/B.Math Probability Theory,
+Random Variables, and Bayes’ Theorem!
+
+@@SECTION@@THEOREM@@25.1 Chapter Introduction
+Probability quantifies uncertainty on a scale from 0 (impossible) to 1 (certain). For an ISI aspirant,
+probability is not just another chapter—it is the lifeblood of the Indian Statistical Institute. Combining
+careful counting (Chapter 24) with clean set logic makes even daunting probability problems crystal
+clear.
+
+@@SECTION@@THEOREM@@25.2 Prerequisite Knowledge
+Fraction arithmetic (Chapter 3) and Permutations & Combinations (Chapter 24).
+
+@@SECTION@@THEOREM@@25.3 Conceptual Explanation
+25.3.1 Experiments, Sample Spaces, Events, and Axioms
+A random experiment (tossing coins, rolling dice, drawing cards) has a set of all possible outcomes
+called the sample space S. An event E is any subset E ⊆ S. When all outcomes in finite S are equally
+likely:
+P (E) = |E| |S| , 0 ≤ P (E) ≤ 1, P (∅) = 0, P (S) = 1.
+25.3.2 Core Rules of Probability
+1. Complementary Event: P (A′) = 1 - P (A) (crucial for “at least one” problems!).
+2. Addition Rule: P (A∪B) = P (A)+P (B)-P (A∩B). If A, B are mutually exclusive (A∩B = ∅),
+then P (A ∪ B) = P (A) + P (B).
+3. Conditional Probability & Multiplication Rule: Knowing B occurred shrinks the sample space
+to B:
+P (A | B) = P (A ∩ B) P (B) =⇒ P (A ∩ B) = P (B) P (A | B) (P (B) > 0).
+4. Independent vs. Dependent Events: A and B are independent iff P (A ∩ B) = P (A) P (B)
+(equivalently P (A | B) = P (A)). Otherwise they are dependent (e.g., drawing balls without
+replacement).
+
+@@SECTION@@THEOREM@@25.4 Visual Learning
+S (Sample Space)
+A B
+A B
+B A
+P(A B) = P(A) + P(B) P(A B)
+Venn Diagram of Events and the Addition Rule of Probability
+Figure 25.1: Venn diagram showing why P (A ∩ B) must be subtracted once in the Addition Rule
+P (A ∪ B) = P (A) + P (B) - P (A ∩ B).
+
+@@SECTION@@THEOREM@@25.5 Formula and Rule Boxes
+Formula / Rule: Addition, Multiplication & Independence Rules
+P (A ∪ B) = P (A) + P (B) - P (A ∩ B), P (A ∩ B) = P (A) P (B | A)
+Symbols: A, B ⊆ S are events with P (A) > 0.
+Why It Works: Venn diagram avoids double-counting A ∩ B; conditional rule rescales probabilities
+inside A.
+When to Use: Every multi-stage and union probability problem.
+Quick Example: Drawing 2 Aces without replacement: 4 52 × 3 51 = 1 221 .
+
+@@SECTION@@EXAMPLE@@Example 25.1 (Easy — Two Dice Sum)
+Problem: Two fair dice are rolled. Find P (sum = 9).
+Solution: Favorable pairs: (3, 6), (4, 5), (5, 4), (6, 3) (4 out of 36). P = 4 36 = 1 9 .
+Method & Rule: Ordered pairs (d1, d2) are equally likely (36 total). Watch Out / Alternative: Treat the two
+dice as distinct (e.g., red and blue)! Example 25.2 (Easy — Addition Rule)
+Problem: One card is drawn from 52. Find P (Ace or Spade).
+Solution: 4 52 + 13 52 - 1 52 = 16 52 = 4 13 .
+Method & Rule: Subtract the Ace of Spades so it isn’t counted twice. Watch Out / Alternative: Check: 4 Aces
++ 12 other Spades = 16. Example 25.3 (Easy — Complement Rule)
+Problem: A fair coin is tossed 4 times. Find P (at least one tail).
+Solution: 1 - P (all heads) = 1 -
+( 1
+)4 = 15 16 .
+Method & Rule: Complementary event. Watch Out / Alternative: Far faster than summing 1, 2, 3, 4 tails.
+
+@@SECTION@@EXAMPLE@@Example 25.4 (Easy — Without Replacement)
+Problem: A bag has 5 white and 3 red balls. Two are drawn without replacement. Find P (both white).
+Solution: 5 8 × 4 7 = 5 14 .
+Method & Rule: Multiplication rule for dependent draws (or
+(5
+)
+/
+(8
+)
+= 10 28 = 5 14 ). Watch Out / Alternative:
+Both sequential and combination methods give the exact same answer! Example 25.5 (Easy — Independent
+Problem Solving)
+Problem: A and B solve a puzzle independently with probabilities 1 2 and 2 3 . Find P (solved).
+Solution: 1 - P (neither) = 1 - 1 2 · 1 3 = 5 6 .
+Method & Rule: Independence of complements A′ and B′. Watch Out / Alternative: Common mistake:
+adding 1 2 + 2 3 = 7 6 > 1!
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 25.6 (Moderate — Conditional Dice)
+Problem: Two dice are rolled and their sum is 7. Find P (first die is 2).
+Solution: Reduced sample space has 6 outcomes: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1). Only (2, 5) fits:
+P = 1 6 .
+Method & Rule: Reduced sample space method. Watch Out / Alternative: Notice P (first = 2 | sum = 7) =
+6 = P (first = 2): they are actually independent! Example 25.7 (Moderate — Law of Total Probability)
+Problem: Urn 1 has 3R, 2B; Urn 2 has 1R, 4B. Pick an urn at random and draw 1 ball. Find P (Red).
+Solution: 1 2 ( 3 5 ) + 1 2 ( 1 5 ) = 4 10 = 2 5 .
+Method & Rule: Partition by which urn was chosen. Watch Out / Alternative: Precursor to Bayes’ Theorem!
+
+@@SECTION@@EXAMPLE@@Example 25.8 (Moderate — Bayes’ Theorem Preview)
+Problem: In Example 25.7, given the drawn ball IS Red, find P (it came from Urn 1).
+Solution: P (U1 | R) = P (U1∩R) P (R) = (1/2)(3/5) 2/5 = 3 4 .
+Method & Rule: Bayes’ updating of prior 1 2 to posterior 3 4 ! Watch Out / Alternative: Intuitively makes sense:
+Urn 1 has 3× as many red balls as Urn 2. Example 25.9 (Moderate — Seating Probability)
+Problem: 6 people including Ravi and Neha sit randomly in a row. Find P (Ravi and Neha sit together).
+Solution: 5!·2! 6! = 2 6 = 1 3 .
+Method & Rule: Block method divided by total permutations 6!. Watch Out / Alternative: Around a circular
+table, it would be 4!·2! 5! = 2 5 . Example 25.10 (Moderate — Binomial Tosses)
+Problem: A fair die is rolled 3 times. Find P (exactly two 6s).
+Solution: Choose which 2 rolls are 6s:
+(3
+) ( 1
+)2 ( 5
+)1 = 3 · 5 216 = 5 72 .
+Method & Rule: Binomial probability
+(n
+k
+)
+pk(1 - p)n-k. Watch Out / Alternative: Don’t forget the (3 2 ) ways to
+pick which roll fails!
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 25.11 (Challenging — Infinite Alternating Game)
+Problem: A and B alternate tossing a fair coin; the first to get Heads wins. A goes first. Find P (A wins).
+Solution: P (A) = 1 2 + ( 1 2 )3 + ( 1 2 )5 + · · · = 1/2 1-1/4 = 2 3 .
+Method & Rule: Infinite GP (Ch. 11) + independent tosses! Watch Out / Alternative: Shorter recursion
+trick: p = 1 2 + 1 2 (1 - p) =⇒ 3 2 p = 1 =⇒ p = 2 3 ! Example 25.12 (Challenging — Geometric Probability
+(Meeting Problem))
+Problem: Two friends arrive independently and uniformly between 2:00 and 3:00 PM and wait 15 min.
+Find the probability they meet.
+Solution: Normalize to [0, 1] × [0, 1] with |x - y| ≤ 1 4 . Exclude two corner triangles of legs 3 4 :
+1 - 2 · 1 2 ( 3 4 )2 = 1 - 9 16 = 7 16 .
+Method & Rule: 2D Area Probability on the unit square! Watch Out / Alternative: A classic ISI UGA/UGB
+favorite! Example 25.13 (Challenging — Two-Child Paradox)
+Problem: A family has 2 children. Given at least one is a girl, what is P (both are girls)?
+Solution: Sample space {GG, GB, BG, BB} shrinks to {GG, GB, BG} (3 equally likely outcomes).
+Only GG has both girls, so P = 1 3 (NOT 1 2 !).
+Method & Rule: Careful sample-space conditioning! Watch Out / Alternative: Notice how phrasing “the
+older child is a girl” shrinks to {GG, GB}, giving 1 2 ! Example 25.14 (Challenging — Broken Stick Triangle)
+Problem: A unit stick is broken at two independent uniform random points x, y ∈ [0, 1]. Find the
+probability the three pieces form a triangle.
+Solution: Three pieces form a triangle iff every piece is < 1 2 . For x < y, we need x < 1 2 , y > 1 2 , and
+y - x < 1 2 —a triangle of area 1 8 in the unit square. Symmetrically for y < x, another 1 8 . Total probability
+= 1 4 !
+Method & Rule: Geometric probability + Triangle Inequality! Watch Out / Alternative: One of the most
+famous problems in probability history. Example 25.15 (Challenging — Symmetry in Random Permutations)
+Problem: In a random shuffle of 52 cards, what is the probability that the Ace of Spades appears
+somewhere before the King of Hearts?
+Solution: By pure symmetry between the two cards, in half of all 52! shuffles the Ace precedes the
+King, and in the other half the King precedes the Ace. Probability = 1 2 !
+Method & Rule: Symmetry eliminates 52! completely! Watch Out / Alternative: Always ask: “Are these
+objects interchangeable by symmetry?”
+
+@@SECTION@@THEOREM@@25.7 Concept Connection
+Foundations of Probability -→ Bayes’ Theorem & Random Variables (Class 12) -→ Probability Distri-
+butions, Expectation & Stochastic Processes (ISI B.Stat / B.Math).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Confusing mutually exclusive with independent: Non-empty disjoint events (P (A ∩ B) = 0)
+are NEVER independent!
+• Adding probabilities of non-disjoint events: Getting P > 1 is an immediate red flag that you
+forgot -P (A ∩ B).
+• Treating unequal outcomes as equally likely: Two dice sums 2 through 12 are NOT equally
+likely!
+
+@@SECTION@@THEOREM@@25.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: P (E) = |E|/|S|; P (A′) = 1 - P (A); P (A ∪ B) = P (A) + P (B) - P (A ∩ B); P (A |
+B) = P (A∩B) P (B) ; Independence P (A ∩ B) = P (A)P (B); Total Probability, Bayes’ preview, Geometric
+Probability.
+Chapter 25 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. List the sample space S when tossing two fair coins.
+2. A fair die is rolled once. Find P (even number).
+3. A fair die is rolled once. Find P (number > 4).
+4. If P (A) = 0.35, find P (A′).
+5. Can the probability of an event be -0.2 or 1.3?
+6. A card is drawn from a standard 52-card deck. Find P (Heart).
+7. A card is drawn from a 52-card deck. Find P (King).
+8. A bag has 5 red and 3 blue balls. One ball is drawn. Find P (red).
+9. Two fair coins are tossed. Find P (at least one head).
+10. Two fair dice are rolled. How many outcomes are in the sample space?
+11. Two fair dice are rolled. Find P (sum = 7).
+12. Two fair dice are rolled. Find P (doublet).
+13. If A and B are mutually exclusive with P (A) = 0.3, P (B) = 0.4, find P (A ∪ B).
+14. If P (A) = 0.5, P (B) = 0.4, P (A ∩ B) = 0.2, find P (A ∪ B).
+15. If A and B are independent with P (A) = 0.5, P (B) = 0.6, find P (A ∩ B).
+16. A fair coin is tossed 3 times. Find P (all heads).
+17. A letter is chosen at random from MATHEMATICS. Find P (vowel).
+18. What is the probability of an impossible event and a sure event?
+19. One integer is chosen from 1 to 20. Find P (prime).
+20. A die is rolled. Find P (multiple of 2 or 3).
+Level B — Concept Application (20 Questions)
+21. A card is drawn from a 52-card deck. Find P (King or Heart).
+22. Two balls are drawn WITHOUT replacement from 4 red and 6 blue balls. Find P (both red).
+23. In the same bag (4 red, 6 blue), two balls are drawn WITH replacement. Find P (both red).
+24. In the same bag (without replacement), find P (one red and one blue).
+25. Two fair dice are rolled. Find P (sum ≥ 10).
+26. Three fair coins are tossed. Find P (exactly 2 heads).
+27. A and B independently solve a problem with probabilities 1 3 and 1 4 . Find P (problem is solved).
+28. In the previous problem, find P (exactly one of them solves it).
+29. Given P (A) = 0.6, P (B) = 0.5, P (A ∩ B) = 0.3, check if A and B are independent.
+30. Given P (A) = 0.4, P (B) = 0.5, P (A ∩ B) = 0.2, find P (A | B).
+31. Two dice are rolled and their sum is known to be 8. Find P (first die is 5).
+32. A leap year is selected at random. Find P (53 Sundays).
+33. A committee of 3 is picked from 4 boys and 3 girls. Find P (all boys).
+34. A fair die is rolled 3 times. Find P (at least one 6).
+35. Box 1 has 2 red, 3 black balls; Box 2 has 4 red, 1 black ball. A box is chosen at random and 1 ball
+drawn. Find P (red).
+36. If P (A) = 2 5 and P (B) = 3 5 are independent, find P (A′ ∩ B′).
+37. Five books including Math and Physics are placed randomly on a shelf. Find P (Math and Physics are adjacent).
+38. A point is chosen uniformly inside a square of side 2. Find the probability it lies inside the
+inscribed circle of radius 1.
+39. Two cards are drawn without replacement from a 52-card deck. Find P (both Aces).
+40. If P (A ∪ B) = 0.8, P (A) = 0.5, P (B) = 0.6, find P (A ∩ B) and P (A \ B).
+Level C — Moderate Problems (15 Questions)
+41. In Q35 (Box 1: 2R,3B; Box 2: 4R,1B), given that the drawn ball is RED, find P (it came from Box 2)
+(Bayes’ preview).
+42. A fair coin is tossed 5 times. Find P (at least 3 heads).
+43. Two players A and B take turns rolling a fair die; the first to roll a 6 wins. A goes first. Find
+P (A wins).
+44. Three people have random birthdays (ignore leap years). Find the probability that at least two
+share a birthday.
+45. Two numbers x, y are chosen randomly from {1, 2, 3, 4, 5, 6} with replacement. Find P (x +
+y is even).
+46. A die is rolled until a 6 appears. What is the probability it takes at least 4 rolls?
+47. If P (A) = 0.7 and P (B) = 0.6, find the minimum and maximum possible values of P (A ∩ B).
+48. A fair die is rolled twice. Find P (second roll > first roll).
+49. A family has 2 children. Given that AT LEAST ONE is a boy, find P (both are boys) (assume equally
+likely B/G).
+50. A bag has 3 white and 4 black balls. Three balls are drawn without replacement. Find
+P (at least one white).
+51. Two chords? No: 3 integers are chosen randomly from {1, 2, . . . , 10} without replacement. Find
+P (their product is even).
+52. A coin is biased with P (H) = 2 3 . It is tossed 4 times. Find P (exactly 2 heads).
+53. Four letters are placed randomly in 4 addressed envelopes. Find P (no letter in correct envelope).
+54. In a class of 40, 24 study Math, 18 study Stats, and 10 study both. A student is chosen at random.
+Find P (neither).
+55. Two real numbers x, y are picked uniformly from [0, 1]. Find P (x + y ≤ 1) geometrically.
+Level D — Challenging Problems (10 Questions)
+56. Two numbers x, y are chosen uniformly from [0, 1]. Find P (|x - y| ≤ 1 2 ) geometrically.
+57. A stick of length 1 is broken at two independent uniform random points. Find the probability the
+three pieces form a triangle.
+58. A medical test is 99% accurate (both sensitivity and specificity) for a disease affecting 1% of
+people. If someone tests positive, find P (actually has disease).
+59. Prove that if A and B are independent, then A and B′ are also independent.
+60. Prove Boole’s Inequality (Union Bound): P (A1 ∪ A2 ∪ · · · ∪ An) ≤ ∑n i=1 P (Ai) by induction.
+61. Three shooters hit a target independently with probabilities 1 2 , 1 3 , 1 4 . Given that the target was hit
+by EXACTLY ONE bullet, find the probability it was Shooter 1.
+62. A fair coin is tossed until two consecutive heads (HH) appear. Find the probability this happens
+on or before the 4th toss.
+63. A box has n tickets numbered 1 to n. Two tickets are drawn without replacement. Find the
+probability their sum is even (for n = 2m).
+64. Show that two events with positive probabilities CANNOT be both mutually exclusive and
+independent.
+65. A random permutation of 1, 2, . . . , n is chosen. Find the probability that 1 appears before 2 (not
+necessarily immediately).
+Level E — Mathematical Reasoning (5 Questions)
+66. Explain the difference between ’mutually exclusive’ and ’independent’ events.
+67. Why does the classical formula P (E) = |E| |S| fail if outcomes in S are not equally likely?
+68. What is the Gambler’s Fallacy? Explain why a fair coin has no memory.
+69. Why is Bayes’ Theorem so surprising in medical testing for rare diseases?
+70. How do Counting Principles (Ch. 24) and Probability (Ch. 25) work together in ISI B.Stat and
+B.Math?
+Chapter 25: Answer Key & Detailed Solutions
+1. Ans: {HH, HT, T H, T T }. 4 equally likely out-
+comes.
+2. Ans: 1 2 . {2, 4, 6} out of 6 outcomes.
+3. Ans: 1 3 . {5, 6} out of 6.
+4. Ans: 0.65. 1 - 0.35 = 0.65.
+5. Ans: No. Always 0 ≤ P (E) ≤ 1.
+6. Ans: 1 4 . 13/52 = 1/4.
+7. Ans: 1 13 . 4/52 = 1/13.
+8. Ans: 5 8 . 5/8.
+9. Ans: 3 4 . 1 - P (T T ) = 1 - 1 4 = 3 4 .
+10. Ans: 36. 6 × 6 = 36.
+11. Ans: 1 6 . 6 pairs: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)
+out of 36.
+12. Ans: 1 6 . 6 doublets (1, 1), . . . , (6, 6) out of 36.
+13. Ans: 0.7. P (A)+P (B) = 0.7 since P (A∩B) = 0.
+14. Ans: 0.7. 0.5 + 0.4 - 0.2 = 0.7.
+15. Ans: 0.3. 0.5 × 0.6 = 0.3.
+16. Ans: 1 8 . (1/2)3 = 1/8.
+17. Ans: 4 11 . Vowels A, E, A, I (4 out of 11 letters).
+18. Ans: 0 and 1. Fundamental axioms of probability.
+19. Ans: 2 5 . Primes: 2, 3, 5, 7, 11, 13, 17, 19 (8/20 =
+2/5).
+20. Ans: 2 3 . {2, 3, 4, 6} out of 6 gives 4/6 = 2/3.
+21. Ans: 4 13 . 4 52 + 13 52 - 1 52 = 16 52 = 4 13 .
+22. Ans: 2 15 . 4 10 × 3 9 = 12 90 = 2 15 .
+23. Ans: 4 25 . 4 10 × 4 10 = 4 25 .
+24. Ans: 8 15 . (
+1)(
+1)
+(
+2 ) = 24 45 = 8 15 .
+25. Ans: 1 6 . Sums 10 (3 ways), 11 (2 ways), 12 (1
+way): 6/36 = 1/6.
+26. Ans: 3 8 . (3 2 ) /8 = 3/8.
+27. Ans: 1 2 . 1 - 2 3 · 3 4 = 1 - 1 2 = 1 2 .
+28. Ans: 5 12 . 1 3 · 3 4 + 2 3 · 1 4 = 3+2 12 = 5 12 .
+29. Ans: Yes. P (A)P (B) = 0.6 × 0.5 = 0.3 =
+P (A ∩ B).
+30. Ans: 0.4. P (A | B) = P (A∩B) P (B) = 0.2 0.5 = 0.4.
+31. Ans: 1 5 . Sum 8 pairs: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2)
+(5 pairs); 1 has first die 5.
+32. Ans: 2 7 . 366 = 52 × 7 + 2 extra consecutive days;
+2 of 7 pairs include Sunday.
+33. Ans: 4 35 . (4 3 ) / (7 3 ) = 4/35.
+34. Ans: 91 216 . 1 - (5/6)3 = 1 - 125/216 = 91/216.
+35. Ans: 3 5 . 1 2 · 2 5 + 1 2 · 4 5 = 3 5 .
+36. Ans: 6 25 . P (A′)P (B′) = 3 5 · 2 5 = 6 25 .
+37. Ans: 2 5 . 4!·2! 5! = 2 5 .
+38. Ans: π 4 . Ratio of areas: π(12 ) 22 = π 4 .
+39. Ans: 1 221 . 4 52 · 3 51 = 1 221 .
+40. Ans: 0.3 and 0.2. P (A∩B) = 0.5+0.6-0.8 = 0.3;
+P (A \ B) = 0.5 - 0.3 = 0.2.
+41. Ans: 2 3 . (1/2)(4/5) 3/5 = 2/5 3/5 = 2 3 .
+42. Ans: 1 2 . By symmetry between heads and tails on
+odd 5 tosses, P (≥ 3H) = P (≤ 2H) = 1/2.
+43. Ans: 6 11 . Geometric series: 1 6 + ( 5 6 )2 1 6 + · · · =
+1/6
+1-25/36 = 6 11 .
+44. Ans: 1 - 365·364·363 3653 ≈ 0.0082. Complementary
+counting: 1 - P (all distinct).
+45. Ans: 1 2 . Both even (9) or both odd (9): 18/36 =
+1/2.
+46. Ans: 125 216 . First 3 rolls must all be non-6: (5/6)3 =
+125/216.
+47. Ans: Min 0.3, Max 0.6. P (A ∩ B) = P (A) +
+P (B) - P (A ∪ B) ≥ 1.3 - 1 = 0.3, and ≤
+min(0.7, 0.6) = 0.6.
+48. Ans: 5 12 . 36 - 6 = 30 unequal outcomes split
+equally by symmetry: 15/36 = 5/12.
+49. Ans: 1 3 . Reduced sample space {BB, BG, GB};
+only BB has two boys.
+50. Ans: 31 35 . 1 - (
+3)
+(
+3) = 1 - 4 35 = 31 35 .
+51. Ans: 11 12 . 1 - P (all 3 odd) = 1 - (
+3)
+(
+3 ) = 1 - 10 120 =
+12 .
+52. Ans: 8 27 . (4 2 ) (2/3)2(1/3)2 = 6 · 4 81 = 8 27 .
+53. Ans: 3 8 . D4/4! = 9/24 = 3/8.
+54. Ans: 1 5 . At least one = 24 + 18 - 10 = 32; neither
+= 8/40 = 1/5.
+55. Ans: 1 2 . Lower-left triangle of unit square has
+area 1 2 .
+56. Ans: 3 4 . Unit square minus two corner triangles
+of legs 1 2 : 1 - 2( 1 8 ) = 3 4 .
+57. Ans: 1 4 . Each piece must be < 1 2 ; in the (x, y)
+unit square, valid region consists of two triangles
+of area 1 8 each, total 1 4 .
+58. Ans: 1 2 (50%). Bayes: 0.01(0.99) 0.01(0.99)+0.99(0.01) = 1 2 .
+59. Ans: P (A ∩ B′) = P (A) - P (A ∩ B) = P (A)(1 -
+P (B)). Directly equals P (A)P (B′).
+60. Ans: Base n = 2: P (A ∪ B) = P (A) + P (B) -
+P (A ∩ B) ≤ P (A) + P (B). Inductive step groups
+A1 ∪ · · · ∪ Ak with Ak+1.
+61. Ans: 6 11 . Exact-one probabilities: S1 : 1 2 · 2 3 · 3 4 = 6
+24 ; S2 : 3 24 ; S3 : 2 24 ; conditional = 6 11 .
+62. Ans: 1 2 . Favorable lengths out of 16 outcomes:
+HH ∗∗ (4), T HH∗ (2), T T HH (1), HT HH (1);
+total 8/16 = 1/2.
+63. Ans: m-1 2m-1 . 2( m 2 ) ( 2m 2 ) = m(m-1) m(2m-1) = m-1 2m-1 .
+64. Ans: Mutually exclusive =⇒ P (A ∩ B) = 0, but
+P (A)P (B) > 0. Since 0 ̸= P (A)P (B), indepen-
+dence is impossible.
+65. Ans: 1 2 . By symmetry, in half of all n! permuta-
+tions 1 precedes 2, and in the other half 2 pre-
+cedes 1.
+66. Ans: Disjoint (A ∩ B = ∅) vs. no influence
+(P (A ∩ B) = P (A)P (B)). In fact, non-empty
+mutually exclusive events are strongly DEPEN-
+DENT: if one occurs, the other definitely cannot.
+67. Ans: Weights unequal outcomes equally. For ex-
+ample, rolling two dice has 11 possible sums (2
+to 12), but P (sum = 7) = 6/36 ̸= 1/11.
+68. Ans: Believing 5 heads makes tails ’due’. Each
+toss is independent: P (T | HHHHH) = 1 2 .
+69. Ans: Low base rate creates many false positives.
+Even a 1% false positive rate on 99% healthy
+people produces as many false positives as true
+positives.
+70. Ans: Counting computes |E| and |S| in finite
+sample spaces. Nearly every discrete ISI proba-
+bility problem combines a careful combinatorial
+count with conditional probability or symmetry.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Two fair dice are rolled. Find P (sum ≥ 9).
+2. One card is drawn from 52. Find P (Queen or Diamond).
+3. A bag has 5 red and 4 green balls. Two are drawn without replacement. Find
+P (one red, one green).
+4. A fair die is rolled 3 times. Find P (at least one 5).
+5. A and B independently hit a target with probabilities 2 5 and 3 4 . Find P (exactly one hits).
+6. Bag 1 has 4R, 2B; Bag 2 has 2R, 4B. Pick a bag at random and draw 1 ball. Given it is Red, find
+P (Bag 1).
+7. Two players alternate rolling a fair die; first to roll 6 wins. First player starts. Find
+P (first player wins).
+8. (Mixed Review, Ch. 24) How many 3-person committees can be formed from 6 boys and 4 girls
+with at least 1 girl?
+9. Two numbers x, y are picked uniformly from [0, 1]. Find P (|x - y| ≤ 1 3 ).
+10. Prove that two events with positive probabilities cannot be both mutually exclusive and inde-
+pendent.
+Mastery Key: (1) 5 18 ; (2) 4 13 ; (3) 5 9 ; (4) 91 216 ; (5) 11 20 ; (6) 2 3 ; (7) 6 11 ; (8) 100; (9) 5 9 ; (10) P (A ∩ B) = 0 ̸=
+P (A)P (B) > 0.
+MATHEMATICAL THINKING LAB
+The Birthday Paradox: How many people must be in a room so there is over a 50% chance that at
+least two share a birthday? Intuition guesses 183, but complementary counting 1 - 365·364···(365-n+1) 365n
+crosses 50% at just 23 people—because 23 people form
+(23
+)
+= 253 pairs!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Congratulations—you have reached the summit of the bridge! Probability
+(counting, conditioning, Bayes, geometric probability, infinite game series, and symmetry) is the
+crown jewel of ISI B.Stat and B.Math. With all 25 chapters mastered, you are now ready to study
+Class 11–12 mathematics and advanced ISI preparation with true confidence!
+Glossary of Essential Mathematical Terms
+Absolute Value (|x|) Distance of real number x from
+0 on the number line; always ≥ 0.
+Arithmetic Progression (AP) Sequence with constant
+difference d between consecutive terms.
+
+@@SECTION@@THEOREM@@Axiom (Postulate) A foundational statement accepted
+without proof from which theorems are deduced.
+BODMAS Standard order of operations: Brackets, Or-
+ders, Division/Multiplication (left-to-right), Ad-
+dition/Subtraction (left-to-right).
+Centroid Intersection of the three medians of a trian-
+gle; divides each median in ratio 2 : 1.
+Circumcenter Intersection of perpendicular bisectors
+of a triangle’s sides; center of the circumcircle.
+Collinear Points Three or more points lying on a sin-
+gle straight line.
+Combination (
+(n
+r
+)
+) Unordered selection of r items
+from n distinct items.
+Complement (A′) Set of all outcomes in sample space
+S not belonging to event A.
+Composite Number Integer > 1 having at least one
+positive divisor other than 1 and itself.
+Concyclic Points Points that all lie on a single circle.
+Congruent (∼=) Figures having identical shape and
+identical size.
+Contrapositive Logical equivalent of P =⇒ Q, writ-
+ten ¬Q =⇒ ¬P .
+Coprime Two integers whose highest common factor
+(HCF) is 1.
+Cyclic Quadrilateral Quadrilateral whose four ver-
+tices all lie on a circle; opposite angles sum to
+180◦.
+Degree of a Polynomial Highest non-negative integer
+exponent of the variable with a nonzero coeffi-
+cient.
+Derangement (Dn) Permutation of n items in which
+no item remains in its original position.
+Discriminant (D = b2 - 4ac) Quantity determining
+whether a quadratic has 2, 1, or 0 real roots.
+Domain Complete set of valid inputs x for which a
+function f (x) is defined.
+Frustum Lower portion of a cone left after slicing off a
+smaller top cone parallel to the base.
+Function (f : A → B) Rule assigning to every element
+in domain A exactly one output in codomain B.
+Geometric Progression (GP) Sequence with constant
+ratio r between consecutive terms.
+HCF (GCD) Largest positive integer that divides two
+or more integers exactly.
+Histogram Adjacent-bar graph representing continu-
+ous grouped frequency data where bar area ∝
+frequency.
+Identity Equation true for all admissible values of its
+variables.
+Incenter Intersection of interior angle bisectors of a
+triangle; center of the inscribed circle.
+Independent Events Events A, B satisfying P (A ∩
+B) = P (A)P (B).
+Irrational Number Real number that cannot be writ-
+ten as p q (p, q ∈ Z, q ̸= 0).
+LCM Smallest positive integer divisible by two or more
+given integers.
+Logarithm (loga N ) Exponent x such that ax = N
+(a > 0, a ̸= 1, N > 0).
+Mathematical Induction Proof method verifying a
+base case P (n0) and showing P (k) =⇒ P (k +
+1).
+Median (Statistics) Middle observation of a sorted
+dataset; robust against outliers.
+Mutually Exclusive Events that cannot occur simulta-
+neously (A ∩ B = ∅).
+Orthocenter Intersection of the three altitudes of a
+triangle.
+Permutation (P (n, r)) Ordered arrangement of r
+items from n distinct items.
+Pigeonhole Principle If > kn objects are placed into
+n boxes, some box holds at least k + 1 objects.
+Prime Number Integer p > 1 whose only positive divi-
+sors are 1 and p.

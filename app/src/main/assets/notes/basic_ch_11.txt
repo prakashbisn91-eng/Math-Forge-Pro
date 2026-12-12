@@ -1,0 +1,461 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 11 — Full Textbook Notes
+Chapter 11
+Functions, Sequences (AP/GP),
+Mathematical Induction, and Basic Proofs
+Priority: [ESSENTIAL] Difficulty: Intermediate–Advanced Study Time: 12 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Understand functions, domain, range, and composition; master AP and GP
+sums; write rigorous proofs by direct logic, contrapositive, contradiction, and mathematical induction.
+Mastery Requirement: Score ≥ 85% on Mastery Test and write clean 3-step induction proofs
+independently.
+Higher Mathematics Connection: Direct bridge to Class 11–12 Calculus, Sequences & Series, and
+ISI UGB proof-writing!
+
+@@SECTION@@THEOREM@@11.1 Chapter Introduction
+This capstone chapter of Book 2 introduces four ideas that transform a school student into a true
+mathematician: Functions (the language of calculus), Arithmetic and Geometric Progressions
+(structured sequences), Mathematical Induction (proving infinitely many statements in two steps),
+and Basic Mathematical Proofs (direct, contrapositive, and contradiction).
+
+@@SECTION@@THEOREM@@11.2 Prerequisite Knowledge
+Inequalities and interval notation (Chapter 8), logarithms and square roots (Chapters 4–5), and
+algebraic identities (Chapter 6).
+
+@@SECTION@@THEOREM@@11.3 Conceptual Explanation
+11.3.1 Functions, Domain, and Range
+A function f : A → B is a rule assigning to every input x ∈ A (the domain) exactly one output f (x) ∈ B
+(the codomain). The set of all actual outputs is the range. To find the natural domain of a real formula,
+enforce three rules:
+1. Denominators ̸= 0.
+2. Expressions inside even roots (√·) ≥ 0.
+3. Expressions inside logarithms (log) > 0.
+Two functions combine via composition: (f ◦ g)(x) = f (g(x)).
+11.3.2 Sequences: Arithmetic and Geometric Progressions
+• Arithmetic Progression (AP): Constant difference d: an = a + (n - 1)d, and sum Sn = n 2 [2a +
+(n - 1)d] = n 2 (a + l).
+• Geometric Progression (GP): Constant ratio r: an = arn-1, finite sum Sn = a rn-1 r-1 (r ̸= 1), and
+infinite sum S∞ = a 1-r whenever |r| < 1.
+11.3.3 Mathematical Induction and Basic Proof Techniques
+To prove a statement P (n) holds for all integers n ≥ n0:
+1. Base Case: Verify P (n0) directly.
+2. Inductive Hypothesis: Assume P (k) is true for an arbitrary integer k ≥ n0.
+3. Inductive Step: Prove P (k + 1) using the hypothesis P (k).
+Beyond induction, every ISI student must master three core proof methods: Direct Proof (P =⇒
+· · · =⇒ Q), Contrapositive (prove ¬Q =⇒ ¬P ), and Proof by Contradiction (assume P and ¬Q,
+derive an impossibility).
+
+@@SECTION@@THEOREM@@11.4 Visual Learning
+Domain A Codomain B
+-2
+f(x) = x2 (valid function)
+Mapping Diagram of a Function
+1 2 3 4 5 6
+Term index n
+60Term value an
+Linear Growth (AP) vs. Geometric Growth (GP)
+AP: 2, 5, 8, 11, 14, 17
+GP: 2, 4, 8, 16, 32, 64
+Figure 11.1: Left: Mapping diagram of f (x) = x2 (valid function: each input has one arrow). Right:
+Linear growth of AP vs. exponential explosion of GP.
+
+@@SECTION@@THEOREM@@11.5 Formula and Rule Boxes
+Formula / Rule: Standard Power Sums
+∑n
+k=1 k = n(n+1) 2 , ∑n k=1 k2 = n(n+1)(2n+1) 6 , ∑n k=1 k3 = [ n(n+1) 2 ]2
+Symbols: n ∈ N.
+Why It Works: All three are proved cleanly by Mathematical Induction (or telescoping (k + 1)m - km).
+When to Use: Evaluating polynomial series and Riemann sums in calculus.
+Quick Example: ∑10 k=1 k2 = 10·11·21 6 = 385.
+Formula / Rule: Infinite Geometric Series
+a + ar + ar2 + · · · = a 1-r (|r| < 1)
+Symbols: a is first term, r is common ratio with -1 < r < 1.
+Why It Works: As n → ∞, rn → 0 when |r| < 1, so Sn = a 1-rn 1-r → a 1-r .
+When to Use: Repeating decimals, bouncing balls, and probability series (Ch. 25).
+Quick Example: 6 + 3 + 3 2 + · · · = 6 1-1/2 = 12.
+
+@@SECTION@@EXAMPLE@@Example 11.1 (Easy — Domain of Function)
+Problem: Find the domain of f (x) =
+√x-2
+x-5 .
+Solution: Require x - 2 ≥ 0 =⇒ x ≥ 2 AND x - 5 ̸= 0 =⇒ x ̸= 5. Domain: [2, 5) ∪ (5, ∞).
+Method & Rule: Intersect radical and denominator constraints. Watch Out / Alternative: Don’t forget to
+punch out x = 5! Example 11.2 (Easy — AP nth Term & Sum)
+Problem: For the AP 4, 9, 14, . . . , find a15 and S15.
+Solution: a = 4, d = 5: a15 = 4 + 14(5) = 74; S15 = 15 2 (4 + 74) = 585.
+Method & Rule: Standard AP formulas. Watch Out / Alternative: Using n 2 (a + l) is fastest once a15 is known.
+
+@@SECTION@@EXAMPLE@@Example 11.3 (Easy — Infinite GP)
+Problem: Evaluate 9 + 3 + 1 + 1 3 + . . . .
+Solution: a = 9, r = 1 3 (|r| < 1): S∞ = 9 1-1/3 = 27 2 .
+Method & Rule: Infinite GP formula. Watch Out / Alternative: Always verify |r| < 1 first! Example 11.4
+(Easy — Composition)
+Problem: If f (x) = x2 + 1 and g(x) = 2x - 3, find f (g(2)) and g(f (2)).
+Solution: g(2) = 1 =⇒ f (1) = 2. f (2) = 5 =⇒ g(5) = 7.
+Method & Rule: Evaluate from inside out. Watch Out / Alternative: Notice f (g(2)) ̸= g(f (2)): composition
+is NOT commutative! Example 11.5 (Easy — Direct Proof)
+Problem: Prove that the square of any odd integer is odd.
+Solution: Let n = 2k + 1 (k ∈ Z). Then n2 = (2k + 1)2 = 4k2 + 4k + 1 = 2(2k2 + 2k) + 1, which is odd.
+Method & Rule: Direct algebraic definition of odd integer. Watch Out / Alternative: Clean, universal, zero
+hand-waving.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 11.6 (Moderate — Induction Proof (Sum))
+Problem: Prove by induction that 1 + 2 + · · · + n = n(n+1) 2 for all n ≥ 1.
+Solution: Base (n = 1): 1 = 1·2 2 . Hypothesis: assume true for n = k. Step (n = k + 1): (1 + · · · + k) +
+(k + 1) = k(k+1) 2 + (k + 1) = (k + 1) ( k 2 + 1 ) = (k+1)(k+2) 2 . Done!
+Method & Rule: 3-step Principle of Mathematical Induction. Watch Out / Alternative: Factoring out (k + 1)
+keeps algebra effortless. Example 11.7 (Moderate — Induction Proof (Divisibility))
+Problem: Prove 5n - 1 is divisible by 4 for all n ≥ 1.
+Solution: Base (n = 1): 51 - 1 = 4. Assume 5k - 1 = 4m. Then 5k+1 - 1 = 5 · 5k - 1 = 5(4m + 1) - 1 =
+20m + 4 = 4(5m + 1), divisible by 4.
+Method & Rule: Express 5k+1 using the inductive hypothesis 5k = 4m + 1. Watch Out / Alternative: Never
+skip the base case! Example 11.8 (Moderate — Contrapositive Proof)
+Problem: Prove that if n2 is even, then n is even.
+Solution: Contrapositive: “If n is odd, then n2 is odd.” By Example 11.5, (2k + 1)2 = 2(2k2 + 2k) + 1
+is odd. Since the contrapositive is true, the original statement holds!
+Method & Rule: Proof by contrapositive. Watch Out / Alternative: Directly used inside the
+√
+2 irrationality
+
+@@SECTION@@PROOF@@proof. Example 11.9 (Moderate — Finding an from Sn)
+Problem: If Sn = 2n2 + 3n for all n ≥ 1, find an.
+Solution: a1 = S1 = 5. For n ≥ 2, an = Sn - Sn-1 = (2n2 + 3n) - [2(n - 1)2 + 3(n - 1)] = 4n + 1.
+Check n = 1: 4(1) + 1 = 5, so an = 4n + 1 for all n ≥ 1.
+Method & Rule: an = Sn - Sn-1. Watch Out / Alternative: Always verify n = 1 separately! Example 11.10
+(Moderate — Arithmetico-Geometric Series)
+Problem: Evaluate S = 1 + 2 3 + 3 9 + 4 27 + . . . .
+Solution: Multiply by r = 1 3 and subtract: 2 3 S = 1 + 1 3 + 1 9 + · · · = 1 1-1/3 = 3 2 =⇒ S = 9 4 .
+Method & Rule: Shift-and-subtract turns an AGP into a pure GP. Watch Out / Alternative: A staple technique
+in Class 11 and ISI.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 11.11 (Challenging — Functional Equation)
+Problem: Find f (x) if 2f (x) + f (1 - x) = x2 for all x ∈ R.
+Solution: Replace x by 1 - x: 2f (1 - x) + f (x) = (1 - x)2. Multiply the first by 2 and subtract the
+second: 3f (x) = 2x2 - (1 - x)2 = x2 + 2x - 1 =⇒ f (x) = x2+2x-1 3 .
+Method & Rule: Involution substitution x ↦→ 1 - x. Watch Out / Alternative: Signature ISI UGA/UGB
+functional equation trick. Example 11.12 (Challenging — Bernoulli’s Inequality)
+Problem: Prove (1 + x)n ≥ 1 + nx for all x ≥ -1 and n ∈ N.
+Solution: Base n = 1: 1 + x ≥ 1 + x. Assume true for k. Multiply by (1 + x) ≥ 0: (1 + x)k+1 ≥
+(1 + kx)(1 + x) = 1 + (k + 1)x + kx2 ≥ 1 + (k + 1)x since kx2 ≥ 0.
+Method & Rule: Induction + positivity of 1 + x and kx2. Watch Out / Alternative: Note why x ≥ -1 is
+essential: multiplying by (1 + x) must NOT flip the inequality! Example 11.13 (Challenging — Strong
+Induction (Stamps))
+Problem: Prove every integer n ≥ 8 can be written as 3a + 5b with a, b ∈ W.
+Solution: Base cases: 8 = 3 + 5, 9 = 3(3), 10 = 5(2). For n ≥ 11, n - 3 ≥ 8, so by strong induction
+n - 3 = 3a + 5b; adding one 3 gives n = 3(a + 1) + 5b.
+Method & Rule: Strong induction stepping by 3 requires 3 consecutive base cases. Watch Out / Alternative:
+Used constantly in combinatorics and number theory. Example 11.14 (Challenging — Telescoping Product
+Sum)
+Problem: Find ∑n k=1 k(k + 1)(k + 2).
+Solution: Write k(k + 1)(k + 2) = 1 4 [k(k + 1)(k + 2)(k + 3) - (k - 1)k(k + 1)(k + 2)]. Telescoping gives
+n(n+1)(n+2)(n+3)
+4 .
+Method & Rule: Discrete difference telescoping. Watch Out / Alternative: Far cleaner than expanding
+k3 + 3k2 + 2k! Example 11.15 (Challenging — Range of Quadratic-Over-Linear)
+Problem: Find the domain and range of f (x) =
+√
+25 - x2.
+Solution: Domain: 25 - x2 ≥ 0 =⇒ [-5, 5]. As x ∈ [-5, 5], 25 - x2 ∈ [0, 25], so f (x) ∈ [0, 5] (upper
+semicircle of radius 5).
+Method & Rule: Algebraic bounds + geometric check. Watch Out / Alternative: Never include negative
+values in the range of √·.
+
+@@SECTION@@THEOREM@@11.7 Concept Connection
+Functions, Sequences & Induction -→ Limits, Derivatives & Series (Class 11–12) -→ Real Analysis,
+Recurrences & UGB Proof Writing (ISI).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Applying S∞ = a 1-r when |r| ≥ 1: Writing 1 + 2 + 4 + · · · = 1 1-2 = -1 is nonsense—the series
+diverges!
+• Assuming the conclusion inside an induction step: Only assume P (k); deduce P (k + 1)
+strictly from P (k).
+• Confusing converse (Q =⇒ P ) with contrapositive (¬Q =⇒ ¬P ): Only the contrapositive
+is logically equivalent to P =⇒ Q.
+
+@@SECTION@@THEOREM@@11.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: Functions (domain/range/composition); AP (a + (n - 1)d, n 2 (a + l)); GP (arn-1, a 1-r
+for |r| < 1); Power sums ∑ k, ∑ k2, ∑ k3; Proof methods (Direct, Contrapositive, Contradiction,
+Induction).
+Chapter 11 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. If f (x) = 3x - 4, find f (5) and f (-2).
+2. If g(x) = x2 + 1, find g(-3).
+3. Find the domain of f (x) = 1 x-7 .
+4. Find the domain of f (x) = √x - 4.
+5. Find the range of f (x) = x2 + 3 for x ∈ R.
+6. Does {(1, 2), (2, 3), (1, 4)} define a function?
+7. Find the 10th term of the AP 3, 7, 11, 15, . . . .
+8. Find the sum of the first 20 terms of the AP 2, 5, 8, . . . .
+9. Find the 6th term of the GP 2, 6, 18, . . . .
+10. Find the sum of the first 5 terms of the GP 3, 6, 12, . . . .
+11. Find the sum of the infinite GP 1 + 1 2 + 1 4 + 1 8 + . . . .
+12. Check whether 5, 10, 20, 40 is an AP or GP.
+13. Find the arithmetic mean of 14 and 26.
+14. Find the positive geometric mean of 4 and 25.
+15. If f (x) = 2x and g(x) = x + 3, find f (g(4)).
+16. State the contrapositive of: If n2 is even, then n is even.
+17. State the base case when proving 1 + 2 + · · · + n = n(n+1) 2 by induction.
+18. Find the nth term of the sequence 4, 9, 14, 19, . . . .
+19. Evaluate ∑5 k=1 k2.
+20. Find the common ratio of the GP 81, 27, 9, 3, . . . .
+Level B — Concept Application (20 Questions)
+21. Find the domain of f (x) =
+√x+2
+x-3 .
+22. Find the domain of f (x) =
+√
+9 - x2.
+23. Find the range of f (x) = 2x+1 x-1 .
+24. Which term of the AP 5, 11, 17, . . . is 119?
+25. In an AP, a3 = 10 and a8 = 25. Find a1 and d.
+26. Find the sum of all multiples of 3 between 1 and 100.
+27. Insert 3 arithmetic means between 4 and 20.
+28. In a GP of positive terms, a2 = 6 and a5 = 48. Find a1 and r.
+29. Find the sum of the infinite GP 12 - 6 + 3 - 3 2 + . . . .
+30. Use infinite GP to convert 0.36 to a fraction.
+31. If f (x) = 2x + 1 and g(x) = x2 - 1, find f (g(x)) and g(f (x)).
+32. Find the inverse function f -1(x) of f (x) = 3x - 5.
+33. Determine whether f (x) = x3 - 2x is even, odd, or neither.
+34. Prove directly that the sum of any two odd integers is even.
+35. Prove by contrapositive: if 3n + 2 is odd, then n is odd.
+36. Prove by induction: 1 + 3 + 5 + · · · + (2n - 1) = n2.
+37. Find the sum ∑10 k=1(3k + 2).
+38. Three numbers in AP have sum 18 and product 192. Find them.
+39. Find the number of terms in the GP 2, 4, 8, . . . , 1024.
+40. If Sn = 3n2 + 2n is the sum of the first n terms of a sequence, find an.
+Level C — Moderate Problems (15 Questions)
+41. Prove by mathematical induction that 12 + 22 + · · · + n2 = n(n+1)(2n+1) 6 .
+42. Prove by induction that 7n - 1 is divisible by 6 for all n ≥ 1.
+43. Find the sum of n terms of 5 + 55 + 555 + . . . .
+44. Find the domain of f (x) = log2(x2 - 5x + 6).
+45. If f (x) + 2f (1 - x) = x2 for all x, find f (x).
+46. Find the sum of the arithmetico-geometric series 1 + 2 2 + 3 4 + 4 8 + . . . .
+47. Three positive numbers a, b, c are in GP. Prove that log a, log b, log c are in AP.
+48. Prove by induction that 2n > n for all integers n ≥ 1.
+49. Find the sum of the first n terms of 1 · 2 + 2 · 3 + 3 · 4 + · · · + n(n + 1).
+50. If f (x) = x x+1 , compute f (f (f (x))) and deduce f (n)(x).
+51. A bouncing ball dropped from 16 m rebounds to 3 4 of its previous height. Find total distance
+travelled.
+52. Prove by contradiction that
+√
+2 +
+√
+3 is irrational.
+53. If a1, a2, . . . , an is an AP with a1 + a5 + a10 + a15 + a20 + a24 = 225, find ∑24 k=1 ak.
+54. Find the range of f (x) =
+√
+16 - x2.
+55. Prove that for any integer n ≥ 1, 13 + 23 + · · · + n3 = ( n(n+1) 2 )2 .
+Level D — Challenging Problems (10 Questions)
+56. Prove Bernoulli’s Inequality by induction: (1 + x)n ≥ 1 + nx for all x ≥ -1 and n ∈ N.
+57. Prove by strong induction that every integer n ≥ 2 can be written as a product of prime numbers.
+58. Find the unique function f : R → R satisfying f (x) + 3f (2 - x) = 4x for all x.
+59. Prove that every postage of n ≥ 8 rupees can be formed using only 3-rupee and 5-rupee stamps.
+60. Find ∑n k=1 1 k(k+1)(k+2) .
+61. If x1 = 1 and xn+1 = 2xn + 1, guess a closed form for xn and prove it by induction.
+62. Prove that if a, b, c are positive and in AP, then 1√ b+√c , 1√c+√a , 1√a+ √ b are also in AP.
+63. Show that n3 + 2n is divisible by 3 for every positive integer n using induction.
+64. Find the domain and range of f (x) = 1√ 4-x2 .
+65. Prove that the sum of the first n terms of a GP with a = 1, r = 2 is always 1 less than the (n + 1)th
+term.
+Level E — Mathematical Reasoning (5 Questions)
+66. Spot the flaw in the fake induction proof that ’all horses have the same color’!
+67. Why does a finite number of checked cases (even 1,000 cases!) NEVER constitute a mathematical
+
+@@SECTION@@PROOF@@proof?
+68. Why must |r| < 1 for an infinite geometric series a + ar + ar2 + . . . to converge (for a ̸= 0)?
+69. What is the difference between the codomain and the range of a function?
+70. Why is proof by contrapositive logically equivalent to a direct proof of P =⇒ Q?
+Chapter 11: Answer Key & Detailed Solutions
+1. Ans: 11 and -10. 3(5) - 4 = 11 and 3(-2) - 4 =
+-10.
+2. Ans: 10. (-3)2 + 1 = 10.
+3. Ans: R \ {7}. Denominator x - 7 ̸= 0.
+4. Ans: [4, ∞). Require x - 4 ≥ 0.
+5. Ans: [3, ∞). Since x2 ≥ 0, f (x) ≥ 3.
+6. Ans: No. Input 1 maps to two outputs (2 and 4).
+7. Ans: 39. a10 = 3 + 9(4) = 39.
+8. Ans: 610. S20 = 20 2 [2(2) + 19(3)] = 10(61) = 610.
+9. Ans: 486. a6 = 2 · 35 = 486.
+10. Ans: 93. S5 = 3 25 -1 2-1 = 93.
+11. Ans: 2. S∞ = 1 1-1/2 = 2.
+12. Ans: GP (r = 2). Constant ratio 10/5 = 20/10 =
+40/20 = 2.
+13. Ans: 20. (14 + 26)/2 = 20.
+14. Ans: 10. √4 × 25 = 10.
+15. Ans: 14. g(4) = 7, then f (7) = 14.
+16. Ans: If n is odd, then n2 is odd. Contrapositive
+of P =⇒ Q is ¬Q =⇒ ¬P .
+17. Ans: n = 1: 1 = 1(2) 2 = 1. Verify the formula for
+the smallest n (n = 1).
+18. Ans: 5n - 1. AP with a = 4, d = 5: 4 + (n - 1)5 =
+5n - 1.
+19. Ans: 55. 1 + 4 + 9 + 16 + 25 = 55.
+20. Ans: 1 3 . 27/81 = 1/3.
+21. Ans: [-2, 3) ∪ (3, ∞). Need x + 2 ≥ 0 and x ̸= 3.
+22. Ans: [-3, 3]. 9 - x2 ≥ 0 =⇒ |x| ≤ 3.
+23. Ans: R \ {2}. Solve y = 2x+1 x-1 =⇒ x = y+1 y-2 ,
+defined for all y ̸= 2.
+24. Ans: 20th term. 5 + (n - 1)6 = 119 =⇒
+6(n - 1) = 114 =⇒ n = 20.
+25. Ans: a1 = 4, d = 3. 5d = 15 =⇒ d = 3;
+a1 = 10 - 6 = 4.
+26. Ans: 1,683. 3 + 6 + · · · + 99 = 3 × 33×34 2 = 1683.
+27. Ans: 8, 12, 16. d = (20 - 4)/4 = 4.
+28. Ans: a1 = 3, r = 2. r3 = 48/6 = 8 =⇒ r = 2;
+a1 = 6/2 = 3.
+29. Ans: 8. a = 12, r = - 1 2 ; S∞ = 12 1-(-1/2) = 8.
+30. Ans: 4 11 . 0.36 1-0.01 = 36 99 = 4 11 .
+31. Ans: 2x2 - 1 and 4x2 + 4x. f (x2 - 1) = 2x2 - 1;
+g(2x + 1) = (2x + 1)2 - 1 = 4x2 + 4x.
+32. Ans: x+5 3 . Swap x, y: x = 3y - 5 =⇒ y =
+(x + 5)/3.
+33. Ans: Odd. f (-x) = -x3 + 2x = -f (x).
+34. Ans: (2m + 1) + (2n + 1) = 2(m + n + 1). Factor
+out 2 to show divisibility by 2.
+35. Ans: Assume n even =⇒ 3n + 2 even. If n = 2k,
+3(2k) + 2 = 2(3k + 1), which is even.
+36. Ans: k2 +(2k +1) = (k +1)2. Base n = 1: 1 = 12;
+inductive step adds 2k + 1 to k2.
+37. Ans: 185. 3 10·11 2 + 2(10) = 165 + 20 = 185.
+38. Ans: 4, 6, 8. Let a - d, a, a + d: 3a = 18 =⇒ a =
+6; 6(36 - d2) = 192 =⇒ d = 2.
+39. Ans: 10 terms. 2n = 1024 = 210 =⇒ n = 10.
+40. Ans: 6n - 1. an = Sn - Sn-1 = (3n2 + 2n) -
+(3(n - 1)2 + 2(n - 1)) = 6n - 1.
+41. Ans: Inductive step verified. k(k+1)(2k+1) 6 + (k +
+1)2 = (k+1)(2k2 +7k+6) 6 = (k+1)(k+2)(2k+3) 6 .
+42. Ans: 7k+1 - 1 = 7(7k - 1) + 6. Base n = 1: 6;
+inductive step writes 7(6m) + 6 = 6(7m + 1).
+43. Ans: 5 81 (10n+1 - 9n - 10). Write as 5 9 [(10 - 1) +
+(100 - 1) + · · · + (10n - 1)].
+44. Ans: (-∞, 2)∪(3, ∞). Require (x-2)(x-3) > 0.
+45. Ans: x2 -4x+2 3 . Replace x by 1 - x: f (1 - x) +
+2f (x) = (1 - x)2; eliminate f (1 - x) to get
+3f (x) = 2(1 - x)2 - x2 = x2 - 4x + 2.
+46. Ans: 4. S - 1 2 S = 1 + 1 2 + 1 4 + · · · = 2 =⇒ S = 4.
+47. Ans: 2 log b = log a + log c. b2 = ac =⇒
+log(b2) = log(ac) =⇒ 2 log b = log a + log c.
+48. Ans: 2k+1 = 2 · 2k > 2k ≥ k + 1. Base n = 1:
+2 > 1; for k ≥ 1, 2k ≥ k + 1.
+49. Ans: n(n+1)(n+2) 3 . ∑(k2 + k) = n(n+1)(2n+1) 6 +
+n(n+1)
+2 = n(n+1)(n+2) 3 .
+50. Ans: x 3x+1 and x nx+1 . Induction: f ( x kx+1 ) =
+x/(kx+1)
+x/(kx+1)+1 = x (k+1)x+1 .
+51. Ans: 112 m. 16 + 2(12 + 9 + . . . ) = 16 + 2 · 12 1/4 =
+16 + 96 = 112 m.
+52. Ans: Squaring yields
+√
+6 ∈ Q, contradiction. If
+r =
+√
+2 +
+√
+3 ∈ Q, then r2 = 5 + 2 √ 6 =⇒ √ 6 =
+(r2 - 5)/2 ∈ Q, impossible.
+53. Ans: 900. Each symmetric pair sums to a1 + a24:
+3(a1 + a24) = 225 =⇒ a1 + a24 = 75;
+S24 = 12(75) = 900.
+54. Ans: [0, 4]. As x ∈ [-4, 4], 16 - x2 ∈ [0, 16], so√
+16 - x2 ∈ [0, 4].
+55. Ans: Inductive step verified.
+(
+k(k+1)
+)2
++ (k +
+1)3 = (k + 1)2
+(
+k2 +4k+4
+)
+=
+(
+(k+1)(k+2)
+)2
+.
+56. Ans: Multiply by (1 + x) ≥ 0. (1 + x)k+1 ≥
+(1+kx)(1+x) = 1+(k +1)x+kx2 ≥ 1+(k +1)x.
+57. Ans: Split composite n = ab with 2 ≤ a, b < n.
+Base n = 2 (prime). If n is composite, n = ab;
+by strong induction both a and b are products of
+primes.
+58. Ans: f (x) = 3 - 2x. Replace x by 2 - x:
+f (2 - x) + 3f (x) = 8 - 4x. Multiply by 3 and
+subtract the first equation: 8f (x) = 24-16x =⇒
+f (x) = 3 - 2x.
+59. Ans: Strong induction with base cases 8, 9, 10.
+8 = 3 + 5, 9 = 3 + 3 + 3, 10 = 5 + 5; for n ≥ 11,
+add one 3-rupee stamp to (n - 3).
+60. Ans: 1 4 - 1 2(n+1)(n+2) . Write term as
+[
+k(k+1) - 1 (k+1)(k+2)
+]
+and telescope.
+61. Ans: xn = 2n - 1. Values 1, 3, 7, 15; step:
+2(2k - 1) + 1 = 2k+1 - 1.
+62. Ans: Rationalize each denominator. Terms be-
+come
+√c- √ b
+c-b ,
+√a-√c
+a-c ,
+√
+b-√a
+b-a ; check 2T2 = T1 +
+T3 using c - b = b - a = d.
+63. Ans: (k +1)3 +2(k +1) = (k3 +2k)+3(k2 +k +1).
+Base n = 1: 3; inductive step adds a multiple of
+3.
+64. Ans: Domain (-2, 2), Range [ 1 2 , ∞). 4 - x2 ∈
+(0, 4] =⇒
+√
+4 - x2 ∈ (0, 2] =⇒ reciprocal in
+[1/2, ∞).
+65. Ans: 1 + 2 + · · · + 2n-1 = 2n - 1. Follows imme-
+diately from 2n -1 2-1 = 2n - 1.
+66. Ans: Inductive step fails from n = 1 to n = 2.
+For a 2-horse set {H1, H2}, removing H1 and re-
+moving H2 leaves disjoint sets {H2} and {H1}
+with no overlapping horse.
+67. Ans: Counterexample can appear later. For ex-
+ample, n2 + n + 41 is prime for n = 0, 1, . . . , 39,
+yet composite at n = 40 (412).
+68. Ans: Terms must shrink to 0. If |r| ≥ 1, the par-
+tial sum a 1-rn 1-r grows unbounded or oscillates.
+69. Ans: Range ⊆ Codomain. Codomain is the de-
+clared target set; range is the actual set of outputs
+attained.
+70. Ans: Identical truth table. P =⇒ Q is false only
+when P is true and Q is false—the exact same
+case where ¬Q =⇒ ¬P is false.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the domain of f (x) =
+√
+9-x2
+x-1 .
+2. Find the range of f (x) = 3x-1 x+2 .
+3. In an AP, a4 = 13 and a10 = 31. Find S20.
+4. Find the sum of the infinite GP 18 - 6 + 2 - 2 3 + . . . .
+5. If f (x) + 2f (1 - x) = 3x, find f (x).
+6. Find ∑10 k=1(2k2 - 3k).
+7. Prove by induction that 3n - 1 is always even for n ≥ 1.
+8. (Mixed Review, Ch. 10) Find the remainder when x4 - 3x2 + 5 is divided by x + 2.
+9. Prove by contrapositive: if 5n + 3 is even, then n is odd.
+10. Prove by induction that 2n ≥ n + 1 for all integers n ≥ 1.
+Mastery Key: (1) [-3, 1) ∪ (1, 3]; (2) R \ {3}; (3) 650; (4) 27 2 ; (5) 2 - 3x; (6) 605; (7) 3k+1 - 1 = 3(3k - 1) + 2;
+(8) 9; (9) n = 2k =⇒ 5n + 3 = 10k + 3 odd; (10) 2k+1 ≥ 2k + 2 ≥ k + 2.
+MATHEMATICAL THINKING LAB
+Gauss’s Childhood Flash: At age 8, Carl Friedrich Gauss was told to add 1 + 2 + · · · + 100. Instead of
+slogging through 99 additions, he paired 1 + 100 = 101, 2 + 99 = 101, . . . , 50 + 51 = 101 and wrote
+50 × 101 = 5,050 in seconds. Symmetry beats brute force every single time!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Every single concept in Chapter 11—domains, functional equations,
+AP/GP, induction, and proof structure—is mandatory for ISI UGB. Practice writing induction proofs in
+complete sentences; clear logical exposition earns full credit in ISI subjective papers.

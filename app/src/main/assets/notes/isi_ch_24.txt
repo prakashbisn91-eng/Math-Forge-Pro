@@ -1,0 +1,165 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 24 — Full Textbook Notes
+CHAPTER 24
+Circle
+Standard/General/Diameter Forms, Tangents, Midpoint Chords, Orthogonality & Radical Axis
+Exact Vector Diagram · 9-Part Sequence · 4 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Circles introduce the unified algebraic notation S = 0, S1, and T = 0 that carries straight into Parabolas,
+Ellipses, and Hyperbolas. Key ISI topics include orthogonality, radical axes, midpoint chords (T = S1),
+and the director circle.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Perpendicular distance from a point to a line
+(Chapter 23), Vieta’s formulas (Chapter 6), and Power of a Point (Chapter 20).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Master the universal shorthand S = 0, S1 = S(x1, y1), and T = 0 right here—every
+single conic in Chapters 25–27 obeys the exact same T = 0 (tangent / chord of contact) and T = S1
+(chord bisected at (x1, y1)) laws. For family-of-circles problems, use S1 + λS2 = 0 (through intersection
+of two circles) or S + λL = 0 (through intersection of circle and line).
+
+@@SECTION@@THEOREM@@Theorem 24.1 (Master Circle Properties). For S(x, y) = x2 + y2 + 2gx + 2 f y + c = 0, centre (-g, - f ),
+radius r =
+√
+g2 + f 2 - c:
+1. Tangent & Chords: Tangent at (x1, y1) on the circle: T = 0; Slope tangent to x2 + y2 = r2:
+y = mx ± r
+√
+1 + m2; Tangent length from external (x1, y1): √S1; Chord of contact: T = 0; Chord
+with midpoint (x1, y1): T = S1; Director circle: x2 + y2 = 2r2.
+2. Orthogonal Circles: S1 = 0 and S2 = 0 meet at 90◦ ⇐⇒ 2g1g2 + 2f1f2 = c1 + c2 (d2 = r2 1 + r2 2).
+3. Radical Axis: S1 - S2 = 0 (both normalized so the coefficient of x2 + y2 is 1) is the locus of points
+of equal tangent lengths; it is always perpendicular to the line of centres; the three radical axes
+of three non-concentric circles concur at the Radical Centre.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Writing T = 0 is universal across ALL conics: replace x2 → xx1, y2 → yy1,
+2x → x + x1, 2y → y + y1, and 2xy → xy1 + yx1!
+Easy Warm-Up Example 24.1. Problem. Find the centre, radius, and length of tangent from (5, 1) to
+x2 + y2 - 4x + 6y - 3 = 0.
+Solution. Here g = -2, f = 3, c = -3 =⇒ centre (2, -3), r = √ 4 + 9 + 3 = 4. Tangent length
+=
+√
+S(5, 1) = √ 25 + 1 - 20 + 6 - 3 = √ 9 = 3.
+C1 C2
+P (90 ± )
+Orthogonal Circles (r2 1 + r2 2 = d 2) & Radical Axis
+Radical Axis S1 ¡ S2 = 0
+Figure 24.1: Orthogonal Circles (2g1g2 + 2 f1 f2 = c1 + c2) & Radical Axis S1 - S2 = 0.
+Standard Example (UGA Level) 24.1. Problem. Find the equation of the chord of x2 + y2 = 25 bisected
+at (2, -1).
+Solution. Apply T = S1: 2x - y - 25 = 22 + (-1)2 - 25 =⇒ 2x - y = 5.
+Challenging Example (UGB Bridge) 24.1. Problem. Find the equation of the circle that passes through
+the origin and cuts both x2 + y2 - 4x - 6y - 3 = 0 and x2 + y2 + 2x + 4y - 5 = 0 orthogonally.
+Solution. Since the required circle passes through (0, 0), its equation has c = 0: x2 + y2 + 2gx + 2 f y = 0.
+Apply the orthogonality condition 2ggi + 2 f fi = c + ci:
+• With first circle (g1 = -2, f1 = -3, c1 = -3): -4g - 6 f = -3 =⇒ 4g + 6 f = 3.
+• With second circle (g2 = 1, f2 = 2, c2 = -5): 2g + 4 f = -5 =⇒ 4g + 8 f = -10.
+Subtracting gives 2 f = -13 =⇒ f = - 13 2 , and 2g = -5 - 4(- 13 2 ) = 21 =⇒ g = 21 2 . Thus the circle
+is x2 + y2 + 21x - 13y = 0.
+ISI Past-Year Pattern Master Problem 24.1 (ISI B.Stat/B.Math UGA Pattern — Circle Through Intersection
+& Tangency). Problem. Find the equation of the circle passing through the points of intersection of
+x2 + y2 - 4 = 0 and x2 + y2 - 2x - 4y + 4 = 0 and touching the line x + 2y = 0.
+Solution. The common chord (radical axis) is L : (x2 + y2 - 4) - (x2 + y2 - 2x - 4y + 4) = 0 =⇒
+x + 2y - 4 = 0. Any circle through their intersection has the form
+Sλ : (x2 + y2 - 4) + λ(x + 2y - 4) = 0 =⇒ x2 + y2 + λx + 2λy - 4(1 + λ) = 0.
+Its centre is
+(
+- λ 2 , -λ ) and radius squared is r2 = 5λ2 4 + 4 + 4λ. Tangency to x + 2y = 0 requires the
+perpendicular distance from the centre to equal r:
+⏐⏐- λ 2 - 2λ ⏐⏐2
+12 + 22 = 5λ2 4 + 4λ + 4 =⇒ 25 4 λ2 5 = 5λ2 4 + 4λ + 4 =⇒ 0 = 4λ + 4 =⇒ λ = -1.
+Substituting λ = -1 gives the unique circle x2 + y2 - x - 2y = 0.
+ISI Past-Year Pattern Master Problem 24.2 (ISI B.Math UGB Pattern — Locus of Midpoints of Chords
+Through a Fixed Point). Problem. From a fixed point P(x0, y0), variable chords are drawn to the circle
+x2 + y2 = r2. Prove that the locus of the midpoints of all such chords is a circle with OP as diameter.
+Solution. Let M(h, k) be the midpoint of a variable chord passing through P(x0, y0). By UGB Proof 24.3,
+the equation of the chord with midpoint (h, k) is T = S1:
+hx + ky - r2 = h2 + k2 - r2 =⇒ hx + ky = h2 + k2.
+Since this chord passes through P(x0, y0), we must have hx0 + ky0 = h2 + k2, i.e.,
+h(h - x0) + k(k - y0) = 0.
+Replacing (h, k) → (x, y) gives x(x - x0) + y(y - y0) = 0, which is precisely the diameter form of the
+circle on OP as diameter (intersected with the interior of x2 + y2 = r2 if P lies outside).
+
+@@SECTION@@PROOF@@UGB Proof 24.1 (Orthogonality Condition: 2g1g2 + 2 f1 f2 = c1 + c2). 1. Two circles S1 = 0 and S2 =
+0 intersect orthogonally if and only if the radii to an intersection point are perpendicular, forming
+a right triangle with hypotenuse d = C1C2:
+d2 = r2 1 + r2 2.
+2. Substitute centres C1(-g1, - f1), C2(-g2, - f2) and r2 i = g2 i + f 2 i - ci:
+(g1 - g2)2 + ( f1 - f2)2 = (g2 1 + f 2 1 - c1) + (g2 2 + f 2 2 - c2).
+3. Canceling g2 1 + g2 2 + f 2 1 + f 2 2 from both sides leaves -2g1g2 - 2 f1 f2 = -c1 - c2 =⇒ 2g1g2 + 2f1f2 = c1 + c2.
+■
+
+@@SECTION@@PROOF@@UGB Proof 24.2 (Radical Axis Perpendicularity & Radical Centre Concurrency). 1. Let Si(x, y) = x2 +
+y2 + 2gix + 2 fiy + ci = 0 (i = 1, 2, 3) be normalized circles with non-collinear centres Ci(-gi, - fi).
+2. The locus of points (x, y) having equal power (equal squared tangent lengths) with respect to S1
+and S2 is S1(x, y) = S2(x, y), i.e.,
+S1 - S2 ≡ 2(g1 - g2)x + 2( f1 - f2)y + (c1 - c2) = 0.
+3. The normal vector to this line is (2(g1 - g2), 2( f1 - f2)) = -2--→C1C2, which is parallel to the line
+of centres C1C2. Hence the radical axis is perpendicular to the line of centres.
+4. For three circles, let R be the intersection of the radical axes S1 - S2 = 0 and S2 - S3 = 0. At R,
+S1(R) = S2(R) and S2(R) = S3(R), whence S1(R) = S3(R), so R also lies on S3 - S1 = 0. Thus
+all three radical axes concur at the Radical Centre R.
+■
+
+@@SECTION@@PROOF@@UGB Proof 24.3 (Midpoint Chord Equation T = S1). Statement: For the circle S(x, y) = x2 + y2 + 2gx +
+2 f y + c = 0, the chord whose midpoint is M(x1, y1) has equation T = S1.
+1. The centre of the circle is C(-g, - f ). By elementary geometry, the radius CM to the midpoint
+M(x1, y1) of a chord is perpendicular to the chord.
+2. Vector -→CM = (x1 + g, y1 + f ) is therefore normal to the chord! Since the chord passes through
+(x1, y1), its equation is
+(x1 + g)(x - x1) + (y1 + f )(y - y1) = 0.
+3. Expanding and adding gx1 + f y1 + c to both sides:
+xx1 + yy1 + g(x + x1) + f (y + y1) + c = x2 1 + y2 1 + 2gx1 + 2 f y1 + c,
+which is precisely T = S1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 24.4 (Director Circle of x2 + y2 = r2 Is x2 + y2 = 2r2). 1. Any tangent of slope m to x2 +
+y2 = r2 is y = mx ± r √ 1 + m2. If it passes through P(h, k), then (k - mh)2 = r2(1 + m2).
+2. Rearrange as a quadratic in m: (h2 - r2)m2 - 2hkm + (k2 - r2) = 0.
+3. The two tangents from P(h, k) are perpendicular if and only if m1m2 = -1:
+k2 - r2
+h2 - r2 = -1 =⇒ k2 - r2 = r2 - h2 =⇒ h2 + k2 = 2r2.
+4. Replacing (h, k) → (x, y) gives the director circle x2 + y2 = 2r2.
+■
+ISI Exam Trap 24.1 (Subtracting S1 - S2 Before Normalizing Leading Coefficients). Before writing Radical
+Axis S1 - S2 = 0, ALWAYS divide each circle equation so the coefficient of x2 + y2 is 1!
+
+@@SECTION@@EXERCISE@@Quick Practice 24.1. 1. Find the number of common tangents to x2 + y2 = 4 and (x - 5)2 + y2 = 9.
+(Answer: d = 5 = r1 + r2 = 2 + 3 =⇒ touch externally =⇒ 3 common tangents.)
+
+@@SECTION@@THEOREM@@24.2 Chapter 24 Graded Exercises & Complete Solutions
+Easy
+1. Find the equation of the circle on the segment joining (1, -2) and (5, 4) as diameter.
+2. Find the equation of the tangent to x2 + y2 = 13 at the point (2, -3).
+Medium (ISI UGA Level)
+3. Find the angle of intersection between the circles x2 + y2 = 4 and (x - 2)2 + y2 = 4.
+4. Find the radical centre of the three circles x2 + y2 = 9, x2 + y2 - 2x - 2y - 5 = 0, and x2 + y2 +
+4x + 6y - 19 = 0.
+Hard (ISI UGB Level)
+5. Tangents are drawn from P(3, 4) to the circle x2 + y2 = 9, touching it at A and B. Find the
+equation of the circumcircle of △PAB and the area of △PAB.
+6. Prove that if two circles cut a third circle orthogonally, then the radical axis of the first two circles
+passes through the centre of the third circle.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 24 Exercises:
+1. Diameter form: (x - 1)(x - 5) + (y + 2)(y - 4) = 0 =⇒ x2 + y2 - 6x - 2y - 3 = 0.
+2. T = 0: 2x - 3y = 13.
+3. Radii r1 = r2 = 2, distance between centres d = 2. By Cosine Rule on △C1PC2: cos θ =
+r2 1+r2 2-d2
+2r1r2 = 4+4-4 8 = 1 2 =⇒ ` = 60◦.
+4. Radical axes: S1 - S2 : 2x + 2y - 4 = 0 =⇒ x + y = 2; S1 - S3 : -4x - 6y + 10 = 0 =⇒
+2x + 3y = 5. Solving gives x = 1, y = 1, so Radical Centre = (1, 1).
+5. Since ∠OAP = ∠OBP = 90◦, O, A, P, B are concyclic with OP as diameter, so the circumcircle of
+△PAB is x(x - 3) + y(y - 4) = 0. Also OP = 5, r = 3, tangent length L =
+√
+52 - 32 = 4. Area
+of △PAB = rL3
+r2 + L2 = 3(64) 25 = 192 25 .
+6. Let the third circle have centre C3 and radius r3. Since S1 and S2 cut S3 orthogonally, the squared
+tangent length from C3 to S1 is C3C2 1 - r2 1 = r2 3, and to S2 is C3C2 2 - r2 2 = r2 3. Because C3 has equal
+tangent lengths to S1 and S2, it lies on their radical axis S1 - S2 = 0.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: Tangent/Chord of contact T = 0; Midpoint chord T = S1; Tangent length √S1;
+Director circle x2 + y2 = 2r2; Orthogonality 2g1g2 + 2 f1 f2 = c1 + c2; Radical Axis S1 - S2 = 0.
+• UGB Habit: Always normalize leading coefficients before subtracting S1 - S2, and use the O, A, P, B
+cyclic-diameter geometry for tangent-pair problems.

@@ -1,0 +1,587 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 03 — Full Textbook Notes
+CHAPTER 3
+Mathematical Induction
+Well-Ordering, Weak Induction, Divisibility, Inequalities, Shifted Bases & Strong Induction
+Phase 1 • Chapter 03 • 6 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+How do you prove a mathematical statement for all infinitely many natural numbers n = 1, 2, 3, . . .
+in just a few lines? Checking a thousand examples is never enough—for instance, n2 + n + 41 is prime
+for n = 0, 1, . . . , 39, yet composite at n = 40 (412). Mathematical Induction is the exact proof engine
+that establishes an infinite chain of truths in two finite steps.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Divisibility notation (a | b), order axioms, and
+algebraic factoring from Chapters 01–02.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Induction is a cornerstone of UGB subjective proofs—appearing in summation
+formulas, divisibility chains, shifted inequalities (2n > n2, n! > 2n), recurrences, and graph/geometry
+region counting. Grader checklists always verify four items: (1) explicit definition of P(n), (2) complete
+Base Case(s) matching the look-back depth, (3) clear statement of the Inductive Hypothesis for an
+arbitrary k ≥ n0, and (4) non-circular derivation of P(k + 1) starting strictly from one side!
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 3: Mathematical Induction
+PHASE 1 • CHAPTER 03
+Mathematical Induction
+Well-Ordering, Weak Induction, Divisibility, Inequalities, Shifted Bases &
+Strong Induction
+6 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Howdoyouproveamathematicalstatementfor all infinitely many naturalnumbers
+n = 1, 2, 3, . . . in just a few lines? Checking a thousand examples is never enough—for
+instance, n2+n+41 isprimefor n = 0, 1, . . . , 39,yetcompositeat n = 40 (412). Mathematical
+Induction is the exact proof engine that establishes an infinite chain of truths in two
+finitesteps.
+Conceptual Architecture of Chapter 03: Mathematical Induction
+1. Logic & WOP
+Domino Analogy,
+Well-Ordering Principle
+on
+2. Weak Induction
+Base P(n0),
+IH P(k),
+Step P(k) ⇒ P(k + 1)
+3. Core ISI Uses
+Summations, Divisibility,
+Inequalities, Geometry
+& Combinatorics
+4. Strong Induction
+Multiple Base Cases,
+Assume P(n0) P(k)
+(Fibonacci, Primes)
+5. Classic Logical Traps
+Skipping Base Case (n = n + 1),
+k = 1 → 2 Horse Gap, Circular Logic
+6. All 6 Must-Do ISI UGB Proofs
+∑
+r2, ∑ r3, 7n - 3n, Bernoulli,
+2n > n2, Fn < 2n, Prime Factorization
+Figure3.1: Chapter03ConceptualRoadmap: MathematicalInduction.
+
+@@SECTION@@THEOREM@@3.1 The Well-Ordering Principle & First Principle (Weak In-
+duction)
+Figure 3.1: Chapter 03 Conceptual Roadmap: Mathematical Induction.
+
+@@SECTION@@THEOREM@@Theorem 3.1 (WOP & First Principle of Mathematical Induction). • Well-Ordering Principle (WOP):
+Every non-empty subset S ⊆ N contains a least element m ∈ S (such that m ≤ s for all s ∈ S).
+• First Principle of Mathematical Induction (Weak Induction): Let P(n) be a statement defined
+for all integers n ≥ n0. If:
+1. Base Case: P(n0) is true, and
+2. Inductive Step: For an arbitrary integer k ≥ n0, assuming P(k) is true (Inductive Hypothesis)
+implies P(k + 1) is true,
+then P(n) is true for all integers n ≥ n0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Imagine an infinite line of dominoes numbered n0, n0 + 1, . . .. Pushing the first
+domino down (Base Case) and ensuring every falling domino knocks down the next (Inductive Step)
+guarantees every domino falls forever.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 3: Mathematical Induction
+
+@@SECTION@@THEOREM@@Formal Definition & Theorem (Theorem 3.1 — WOP & First Principle of Mathe-
+matical Induction)
+• Well-Ordering Principle (WOP): Everynon-emptysubset S ⊆ N contains
+a least element m ∈ S (suchthat m ≤ s forall s ∈ S).
+• First Principle of Mathematical Induction (Weak Induction): Let P (n)
+beastatementdefinedforallintegers n ≥ n0. If:
+1. Base Case: P (n0) istrue,and
+2. Inductive Step: Foranarbitraryinteger k ≥ n0,assuming P (k) istrue(In-
+ductive Hypothesis)implies P (k + 1) istrue,
+then P (n) istruefor all integers n ≥ n0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Imagine an infinite line of dominoes numbered n0, n0 + 1, . . . . Pushing the first
+dominodown(Base Case)andensuringeveryfallingdominoknocksdownthe
+next(Inductive Step)guaranteeseverydominofallsforever.
+The Domino Analogy: Why Base Case + Inductive Step Proves P(n) for ALL n
+P(1) P(2) P(3) P(k) P(k + 1) P(n)
+Step 1: Base Case
+Push P(1)!
+Step 2: Inductive Step
+P(k) ⇒ P(k + 1)
+Figure3.2: DominoAnalogy: BaseCaseStartstheChain,InductiveStepTransmitsTruth.
+Figure 3.2: Domino Analogy: Base Case Starts the Chain, Inductive Step Transmits Truth.
+Easy Warm-Up Example 3.1. Problem. Prove by induction that for all n ∈ N, 1 + 2 + 3 + · · · + n =
+n(n + 1)
+2 .
+Solution. Let P(n) be the statement ∑n r=1 r = n(n+1) 2 .
+• Base Case (n = 1): LHS = 1, RHS = 1(2) 2 = 1. So P(1) holds.
+• Inductive Hypothesis: Assume P(k) holds for some arbitrary k ≥ 1: 1 + 2 + · · · + k = k(k+1) 2 .
+• Inductive Step (n = k + 1):
+(1 + 2 + · · · + k) + (k + 1) = k(k + 1) 2 + (k + 1) = (k + 1) ( k 2 + 1 ) = (k + 1)(k + 2) 2 .
+Thus P(k + 1) holds. By PMI, P(n) is true for all n ∈ N. ■
+Standard Example (UGA Level) 3.1. Problem. Prove that for all n ∈ N, 1 1 · 2 + 1 2 · 3 + · · · + 1 n(n + 1) =
+n
+n + 1.
+Solution. Let P(n) be the stated identity.
+• Base Case (n = 1): LHS = 1 1·2 = 1 2 , RHS = 1 1+1 = 1 2 . True.
+• Inductive Hypothesis: Assume ∑k r=1 1 r(r+1) = k k+1 for some k ≥ 1.
+• Inductive Step (n = k + 1):
+k+1
+∑
+r=1
+r(r + 1) = k k + 1 + 1 (k + 1)(k + 2) = k(k + 2) + 1 (k + 1)(k + 2) = (k + 1)2 (k + 1)(k + 2) = k + 1 k + 2.
+By PMI, the identity holds for all n ∈ N. ■
+Challenging Example (UGB Bridge) 3.1. Problem. Prove that for all n ∈ N, n straight lines in general
+position (no two parallel, no three concurrent) divide the plane into n2 + n + 2 2 regions.
+Solution. Let Rn denote the number of regions formed by n lines in general position, and let P(n) be
+Rn = n2+n+2 2 .
+• Base Case (n = 1): 1 line splits the plane into 2 regions; 12+1+2 2 = 2. True.
+• Inductive Hypothesis: Assume k lines in general position create Rk = k2+k+2 2 regions (k ≥ 1).
+• Inductive Step (n = k + 1): The (k + 1)-th line is not parallel to any of the k existing lines and
+does not pass through any existing intersection, so it intersects the k existing lines at k distinct
+points. These k points partition the new line into k + 1 segments/rays, and each piece cuts one
+existing region into two, adding exactly k + 1 new regions:
+Rk+1 = Rk + (k + 1) = k2 + k + 2 2 + 2k + 2 2 = (k2 + 2k + 1) + (k + 1) + 2 2 = (k + 1)2 + (k + 1) + 2 2 .
+By PMI, Rn = n2+n+2 2 for all n ∈ N. ■
+
+@@SECTION@@PROOF@@UGB Proof 3.1 (Sum of Squares & Sum of Cubes (Full Multi-Step Proofs)). Proof Method: First Principle
+of Mathematical Induction (Weak Induction) for both identities.
+Part A: Sum of Squares —
+n
+∑
+r=1
+r2 = n(n + 1)(2n + 1) 6 for all n ∈ N.
+1. Base Case (n = 1): LHS = 12 = 1; RHS = 1·2·3 6 = 1. Thus P(1) holds.
+2. Inductive Hypothesis: Assume ∑k r=1 r2 = k(k+1)(2k+1) 6 for some arbitrary k ≥ 1.
+3. Inductive Step (n = k + 1): Split off the (k + 1)-th term and substitute the hypothesis:
+k+1
+∑
+r=1
+r2 =
+(
+k
+∑
+r=1
+r2
+)
++ (k + 1)2 = k(k + 1)(2k + 1) 6 + (k + 1)2.
+4. Factor out k+1 6 :
+k + 1
+[
+k(2k + 1) + 6(k + 1)
+]
+= k + 1 6 (2k2 + 7k + 6).
+5. Factor the quadratic 2k2 + 7k + 6 = (k + 2)(2k + 3):
+k+1
+∑
+r=1
+r2 = (k + 1)(k + 2)(2k + 3) 6 = (k + 1)
+(
+(k + 1) + 1
+)(
+2(k + 1) + 1
+)
+6 .
+6. This matches P(k + 1). By PMI, ∑n r=1 r2 = n(n+1)(2n+1) 6 for all n ∈ N.
+Part B: Sum of Cubes —
+n
+∑
+r=1
+r3 =
+[ n(n + 1)
+]2
+for all n ∈ N.
+1. Base Case (n = 1): LHS = 13 = 1; RHS = [ 1(2) 2 ]2 = 12 = 1. Thus Q(1) holds.
+2. Inductive Hypothesis: Assume Q(k) holds for some arbitrary k ≥ 1: ∑k r=1 r3 = k2(k+1)2 4 .
+3. Inductive Step (n = k + 1): Split off the (k + 1)-th term and apply the hypothesis:
+k+1
+∑
+r=1
+r3 =
+(
+k
+∑
+r=1
+r3
+)
++ (k + 1)3 = k2(k + 1)2
+4 + (k + 1)3.
+4. Factor out (k+1)2 4 :
+k+1
+∑
+r=1
+r3 = (k + 1)2
+(
+k2 + 4(k + 1) ) = (k + 1)2(k2 + 4k + 4) 4 .
+5. Recognize the perfect square k2 + 4k + 4 = (k + 2)2:
+k+1
+∑
+r=1
+r3 = (k + 1)2(k + 2)2
+4 =
+[ (k + 1)(k + 2)
+]2
+=
+[
+(k + 1)
+(
+(k + 1) + 1
+)
+]2
+.
+6. This matches Q(k + 1). By PMI, ∑n r=1 r3 = [ n(n+1) 2 ]2 for all n ∈ N.
+■
+
+@@SECTION@@PROOF@@UGB Proof 3.2 (Divisibility: 4 | (7n - 3n) and 3 | (n3 + 2n) (Full Multi-Step Proofs)). Proof Method: First
+Principle of Mathematical Induction (Weak Induction) for both statements.
+Part 1: 4 | (7n - 3n) for all n ∈ N.
+1. Base Case (n = 1): 71 - 31 = 4 = 4 · 1, which is divisible by 4.
+2. Inductive Hypothesis: Assume 4 | (7k - 3k) for some arbitrary k ≥ 1, i.e., 7k - 3k = 4m for some
+m ∈ Z, so 7k = 3k + 4m.
+3. Inductive Step (n = k + 1): Rewrite 7k+1 - 3k+1 and substitute 7k = 3k + 4m:
+7k+1 - 3k+1 = 7 · 7k - 3 · 3k = 7(3k + 4m) - 3 · 3k = 4 · 3k + 28m = 4(3k + 7m).
+4. Since k ∈ N and m ∈ Z, we have 3k + 7m ∈ Z, so 4 | (7k+1 - 3k+1).
+5. By PMI, 4 | (7n - 3n) for all n ∈ N.
+Part 2: 3 | (n3 + 2n) for all n ∈ N.
+1. Base Case (n = 1): 13 + 2(1) = 3 = 3 · 1, which is divisible by 3.
+2. Inductive Hypothesis: Assume 3 | (k3 + 2k) for some arbitrary k ≥ 1, i.e., k3 + 2k = 3m for
+some m ∈ Z.
+3. Inductive Step (n = k + 1): Expand (k + 1)3 + 2(k + 1) and regroup to isolate k3 + 2k:
+(k + 1)3 + 2(k + 1) = (k3 + 3k2 + 3k + 1) + (2k + 2)
+= (k3 + 2k) + (3k2 + 3k + 3)
+= 3m + 3(k2 + k + 1) (by Inductive Hypothesis)
+= 3(m + k2 + k + 1).
+4. Since m ∈ Z and k ∈ N, the quantity m + k2 + k + 1 is an integer; therefore 3 | ( (k + 1)3 + 2(k +
+1)
+)
+.
+5. By PMI, 3 | (n3 + 2n) for all n ∈ N.
+■
+ISI Exam Trap 3.1 (Circular Reasoning). Never begin the inductive step by writing the full equation
+of P(k + 1) and canceling terms from both sides until you get 0 = 0. Always start from one side of
+P(k + 1), apply P(k), and derive the other side!
+
+@@SECTION@@EXERCISE@@Quick Practice 3.1. 1. State the exact Base Case and Inductive Hypothesis for proving 6 | (n3 - n)
+for all n ∈ N.
+2. Does the set S = {x ∈ Q | x > 0} satisfy the Well-Ordering Principle?
+(Answers: 1. Base n = 1: 13 - 1 = 0 = 6 · 0; Hypothesis: k3 - k = 6m for some m ∈ Z; 2. No, S has no least
+element.)
+
+@@SECTION@@THEOREM@@Theorem 3.2 (Bernoulli’s Inequality & Shifted Base Induction). 1. Bernoulli’s Inequality: For all real
+x > -1 and all n ∈ N, (1 + x)n ≥ 1 + nx.
+2. Shifted Base Cases: If P(n) is false for small n but true for n ≥ n0, verify P(n0) as the base case
+and prove P(k) =⇒ P(k + 1) for all k ≥ n0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Some growth races need a head start: n2 beats 2n at n = 3 (9 > 8) and ties at
+n = 4 (16 = 16), but from n0 = 5 onward (32 > 25), exponential growth permanently pulls ahead!
+Easy Warm-Up Example 3.2. Problem. Verify Bernoulli’s Inequality for x = -0.5 and n = 3, and explain
+why x > -1 is required.
+Solution. LHS = (1 - 0.5)3 = 0.125; RHS = 1 + 3(-0.5) = -0.5. Clearly 0.125 ≥ -0.5. We need
+x > -1 so that 1 + x > 0, ensuring that multiplying both sides of the inductive hypothesis by (1 + x)
+preserves the direction of the inequality!
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 3: Mathematical Induction
+1.0
+0.5
+0.0 0.5 1.0 1.5
+x
+2.5
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0
+Equality at x = 0
+(1 + 0)3 = 1
+Domain: x > -1
+Bernoulli's Inequality (1 + x)n ≥ 1 + nx Visualized for n = 3
+(1 + x)3
+1 + 3x (Tangent at x = 0)
+Figure3.3: GeometricViewofBernoulli’sInequality (1 + x)n ≥ 1 + nx.
+1 2 3 4 5 6 7
+n ∈
+120Value
+Shifted Base Case n0 = 5:
+25 = 32 > 25 = 52
+Fails at n = 2, 3, 4
+(24 = 16 = 42)
+Why 2n > n2 Requires Shifted Base Case n0 = 5
+2n
+n2
+Valid Region (n ≥ 5)
+Figure3.4: ShiftedBaseCaseCrossover: 2n PermanentlyOvertakes n2 at n0 = 5.
+Figure 3.3: Geometric View of Bernoulli’s Inequality (1 + x)n ≥ 1 + nx.
+1 2 3 4 5 6 7
+n
+120Value
+Shifted base n0 = 5: 32 > 25
+Shifted Base Case Crossover: 2n > n2 Holds Permanently for n ¸ 5
+2n (exponential)
+n2 (quadratic)
+Valid region n ¸ 5
+Figure 3.4: Shifted Base Case Crossover: 2n Permanently Overtakes n2 at n0 = 5.
+Standard Example (UGA Level) 3.2. Problem. Find the smallest integer n0 ∈ N such that n! > 2n for all
+n ≥ n0, and prove it.
+Solution. Test values: n = 1 (1 ≯ 2), n = 2 (2 ≯ 4), n = 3 (6 ≯ 8), n = 4 (24 > 16 — True!). So n0 = 4.
+• Base Case (n = 4): 4! = 24 > 16 = 24.
+• Inductive Hypothesis: Assume k! > 2k for some arbitrary k ≥ 4.
+• Inductive Step (n = k + 1): (k + 1)! = (k + 1)k! > (k + 1) · 2k > 2 · 2k = 2k+1 (since k + 1 ≥ 5 > 2
+and 2k > 0). By PMI, n! > 2n for all n ≥ 4. ■
+Challenging Example (UGB Bridge) 3.2. Problem. Prove by induction that for all n ∈ N, 1√
++ 1√
++
+· · · + 1√n ≥ √n.
+Solution.
+• Base Case (n = 1): 1√ 1 = 1 ≥ 1 = √ 1. True.
+• Inductive Hypothesis: Assume ∑k r=1 1√r ≥ √ k for some k ≥ 1.
+• Inductive Step (n = k + 1):
+k+1
+∑
+r=1
+1√r ≥ √ k + 1√ k + 1 = √ k(k + 1) + 1√ k + 1 > √ k2 + 1√ k + 1 = k + 1√ k + 1 = √ k + 1,
+since k(k + 1) = k2 + k > k2 for k ≥ 1. By PMI, true for all n ∈ N (with equality iff n = 1). ■
+
+@@SECTION@@PROOF@@UGB Proof 3.3 (Bernoulli’s Inequality: (1 + x)n ≥ 1 + nx (x > -1)). Statement: For all real x > -1 and
+all n ∈ N, (1 + x)n ≥ 1 + nx, with equality iff n = 1 or x = 0.
+
+@@SECTION@@PROOF@@Proof Method: Weak Induction on n ∈ N.
+1. Base Case (n = 1): (1 + x)1 = 1 + 1 · x. Holds with equality.
+2. Inductive Hypothesis: Assume (1 + x)k ≥ 1 + kx for some arbitrary k ≥ 1.
+3. Inductive Step (n = k + 1): Since x > -1, we have 1 + x > 0; multiplying both sides of the
+hypothesis by (1 + x) preserves the inequality:
+(1 + x)k+1 = (1 + x)k(1 + x) ≥ (1 + kx)(1 + x) = 1 + (k + 1)x + kx2.
+4. Since k ≥ 1 and x2 ≥ 0, we have kx2 ≥ 0, so dropping kx2 gives (1 + x)k+1 ≥ 1 + (k + 1)x.
+(Notice that for k ≥ 1 and x ̸= 0, kx2 > 0, making the inequality strict for all n ≥ 2 when x ̸= 0.)
+5. By PMI, (1 + x)n ≥ 1 + nx for all n ∈ N and x > -1.
+■
+
+@@SECTION@@PROOF@@Proof Method: Shifted Weak Induction starting at n0 = 5.
+1. Base Case (n = 5): 25 = 32 > 25 = 52. True.
+2. Inductive Hypothesis: Assume 2k > k2 for some arbitrary k ≥ 5.
+3. Inductive Step (n = k + 1): Multiply both sides of the hypothesis by 2 > 0: 2k+1 = 2 · 2k > 2k2.
+4. Compare 2k2 with (k + 1)2: 2k2 - (k + 1)2 = k2 - 2k - 1 = (k - 1)2 - 2. (Complete the square)
+5. Since k ≥ 5, (k - 1)2 - 2 ≥ 42 - 2 = 14 > 0, hence 2k2 > (k + 1)2.
+6. Chaining inequalities: 2k+1 > 2k2 > (k + 1)2. By PMI, 2n > n2 for all n ≥ 5.
+■
+ISI Exam Trap 3.2 (Starting 2n > n2 at n = 1). Although 21 = 2 > 12 is true, the inductive step
+2k2 > (k + 1)2 FAILS for k = 1, 2! Always verify that your inductive step inequality holds for all
+k ≥ n0.
+
+@@SECTION@@EXERCISE@@Quick Practice 3.2. 1. For which n ∈ N does 2n > n2 fail?
+2. Use Bernoulli’s Inequality to show (1.01)100 ≥ 2.
+(Answers: 1. n = 2, 3, 4; 2. (1 + 0.01)100 ≥ 1 + 100(0.01) = 2.)
+
+@@SECTION@@THEOREM@@Theorem 3.3 (Second Principle / Strong Induction). Let P(n) be defined for all integers n ≥ n0. If:
+1. Base Case(s): P(n0) (and any additional initial cases required by the recurrence) is true, and
+2. Strong Inductive Step: Assuming P(j) is true for every j with n0 ≤ j ≤ k implies P(k + 1) is
+true,
+then P(n) holds for all n ≥ n0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Weak induction only lets you stand on the single rung directly below you (k).
+Strong induction lets you stand on every single rung below you (n0, n0 + 1, . . . , k) simultaneously—
+essential for Fibonacci (k and k - 1) and Prime Factorization (factors a, b ≤ k).
+Easy Warm-Up Example 3.3. Problem. Prove that every integer n ≥ 8 can be formed using 3-rupee and
+5-rupee coins.
+Solution. (Strong Induction):
+• Base Cases: 8 = 3 + 5, 9 = 3 + 3 + 3, 10 = 5 + 5. All three hold.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 3: Mathematical Induction
+
+@@SECTION@@EXERCISE@@Quick Practice 3.2
+1. Forwhich n ∈ N does 2n > n2 fail?
+2. UseBernoulli’sInequalitytoshow (1.01)100 ≥ 2.
+(Answers: 1. n = 2, 3, 4; 2. (1 + 0.01)100 ≥ 1 + 100(0.01) = 2.)
+
+@@SECTION@@THEOREM@@3.3 Second Principle (Strong Induction) & Classic Pitfalls
+Formal Theorem (Theorem 3.3 — Second Principle / Strong Induction)
+Let P (n) bedefinedforallintegers n ≥ n0. If:
+1. Base Case(s): P (n0) (andanyadditionalinitialcasesrequiredbytherecur-
+rence)istrue,and
+2. Strong Inductive Step: Assuming P (j) istruefor every j with n0 ≤ j ≤ k
+implies P (k + 1) istrue,
+then P (n) holdsforall n ≥ n0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Weak induction only lets you stand on the single rung directly below you (k).
+Stronginductionletsyoustandon every single rung below you (n0, n0 + 1, . . . , k)
+simultaneously—essentialforFibonacci(k and k-1)andPrimeFactorization(fac-
+tors a, b ≤ k).
+P(1) P(2)
+P(k) P(k + 1)
+Assumes ONLY the single previous step P(k)
+(a) Weak Induction: Only P(k) pushes P(k+1)
+P(1) P(2)
+P(k) P(k + 1)
+Assumes EVERY prior case P(1), P(2), ..., P(k)
+(b) Strong Induction: ALL P(1)...P(k) push P(k+1)
+Figure3.5: WeakInductionvs. StrongInductionDependencyStructure.
+Figure 3.5: Weak Induction vs. Strong Induction Dependency Structure.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 3: Mathematical Induction
+{
+H1
+} {
+H2
+}
+{
+H1
+}
+∩
+{
+H2
+}
+= ∅  No bridge horse!
+(a) At k = 1 → 2: ZERO Overlap (Proof BREAKS!)
+H1 H2 H3
+Works for k ≥ 2, but fails at k = 1 → 2!
+(b) At k = 2 → 3: Overlap Exists (
+{
+H2
+}
+)
+Figure3.6: TheHorseFallacy: BreakdownofOverlapat k = 1o2.
+Easy Warm-Up Example (Example 3.7)
+Problem: Provethateveryinteger n ≥ 8 canbeformedusing 3-rupeeand 5-rupee
+coins.
+Solution (Strong Induction):
+• Base Cases: 8 = 3 + 5, 9 = 3 + 3 + 3, 10 = 5 + 5. Allthreehold.
+• Strong Hypothesis: Assumeeveryinteger j with 8 ≤ j ≤ k (k ≥ 10)canbe
+formed.
+• Step (k + 1): Since k ≥ 10, j = (k + 1) - 3 = k - 2 satisfies 8 ≤ k - 2 ≤ k.
+Byhypothesis, k - 2 canbeformed;addone 3-rupeecointoform k + 1. By
+StrongInduction,trueforall n ≥ 8. ■
+Standard Example (Example 3.8 — UGA/UGB Level)
+Problem: Asequenceisdefinedby a1 = 1, a2 = 5,and an = 5an-1 - 6an-2 (n ≥ 3).
+Prove an = 3n - 2n forall n ∈ N.
+Solution:
+• Base Cases: a1 = 31 - 21 = 1; a2 = 32 - 22 = 5. Bothmatch!
+• Strong Hypothesis: Assume aj = 3j - 2j forall 1 ≤ j ≤ k (k ≥ 2).
+• Step (k + 1):
+ak+1 = 5ak-6ak-1 = 5(3k-2k)-6(3k-1-2k-1) = (15-6)3k-1-(10-6)2k-1 = 9·3k-1-4·2k-1 = 3k+1-2k+1.
+ByStrongInduction, an = 3n - 2n forall n ∈ N. ■
+Figure 3.6: The Horse Fallacy: Breakdown of Overlap at k = 1 → 2.
+• Strong Hypothesis: Assume every integer j with 8 ≤ j ≤ k (k ≥ 10) can be formed.
+• Inductive Step (k + 1): Since k ≥ 10, j = (k + 1) - 3 = k - 2 satisfies 8 ≤ k - 2 ≤ k. By
+hypothesis, k - 2 can be formed; add one 3-rupee coin to form k + 1. By Strong Induction, true
+for all n ≥ 8. ■
+Standard Example (UGA Level) 3.3. Problem. A sequence is defined by a1 = 1, a2 = 5, and an =
+5an-1 - 6an-2 (n ≥ 3). Prove an = 3n - 2n for all n ∈ N.
+Solution.
+• Base Cases: a1 = 31 - 21 = 1; a2 = 32 - 22 = 5. Both match!
+• Strong Hypothesis: Assume aj = 3j - 2j for all 1 ≤ j ≤ k (k ≥ 2).
+• Inductive Step (k + 1): Since k + 1 ≥ 3,
+ak+1 = 5ak - 6ak-1 = 5(3k - 2k) - 6(3k-1 - 2k-1)
+= (15 - 6)3k-1 - (10 - 6)2k-1 = 9 · 3k-1 - 4 · 2k-1 = 3k+1 - 2k+1.
+By Strong Induction, an = 3n - 2n for all n ∈ N. ■
+Challenging Example (UGB Bridge) 3.3. Problem. Prove that every natural number n ∈ N can be
+written as a sum of distinct powers of 2 (binary representation).
+Solution. (Strong Induction):
+• Base Case (n = 1): 1 = 20. True.
+• Strong Hypothesis: Assume every j ∈ {1, . . . , k} (k ≥ 1) is a sum of distinct powers of 2.
+• Inductive Step (k + 1): Split by parity of k + 1:
+– If k + 1 is even, let j = (k + 1)/2. Since 1 ≤ j ≤ k, write j as a sum of distinct powers of 2;
+multiplying every term by 2 shifts all exponents up by 1, giving k + 1 as a sum of distinct
+powers of 2 (all ≥ 21).
+– If k + 1 is odd, then k is even and j = k/2 satisfies 1 ≤ j ≤ k, so j has a binary representation;
+doubling it gives k using distinct powers ≥ 21, and adding 20 = 1 gives k + 1 with all
+powers distinct!
+By Strong Induction, every n ∈ N has a representation as a sum of distinct powers of 2. ■
+
+@@SECTION@@PROOF@@UGB Proof 3.5 (Fibonacci Upper Bound: Fn < 2n). Statement: For the Fibonacci sequence F1 = 1,
+F2 = 1, Fn = Fn-1 + Fn-2 (n ≥ 3), prove Fn < 2n for all n ∈ N.
+
+@@SECTION@@PROOF@@Proof Method: Strong Induction with 2 Base Cases.
+1. Base Cases: F1 = 1 < 21 = 2 and F2 = 1 < 22 = 4. Both hold.
+2. Strong Hypothesis: Let k ≥ 2 and assume Fj < 2j for all 1 ≤ j ≤ k.
+3. Inductive Step (n = k + 1): Since k + 1 ≥ 3, Fk+1 = Fk + Fk-1. (Recurrence definition)
+4. Apply the Strong Hypothesis to both j = k and j = k - 1 (valid since 1 ≤ k - 1 < k): Fk+1 <
+2k + 2k-1.
+5. Since 2k-1 < 2k, we get Fk+1 < 2k + 2k = 2k+1.
+6. By Strong Induction, Fn < 2n for all n ∈ N.
+■
+
+@@SECTION@@PROOF@@UGB Proof 3.6 (Existence of Prime Factorization (n ≥ 2)). Statement: Every integer n ≥ 2 is either
+prime or a finite product of primes.
+
+@@SECTION@@PROOF@@Proof Method: Strong Induction starting at n0 = 2.
+1. Base Case (n = 2): 2 is prime, so P(2) holds.
+2. Strong Hypothesis: Let k ≥ 2 and assume every integer j with 2 ≤ j ≤ k is prime or a product
+of primes.
+3. Inductive Step (n = k + 1): Either k + 1 is prime (done immediately), or k + 1 is composite.
+4. If k + 1 is composite, then k + 1 = a · b for integers 2 ≤ a ≤ k and 2 ≤ b ≤ k. (Definition of
+composite)
+5. By the Strong Inductive Hypothesis, both a and b are primes or finite products of primes.
+6. Multiplying their prime factorizations writes k + 1 = ab as a finite product of primes. By Strong
+Induction, true for all n ≥ 2.
+■
+ISI Exam Trap 3.3 (The 3 Famous Induction Pitfalls). 1. Skipping the Base Case: Allows “proving”
+false statements like 1 + 2 + · · · + n = n(n+1) 2 + 100.
+2. Hidden Gap (k = 1 → 2): The Horse Fallacy fails because {H1} ∩ {H2} = ∅.
+3. Too Few Base Cases in Strong Induction: If your recurrence looks back 2 steps (Fn = Fn-1 +
+Fn-2), you MUST check 2 base cases (n = 1 and n = 2)!
+
+@@SECTION@@EXERCISE@@Quick Practice 3.3. 1. How many base cases are required to prove a property of an = an-1 + an-2 +
+an-3?
+2. Why does the coin proof in Example 3.7 need three base cases (8, 9, 10)?
+(Answers: 1. Three base cases (a1, a2, a3); 2. Because the step looks back 3 units from k + 1 to k - 2.)
+
+@@SECTION@@THEOREM@@3.4 ISI Past-Year Pattern Master Problems (Chapter 03)
+ISI Past-Year Pattern Master Problem 3.1 (Strengthening the Inductive Hypothesis (UGB Classic)). Prob-
+lem. Prove by mathematical induction that for every n ∈ N,
+12 + 1 22 + 1 32 + · · · + 1 n2 < 2.
+Solution. Trying to induct directly on ∑k r=1 1 r2 < 2 gets stuck because adding 1 (k+1)2 to 2 gives 2 +
+(k+1)2 > 2. The classic ISI UGB strategy is to strengthen the statement: we prove P(n):
+n
+∑
+r=1
+r2 ≤ 2 - 1 n for all n ∈ N.
+1. Base Case (n = 1): LHS = 1, RHS = 2 - 1 = 1, so 1 ≤ 1 holds.
+2. Inductive Hypothesis: Assume ∑k r=1 1 r2 ≤ 2 - 1 k for some k ≥ 1.
+3. Inductive Step (n = k + 1):
+k+1
+∑
+r=1
+r2 ≤ 2 - 1 k + 1 (k + 1)2 .
+Compare - 1 k + 1 (k+1)2 with - 1 k+1 :
+- 1 k + 1 (k + 1)2 + 1 k + 1 = -(k + 1)2 + k + k(k + 1) k(k + 1)2 = -1 k(k + 1)2 < 0.
+Hence - 1 k + 1 (k+1)2 < - 1 k+1 , giving ∑k+1 r=1 1 r2 < 2 - 1 k+1 .
+By PMI, ∑n r=1 1 r2 ≤ 2 - 1 n < 2 for all n ∈ N. ■
+ISI Past-Year Pattern Master Problem 3.2 (Strong Induction on a Real Number with Integer Sum x + 1 x
+(ISI UGB Pattern)). Problem. Suppose x ∈ R \ {0} satisfies x + 1 x ∈ Z. Prove by Strong Induction that
+xn + 1 xn ∈ Z for every n ∈ N.
+Solution. Let an = xn + 1 xn for n ∈ N, and let P(n) be the statement an ∈ Z.
+1. Base Cases (n = 1, 2):
+• n = 1: a1 = x + 1 x ∈ Z is given.
+• n = 2: a2 = x2 + 1 x2 = ( x + 1 x )2 - 2 = a2 1 - 2 ∈ Z since a1 ∈ Z.
+2. Strong Inductive Hypothesis: Let k ≥ 2 and assume aj ∈ Z for all integers 1 ≤ j ≤ k.
+3. Inductive Step (n = k + 1): Multiply ak by a1:
+ak · a1 =
+(
+xk + 1 xk
+) (
+x + 1 x ) = ( xk+1 + 1 xk+1 ) + ( xk-1 + 1 xk-1 ) = ak+1 + ak-1.
+Rearranging gives ak+1 = aka1 - ak-1. Since k ≥ 2, we have 1 ≤ k - 1 < k, so a1, ak-1, ak are all
+integers by the Strong Hypothesis. Because Z is closed under multiplication and subtraction,
+ak+1 ∈ Z.
+By Strong Induction, xn + 1 xn ∈ Z for all n ∈ N. ■
+
+@@SECTION@@THEOREM@@3.5 Chapter 03 Graded Exercises & Complete Solutions
+Easy
+1. Prove by induction that 2 + 4 + 6 + · · · + 2n = n(n + 1) for all n ∈ N.
+2. Prove by induction that 5 | (6n - 1) for all n ∈ N.
+Medium (ISI UGA/UGB Level)
+1. Prove that 1 · 2 + 2 · 3 + · · · + n(n + 1) = n(n + 1)(n + 2) 3 for all n ∈ N.
+2. Prove that 3n > n3 for all integers n ≥ 4.
+Hard (ISI UGB Level)
+1. Prove that 9 | (4n + 15n - 1) for all n ∈ N.
+2. Prove by Strong Induction that for the Fibonacci sequence, F1 + F2 + · · · + Fn = Fn+2 - 1.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 03 Exercises
+1. Base n = 1: 2 = 1(2). Step: k(k + 1) + 2(k + 1) = (k + 1)(k + 2). ■
+2. Base n = 1: 6 - 1 = 5. Assume 6k - 1 = 5m =⇒ 6k = 5m + 1. Then 6k+1 - 1 = 6(5m + 1) - 1 =
+30m + 5 = 5(6m + 1), with 6m + 1 ∈ Z. ■
+3. Base n = 1: 2 = 1·2·3 3 . Step: k(k+1)(k+2) 3 + (k + 1)(k + 2) = (k+1)(k+2)(k+3) 3 . ■
+4. Base n = 4: 34 = 81 > 64 = 43. Assume 3k > k3 (k ≥ 4). Step: 3k+1 = 3 · 3k > 3k3 = k3 + 2k3.
+We need 2k3 > 3k2 + 3k + 1; for k ≥ 4, k3 ≥ 4k2 > 3k2 and k3 ≥ 16k > 3k + 1, so summing gives
+2k3 > 3k2 + 3k + 1, hence 3k+1 > (k + 1)3. ■
+5. Base n = 1: 41 + 15(1) - 1 = 18 = 9 · 2. Assume 4k + 15k - 1 = 9m =⇒ 4k = 9m - 15k + 1.
+Step: 4k+1 + 15(k + 1) - 1 = 4(9m - 15k + 1) + 15k + 14 = 36m - 45k + 18 = 9(4m - 5k + 2),
+with 4m - 5k + 2 ∈ Z. ■
+6. Base n = 1: F1 = 1 = 2 - 1 = F3 - 1. Step:
+(
+∑k r=1 Fr
+)
++ Fk+1 = (Fk+2 - 1) + Fk+1 = Fk+3 - 1. ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Key Takeaway: Always define P(n) clearly, match the number of base cases to your look-back depth,
+and start from one side of P(k + 1).
+• Core Formulas: ∑ r = n(n+1) 2 ; ∑ r2 = n(n+1)(2n+1) 6 ; ∑ r3 = [ n(n+1) 2 ]2 ; (1 + x)n ≥ 1 + nx (x > -1);
+2n > n2 (n ≥ 5); n! > 2n (n ≥ 4).

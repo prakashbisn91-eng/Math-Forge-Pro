@@ -1,0 +1,255 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 11 — Full Textbook Notes
+CHAPTER 11
+Permutations & Combinations
+Permutations, Combinations, Stars & Bars, Grouping, Derangements (PIE) & Pigeonhole Principle
+1 Vector Diagram • 9-Part Sequence • 4 Must-Do UGB Proofs • 2 ISI Master Problems
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Combinatorics is the art of counting without listing. In ISI B.Stat and B.Math, this chapter is one of the
+highest-scoring yet trickiest sections: mastering Stars & Bars, Grouping/Distribution, Derangements
+via PIE, and the Pigeonhole Principle (PHP) will give you an enormous edge on both UGA and UGB.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. From Phase 1 & Ch. 10: The Principle of Inclusion–Exclusion
+(Chapter 01), function counting formulas (Chapter 04), and binomial coefficients (Chapter 10) are the
+exact foundation for derangements, distributions, and double-counting proofs.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: In UGA counting problems, immediately classify whether objects and boxes are
+distinct or identical, and never forget to divide by m! when equal-sized groups are unlabeled. In UGB
+Pigeonhole proofs, explicitly state (1) what the pigeons are, (2) how many pigeonholes you construct,
+and (3) what property two pigeons in the same hole must share.
+
+@@SECTION@@THEOREM@@Theorem 11.1 (Master Counting Toolkit). 1. Permutations: Linear nPr = n! (n-r)! ; With identical ob-
+jects n! p!q!r! ; Circular (n - 1)! (or (n-1)! 2 for reversible necklaces).
+2. Selections: (n r) = n! r!(n-r)! . At least one from p identical, q identical, r distinct: (p + 1)(q + 1)2r - 1.
+3. Stars & Bars:
+• Non-negative integer solutions to x1 + · · · + xk = n: (n+k-1 k-1 ).
+• Positive integer solutions (xi ≥ 1) to x1 + · · · + xk = n: (n-1 k-1).
+4. Grouping: Dividing mn distinct objects into m unlabeled groups of size n: (mn)! (n!)m m!.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). To solve x1 + x2 + x3 = 6 (xi ≥ 0), lay out 6 identical
+stars (⋆) and drop 2 vertical bars (|) anywhere among them to slice the stars into 3 piles—each
+arrangement of 6 stars and 2 bars is a unique solution!
+Easy Warm-Up Example 11.1. Problem. How many non-negative integer solutions does x + y + z = 7
+have? How many positive integer solutions?
+Solution.
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 11: Permutations & Combinations
+x1 = 2 x2 = 3 x3 = 1
+Stars & Bars Bijection: n = 6 identical stars, k 1 = 2 bars C(6 + 3 1, 3 1) = C(8, 2) = 28 solutions
+Figure 11.1: Stars & Bars Bijection for Non-Negative Integer Solutions to x1 + x2 + x3 = 6.
+Easy Warm-Up Example (Example 11.1)
+Problem: How many non-negative integer solutions does x + y + z = 7 have? How
+many positive integer solutions?
+Solution:
+• Non-negative:
+(7+3-1
+3-1
+)
+=
+(9
+)
+= 36.
+• Positive:
+(7-1
+3-1
+)
+=
+(6
+)
+= 15.
+Standard Example (Example 11.2 — UGA Level: Gap Method)
+Problem: In how many ways can 5 boys and 3 girls sit in a row so that no two
+girls sit next to each other?
+Solution: First seat the 5 boys in 5! = 120 ways. They create 6 gaps (_ B _ B _
+B _ B _ B _). Choose 3 of these 6 gaps and arrange the 3 girls in 6P3 = 120 ways.
+Total = 120 × 120 = 14,400.
+Challenging Example & Line-by-Line Proof (UGB Proof 11.1 — Double Counting
+& Stars and Bars)
+
+@@SECTION@@PROOF@@Proof (Combinatorial Story for Pascal’s Identity & Stars and Bars):
+1. Pascal’s Identity
+(n
+r
+)
+=
+(n-1
+r
+)
++
+(n-1
+r-1
+)
+: Count r-member committees from n
+people, fixing one special person Alice. Either Alice is NOT on the committee
+(
+(n-1
+r
+)
+ways) or Alice IS on the committee (
+(n-1
+r-1
+)
+ways). Since both cases are
+disjoint and exhaustive,
+(n
+r
+)
+=
+(n-1
+r
+)
++
+(n-1
+r-1
+)
+.
+2. Stars & Bars: Every non-negative solution (x1,...,xk) to ∑xi = n corre-
+sponds bijectively to a binary string of n stars and k - 1 bars (total length
+n + k - 1), where xi is the number of stars in the i-th segment. Choosing the
+k - 1 bar positions gives
+(n+k-1
+k-1
+)
+solutions. ■
+Figure 11.1: Stars & Bars Bijection for Non-Negative Integer Solutions to x1 + x2 + x3 = 6.
+• Non-negative: (7+3-1 3-1 ) = (9 2) = 36.
+• Positive: (7-1 3-1) = (6 2) = 15.
+Standard Example (UGA Level) 11.1 (Gap Method). Problem. In how many ways can 5 boys and 3 girls
+sit in a row so that no two girls sit next to each other?
+Solution. First seat the 5 boys in 5! = 120 ways. They create 6 gaps (_ B _ B _ B _ B _ B _ ). Choose
+3 of these 6 gaps and arrange the 3 girls in 6P3 = 120 ways. Total = 120 × 120 = 14,400.
+
+@@SECTION@@PROOF@@UGB Proof 11.1 (Double Counting & Stars and Bars). Proof (Combinatorial Story for Pascal’s Identity & Stars
+and Bars).
+1. Pascal’s Identity (n r) = (n-1 r ) + (n-1 r-1): Count r-member committees from n people, fixing one
+special person Alice. Either Alice is NOT on the committee ((n-1 r ) ways) or Alice IS on the
+committee ((n-1 r-1) ways). Since both cases are disjoint and exhaustive, (n r) = (n-1 r ) + (n-1 r-1).
+2. Stars & Bars: Every non-negative solution (x1, . . . , xk) to ∑ xi = n corresponds bijectively to a
+binary string of n stars and k - 1 bars (total length n + k - 1), where xi is the number of stars in
+the i-th segment. Choosing the k - 1 bar positions gives (n+k-1 k-1 ) solutions.
+■
+ISI Exam Trap 11.1 (Forgetting to Divide by m! for Equal Unlabeled Groups). Dividing 6 distinct books
+into 3 unlabeled piles of 2 is 6! (2!)3·3! = 15, NOT 6! (2!)3 = 90 (which counts labeled piles!).
+
+@@SECTION@@EXERCISE@@Quick Practice 11.1. 1. Find the number of non-negative integer solutions to x1 + x2 + x3 ≤ 5.
+(Hint: add a slack variable x4 ≥ 0!)
+(Answer: x1 + x2 + x3 + x4 = 5 =⇒ (5+4-1 3 ) = (8 3) = 56.)
+
+@@SECTION@@THEOREM@@Theorem 11.2 (Derangements & Pigeonhole Principle). 1. Derangements (Dn): Number of permu-
+tations of {1, . . . , n} with no fixed points (π(i) ̸= i for all i):
+Dn = n!
+(
+1 - 1 1! + 1 2! - 1 3! + · · · + (-1)n n! ) .
+Values to memorize: D1 = 0, D2 = 1, D3 = 2, D4 = 9, D5 = 44.
+2. Pigeonhole Principle (PHP): If N pigeons are placed into k holes, at least one hole contains at
+least ⌈N/k⌉ pigeons. (In particular, n + 1 pigeons in n holes =⇒ some hole gets ≥ 2 pigeons.)
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). PHP sounds laughably obvious, yet its entire genius
+lies in cleverly designing the holes! Once you pick the right n boxes, forcing two of your n + 1 objects
+into the same box instantly proves a deep number-theory or geometry theorem!
+Easy Warm-Up Example 11.2. Problem. In how many ways can 4 letters be placed into 4 addressed
+envelopes so that NO letter goes into its correct envelope?
+Solution. D4 = 4!
+(
+1 - 1 + 1 2 - 1 6 + 1 24 ) = 24 ( 9 24 ) = 9.
+Standard Example (UGA Level) 11.2. Problem. Among any n + 1 integers, prove there exist two whose
+difference is divisible by n.
+Solution. Define n pigeonholes by the possible remainders modulo n: {0, 1, 2, . . . , n - 1}. By PHP,
+among n + 1 integers (pigeons), at least two (a and b) fall into the same remainder hole, so a ≡ b
+(mod n), meaning n | (a - b). ■
+
+@@SECTION@@PROOF@@UGB Proof 11.2 (Derangement Formula via PIE). 1. Let Ai be the set of permutations fixing element
+i. Then Dn = n! - |⋃n i=1 Ai|.
+2. For any k specific indices, |Ai1 ∩ · · · ∩ Aik | = (n - k)!, and there are (n k) such intersections.
+3. By PIE:
+Dn = n! -
+n
+∑
+k=1
+(-1)k-1
+(n
+k
+)
+(n - k)! =
+n
+∑
+k=0
+(-1)k n! k! = n! n ∑ k=0 (-1)k k! .
+■
+
+@@SECTION@@PROOF@@UGB Proof 11.3 (5 Points in a Unit Square (Distance ≤
+√
+2/2)). 1. Divide the 1 × 1 square into 4 con-
+gruent 1 2 × 1 2 subsquares (the 4 pigeonholes).
+2. By PHP, among 5 points (pigeons), at least 2 points lie in (or on the boundary of) the same 1 2 × 1 2
+subsquare.
+3. The maximum distance between any two points in a 1 2 × 1 2 square is its diagonal √ (1/2)2 + (1/2)2 =√
+2 .
+■
+
+@@SECTION@@PROOF@@UGB Proof 11.4 (Among Any n + 1 Numbers from {1, 2, . . . , 2n}, One Divides Another). Proof (Classic ISI
+UGB Favorite).
+1. Write every integer m ∈ {1, 2, . . . , 2n} uniquely as m = 2a · b, where a ≥ 0 and b is an odd integer
+in {1, 3, 5, . . . , 2n - 1}.
+2. There are exactly n possible odd parts b (our n pigeonholes!).
+3. By PHP, among n + 1 chosen numbers, at least two share the same odd part b: say x = 2a1 b and
+y = 2a2 b with a1 < a2.
+4. Then y/x = 2a2-a1 ∈ N, so x | y!
+■
+ISI Exam Trap 11.2 (Thinking D0 = 0). By convention D0 = 1 (the empty permutation has no fixed
+points), while D1 = 0.
+
+@@SECTION@@EXERCISE@@Quick Practice 11.2. 1. How many people must be in a room to guarantee at least 3 share the same
+birth month?
+(Answer: 2 × 12 + 1 = 25 people.)
+ISI Past-Year Pattern Master Problem 11.1 (ISI UGA/UGB Pattern — Bounded Stars & Bars via PIE).
+Problem. Find the number of non-negative integer solutions to x1 + x2 + x3 = 15 subject to 0 ≤ xi ≤ 6
+for each i = 1, 2, 3.
+Solution. Let U be the set of all non-negative integer solutions to x1 + x2 + x3 = 15, so |U| = (15+3-1 2 ) =
+(17 2 ) = 136. Let Ai be the set of solutions violating the upper bound on xi (i.e., xi ≥ 7).
+• Single violation |Ai|: Set x′ i = xi - 7 ≥ 0. Then x′ i + other two = 8, giving (8+2 2 ) = (10 2 ) = 45
+solutions.
+• Pairwise violation |Ai ∩ Aj|: Set x′ i = xi - 7 ≥ 0, x′ j = xj - 7 ≥ 0. Then x′ i + x′ j + xk = 1, giving
+(1+2 2 ) = 3 solutions.
+• Triple violation |A1 ∩ A2 ∩ A3|: Requires x1 + x2 + x3 ≥ 21 > 15, so 0 solutions.
+By PIE:
+Valid solutions = |U| -
+(3
+)
+|A1| +
+(3
+)
+|A1 ∩ A2| - 0 = 136 - 3(45) + 3(3) = 136 - 135 + 9 = 10.
+ISI Past-Year Pattern Master Problem 11.2 (ISI UGB Pattern — Subsequence Sum Divisible by n (Prefix-Sum
+PHP)). Problem. Prove that given any n integers a1, a2, . . . , an, there exists a non-empty contiguous
+block ai+1, ai+2, . . . , aj (0 ≤ i < j ≤ n) whose sum is divisible by n.
+Solution. Define the n prefix sums Sk = a1 + a2 + · · · + ak for k = 1, 2, . . . , n.
+1. If any Sk ≡ 0 (mod n), then the contiguous block a1 + · · · + ak is already divisible by n and we
+are done.
+2. Otherwise, all n prefix sums S1, . . . , Sn leave non-zero remainders modulo n, so they fall into the
+n - 1 pigeonholes {1, 2, . . . , n - 1}.
+3. By the Pigeonhole Principle, there exist indices 1 ≤ i < j ≤ n such that Si ≡ Sj (mod n).
+4. Therefore n | (Sj - Si) = ai+1 + ai+2 + · · · + aj, giving the required contiguous block. ■
+
+@@SECTION@@THEOREM@@11.3 Chapter 11 Graded Exercises & Complete Solutions
+Easy
+1. How many distinct anagrams can be formed from the word STATISTICS ?
+2. Find the number of ways 6 people can sit around a round table.
+Medium (ISI UGA Level)
+3. How many permutations of {1, 2, 3, 4, 5} have exactly one fixed point?
+4. Find the number of positive integer solutions to x + y + z + w = 10.
+Hard (ISI UGB Level)
+5. Prove that among any 6 people at a party, there are either 3 mutual friends or 3 mutual strangers
+(Ramsey R(3, 3) = 6).
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 11 Exercises
+1. 10 letters (S :3, T :3, I :2, A :1, C :1) =⇒ 10! 3!3!2! = 50,400.
+2. (6 - 1)! = 120.
+3. Choose the 1 fixed point in (5 1) = 5 ways, derange remaining 4 in D4 = 9 ways =⇒ 5 × 9 = 45.
+4. (10-1 4-1 ) = (9 3) = 84.
+5. Pick one person A; by PHP on 5 remaining people in 2 holes (friend/stranger), A has ≥ 3 friends
+(or ≥ 3 strangers; WLOG 3 friends B, C, D). If any pair among B, C, D are friends, they form a
+friend-triangle with A; otherwise B, C, D are 3 mutual strangers! ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: Stars & Bars (n+k-1 k-1 ) (≥ 0), (n-1 k-1) (≥ 1); Derangements Dn = n! ∑n k=0 (-1)k k! ; PHP
+≥ ⌈N/k⌉.

@@ -1,0 +1,475 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 20 — Full Textbook Notes
+Chapter 20
+Trigonometric Identities, Equations, Unit
+Circle, and Graphs
+Priority: [ESSENTIAL] Difficulty: Intermediate Study Time: 10 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Prove Pythagorean and complementary identities; use the unit circle for
+arbitrary angles; solve basic trigonometric equations; sketch and analyze sin x and cos x graphs.
+Mastery Requirement: Score ≥ 85% on Mastery Test and evaluate any quadrant angle mentally via
+the unit circle.
+Higher Mathematics Connection: Directly feeds Class 11–12 Trigonometry, Limits, Integration, and
+Complex Numbers.
+
+@@SECTION@@THEOREM@@20.1 Chapter Introduction
+A right triangle can only hold acute angles (0◦ < θ < 90◦). To define sin 150◦, cos(-45◦), or sin 1000◦,
+we place a point P (cos θ, sin θ) rotating counterclockwise around the Unit Circle x2 + y2 = 1. In one
+stroke, every Pythagorean identity, every sign rule (ASTC), and the smooth waves of sin x and cos x
+become completely transparent.
+
+@@SECTION@@THEOREM@@20.2 Prerequisite Knowledge
+Coordinate circle x2 + y2 = 1 (Chapter 18) and acute trig ratios (Chapter 19).
+
+@@SECTION@@THEOREM@@20.3 Conceptual Explanation
+20.3.1 The Unit Circle and ASTC Sign Rules
+For any real angle θ measured counterclockwise from the positive x-axis, the terminal ray meets
+x2 + y2 = 1 at P (cos θ, sin θ):
+• Boundedness: -1 ≤ cos θ ≤ 1 and -1 ≤ sin θ ≤ 1 for all θ ∈ R.
+• Quadrant Signs (ASTC): QI All positive; QII Sine positive; QIII Tangent positive; QIV Cosine
+positive.
+• Even/Odd Symmetry: cos(-θ) = cos θ (even), sin(-θ) = - sin θ (odd), tan(-θ) = - tan θ
+(odd).
+• Periodicity: sin(θ + 2π) = sin θ, cos(θ + 2π) = cos θ, tan(θ + π) = tan θ.
+20.3.2 Pythagorean & Complementary Identities and Basic Equations
+Because (cos θ, sin θ) lies on x2 + y2 = 1:
+sin2 θ + cos2 θ = 1, 1 + tan2 θ = sec2 θ, 1 + cot2 θ = csc2 θ.
+Complementary co-functions: sin
+( π
+2 - θ
+)
+= cos θ, cos
+( π
+2 - θ
+)
+= sin θ, tan
+( π
+2 - θ
+)
+= cot θ. To solve
+basic equations like sin x = 1 2 on [0, 2π), locate the reference angle ( π 6 ) and read all quadrants where
+sine is positive (QI: π 6 , QII: π - π 6 = 5π 6 ).
+
+@@SECTION@@THEOREM@@20.4 Visual Learning
+cos
+sin
+Unit Circle (x, y) = (cos , sin )
+0 /2
+3 /2
+1.0
+0.5
+0.0
+0.5
+1.0
+Graphs of sin x and cos x on [0, 2 ]
+y = sin x
+y = cos x
+Figure 20.1: Unrolling the unit circle coordinates (cos θ, sin θ) directly generates the periodic waves
+y = sin x and y = cos x.
+
+@@SECTION@@THEOREM@@20.5 Formula and Rule Boxes
+Formula / Rule: The Three Pythagorean Identities
+sin2 θ + cos2 θ = 1, 1 + tan2 θ = sec2 θ, 1 + cot2 θ = csc2 θ
+Symbols: Valid for all θ where the functions are defined.
+Why It Works: Unit circle x2 + y2 = 1 gives the first; dividing by cos2 θ and sin2 θ gives the other two.
+When to Use: Converting between trig functions, proving identities, and solving trig equations.
+Quick Example: sin4 θ - cos4 θ = (sin2 θ - cos2 θ)(1) = sin2 θ - cos2 θ.
+
+@@SECTION@@EXAMPLE@@Example 20.1 (Easy — Unit Circle Evaluation)
+Problem: Evaluate sin 120◦, cos 150◦, tan 225◦.
+Solution: 120◦ (QII, ref 60◦): sin 120◦ =
+√
+2 . 150◦ (QII, ref 30◦): cos 150◦ = -
+√
+2 . 225◦ (QIII, ref 45◦):
+tan 225◦ = +1.
+Method & Rule: Reference angle + ASTC sign. Watch Out / Alternative: Always check the quadrant FIRST!
+
+@@SECTION@@EXAMPLE@@Example 20.2 (Easy — Complementary Simplification)
+Problem: Evaluate cos 23◦ sin 67◦ + tan 35◦ cot 55◦ .
+Solution: cos 23◦ = sin 67◦ and tan 35◦ = cot 55◦, so 1 + 1 = 2.
+Method & Rule: Co-function identities for angles summing to 90◦. Watch Out / Alternative: Never reach for
+a calculator when angles sum to 90◦. Example 20.3 (Easy — Basic Trig Equation)
+Problem: Solve cos x = -
+√
+2 on [0, 2π).
+Solution: Reference angle π 4 ; cosine is negative in QII (π - π 4 = 3π 4 ) and QIII (π + π 4 = 5π 4 ).
+Method & Rule: Unit circle quadrant read-off. Watch Out / Alternative: Most equations have TWO solutions
+in [0, 2π). Example 20.4 (Easy — Range & Amplitude)
+Problem: Find the maximum, minimum, and period of y = 4 - 3 cos(2x).
+Solution: Since -1 ≤ cos(2x) ≤ 1, range is [4 - 3, 4 + 3] = [1, 7]; period is 2π 2 = π.
+Method & Rule: Boundedness of cosine + period 2π/|k|. Watch Out / Alternative: Negative sign in front of 3
+flips the wave but does not change the interval [1, 7]. Example 20.5 (Easy — Quadrant Ratio)
+Problem: If cos θ = - 5 13 and θ ∈ (π, 3π 2 ), find sin θ and tan θ.
+Solution: In QIII, sin θ < 0 and tan θ > 0: sin θ = - 12 13 , tan θ = 12 5 .
+Method & Rule: Pythagorean identity + QIII sign. Watch Out / Alternative: Always pick the sign matching
+the quadrant.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 20.6 (Moderate — Identity Proof)
+Problem: Prove 1-cos θ sin θ = sin θ 1+cos θ .
+Solution: Multiply LHS top and bottom by (1 + cos θ): 1-cos2 θ sin θ(1+cos θ) = sin2 θ sin θ(1+cos θ) = sin θ 1+cos θ .
+Method & Rule: Conjugate multiplication using 1 - cos2 θ = sin2 θ. Watch Out / Alternative: Works whenever
+1 ± cos θ or 1 ± sin θ appears. Example 20.7 (Moderate — Quadratic Trig Equation)
+Problem: Solve 2 sin2 x - 3 sin x + 1 = 0 on [0, 2π).
+Solution: Factor (2 sin x - 1)(sin x - 1) = 0 =⇒ sin x = 1 2 or 1. Solutions: π 6 , 5π 6 , π 2 .
+Method & Rule: Quadratic factoring in u = sin x. Watch Out / Alternative: Reject any root with |u| > 1.
+
+@@SECTION@@EXAMPLE@@Example 20.8 (Moderate — Eliminating θ)
+Problem: Eliminate θ from x = 3 cos θ + 1 and y = 2 sin θ - 4.
+Solution: cos θ = x-1 3 , sin θ = y+4 2 =⇒ ( x-1 3 )2 + ( y+4 2 )2 = 1 (an ellipse!).
+Method & Rule: Isolate cos θ, sin θ and apply cos2 + sin2 = 1. Watch Out / Alternative: Parametric curves in
+Class 11–12! Example 20.9 (Moderate — Sixth Powers Identity)
+Problem: Prove sin6 θ + cos6 θ = 1 - 3 sin2 θ cos2 θ.
+Solution: Use a3 +b3 = (a+b)3 -3ab(a+b) with a = sin2 θ, b = cos2 θ (a+b = 1): 13 -3 sin2 θ cos2 θ(1).
+Method & Rule: Algebraic identity + sin2 + cos2 = 1. Watch Out / Alternative: Instantly gives range [ 1 4 , 1]
+since 0 ≤ sin2 θ cos2 θ ≤ 1 4 . Example 20.10 (Moderate — Supplementary Cancellation)
+Problem: Evaluate cos 10◦ + cos 20◦ + · · · + cos 170◦.
+Solution: Since cos(180◦ - θ) = - cos θ, pairs (10◦, 170◦), . . . , (80◦, 100◦) cancel to 0, and cos 90◦ = 0.
+Total = 0.
+Method & Rule: Unit-circle symmetry across y-axis. Watch Out / Alternative: Fast mental evaluation.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 20.11 (Challenging — Boundedness Force)
+Problem: Find all real solutions (x, y) to sin x + cos y = 2 on [0, 2π) × [0, 2π).
+Solution: Since sin x ≤ 1 and cos y ≤ 1, their sum equals 2 iff sin x = 1 AND cos y = 1, forcing
+x = π 2 , y = 0.
+Method & Rule: Extreme-value boundedness! Watch Out / Alternative: A signature ISI UGA/UGB trick.
+
+@@SECTION@@EXAMPLE@@Example 20.12 (Challenging — Counting Solutions Graphically)
+Problem: How many real solutions does sin x = x 10 have (for all x ∈ R)?
+Solution: Both functions are odd, so x = 0 is 1 solution and positive/negative roots match. For x > 0,
+y = x 10 reaches height 1 at x = 10 ≈ 3.18π: it crosses sin x once in (0, π) and twice in (2π, 3π) (3
+positive roots). Total = 3 + 1 + 3 = 7 real roots!
+Method & Rule: Graph intersection counting. Watch Out / Alternative: Cannot be solved by algebra—only
+by visual graphing! Example 20.13 (Challenging — Range of sin2 x + cos4 x)
+Problem: Find the exact range of f (x) = sin2 x + cos4 x.
+Solution: Let u = cos2 x ∈ [0, 1]: f = (1 - u) + u2 = ( u - 1 2 )2 + 3 4 . Minimum 3 4 at u = 1 2 ; maximum 1
+at u = 0, 1. Range:
+[ 3
+4 , 1
+]
+.
+Method & Rule: Quadratic completion on u ∈ [0, 1]. Watch Out / Alternative: Always check that the vertex
+u = 1/2 lies inside [0, 1]! Example 20.14 (Challenging — AM–GM with Exponential Trig)
+Problem: Solve 3sin2 x + 3cos2 x = 2 √ 3 on [0, π].
+Solution: By AM–GM: 3sin2 x + 3cos2 x ≥ 2 √ 3sin2 x+cos2 x = 2 √ 3. Equality holds iff sin2 x = cos2 x = 1 2 ,
+giving x = π 4 , 3π 4 .
+Method & Rule: AM–GM equality condition! Watch Out / Alternative: Classic ISI UGA beauty. Example
+20.15 (Challenging — Trig Inequality on Unit Circle)
+Problem: Solve sin x > cos x on [0, 2π).
+Solution: On the unit circle, y > x holds strictly above the diagonal line y = x, which runs from θ = π 4
+to θ = 5π 4 . Solution: ( π 4 , 5π 4 ) .
+Method & Rule: Unit circle geometry! Watch Out / Alternative: Far cleaner than splitting into four sign cases
+for tan x > 1!
+
+@@SECTION@@THEOREM@@20.7 Concept Connection
+Unit Circle & Identities -→ Compound/Multiple-Angle Formulas (Class 11) -→ Trigonometric Integrals
+& Differential Equations (Class 12 / ISI).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Squaring without checking signs: Solving sin x + cos x = 1 by squaring introduces sin x +
+cos x = -1 roots (π, 3π 2 ). Always check back!
+• Dividing by sin x or cos x in an equation: Dividing sin x cos x = sin x by sin x loses all roots
+where sin x = 0! Factor instead.
+
+@@SECTION@@THEOREM@@20.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: Unit circle P (cos θ, sin θ); ASTC signs; Pythagorean identities; sin, cos bounded in
+[-1, 1] with period 2π; graphical solution counting.
+Chapter 20 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. State the three fundamental Pythagorean identities.
+2. Simplify sin(90◦ - θ) and cos(90◦ - θ).
+3. Evaluate sin 150◦ using the unit circle.
+4. Evaluate cos 120◦.
+5. Evaluate tan 135◦.
+6. Evaluate sin 210◦.
+7. Evaluate cos 315◦.
+8. Evaluate sin(-30◦) and cos(-30◦).
+9. Evaluate sin 390◦.
+10. What is the period of y = sin x and y = cos x?
+11. What is the range of y = sin x and y = cos x?
+12. Simplify sec2 θ - tan2 θ.
+13. Simplify (1 - cos2 θ) csc2 θ.
+14. Solve sin x = 1 2 for x ∈ [0, 2π].
+15. Solve cos x = - 1 2 for x ∈ [0, 2π].
+16. Solve tan x = 1 for x ∈ [0, 2π].
+17. In which quadrant is sin θ < 0 and cos θ > 0?
+18. Find the coordinates of the point on the unit circle at angle 3π 2 .
+19. Simplify sin 18◦ cos 72◦ .
+20. Find the amplitude of y = 3 sin x.
+Level B — Concept Application (20 Questions)
+21. Prove 1+sin θ cos θ + cos θ 1+sin θ = 2 sec θ.
+22. Prove
+√
+1+sin θ
+1-sin θ = sec θ + tan θ for acute θ.
+23. Solve 2 sin2 x - sin x = 0 on [0, 2π).
+24. Solve 2 cos2 x + cos x - 1 = 0 on [0, 2π).
+25. If sin θ = - 3 5 and θ is in Quadrant III, find cos θ and tan θ.
+26. Prove sin4 θ - cos4 θ = sin2 θ - cos2 θ.
+27. Prove tan θ + cot θ = sec θ csc θ.
+28. Evaluate cos 1◦ cos 2◦ cos 3◦ · · · cos 179◦.
+29. Find the maximum and minimum values of 5 - 3 sin x.
+30. Find the period of y = sin(2x) and y = cos
+( x
+)
+.
+31. Evaluate sin
+( 7π
+)
++ cos
+( 4π
+)
+.
+32. Solve tan2 x = 3 on [0, 2π).
+33. Prove (sin θ + csc θ)2 + (cos θ + sec θ)2 = 7 + tan2 θ + cot2 θ.
+34. Eliminate θ from x = a sec θ and y = b tan θ.
+35. Solve sin 2x =
+√
+2 for x ∈ [0, π].
+36. Evaluate cos 20◦ + cos 40◦ + cos 140◦ + cos 160◦.
+37. Simplify sin3 θ+cos3 θ sin θ+cos θ + sin θ cos θ.
+38. Find all x ∈ [0, 2π) where sin x = cos x.
+39. Sketch/describe the phase shift between y = sin x and y = cos x.
+40. Solve 2 sin2 x + 3 cos x - 3 = 0 on [0, 2π).
+Level C — Moderate Problems (15 Questions)
+41. Prove sin6 θ + cos6 θ = 1 - 3 sin2 θ cos2 θ.
+42. Find the maximum and minimum values of 3 sin x + 4 cos x.
+43. Solve sin x + cos x = 1 on [0, 2π).
+44. If tan θ + sin θ = m and tan θ - sin θ = n, prove m2 - n2 = 4√mn.
+45. Find the number of solutions of sin x = x 10 for x ≥ 0 using a graph sketch.
+46. Prove tan θ 1-cot θ + cot θ 1-tan θ = 1 + sec θ csc θ.
+47. Find the range of f (x) = sin2 x + cos4 x.
+48. If a cos θ + b sin θ = c, prove a sin θ - b cos θ = ±
+√
+a2 + b2 - c2.
+49. Solve cos x > 1 2 on [0, 2π].
+50. Solve sin x ≥ cos x on [0, 2π].
+51. Evaluate sin2 π 8 + sin2 3π 8 + sin2 5π 8 + sin2 7π 8 .
+52. Find the general solution of sin x = 0 and cos x = 0.
+53. Solve 4 sin2 x - 3 = 0 on [0, 2π).
+54. If sec θ + tan θ = p, express sin θ in terms of p.
+55. Prove that for any real x, | sin x| + | cos x| ≥ 1.
+Level D — Challenging Problems (10 Questions)
+56. Find the range of f (x) = sin4 x + cos4 x and g(x) = sin6 x + cos6 x.
+57. Solve sin4 x + cos4 x = 5 8 on [0, π].
+58. Prove that sin2 x + csc2 x ≥ 2 for all real x where sin x ̸= 0.
+59. Find all real x satisfying sin x + cos x = 2.
+60. Solve 2sin2 x + 2cos2 x = 2 √ 2 on [0, π].
+61. If sin x + sin y = 2, find cos x + cos y.
+62. Find the maximum value of | sin x| + | cos x|.
+63. Prove that cos(sin x) > sin(cos x) for all real x.
+64. How many solutions does cos x = x have in R?
+65. Find the minimum value of sin x + cos x + tan x + cot x + sec x + csc x? Instead: minimize
+sec2 x + csc2 x.
+Level E — Mathematical Reasoning (5 Questions)
+66. How does the unit circle extend trigonometry beyond acute angles (0◦ to 90◦)?
+67. Why does sin2 θ + cos2 θ = 1 hold for ALL real θ, not just acute angles?
+68. Why is cos(-θ) = cos θ while sin(-θ) = - sin θ?
+69. When solving sin x + cos x = 1 by squaring both sides, why must you check every candidate
+solution?
+70. Why is trigonometry indispensable in ISI calculus and complex numbers?
+Chapter 20: Answer Key & Detailed Solutions
+1. Ans: sin2 θ + cos2 θ = 1, 1 + tan2 θ = sec2 θ,
+1 + cot2 θ = csc2 θ. Divide the first by cos2 θ and
+sin2 θ respectively.
+2. Ans: cos θ and sin θ. Complementary angle co-
+function identities.
+3. Ans: 1 2 . Quadrant II, reference angle 30◦, sine
+positive.
+4. Ans: - 1 2 . Quadrant II, reference angle 60◦, co-
+sine negative.
+5. Ans: -1. Quadrant II, reference angle 45◦, tan-
+gent negative.
+6. Ans: - 1 2 . Quadrant III, reference angle 30◦, sine
+negative.
+7. Ans:
+√
+2 . Quadrant IV, reference angle 45◦, co-
+sine positive.
+8. Ans: - 1 2 and
+√
+2 . Sine is odd, cosine is even.
+9. Ans: 1 2 . Coterminal with 30◦ (390 - 360).
+10. Ans: 2π. Full revolution around the unit circle.
+11. Ans: [-1, 1]. Coordinates on the unit circle stay
+between -1 and 1.
+12. Ans: 1. Rearrangement of 1 + tan2 θ = sec2 θ.
+13. Ans: 1. sin2 θ · 1 sin2 θ = 1.
+14. Ans: π 6 , 5π 6 . Quadrants I and II.
+15. Ans: 2π 3 , 4π 3 . Quadrants II and III.
+16. Ans: π 4 , 5π 4 . Quadrants I and III.
+17. Ans: Quadrant IV. ASTC rule.
+18. Ans: (0, -1). cos(3π/2) = 0, sin(3π/2) = -1.
+19. Ans: 1. sin 18◦ = cos(90◦ - 18◦) = cos 72◦.
+20. Ans: 3. Oscillates between -3 and 3.
+21. Ans: Common denominator cos θ(1 + sin θ). Nu-
+merator becomes 1 + 2 sin θ + sin2 θ + cos2 θ =
+2(1 + sin θ); cancel (1 + sin θ).
+22. Ans: Multiply inside by 1+sin θ 1+sin θ . Gives 1+sin θ cos θ =
+sec θ + tan θ.
+23. Ans: 0, π 6 , 5π 6 , π. Factor sin x(2 sin x - 1) = 0.
+24. Ans: π 3 , π, 5π 3 . (2 cos x - 1)(cos x + 1) = 0 =⇒
+cos x = 1/2 or -1.
+25. Ans: cos θ = - 4 5 , tan θ = 3 4 . In QIII both sin, cos
+are negative, tan positive.
+26. Ans: Factor difference of squares. (sin2 θ -
+cos2 θ)(sin2 θ + cos2 θ) = sin2 θ - cos2 θ.
+27. Ans: Convert to sin, cos. sin2 θ+cos2 θ sin θ cos θ = 1 sin θ cos θ .
+28. Ans: 0. The factor cos 90◦ = 0 annihilates the
+entire product.
+29. Ans: Max 8, min 2. Since -1 ≤ sin x ≤ 1,
+-3 ≤ -3 sin x ≤ 3.
+30. Ans: π and 6π. Period of sin(kx) is 2π/|k|.
+31. Ans: -1. - 1 2 + ( - 1 2 ) = -1.
+32. Ans: π 3 , 2π 3 , 4π 3 , 5π 3 . tan x = ± √ 3 gives one root
+in every quadrant.
+33. Ans: Expand and use Pythagorean identities.
+1+2+csc2 +2+sec2 = 5+(1+cot2)+(1+tan2) =
+7 + tan2 + cot2.
+34. Ans: x2 a2 - y2 b2 = 1. Use sec2 θ - tan2 θ = 1.
+35. Ans: π 6 , π 3 . 2x = π 3 , 2π 3 =⇒ x = π 6 , π 3 .
+36. Ans: 0. cos(180◦ - θ) = - cos θ cancels pairs
+(20, 160) and (40, 140).
+37. Ans: 1. (sin2 θ -sin θ cos θ +cos2 θ)+sin θ cos θ =
+1.
+38. Ans: π 4 , 5π 4 . Divide by cos x ̸= 0: tan x = 1.
+39. Ans: cos x = sin
+(
+x + π 2 ) . Cosine is sine shifted
+left by π/2.
+40. Ans: 0, π 3 , 5π 3 . Replace sin2 x = 1 - cos2 x:
+(2 cos x - 1)(cos x - 1) = 0.
+41. Ans: Use a3 + b3 = (a + b)3 - 3ab(a + b). Set
+a = sin2 θ, b = cos2 θ with a + b = 1.
+42. Ans: Max 5, min -5. Write 5 sin(x + α) where
+cos α = 3/5, sin α = 4/5.
+43. Ans: 0, π 2 . Square: 1 + 2 sin x cos x = 1 =⇒
+sin x = 0 or cos x = 0; check signs to reject
+π, 3π/2.
+44. Ans: Compute both sides in terms of sin, tan.
+m2 - n2 = 4 tan θ sin θ; mn = tan2 θ - sin2 θ =
+tan2 θ sin2 θ.
+45. Ans: 4 solutions (including x = 0). Line y =
+x/10 hits y = 1 at x = 10 ≈ 3.18π; crosses at 0,
+once on (0, π), twice on (2π, 3π).
+46. Ans: Convert to sin, cos. Combines to
+sin3 θ-cos3 θ
+sin θ cos θ(sin θ-cos θ) = 1+sin θ cos θ sin θ cos θ .
+47. Ans:
+[ 3
+4 , 1
+]
+. Rewrite in u = cos2 x ∈ [0, 1]:
+u2 - u + 1 = (u - 1/2)2 + 3/4 ∈ [3/4, 1].
+48. Ans: Square and add the two expressions.
+(a cos θ + b sin θ)2 + (a sin θ - b cos θ)2 = a2 + b2.
+49. Ans:
+[
+0, π 3 ) ∪ ( 5π 3 , 2π ] . Read directly from the
+unit circle where x-coordinate > 1/2.
+50. Ans:
+[ π
+4 , 5π 4 ] . Points on the unit circle on or
+above the line y = x.
+51. Ans: 2. sin 3π 8 = cos π 8 and sin 7π 8 = sin π 8 ; two
+pairs sum to 1 + 1 = 2.
+52. Ans: x = nπ and x = (2n + 1) π 2 (n ∈ Z). Zero
+crossings on the unit circle.
+53. Ans: π 3 , 2π 3 , 4π 3 , 5π 3 . sin x = ±
+√
+2 .
+54. Ans: p2 -1 p2 +1 . sec θ - tan θ = 1/p; solve for
+sec θ = p2 +1 2p , tan θ = p2 -1 2p .
+55. Ans: Square both sides. sin2 x + cos2 x +
+2| sin x cos x| = 1 + 2| sin x cos x| ≥ 1.
+56. Ans:
+[ 1
+2 , 1
+]
+and
+[ 1
+4 , 1
+]
+. Use 1-2s2c2 and 1-3s2c2
+with 0 ≤ s2c2 ≤ 1 4 .
+57. Ans: π 6 , π 3 , 2π 3 , 5π 6 . 1 - 1 2 sin2(2x) = 5 8 =⇒
+sin2(2x) = 3 4 =⇒ sin 2x = ± √ 3 2 .
+58. Ans: AM–GM on positive terms. t + 1/t ≥ 2 for
+t = sin2 x > 0.
+59. Ans: No real solution. Maximum of sin x + cos x
+is
+√
+2 ≈ 1.414 < 2.
+60. Ans: π 4 , 3π 4 . By AM–GM, LHS ≥
+√
+2sin2 x+cos2 x = 2 √ 2, equality iff sin2 x =
+cos2 x = 1/2.
+61. Ans: 0. Boundedness forces sin x = sin y = 1,
+hence cos x = cos y = 0.
+62. Ans:
+√
+2. Square: 1 + 2| sin x cos x| ≤ 1 + 1 =
+2 =⇒ max
+√
+2.
+63. Ans: Use sin x + cos x ≤
+√
+2 < π 2 . cos(sin x) =
+sin
+( π
+2 - sin x
+)
+> sin(cos x) since π 2 - sin x >
+cos x and both lie in (-1, π/2 + 1).
+64. Ans: Exactly 1 (in (0, π/2)). On [0, π/2], cos x
+decreases from 1 to 0 while x increases from 0 to
+π/2; no solutions outside.
+65. Ans: 4. 1 sin2 x cos2 x = 4 sin2 (2x) ≥ 4, attained at
+x = π 4 .
+66. Ans: Defines cos θ = x and sin θ = y for any real
+angle θ. A right triangle cannot hold a 120◦ or
+-45◦ angle, but a point rotating on x2 + y2 = 1
+handles every real number.
+67. Ans: Every point (cos θ, sin θ) lies on x2 + y2 = 1.
+It is literally the equation of the unit circle.
+68. Ans: Reflection across the x-axis preserves x and
+negates y. Rotating clockwise by θ sends (x, y) to
+(x, -y).
+69. Ans: Squaring also solves sin x + cos x = -1.
+Squaring introduces extraneous roots where the
+sum is -1 instead of +1.
+70. Ans: Periodic modeling, Euler’s formula eiθ =
+cos θ + i sin θ, and trig substitutions. Integrals
+like
+∫ √
+1 - x2 dx and roots of unity rely directly
+on unit-circle trigonometry.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Evaluate sin 240◦, cos 300◦, and tan 150◦.
+2. If sin θ = - 4 5 in Quadrant IV, find cos θ and tan θ.
+3. Solve 2 cos2 x - cos x - 1 = 0 on [0, 2π).
+4. Prove sin θ 1-cos θ - cot θ = csc θ.
+5. Find the range and period of y = 2 - 5 sin(3x).
+6. Solve sin x + cos x = 1 on [0, 2π).
+7. Find the range of f (x) = cos2 x + sin4 x.
+8. (Mixed Review, Ch. 19) Convert 105◦ to radians.
+9. Solve sin x ≤ cos x on [0, 2π).
+10. Explain why sin x = x 10 has 7 real solutions using a graph sketch.
+Mastery Key: (1) -
+√
+2 , 1 2 , - 1√ 3 ; (2) 3 5 , - 4 3 ; (3) 0, 2π 3 , 4π 3 ; (4) Combine over sin θ(1 - cos θ); (5) Range [-3, 7],
+period 2π 3 ; (6) 0, π 2 ; (7) [ 3 4 , 1]; (8) 7π 12 ; (9) [0, π 4 ] ∪ [ 5π 4 , 2π); (10) Odd symmetry: 0 plus 3 positive and 3 negative
+crossings.
+MATHEMATICAL THINKING LAB
+Everything Vibrates in Sine Waves: Sound waves, alternating electricity, ocean tides, and even the
+orbit of planets are built by adding sine and cosine waves together (Fourier’s Theorem). Every time
+you hear a musical chord, your ear is physically decomposing a sum of sin(kx) curves!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Unit-circle fluency, boundedness traps (| sin x| ≤ 1), graphical root counting
+(sin x = kx), and quadratic-in-trig range problems appear routinely in ISI UGA/UGB.

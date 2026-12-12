@@ -1,0 +1,393 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 10 — Full Textbook Notes
+CHAPTER 10
+Binomial Theorem
+Binomial Expansion, Greatest Term, Pascal/Vandermonde/Hockey-Stick, Multinomial & Remainder Parity
+3 Vector Diagrams • 9-Part Sequence • 5 Must-Do UGB Proofs • 2 ISI Master Problems
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+The Binomial Theorem connects algebra to combinatorics: expanding (a + b)n produces coefficients
+(n r) that count subsets! In ISI B.Stat and B.Math, you will use Binomial identities (Pascal, Absorption,
+Vandermonde, Hockey-Stick), the Multinomial Theorem, remainder shortcuts, and conjugate-surd
+parity tricks.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. From Phase 1: Mathematical Induction (Chapter 03) proves
+the Binomial Theorem itself, while subset counting (Chapter 01) provides the combinatorial meaning
+of (n r).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: For any binomial sum in UGA/UGB, immediately classify it into one of four
+engines: (1) plug in x = ±1, i; (2) apply Absorption r(n r) = n(n-1 r-1) or differentiate/integrate (1 + x)n;
+(3) extract the coefficient of xk from a product like (1 + x)m(1 + x)n (Vandermonde); or (4) telescope
+via Pascal’s Identity (Hockey-Stick).
+
+@@SECTION@@THEOREM@@Theorem 10.1 (Binomial Theorem for n ∈ N). For all a, b ∈ R and n ∈ N:
+(a + b)n =
+n
+∑
+r=0
+(n
+r
+)
+an-rbr, General Term: Tr+1 =
+(n
+r
+)
+an-rbr.
+• Middle Term(s): If n is even, one middle term Tn/2+1; if n is odd, two middle terms T(n+1)/2 and
+T(n+3)/2.
+• Numerically Greatest Term: Find the largest integer r satisfying
+⏐⏐⏐⏐ Tr+1 Tr ⏐⏐⏐⏐ ≥ 1 ⇐⇒ n - r + 1 r ⏐⏐⏐⏐ b a ⏐⏐⏐⏐ ≥
+1.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). When you multiply (a + b)(a + b) · · · (a + b) (n
+brackets), forming an-rbr simply means choosing b from exactly r of the n brackets—which can be
+done in (n r) ways!
+Easy Warm-Up Example 10.1. Problem. Find the term independent of x in
+(
+x2 + 1 x )9 .
+Solution. Tr+1 = (9 r)(x2)9-r(x-1)r = (9 r)x18-3r. Set 18 - 3r = 0 =⇒ r = 6. Term = (9 6) = (9 3) = 84.
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 10: Binomial Theorem
+0 1 2 3 4 5 6 7 8 9 10
+r
+250C(10, r)
+Symmetry & Unique Middle Term C(10, 5) = 252 in (1 + x)10
+Figure 10.1: Symmetry & Unique Middle Term of Binomial Coefficients in (1 + x)10.
+Standard Example (Example 10.2 — UGA Level: Numerically Greatest Term)
+Problem: Find the numerically greatest term in (2 + 3x)9 when x = 1 2 .
+Solution: Compute ratio
+⏐⏐⏐ Tr+1 Tr ⏐⏐⏐ = 9-r+1 r · 3(1/2) 2 = 10-r r · 3 4 ≥ 1 =⇒ 30 - 3r ≥ 4r =⇒
+7r ≤ 30 =⇒ r ≤ 4.28. Thus r = 4 gives the greatest term: T5 =
+(9
+)
+25 ( 3 2 )4 = 126·2·81 =
+20,412.
+Challenging Example & Line-by-Line Proof (UGB Proof 10.1 — Binomial Theorem
+by Induction)
+
+@@SECTION@@PROOF@@Proof:
+1. Base (n = 1): (a + b)1 = a + b = (1 0 ) a1b0 + (1 1 ) a0b1. True.
+2. Hypothesis: Assume (a + b)k = ∑k r=0 (k r ) ak-rbr for some k ≥ 1.
+3. Step (n = k + 1): Multiply by (a + b):
+(a + b)k+1 = a
+k∑
+r=0
+(k
+r
+)
+ak-rbr + b
+k∑
+r=0
+(k
+r
+)
+ak-rbr =
+k∑
+r=0
+(k
+r
+)
+ak+1-rbr +
+k+1∑
+j=1
+( k
+j - 1
+)
+ak+1-j bj .
+1. Combine matching powers ak+1-rbr for 1 ≤ r ≤ k using Pascal’s Identity (k r ) +( k
+r-1
+)
+=
+(k+1
+r
+)
+:
+(a + b)k+1 = ak+1 +
+k∑
+r=1
+(k + 1
+r
+)
+ak+1-rbr + bk+1 =
+k+1∑
+r=0
+(k + 1
+r
+)
+ak+1-rbr.
+1. By PMI, the Binomial Theorem holds for all n ∈ N. ■
+Figure 10.1: Symmetry & Unique Middle Term of Binomial Coefficients in (1 + x)10.
+0 1 2 3 4 5 6 7 8 9 10
+k
+C(10; k)
+1 10
+10 1
+Symmetry & Unimodality of Binomial Coefficients C(10; k) (Peak at k = 5)
+Figure 10.2: Binomial Distribution Bell Profile and Symmetry (n r) = ( n n-r).
+Standard Example (UGA Level) 10.1 (Numerically Greatest Term). Problem. Find the numerically greatest
+term in (2 + 3x)9 when x = 1 2 .
+Solution. Compute the ratio:
+⏐⏐⏐⏐ Tr+1 Tr ⏐⏐⏐⏐ = 9 - r + 1 r · 3(1/2) 2 = 10 - r r · 3 4 ≥ 1 =⇒ 30 - 3r ≥ 4r =⇒ 7r ≤ 30 =⇒ r ≤ 4.28.
+Thus r = 4 gives the greatest term: T5 = (9 4)25 ( 3 2 )4 = 126 · 2 · 81 = 20,412.
+
+@@SECTION@@PROOF@@UGB Proof 10.1 (Binomial Theorem by Induction). 1. Base (n = 1): (a + b)1 = a + b = (1 0)a1b0 +
+(1 1)a0b1. True.
+2. Hypothesis: Assume (a + b)k = ∑k r=0 (k r)ak-rbr for some k ≥ 1.
+3. Step (n = k + 1): Multiply by (a + b):
+(a + b)k+1 = a
+k
+∑
+r=0
+(k
+r
+)
+ak-rbr + b
+k
+∑
+r=0
+(k
+r
+)
+ak-rbr =
+k
+∑
+r=0
+(k
+r
+)
+ak+1-rbr +
+k+1
+∑
+j=1
+( k
+j - 1
+)
+ak+1-jbj.
+4. Combine matching powers ak+1-rbr for 1 ≤ r ≤ k using Pascal’s Identity (k r) + ( k r-1) = (k+1 r ):
+(a + b)k+1 = ak+1 +
+k
+∑
+r=1
+(k + 1
+r
+)
+ak+1-rbr + bk+1 =
+k+1
+∑
+r=0
+(k + 1
+r
+)
+ak+1-rbr.
+5. By PMI, the Binomial Theorem holds for all n ∈ N.
+■
+ISI Exam Trap 10.1 (Index Shift (Tr vs. Tr+1)). The (r + 1)-th term carries br, NOT br+1! So the 5-th term
+has r = 4.
+
+@@SECTION@@EXERCISE@@Quick Practice 10.1. 1. Find the coefficient of x4 in (1 - 2x)7.
+(Answer: (7 4)(-2)4 = 35 × 16 = 560.)
+
+@@SECTION@@THEOREM@@Theorem 10.2 (Master Binomial Identities & Multinomial Expansion). Let Cr = (n r):
+1. Standard Sums: ∑n r=0 Cr = 2n; ∑n r=0(-1)rCr = 0; C0 + C2 + · · · = C1 + C3 + · · · = 2n-1.
+2. Absorption: r(n r) = n(n-1 r-1) and 1 r+1 (n r) = 1 n+1 (n+1 r+1).
+3. Vandermonde’s Identity: ∑k r=0 (m r )( n k-r) = (m+n k ), giving ∑n r=0 (n r)2 = (2n n ).
+4. Hockey-Stick Identity: ∑n k=r (k r) = (n+1 r+1).
+5. Multinomial Theorem: (x1 + · · · + xk)n = ∑r1+···+rk=n n! r1!···rk! xr1 1 · · · xrk k , having (n+k-1 k-1 ) distinct
+terms.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Every binomial sum proof uses one of three super-
+clean engines: (1) plug in x = ±1, (2) differentiate/integrate (1 + x)n (or use Absorption), or (3)
+compare coefficients of xk in a polynomial product!
+Easy Warm-Up Example 10.2. Problem. Find the remainder when 7100 is divided by 8.
+Solution. Write 7100 = (8 - 1)100 = ∑99 r=0 (100 r )8100-r(-1)r + (-1)100 = 8K + 1. Remainder is 1.
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 10: Binomial Theorem
+1 1
+1 2 1
+1 3 3 1
+1 4 6 4 1
+1 5 10 10 5 1
+Hockey-Stick Identity: C(1, 1) + C(2, 1) + C(3, 1) + C(4, 1) = 1 + 2 + 3 + 4 = 10 = C(5, 2)
+Figure 10.2: Pascal’s Triangle Highlighting the Hockey-Stick Identity ∑n k=r (k r ) = (n+1 r+1 ) .
+Standard Example (Example 10.4 — UGA Level)
+Problem: Find the coefficient of x2y3z in (2x - y + 3z)6 and the total number of
+distinct terms.
+Solution: Coefficient: 6! 2!3!1! (2)2(-1)3(3)1 = 60(4)(-1)(3) = -720. Total distinct
+terms (n = 6,k = 3):
+(6+3-1
+3-1
+)
+=
+(8
+)
+= 28.
+Challenging Example (Example 10.5 — UGB Bridge: Irrational Power Parity)
+Problem: Prove that the greatest integer ⌊(
+√
+3 + 1)2n⌋ is always an odd integer
+for every n ∈ N (and divisible by 2n when +1 is added).
+Solution: Let I + f = (
+√
+3 + 1)2n (I ∈ Z, 0 < f < 1) and f ′ = ( √ 3 - 1)2n. Since
+0 <
+√
+3 - 1 < 1, we have 0 <f ′ < 1. Adding both expansions cancels all odd powers
+of
+√
+3:
+I + f + f ′ = ( √ 3 + 1)2n + ( √ 3 - 1)2n = 2 n∑
+k=0
+(2n
+2k
+)
+3n-k = even integer!
+Since 0 < f + f ′ < 2 and f + f ′ is an integer, we MUST have f + f ′ = 1. Thus
+I = (even integer) - 1 = odd integer! Moreover, (
+√
+3 + 1)2n + ( √ 3 - 1)2n = (4 +
+√
+3)n + (4 - 2 √ 3)n = 2n[(2 + √ 3)n + (2 - √ 3)n], so I + 1 is divisible by 2n+1! ■
+Figure 10.3: Pascal’s Triangle Highlighting the Hockey-Stick Identity ∑n k=r (k r) = (n+1 r+1).
+Standard Example (UGA Level) 10.2. Problem. Find the coefficient of x2y3z in (2x - y + 3z)6 and the
+total number of distinct terms.
+Solution. Coefficient: 6! 2!3!1! (2)2(-1)3(3)1 = 60(4)(-1)(3) = -720. Total distinct terms (n = 6, k = 3):
+(6+3-1 3-1 ) = (8 2) = 28.
+Challenging Example (UGB Bridge) 10.1 (Irrational Power Parity). Problem. Prove that the greatest integer⌊
+(
+√
+3 + 1)2n
+⌋
+is always an odd integer for every n ∈ N (and divisible by 2n+1 when +1 is added).
+Solution. Let I + f = (
+√
+3 + 1)2n (I ∈ Z, 0 < f < 1) and f ′ = ( √ 3 - 1)2n. Since 0 < √ 3 - 1 < 1, we
+have 0 < f ′ < 1. Adding both expansions cancels all odd powers of √ 3:
+I + f + f ′ = ( √ 3 + 1)2n + ( √ 3 - 1)2n = 2 n ∑
+k=0
+(2n
+2k
+)
+3n-k = even integer!
+Since 0 < f + f ′ < 2 and f + f ′ is an integer, we MUST have f + f ′ = 1. Thus I = (even integer) - 1 =
+odd integer! Moreover, (
+√
+3 + 1)2n + ( √ 3 - 1)2n = (4 + 2 √ 3)n + (4 - 2 √ 3)n = 2n[ (2 + √ 3)n + (2 -√
+3)n] , where (2 + √ 3)n + (2 - √ 3)n = 2 ∑k ( n 2k)2n-2k3k is even, so I + 1 is divisible by 2n+1! ■
+
+@@SECTION@@PROOF@@UGB Proof 10.2 (Weighted Sums: ∑ r(n r) = n2n-1 & ∑ r2(n r) = n(n + 1)2n-2). 1. Differentiate (1 + x)n =
+∑n r=0 (n r)xr: n(1 + x)n-1 = ∑n r=1 r(n r)xr-1. Setting x = 1 gives ∑n r=0 r(n r) = n2n-1.
+2. Multiply by x: nx(1 + x)n-1 = ∑n r=1 r(n r)xr. Differentiate again:
+n(1 + x)n-1 + n(n - 1)x(1 + x)n-2 =
+n
+∑
+r=1
+r2
+(n
+r
+)
+xr-1.
+3. Set x = 1: ∑n r=0 r2(n r) = n2n-1 + n(n - 1)2n-2 = n2n-2[2 + (n - 1)] = n(n + 1)2n-2.
+■
+
+@@SECTION@@PROOF@@UGB Proof 10.3 (Vandermonde’s Identity: ∑n r=0 (n r)2 = (2n n )). 1. Consider the identity (1 + x)n(1 +
+x)n = (1 + x)2n.
+2. Coefficient of xn on RHS is (2n n ).
+3. On LHS,
+(
+∑n r=0 (n r)xr) ( ∑n j=0 (n j )xj ) gives xn whenever j = n - r, with coefficient ∑n r=0 (n r)( n n-r) =
+∑n r=0 (n r)2.
+4. Equating coefficients of xn yields ∑n r=0 (n r)2 = (2n n ).
+■
+
+@@SECTION@@PROOF@@UGB Proof 10.4 (Hockey-Stick Identity: ∑n k=r (k r) = (n+1 r+1)). Proof (Telescoping via Pascal’s Identity).
+1. Note (r r) = 1 = (r+1 r+1), and for k ≥ r + 1, Pascal’s Identity gives (k r) = (k+1 r+1) - ( k r+1).
+2. Summing from k = r to n:
+(r + 1
+r + 1
+)
++
+[(r + 2
+r + 1
+)
+-
+(r + 1
+r + 1
+)]
++ · · · +
+[(n + 1
+r + 1
+)
+-
+( n
+r + 1
+)]
+=
+(n + 1
+r + 1
+)
+.
+■
+ISI Exam Trap 10.2 (Negative Remainders). 599 = (6 - 1)99 = 6K - 1 does NOT have remainder -1!
+Rewrite 6K - 1 = 6(K - 1) + 5, so the remainder is 5.
+
+@@SECTION@@EXERCISE@@Quick Practice 10.2. 1. Compute ∑10 r=0 (10 r ) 2 in closed form.
+2. Find the remainder when 230 is divided by 7.
+(Answers: 1. (20 10); 2. 230 = 810 = (7 + 1)10 ≡ 1 (mod 7).)
+ISI Past-Year Pattern Master Problem 10.1 (ISI UGA/UGB Pattern — Alternating Reciprocal Binomial Sum).
+Problem. Evaluate the alternating sum Sn = ∑n r=0 (-1)r r + 1 (n r) and prove your answer both by Absorption
+and by Integration.
+Solution.
+Method 1 (Absorption). Use 1 r+1 (n r) = 1 n+1 (n+1 r+1):
+Sn = 1 n + 1 n ∑ r=0 (-1)r (n + 1 r + 1 ) = - 1 n + 1 n+1 ∑ j=1 (-1)j (n + 1 j ) = - 1 n + 1 [ (1 - 1)n+1 - 1 ] = 1 n + 1.
+Method 2 (Integration). Integrate (1 - x)n = ∑n r=0(-1)r(n r)xr from x = 0 to x = 1:
+∫ 1
+(1 - x)n dx =
+[
+- (1 - x)n+1
+n + 1
+]1
+= 1 n + 1 = n ∑ r=0 (-1)r r + 1 (n r ) .■
+ISI Past-Year Pattern Master Problem 10.2 (ISI UGB Pattern — Roots-of-Unity Filter on Binomial Sums).
+Problem. For a positive integer n, evaluate the every-third-term binomial sum S = (n 0) + (n 3) + (n 6) + · · ·
+in closed form.
+Solution. Let ω = e2πi/3 = - 1 2 + i
+√
+2 be a primitive cube root of unity, so 1 + ω + ω2 = 0 and ω3 = 1.
+Notice that for any integer r ≥ 0:
+1 + ωr + ω2r =
+{
+3, if 3 | r,
+0, if 3 ∤ r.
+Summing (1 + x)n at x = 1, ω, ω2:
+(1 + 1)n + (1 + ω)n + (1 + ω2)n =
+n
+∑
+r=0
+(n
+r
+)
+(1 + ωr + ω2r) = 3S.
+Since 1 + ω = -ω2 = eiπ/3 and 1 + ω2 = -ω = e-iπ/3, we have (1 + ω)n + (1 + ω2)n = einπ/3 +
+e-inπ/3 = 2 cos ( nπ 3 ) . Therefore:
+S =
+2n + 2 cos
+( nπ
+)
+3 .
+
+@@SECTION@@THEOREM@@10.3 Chapter 10 Graded Exercises & Complete Solutions
+Easy
+1. Find the middle term of (2x - 1/x)6.
+2. Evaluate ∑8 r=0(-1)r(8 r).
+Medium (ISI UGA Level)
+3. Evaluate ∑n r=0 (n r) r + 1.
+4. Find the remainder when 350 is divided by 10.
+Hard (ISI UGB Level)
+5. Prove that ∑n r=1 r(n r)2 = n(2n-1 n-1 ).
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 10 Exercises
+1. T4 = (6 3)(2x)3(-1/x)3 = 20(8)(-1) = -160.
+2. (1 - 1)8 = 0.
+3. Absorption: 1 n+1 ∑n r=0 (n+1 r+1) = 2n+1 - 1 n + 1 .
+4. 350 = 925 = (10 - 1)25 = 10K - 1 =⇒ remainder 9.
+5. Using r(n r) = n(n-1 r-1), LHS = n ∑n r=1 (n-1 r-1)( n n-r) = n(2n-1 n-1 ) by Vandermonde! ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: Tr+1 = (n r)an-rbr; ∑ (n r) = 2n; ∑ r(n r) = n2n-1; ∑ (n r)2 = (2n n ); ∑n k=r (k r) = (n+1 r+1).

@@ -1,0 +1,825 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 02 — Full Textbook Notes
+CHAPTER 2
+Real Number System
+Classification, Decimals, Field & Order Axioms, Modulus, Bounds, Completeness & Density
+Phase 1 • Chapter 02 • 10 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+The real number line R is the stage on which all of algebra, calculus, and probability unfold. In this
+chapter, we move from decimal representations and rational–irrational arithmetic to rigorous proof
+techniques: contradiction proofs of irrationality, order axioms, the wavy-curve method, absolute value
+geometry, and the deep completeness properties (sup, inf, Archimedean Property, and Density of Q)
+that distinguish R from Q.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Set notation, intervals on R, and basic divisibil-
+ity/prime factorization from Chapter 01.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: On UGA, rational inequalities (Wavy Curve), modulus distance equations/minima
+(|x - a| + |x - b|), and sup / inf of sequence-defined sets appear almost every year. On UGB, irrational-
+ity proofs by contradiction (√p, √ 2 + √ 3), Triangle Inequality manipulations, and Archimedean/Density
+arguments are core proof templates that recur in Real Analysis (Phase 6). Always state gcd(p, q) = 1
+explicitly and verify equality conditions in every inequality!
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 2: Real Number System
+PHASE 1 • CHAPTER 02
+Real Number System
+Classification, Decimals, Field & Order Axioms, Modulus, Bounds, Complete-
+ness & Density
+10 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+The real number line R is the stage on which all of algebra, calculus, and probability
+unfold. In this chapter, we move from decimal representations and rational–irrational
+arithmetictorigorousprooftechniques: contradictionproofsofirrationality, orderax-
+ioms,thewavy-curvemethod,absolutevaluegeometry,andthedeepcompletenessprop-
+erties(sup, inf,ArchimedeanProperty,andDensityof Q)thatdistinguish R from Q.
+Conceptual Architecture of Chapter 02: Real Number System
+1. Number Hierarchy
+⊂ ⊂ ⊂ ⊂
+Rationals & Irrationals
+2. Decimal Forms
+Terminating (q = 2m5n),
+Recurring ↔ p/q,
+Non-recurring
+3. Field & R I Ops
+Field Axioms,
+r ± i, r · i (r 0),
+0 ·
+√
+2 Trap
+4. Order & Ineq.
+Trichotomy, Transitivity,
+Sign-Flip (c < 0),
+Square x2 ≥ 0
+5. Modulus & Distance
+|x|,
+√
+x2 = |x|, |x - y|,
+Triangle & Reverse
+Triangle Inequalities
+6. Bounds, Sup, Inf & Density
+Upper/Lower Bounds,
+supS, infS, Completeness,
+Density of  in
+7. ISI UGB Must-Do Proofs
+Irrationality of √ p ,
+Triangle Ineq., Density,
+x + 1 x ≥ 2 & Order Proofs
+Direct Foundation for: Inequalities (Ch. 9)    Sequences (Ch. 30)    Limits & Continuity (Ch. 31)    Calculus Bounds
+Figure2.1: Chapter02ConceptualRoadmap: RealNumberSystem.
+
+@@SECTION@@THEOREM@@2.1 Classification & Decimal Representation of Real Num-
+bers
+Figure 2.1: Chapter 02 Conceptual Roadmap: Real Number System.
+
+@@SECTION@@THEOREM@@Theorem 2.1 (Terminating Decimal Criterion). Every real number is either rational (Q = {p/q : p, q ∈
+Z, q > 0, gcd(p, q) = 1}) or irrational (R \ Q). In terms of decimal expansions:
+1. Rational ⇐⇒ Decimal expansion is either terminating or non-terminating repeating.
+2. Irrational ⇐⇒ Decimal expansion is non-terminating and non-repeating.
+3. Terminating Criterion: A reduced fraction p/q (gcd(p, q) = 1, q > 0) has a terminating decimal
+expansion if and only if q = 2m · 5n for some m, n ∈ W. Moreover, it terminates after exactly
+max(m, n) decimal places.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Because base-10 decimals have denominators 10k = 2k · 5k, a fraction can only
+be scaled into a power of 10 if its reduced denominator uses no primes other than 2 and 5. Any stray
+prime like 3 or 7 forces long division to cycle forever.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 2: Real Number System
+
+@@SECTION@@THEOREM@@Formal Definition & Theorem (Theorem 2.1 — Terminating Decimal Criterion)
+Everyrealnumberiseither rational (Q = {p/q : p, q ∈ Z, q > 0, gcd(p, q) = 1})or
+irrational (R \ Q). Intermsofdecimalexpansions:
+1. Rational ⇐⇒ Decimal expansion is either terminating or non-
+terminating repeating.
+2. Irrational ⇐⇒ Decimal expansion is non-terminating and non-
+repeating.
+3. Terminating Criterion: Areducedfraction p/q (gcd(p, q) = 1, q > 0)hasa
+terminatingdecimalexpansion if and only if q = 2m · 5n forsome m, n ∈ W.
+Moreover,itterminatesafterexactlymax(m, n) decimalplaces.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Becausebase-10decimalshavedenominators 10k = 2k · 5k,afractioncanonlybe
+scaledintoapowerof 10 ifitsreduceddenominatorusesnoprimesotherthan 2
+and 5. Anystrayprimelike 3 or 7 forceslongdivisiontocycleforever.
+-2 -1 0 1 2 3
+√
+-3 2
+√
+2 ≈ 1.414
+e ≈ 2.718
+π ≈ 3.142
+The Real Number Line : Every Point Corresponds to a Unique Rational ( ) or Irrational ( )
+Figure2.2: RealNumberLine&NestedInclusion N ⊂ W ⊂ Z ⊂ Q ⊂ R.
+Easy Warm-Up Example (Example 2.1)
+Problem: Withoutlongdivision,checkwhether 9 40 and 5 12 terminate.
+Solution:
+• 9 40 isreduced; 40 = 23 ·51 usesonly 2 and 5 =⇒ Terminating (aftermax(3, 1) =
+3 decimalplaces: 0.225).
+• 5 12 isreduced; 12 = 22 · 3 containsprime 3 =⇒ Non-terminating repeating
+(0.416).
+Figure 2.2: Real Number Line & Nested Inclusion N ⊂ W ⊂ Z ⊂ Q ⊂ R.
+Easy Warm-Up Example 2.1. Problem. Without long division, check whether 9 40 and 5 12 terminate.
+Solution.
+• 9 40 is reduced; 40 = 23 · 51 uses only 2 and 5 =⇒ Terminating (after max(3, 1) = 3 decimal
+places: 0.225).
+• 5 12 is reduced; 12 = 22 · 3 contains prime 3 =⇒ Non-terminating repeating (0.416).
+Standard Example (UGA Level) 2.1. Problem. Convert x = 2.145 into a reduced fraction p/q, and decide
+if 63 420 terminates.
+Solution.
+• Let x = 2.1454545 . . .. Multiply by 10: 10x = 21.4545 . . . (1). Multiply (1) by 100: 1000x =
+2145.4545 . . . (2). Subtract (1) from (2): 990x = 2124 =⇒ x = 2124 990 = 118 55 .
+• Always reduce first! 63 420 = 3 20 . Since 20 = 22 · 51, it terminates (0.15).
+Challenging Example (UGB Bridge) 2.1. Problem. Prove that 0.9 = 1, and explain why Champernowne’s
+constant x = 0.12345678910111213 . . . is irrational.
+Solution.
+Real Number x 2 ℝ
+Can x = p=q with p; q 2 ℤ; gcd(p; q) = 1?
+YES: Rational (x 2 ℚ)
+Check prime factors of q
+NO: Irrational (x 2 ℝ ∖ ℚ)
+Non-terminating, non-repeating
+(e.g.,
+p
+2 ; ¼; e)
+q = 2m5n
+Terminates in exact
+max(m; n) decimals
+q has prime p ∉
+©
+2; 5
+ª
+Non-terminating
+periodic decimal
+Decision Flowchart for Real Number Decimal Classification
+Figure 2.3: Decision Flowchart for Decimal Classification (Terminating, Repeating, Irrational).
+• Let y = 0.999 · · · =⇒ 10y = 9.999 . . .. Subtracting gives 9y = 9 =⇒ y = 1. (Equivalently, as a
+convergent geometric series, ∑∞ k=1 9 10k = 0.9 1-0.1 = 1.)
+• Suppose x were rational with repeating block of length L ≥ 1 starting after some finite prefix.
+Eventually, the positive integer 102L appears in the decimal expansion after the non-repeating
+prefix, producing 2L consecutive zeros. In any eventually periodic decimal with period L, a
+block of 2L consecutive zeros forces the repeating block itself to be all zeros, which would mean
+x terminates—contradicting the fact that infinitely many non-zero digits appear in x. Thus
+x /∈ Q.
+
+@@SECTION@@PROOF@@UGB Proof 2.1 (Theorem 2.1 — Exact Terminating Decimal Criterion). Statement: A reduced fraction
+p/q (p, q ∈ Z, q > 0, gcd(p, q) = 1) terminates in base 10 if and only if q = 2m5n (m, n ∈ W), and in
+that case it terminates after exactly k = max(m, n) decimal places.
+
+@@SECTION@@PROOF@@Proof Method: Direct Bidirectional Proof using Euclid’s Lemma.
+1. ( =⇒ ): Suppose p/q with gcd(p, q) = 1 terminates after k ∈ W decimal places.
+2. Then p/q = N/10k for some integer N ∈ Z, so p · 10k = N · q. (Clear denominators)
+3. Thus q | p · 10k. Since gcd(p, q) = 1, Euclid’s Lemma gives q | 10k = 2k5k.
+4. Hence every prime factor of q must be 2 or 5, so q = 2m5n for some m, n ∈ W with m ≤ k and
+n ≤ k, whence k ≥ max(m, n).
+5. (⇐=): Conversely, suppose q = 2m5n with gcd(p, q) = 1, and set k = max(m, n).
+6. Multiply numerator and denominator by 2k-m5k-n ∈ N:
+p
+q = p · 2k-m5k-n 2k5k = M 10k , where M = p · 2k-m5k-n ∈ Z.
+This proves p/q terminates after at most k decimal places.
+7. Exactness of k = max(m, n): If k = 0, then m = n = 0 and q = 1, so p/q = p is an integer (0
+decimal places). Now assume k ≥ 1. To prove p/q does not terminate in fewer than k places, it
+suffices to verify 10 ∤ M:
+• If m ≥ n, then k = m ≥ 1 and M = p · 5m-n. Since 2 | q and gcd(p, q) = 1, we have 2 ∤ p;
+clearly 2 ∤ 5m-n, so 2 ∤ M, and therefore 10 ∤ M.
+• If n > m, then k = n ≥ 1 and M = p · 2n-m. Since 5 | q and gcd(p, q) = 1, we have 5 ∤ p;
+clearly 5 ∤ 2n-m, so 5 ∤ M, and therefore 10 ∤ M.
+8. Because 10 ∤ M, the k-th decimal digit of M/10k is non-zero, proving p/q terminates after exactly
+max(m, n) decimal places.
+■
+ISI Exam Trap 2.1 (Checking Denominator Before Reducing). Looking at 21 120 , 120 = 23 · 3 · 5 has a factor
+of 3, so students wrongly say “repeating.” Always cancel gcd(21, 120) = 3 first: 21 120 = 7 40 , which
+terminates!
+
+@@SECTION@@EXERCISE@@Quick Practice 2.1. 1. Express 0.27 in lowest terms.
+2. After how many decimal places does 13 160 terminate?
+3. Write one irrational number strictly between 0.5 and 0.501.
+(Answers: 1. 3/11; 2. 160 = 25 · 51 =⇒ 5 places; 3. e.g., 0.50010010001 . . ..)
+
+@@SECTION@@THEOREM@@Definition 2.1 (Field Axioms & Q/I Rules). (R, +, ·) is a field: both + and · satisfy closure, associativity,
+commutativity, identities (0 and 1), inverses (-a for all a; a-1 for a ̸= 0), and distributivity a(b + c) =
+ab + ac. For r ∈ Q and s, s1, s2 ∈ R \ Q:
+• r ± s is always irrational.
+• r · s and r/s are always irrational provided r ̸= 0 (if r = 0, 0 · s = 0 ∈ Q!).
+• s1 ± s2, s1s2, s1/s2 can be either rational or irrational.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. A rational number is like clear water and an irrational number is like ink:
+adding a drop of ink to water always colors it (irrational)—unless you multiply by zero, which wipes
+the entire glass empty! Mixing two inks (s1 and s2) can cancel out (like
+√
+2 + (-
+√
+2) = 0) or stay
+colored.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 2: Real Number System
+
+@@SECTION@@THEOREM@@Formal Definition (Definition 2.1 — Field Axioms & Q/I Rules)
+(R, +, ·) isa field:both + and · satisfyclosure,associativity,commutativity,identi-
+ties(0 and 1),inverses(-a forall a; a-1 for a ⁄= 0),anddistributivity a(b+c) = ab+ac.
+For r ∈ Q and s ∈ R \ Q:
+• r ± s is always irrational.
+• r · s and r/s are always irrational provided r ⁄= 0 (if r = 0, 0 · s = 0 ∈ Q!).
+• s1 ± s2, s1s2, s1/s2 canbe either rational or irrational.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Arationalnumberislikeclearwaterandanirrationalnumberislikeink: adding
+adropofinktowateralwayscolorsit(irrational)—unlessyoumultiplybyzero,
+whichwipestheentireglassempty! Mixingtwoinks(s1 and s2)cancancelout
+(like
+√
+2 + (-
+√
+2) = 0)orstaycolored.
+Quick Visual Rules: Operations Between Rationals (r) and Irrationals (i)
+Always Rational ( )
+r1 + r2
+r1 - r2
+r1 · r2
+r1/r2 (r2 0)
+Closed under +, - , × , ÷
+Always Irrational ( )
+r + i,  r - i
+r · i  (ONLY if r 0!)
+r/i  (ONLY if r 0!)
+TRAP: 0 ·
+√
+2 = 0 ∈ !
+Can Be EITHER!
+i1 + i2,  i1 - i2
+i1 · i2,  i1/i2
+√
+2 ·
+√
+2 = 2 ∈
+√
+2 ·
+√
+3 =
+√
+Figure2.4: Rational–IrrationalOperationsMatrix(highlightingthezero-multipliertrap).
+Easy Warm-Up Example (Example 2.4)
+Problem: ClassifyeachresultasRationalorIrrational: (a) 5 +
+√
+3,(b) 0 ·
+√
+7,(c)
+(2 +
+√
+5) + (4 -
+√
+5).
+Solution:
+• (a)Non-zerorational + irrational =⇒ Irrational.
+• (b) 0 ·
+√
+7 = 0 =⇒ Rational!
+• (c) (2 +
+√
+5) + (4 -
+√
+5) = 6 =⇒ Rational.
+Figure 2.4: Rational–Irrational Operations Matrix (highlighting the zero-multiplier trap).
+Easy Warm-Up Example 2.2. Problem. Classify each result as Rational or Irrational: (a) 5 +
+√
+3, (b)
+0 ·
+√
+7, (c) (2 +
+√
+5) + (4 -
+√
+5).
+Solution.
+• (a) Non-zero rational + irrational =⇒ Irrational.
+• (b) 0 ·
+√
+7 = 0 =⇒ Rational!
+• (c) (2 +
+√
+5) + (4 -
+√
+5) = 6 =⇒ Rational.
+Standard Example (UGA Level) 2.2. Problem. If a, b ∈ Q satisfy a + b
+√
+3 = 5 - 2
+√
+3, prove that a = 5
+and b = -2.
+Solution. Rearrange: (a - 5) = -(b + 2)
+√
+3. If b + 2 ̸= 0, we can divide to get
+√
+3 = - a-5 b+2 ∈ Q,
+contradicting the irrationality of
+√
+3. Thus b + 2 = 0 =⇒ b = -2, which forces a - 5 = 0 =⇒ a = 5.
+Challenging Example (UGB Bridge) 2.2. Problem. Prove that there exist two irrational numbers a, b ∈
+R \ Q such that ab ∈ Q.
+Solution. (Classic Non-Constructive Existence Proof): Consider x =
+√
+√
+. By the Law of Excluded
+Middle, either x ∈ Q or x /∈ Q:
+• Case 1 (x ∈ Q): Choose a =
+√
+2 and b =
+√
+2. Both are irrational and ab = x ∈ Q.
+• Case 2 (x /∈ Q): Choose a =
+√
+√
+(irrational by Case 2 assumption) and b =
+√
+2 (irrational).
+Then
+ab =
+(√
+√
+)√ 2
+=
+√
+√
+2·
+√
+=
+√
+= 2 ∈ Q.
+In either case, such irrationals a, b exist. ■
+
+@@SECTION@@PROOF@@UGB Proof 2.2 (Irrationality of √p for Any Prime p (Covers √ 2, √ 3, √ 5, . . .)). Statement: For every
+prime p, √p /∈ Q.
+
+@@SECTION@@PROOF@@Proof Method: Proof by Contradiction using Euclid’s Lemma.
+1. Suppose, for the sake of contradiction, that √p ∈ Q. Then √p = a b for integers a, b ∈ Z with
+b > 0 and gcd(a, b) = 1. (Reduced fraction)
+2. Squaring both sides gives p = a2 b2 , so a2 = pb2. (1)
+3. Thus p | a2. Since p is prime, Euclid’s Lemma gives p | a. (Prime divisibility)
+4. Write a = pk for some k ∈ Z, and substitute into (1): (pk)2 = pb2 =⇒ p2k2 = pb2 =⇒ b2 =
+pk2.
+5. Thus p | b2, and since p is prime, Euclid’s Lemma gives p | b.
+6. Hence p divides both a and b, so gcd(a, b) ≥ p > 1, contradicting gcd(a, b) = 1. (Contradiction)
+7. Therefore, √p is irrational.
+■
+
+@@SECTION@@PROOF@@UGB Proof 2.3 (Irrationality of 2 + 3
+√
+5 and
+√
+2 +
+√
+3). Proof Method: Proof by Contradiction (Isolating
+the Radical).
+1. Part (a) — 2 + 3
+√
+5 /∈ Q: Suppose 2 + 3
+√
+5 = r ∈ Q.
+2. Isolate the radical:
+√
+5 = r-2 3 .
+3. Since Q is closed under subtraction and division by non-zero rationals (3 ̸= 0), the RHS is
+rational, forcing
+√
+5 ∈ Q—contradicting UGB Proof 2.2 (with prime p = 5). Hence 2 + 3
+√
+5 /∈ Q.
+4. Part (b) —
+√
+2 +
+√
+3 /∈ Q: Suppose
+√
+2 +
+√
+3 = r ∈ Q.
+5. Square both sides: 2 + 3 + 2
+√
+6 = r2 =⇒ √ 6 = r2-5 2 ∈ Q.
+6. Write
+√
+6 = a/b with a, b ∈ Z, b > 0, gcd(a, b) = 1. Then a2 = 6b2 =⇒ 2 | a2 =⇒ 2 | a (as 2 is
+prime).
+7. Set a = 2k (k ∈ Z): 4k2 = 6b2 =⇒ 2k2 = 3b2 =⇒ 2 | 3b2. Since gcd(2, 3) = 1, Euclid’s Lemma
+gives 2 | b2 =⇒ 2 | b.
+8. Thus 2 | gcd(a, b), contradicting gcd(a, b) = 1. Hence
+√
+2 +
+√
+3 is irrational.
+■
+ISI Exam Trap 2.2 (Applying Euclid’s Lemma to Composite Numbers). “4 | a2 =⇒ 4 | a” is FALSE (take
+a = 2: 4 | 4 but 4 ∤ 2). That is why the irrationality proof requires a prime divisor p.
+
+@@SECTION@@EXERCISE@@Quick Practice 2.2. 1. Prove that 5 - 2
+√
+7 is irrational.
+2. Give two irrational numbers whose product is 6.
+(Answers: 1. Isolate
+√
+7 = (5 - r)/2 ∈ Q, contradiction; 2. e.g.,
+√
+2 and
+√
+18.)
+
+@@SECTION@@THEOREM@@Definition 2.2 (Order Axioms). For all a, b, c ∈ R:
+• Trichotomy: Exactly one of a < b, a = b, a > b holds.
+• Transitivity: a < b and b < c =⇒ a < c.
+• Addition: a < b =⇒ a + c < b + c.
+• Multiplication: a < b, c > 0 =⇒ ac < bc; a < b, c < 0 =⇒ ac > bc (Sign Flip!).
+• Squares: x2 ≥ 0 for all x ∈ R, with x2 = 0 ⇐⇒ x = 0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Multiplying by -1 flips the entire real line like a mirror around 0: the number
+further to the right lands further to the left, reversing every inequality.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 2: Real Number System
+
+@@SECTION@@EXERCISE@@Quick Practice 2.2
+1. Provethat 5 - 2
+√
+7 isirrational.
+2. Givetwoirrationalnumberswhoseproductis 6.
+(Answers: 1. Isolate
+√
+7 = (5 - r)/2 ∈ Q, contradiction; 2. e.g.,
+√
+2 and
+√
+18.)
+
+@@SECTION@@THEOREM@@2.3 Order Axioms, Wavy Curve Method & Elementary Inequal-
+ities
+
+@@SECTION@@THEOREM@@Formal Definition (Definition 2.2 — Order Axioms)
+Forall a, b, c ∈ R:
+• Trichotomy: Exactlyoneof a < b, a = b, a > b holds.
+• Transitivity: a < b and b < c =⇒ a < c.
+• Addition: a < b =⇒ a + c < b + c.
+• Multiplication: a < b, c > 0 =⇒ ac < bc;\quad a < b, c < 0 =⇒ ac > bc (Sign
+Flip!).
+• Squares: x2 ≥ 0 forall x ∈ R,with x2 = 0 ⇐⇒ x = 0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Multiplying by -1 flips the entire real line like a mirror around 0: the number
+furthertotherightlandsfurthertotheleft,reversingeveryinequality.
+Why Multiplying by a Negative Number Reverses an Inequality (a < b ⇒ - a > -b)
+a = 1.5 b = 3.5
+Original: a < b (a is left of b)
+-a = -1.5-b = -3.5
+Reflected across 0: -b < -a (i.e., -a > -b!)
+Figure2.5: GeometricReflectionExplainingWhyMultiplyingbyaNegativeFlipsInequalities.
+Figure 2.5: Geometric Reflection Explaining Why Multiplying by a Negative Flips Inequalities.
+Easy Warm-Up Example 2.3. Problem. Solve 7 - 2x ≤ 13.
+Solution. Subtract 7: -2x ≤ 6. Divide by -2 (flip sign!): x ≥ -3, i.e., x ∈ [-3, ∞).
+Standard Example (UGA Level) 2.3. Problem. Solve (x - 1)2(x + 2) x - 3 ≤ 0 using the Wavy Curve Method.
+Solution. Critical points: x = -2 (odd multiplicity 1), x = 1 (even multiplicity 2), x = 3 (denominator,
+odd multiplicity 1). Signs from right to left: (3, ∞) : +, (1, 3) : -, (-2, 1) : -, (-∞, -2) : +. We
+want ≤ 0: include [-2, 3) (note x = 1 is inside and makes the numerator 0; exclude x = 3 where the
+denominator vanishes). Solution: [-2, 3).
+Challenging Example (UGB Bridge) 2.3. Problem. Prove BOTH of the following fundamental inequalities
+together with their exact equality conditions:
+(a) For all a, b, c ∈ R: (a + b + c)2 ≥ 3(ab + bc + ca).
+(b) For all a, b, c > 0: a b + b c + c a ≥ 3.
+Solution.
+Part (a). Expand LHS - RHS and complete squares:
+(a + b + c)2 - 3(ab + bc + ca) = a2 + b2 + c2 - ab - bc - ca = 1 2 [ (a - b)2 + (b - c)2 + (c - a)2 ] ≥ 0.
+Hence (a + b + c)2 ≥ 3(ab + bc + ca). Since a sum of real squares vanishes if and only if each square
+is zero, equality holds if and only if a = b = c.
+Part (b). First establish the elementary algebraic identity for any u, v, w > 0:
+u3 + v3 + w3 - 3uvw = (u + v + w)(u2 + v2 + w2 - uv - vw - wu)
+= 1 2 (u + v + w) [ (u - v)2 + (v - w)2 + (w - u)2 ] ≥ 0,
+since u + v + w > 0 and each squared term is ≥ 0, with equality iff u = v = w. Now set u = (a/b)1/3,
+v = (b/c)1/3, and w = (c/a)1/3 (all strictly positive since a, b, c > 0). Notice uvw = ( a b · b c · c a )1/3 = 1,
+so:
+a
+b + b c + c a - 3 = u3 + v3 + w3 - 3uvw ≥ 0 =⇒ a b + b c + c a ≥ 3.
+Equality holds iff u = v = w ⇐⇒ a b = b c = c a . Since the product of these three equal positive ratios is
+1, each ratio must equal 1, so equality holds if and only if a = b = c. ■
+
+@@SECTION@@PROOF@@UGB Proof 2.4 (x + 1 x ≥ 2 & a2 + b2 + c2 ≥ ab + bc + ca). Proof Method: Completing the Square
+(Non-Negativity of Real Squares).
+1. Part (a) (x > 0): Since x > 0, √x is real and strictly positive.
+2.
+(√x - 1√x )2 ≥ 0. (Square of a real number is non-negative)
+3. Expanding gives x - 2 + 1 x ≥ 0 =⇒ x + 1 x ≥ 2, with equality iff √x = 1√x ⇐⇒ x = 1.
+4. Part (b) (a, b, c ∈ R): Rewrite the difference as a half-sum of squares:
+a2 + b2 + c2 - (ab + bc + ca) = 1 2 [ (a - b)2 + (b - c)2 + (c - a)2 ] .
+5. Since each square is ≥ 0, their sum is ≥ 0, giving a2 + b2 + c2 ≥ ab + bc + ca, with equality iff
+a - b = b - c = c - a = 0 ⇐⇒ a = b = c.
+■
+ISI Exam Trap 2.3 (Cross-Multiplying an Inequality by an Unknown Denominator). Never write 1 x < 2 =⇒
+1 < 2x! You don’t know if x is positive or negative. Always move everything to one side: 1-2x x < 0,
+then use Wavy Curve!
+
+@@SECTION@@EXERCISE@@Quick Practice 2.3. 1. Solve x-4 x+1 ≥ 0.
+2. What is the minimum value of x + 4 x for x > 0?
+(Answers: 1. (-∞, -1) ∪ [4, ∞); 2. 4, attained at x = 2.)
+
+@@SECTION@@THEOREM@@Definition 2.3 (Modulus).
+|x| =
+{
+x, x ≥ 0,
+-x, x < 0.
+Equivalently, |x| =
+√
+x2.
+Geometrically, |x - a| is the distance between x and a on the real number line.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Read |x - 3| ≤ 2 out loud as: “All points x within distance 2 of the center 3.”
+Instantly you see [1, 5] without doing any messy casework!
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 2: Real Number System
+
+@@SECTION@@EXERCISE@@Quick Practice 2.3
+1. Solve x-4 x+1 ≥ 0.
+2. Whatistheminimumvalueof x + 4 x for x > 0?
+(Answers: 1. (-∞, -1) ∪ [4, ∞); 2. 4, attained at x = 2.)
+
+@@SECTION@@THEOREM@@2.4 Modulus (Absolute Value), Distance & Triangle Inequal-
+ities
+
+@@SECTION@@THEOREM@@Formal Definition (Definition 2.3 — Modulus)
+|x| =
+
+
+
+x, x ≥ 0,
+-x, x < 0.
+Equivalently, |x| =
+√
+x2.
+Geometrically, |x - a| isthe distance between x and a ontherealnumberline.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Read |x - 3| ≤ 2 out loud as: ”All points x within distance 2 of the center 3.”
+Instantlyyousee [1, 5] withoutdoinganymessycasework!
+0 1 2 3 4
+Slope = +1
+(y = x)
+Slope = -1
+(y = -x)
+(a) Graph of y = |x| (Always ≥ 0)
+0 1 2 3 4 5 6
+Vertex (2, 0)
+(b) Shifted Graph: y = |x - 2| (Vertex at x = 2)
+Figure2.6: Graphofy=|x|.
+Figure 2.6: Graph of y = |x| and Shifted Graph y = |x - 2|.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 2: Real Number System
+(a) |x - c| r ⇔ c - r x c + r  (Distance from c is at most r)
+c - r c c + r
+dist = r dist = r
+(b) |x - c| ≥ r ⇔ x c - r or x ≥ c + r  (Distance from c is at least r)
+c - r c c + r
+Figure2.7: DistanceInterpretationof |x - a| ≤ r and |x - a| ≥ r.
+Triangle Inequality |x + y| |x| + |y|: Same Direction vs. Opposite Directions
+Case 1 (xy ≥ 0): x = +3, y = +2+3 +2 |3 + 2| = 5 = |3| + |2|
+(Equality!)
+Case 2 (xy < 0): x = +3, y = -2
++3
+-2 (cancels back!)
+|3 + (-2)| = 1 < 5 = |3| + | - 2|
+(Strict < !)
+Figure2.8: GeometricInterpretationoftheTriangleInequality |x + y| ≤ |x| + |y|.
+Easy Warm-Up Example (Example 2.10)
+Problem: Solve |x - 5| ≤ 2 and |x + 1| > 3.
+Solution:
+• |x - 5| ≤ 2 ⇐⇒ -2 ≤ x - 5 ≤ 2 ⇐⇒ 3 ≤ x ≤ 7 =⇒ [3, 7].
+• |x+1| > 3 ⇐⇒ x+1 > 3 or x+1 < -3 ⇐⇒ x > 2 or x < -4 =⇒ (-∞, -4)∪(2, ∞).
+Standard Example (Example 2.11 — UGA Level)
+Problem: Solve |x - 2| + |x - 6| = 4 andfindtheminimumvalueof |x - 2| + |x - 6|.
+Solution: BytheTriangleInequality, |x-2|+|x-6| = |x-2|+|6-x| ≥ |(x-2)+(6-x)| =
+4. Equalityholdsiff (x - 2)(6 - x) ≥ 0 ⇐⇒ x ∈ [2, 6]. Thustheminimumvalueis 4,
+andtheequationholdsforevery x ∈ [2, 6].
+Figure 2.7: Distance Interpretation of |x - a| ≤ r and |x - a| ≥ r.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 2: Real Number System
+(a) |x - c| r ⇔ c - r x c + r  (Distance from c is at most r)
+c - r c c + r
+dist = r dist = r
+(b) |x - c| ≥ r ⇔ x c - r or x ≥ c + r  (Distance from c is at least r)
+c - r c c + r
+Figure2.7: DistanceInterpretationof |x - a| ≤ r and |x - a| ≥ r.
+Triangle Inequality |x + y| |x| + |y|: Same Direction vs. Opposite Directions
+Case 1 (xy ≥ 0): x = +3, y = +2+3 +2 |3 + 2| = 5 = |3| + |2|
+(Equality!)
+Case 2 (xy < 0): x = +3, y = -2
++3
+-2 (cancels back!)
+|3 + (-2)| = 1 < 5 = |3| + | - 2|
+(Strict < !)
+Figure2.8: GeometricInterpretationoftheTriangleInequality |x + y| ≤ |x| + |y|.
+Easy Warm-Up Example (Example 2.10)
+Problem: Solve |x - 5| ≤ 2 and |x + 1| > 3.
+Solution:
+• |x - 5| ≤ 2 ⇐⇒ -2 ≤ x - 5 ≤ 2 ⇐⇒ 3 ≤ x ≤ 7 =⇒ [3, 7].
+• |x+1| > 3 ⇐⇒ x+1 > 3 or x+1 < -3 ⇐⇒ x > 2 or x < -4 =⇒ (-∞, -4)∪(2, ∞).
+Standard Example (Example 2.11 — UGA Level)
+Problem: Solve |x - 2| + |x - 6| = 4 andfindtheminimumvalueof |x - 2| + |x - 6|.
+Solution: BytheTriangleInequality, |x-2|+|x-6| = |x-2|+|6-x| ≥ |(x-2)+(6-x)| =
+4. Equalityholdsiff (x - 2)(6 - x) ≥ 0 ⇐⇒ x ∈ [2, 6]. Thustheminimumvalueis 4,
+andtheequationholdsforevery x ∈ [2, 6].
+Figure 2.8: Geometric Interpretation of the Triangle Inequality |x + y| ≤ |x| + |y|.
+Easy Warm-Up Example 2.4. Problem. Solve |x - 5| ≤ 2 and |x + 1| > 3.
+Solution.
+• |x - 5| ≤ 2 ⇐⇒ -2 ≤ x - 5 ≤ 2 ⇐⇒ 3 ≤ x ≤ 7 =⇒ [3, 7].
+• |x + 1| > 3 ⇐⇒ x + 1 > 3 or x + 1 < -3 ⇐⇒ x > 2 or x < -4 =⇒ (-∞, -4) ∪ (2, ∞).
+Standard Example (UGA Level) 2.4. Problem. Solve |x - 2| + |x - 6| = 4 and find the minimum value
+of |x - 2| + |x - 6|.
+Solution. By the Triangle Inequality, |x - 2| + |x - 6| = |x - 2| + |6 - x| ≥ |(x - 2) + (6 - x)| = 4.
+Equality holds iff (x - 2)(6 - x) ≥ 0 ⇐⇒ x ∈ [2, 6]. Thus the minimum value is 4, and the equation
+holds for every x ∈ [2, 6].
+Challenging Example (UGB Bridge) 2.4. Problem. Solve |x2 - 5x + 6| = 5x - x2 - 6.
+Solution. Notice the RHS is -(x2 - 5x + 6). We know |u| = -u ⇐⇒ u ≤ 0. Thus x2 - 5x + 6 ≤
+0 =⇒ (x - 2)(x - 3) ≤ 0 =⇒ x ∈ [2, 3].
+
+@@SECTION@@PROOF@@UGB Proof 2.5 (Triangle & Reverse Triangle Inequalities). Statement: For all x, y ∈ R: (1) |x + y| ≤
+|x| + |y|, and (2)
+⏐⏐|x| - |y| ⏐⏐ ≤ |x - y|.
+
+@@SECTION@@PROOF@@Proof Method: Direct Deduction from Order Axioms.
+1. Part 1: For all x, y ∈ R, -|x| ≤ x ≤ |x| and -|y| ≤ y ≤ |y|. (Basic property of |u|)
+2. Adding the two inequalities gives -(|x| + |y|) ≤ x + y ≤ |x| + |y|. (Order addition axiom)
+3. Using |u| ≤ M ⇐⇒ -M ≤ u ≤ M yields |x + y| ≤ |x| + |y|. (Equality holds iff xy ≥ 0, as
+squaring gives |x + y|2 = |x|2 + |y|2 + 2xy ≤ |x|2 + |y|2 + 2|xy| with equality iff xy = |xy| ⇐⇒
+xy ≥ 0.)
+4. Part 2: Write x = (x - y) + y. By Part 1, |x| ≤ |x - y| + |y| =⇒ |x| - |y| ≤ |x - y|. (1)
+5. Symmetrically, y = (y - x) + x =⇒ |y| ≤ |y - x| + |x| = |x - y| + |x| =⇒ -|x - y| ≤ |x| - |y|.
+(2)
+6. Combining (1) and (2) yields
+⏐⏐|x| - |y| ⏐⏐ ≤ |x - y|.
+■
+ISI Exam Trap 2.4 (Dropping the Modulus on
+√
+x2). Always simplify √ (x - 3)2 = |x - 3|, NOT x - 3!
+For x = 1,
+√
+(1 - 3)2 = +2 = |1 - 3|.
+
+@@SECTION@@EXERCISE@@Quick Practice 2.4. 1. Solve |2x - 3| = 7.
+2. Evaluate
+√
+(3 - π)2 without absolute value bars.
+(Answers: 1. x ∈ {-2, 5}; 2. π - 3, since π > 3.)
+
+@@SECTION@@THEOREM@@Definition 2.4 (sup, inf, Completeness & Archimedean Property). For a non-empty subset S ⊆ R:
+• Supremum (sup S, LUB): The smallest upper bound of S: (i) x ≤ α for all x ∈ S, and (ii)
+∀ε > 0, ∃x ∈ S with x > α - ε.
+• Infimum (inf S, GLB): The largest lower bound of S: (i) x ≥ β for all x ∈ S, and (ii) ∀ε > 0, ∃x ∈
+S with x < β + ε.
+• Completeness Axiom: Every non-empty subset of R bounded above has a supremum in R.
+• Archimedean Property: For every x ∈ R, ∃n ∈ N with n > x.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Upper bounds are ceilings above a set; sup S is the lowest ceiling that touches
+the top of the set. For (0, 1), the lowest ceiling is 1 (sup = 1), even though 1 is not inside (0, 1) (so max
+does not exist).
+0 1 2 3 4 5 6
+inf S = 1
+(no min S) sup S = max S = 4
+Lower Bounds: (¡1; 1] Upper Bounds: [4; 1)
+S = (1; 4]
+Upper & Lower Bounds, Supremum (LUB), and Infimum (GLB) of S = (1; 4]
+Figure 2.9: Upper/Lower Bounds, Supremum, Infimum, Maximum & Minimum for Open Interval S = (0, 1).
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 2: Real Number System
+
+@@SECTION@@THEOREM@@Formal Definition (Definition 2.4 — sup, inf, Completeness & Archimedean Prop-
+erty)
+Foranon-emptysubset S ⊆ R:
+• Supremum (sup S, LUB): Thesmallestupperboundof S: (i) x ≤ α forall
+x ∈ S,and(ii) ∀ε > 0, ∃x ∈ S with x > α - ε.
+• Infimum (inf S, GLB): Thelargestlowerboundof S.
+• Completeness Axiom: Everynon-emptysubsetof R boundedabovehasa
+supremumin R.
+• Archimedean Property: Forevery x ∈ R, ∃n ∈ N with n > x.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Upperboundsareceilingsaboveaset; sup S isthe lowest ceilingthattouches
+thetopoftheset. For (0, 1),thelowestceilingis 1 (sup = 1),eventhough 1 isnot
+inside (0, 1) (somaxdoesnotexist).
+Bounds, Infimum (infS) \& Supremum (supS) for Open Interval S = (0, 1)
+All Lower Bounds
+(m 0)
+All Upper Bounds
+(M ≥ 1)
+Set S = (0, 1)
+infS = 0
+(Greatest Lower Bound;
+0 S!)
+supS = 1
+(Least Upper Bound;
+1 S!)
+Figure2.9: Upper/LowerBounds,Supremum,Infimum,Maximum&Minimum.
+
+@@SECTION@@PROOF@@Proof Idea of Density of : Choose n ∈  with step 1 n < b - a
+a b
+Rational r = m n ∈ (a, b)
+step 1 n < b - a
+Figure2.10: ArchimedeanConstructionProvingDensityof Q in R.
+Figure 2.10: Archimedean Construction Proving Density of Q in R.
+Easy Warm-Up Example 2.5. Problem. Find sup, inf, max, min of S = [2, 5).
+Solution. inf S = min S = 2 (belongs to S); sup S = 5, while max S does not exist (5 /∈ S).
+Standard Example (UGA Level) 2.5. Problem. Find sup S, inf S, max S, min S for S =
+{
+1 - 1 n ⏐⏐ n ∈ N } .
+Solution. Elements are 0, 1 2 , 2 3 , 3 4 , . . . (strictly increasing toward 1). inf S = min S = 0 (at n = 1);
+sup S = 1; max S does not exist.
+Challenging Example (UGB Bridge) 2.5. Problem. Find sup S and inf S for S =
+{
+(-1)n
+n
+⏐⏐⏐ n ∈ N } .
+Solution. List initial terms: -1, 1 2 , - 1 3 , 1 4 , - 1 5 , . . ..
+• For even n ≥ 2, (-1)n n = 1 n ≤ 1 2 , attained at n = 2, so sup S = max S = 1 2 .
+• For odd n ≥ 1, (-1)n n = - 1 n ≥ -1, attained at n = 1, so inf S = min S = -1.
+
+@@SECTION@@PROOF@@UGB Proof 2.6 (Density of Q in R). Statement: For any x, y ∈ R with x < y, there exists q ∈ Q such
+that x < q < y.
+
+@@SECTION@@PROOF@@Proof Method: Constructive Proof via the Archimedean Property and Floor Function.
+1. Since x < y, we have y - x > 0.
+2. By the Archimedean Property, there exists n ∈ N such that n > 1 y-x , i.e., ny - nx > 1. (1)
+3. Define the integer m = ⌊nx⌋ + 1 ∈ Z.
+4. By definition of floor, ⌊nx⌋ ≤ nx < ⌊nx⌋ + 1 = m, so nx < m. (2)
+5. Also, m = ⌊nx⌋ + 1 ≤ nx + 1 < ny (using (1)), so m < ny. (3)
+6. Combining (2) and (3) gives nx < m < ny.
+7. Dividing by n > 0 yields x < m n < y. Setting q = m n ∈ Q completes the proof.
+■
+ISI Exam Trap 2.5 (Assuming sup S Must Belong to S). max S must belong to S, whereas sup S does
+NOT have to belong to S (e.g., sup(0, 1) = 1 /∈ (0, 1)).
+
+@@SECTION@@EXERCISE@@Quick Practice 2.5. 1. Does S = {q ∈ Q | q2 < 2} have a supremum in R? Does it have a
+supremum in Q?
+2. Find inf
+{
+x + 1 x ⏐⏐ x > 0 } .
+(Answers: 1. Yes (
+√
+2 ∈ R); No (
+√
+2 /∈ Q); 2. 2.)
+
+@@SECTION@@THEOREM@@2.6 ISI Past-Year Pattern Master Problems (Chapter 02)
+ISI Past-Year Pattern Master Problem 2.1 (Piecewise Linear Modulus Sum Minimization (UGA Pattern)).
+Problem. Find the minimum value of f (x) = |x - 1| + |x - 2| + |x - 4| + |x - 8| + |x - 16| for x ∈ R,
+and determine the exact set of x at which it is attained.
+Solution. Pair symmetric terms from outside in and apply the Triangle Inequality:
+|x - 1| + |x - 16| = |x - 1| + |16 - x| ≥ |(x - 1) + (16 - x)| = 15, equality iff x ∈ [1, 16],
+|x - 2| + |x - 8| = |x - 2| + |8 - x| ≥ |(x - 2) + (8 - x)| = 6, equality iff x ∈ [2, 8],
+|x - 4| ≥ 0, equality iff x = 4.
+Adding the three inequalities gives f (x) ≥ 15 + 6 + 0 = 21. All three equality conditions hold
+simultaneously iff x ∈ [1, 16] ∩ [2, 8] ∩ {4} = {4}. Hence the minimum value is 21, attained uniquely
+at x = 4 (the median of {1, 2, 4, 8, 16}).
+ISI Past-Year Pattern Master Problem 2.2 (Supremum of a Minkowski Sum of Bounded Sets (UGB Pattern)).
+Problem. Let A, B ⊆ R be non-empty sets bounded above, and define A + B = {a + b | a ∈ A, b ∈ B}.
+Prove that A + B is bounded above and that sup(A + B) = sup A + sup B.
+Solution. Let α = sup A and β = sup B (both exist in R by the Completeness Axiom).
+Step 1: α + β is an upper bound of A + B. For any x ∈ A + B, write x = a + b with a ∈ A and b ∈ B. Since
+a ≤ α and b ≤ β, adding gives a + b ≤ α + β. Hence A + B is bounded above by α + β, so sup(A + B)
+exists and satisfies sup(A + B) ≤ α + β.
+Step 2: α + β is the least upper bound. Let ε > 0 be arbitrary. By the ε-characterization of supremum:
+• There exists a ∈ A such that a > α - ε 2 .
+• There exists b ∈ B such that b > β - ε 2 .
+Adding these two inequalities yields a + b ∈ A + B with a + b > (α + β) - ε. Therefore no number
+strictly smaller than α + β can be an upper bound of A + B, which proves sup(A + B) = α + β =
+sup A + sup B. ■
+
+@@SECTION@@THEOREM@@2.7 Chapter 02 Graded Exercises & Complete Solutions
+Easy
+1. Express 1.06 as a reduced fraction p/q.
+2. Solve |3x - 2| ≤ 7.
+Medium (ISI UGA Level)
+1. Solve the rational inequality x2 - 4x + 3 x2 - 4 ≤ 0.
+2. Find sup S and inf S for S =
+{ 2n+1
+n+2 : n ∈ N
+}
+.
+Hard (ISI UGB Level)
+1. Prove that
+√
+2 +
+√
+5 is irrational.
+2. Prove that for all positive reals a, b, c > 0, (a + b)(b + c)(c + a) ≥ 8abc.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 02 Exercises
+1. 10x = 10.666 . . ., 100x = 106.666 · · · =⇒ 90x = 96 =⇒ x = 16 15 .
+2. -7 ≤ 3x - 2 ≤ 7 =⇒ -5 ≤ 3x ≤ 9 =⇒ x ∈
+[
+- 5 3 , 3 ] .
+3. Factor: (x-1)(x-3) (x-2)(x+2) ≤ 0. Critical points: -2, 1, 2, 3 (all odd). Signs: (-∞, -2) : +, (-2, 1) : -,
+(1, 2) : +, (2, 3) : -, (3, ∞) : +. Exclude ±2: (-2, 1] ∪ (2, 3].
+4. Rewrite 2n+1 n+2 = 2 - 3 n+2 . Increasing from n = 1 (value 1) toward 2: inf S = min S = 1, sup S = 2
+(no max).
+5. Assume
+√
+2 +
+√
+5 = r ∈ Q =⇒ 7 + 2
+√
+10 = r2 =⇒ √ 10 = r2-7 2 ∈ Q. Write √ 10 = a/b with
+gcd(a, b) = 1: a2 = 10b2 =⇒ 2 | a =⇒ a = 2k =⇒ 2k2 = 5b2 =⇒ 2 | b, contradiction. ■
+6. Using (√a - √ b)2 ≥ 0 =⇒ a + b ≥ 2 √ ab. Similarly b + c ≥ 2 √ bc and c + a ≥ 2√ca.
+Multiplying the three positive inequalities gives (a + b)(b + c)(c + a) ≥ 8abc, with equality iff
+a = b = c. ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Key Takeaway: Reduce fractions before testing decimals; never cross-multiply unknown signs;
+always replace
+√
+x2 with |x|; use contradiction for irrationality.
+• Core Formulas: Terminating ⇐⇒ reduced q = 2m5n; |x + y| ≤ |x| + |y|; ⏐⏐|x| - |y| ⏐⏐ ≤ |x - y|;
+x + 1 x ≥ 2 (x > 0); a2 + b2 + c2 ≥ ab + bc + ca.

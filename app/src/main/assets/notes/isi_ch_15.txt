@@ -1,0 +1,247 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 15 — Full Textbook Notes
+CHAPTER 15
+Trigonometric Functions & Identities
+Unit Circle, Compound/Multiple Angles, Exact Radicals, Conditional Identities & Trig Series
+2 Vector Diagrams · 9-Part Sequence · 5 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Trigonometry powers everything from complex rotations to calculus substitutions. Beyond memo-
+rizing identities, ISI requires you to derive exact radical values (sin 18◦), bound a sin θ + b cos θ, and
+collapse trigonometric sums and products by telescoping.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Real number inequalities and Cauchy–Schwarz
+(Ch. 2 & Ch. 9), quadratic equations (Ch. 6), and telescoping Method of Differences (Ch. 8).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: In UGA, rapid command of the auxiliary angle bound |a sin θ + b cos θ| ≤
+√
+a2 + b2,
+exact values at multiples of 15◦ and 18◦, and telescoping cosine products ∏ cos(2kθ) saves crucial
+minutes. In UGB, never leave a trigonometric sum uncollapsed—multiply by 2 sin(step/2) to trigger
+product-to-sum telescoping, or convert angles to a single trigonometric polynomial.
+
+@@SECTION@@THEOREM@@Theorem 15.1 (Core Identities & Non-Trivial Exact Values). 1. Unit Circle: (cos θ, sin θ) on x2 + y2 =
+1; ASTC signs; sin2 θ + cos2 θ = 1, 1 + tan2 θ = sec2 θ.
+2. Compound & Multiple Angles:
+• sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B.
+• sin 2θ = 2 sin θ cos θ = 2 tan θ 1 + tan2 θ ; cos 2θ = 2 cos2 θ - 1 = 1 - 2 sin2 θ = 1 - tan2 θ 1 + tan2 θ .
+• sin 3θ = 3 sin θ - 4 sin3 θ; cos 3θ = 4 cos3 θ - 3 cos θ.
+3. Exact Values:
+sin 15◦ =
+√
+6 -
+√
+4 , sin 18◦ =
+√
+5 - 1
+4 , cos 36◦ =
+√
+5 + 1
+4 , tan 22.5◦ = √ 2 - 1.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Every trigonometric formula in this chapter grows
+out of ONE picture: a point spinning around the unit circle x2 + y2 = 1. Even sin 18◦ pops straight
+out of noticing 5 × 18◦ = 90◦!
+Easy Warm-Up Example 15.1. Problem. Compute cos 75◦ and tan 22.5◦ in exact radical form.
+Solution.
+ISI B.Stat & B.Math — Phase 4 Official Textbook Chapter 15: Trigonometric Functions & Identities
+(cos , sin )
+Q1: All +
+Q2: sin +
+Q3: tan + Q4: cos +
+Unit Circle & ASTC Quadrant Signs
+a
+b
+R=
+a2 +b2
+asin + bcos = Rsin( + ) [ R, R]
+Auxiliary Angle Triangle
+Figure 15.1: Unit Circle ASTC Quadrant Signs & Auxiliary Angle Triangle (R =
+√
+a2 + b2).
+1.0
+0.5
+0.0
+0.5
+1.0
+Fundamental Periodic Waves: sin x and cos x Bounded in [ 1, 1]
+y = sin x (odd, period 2 )
+y = cos x (even, period 2 )
+Figure 15.2: Fundamental Periodic Waves: sin x and cos x Bounded in [-1, 1].
+Figure 15.1: Unit Circle ASTC Quadrant Signs & Auxiliary Angle Triangle (R =
+√
+a2 + b2).
+ISI B.Stat & B.Math — Phase 4 Official Textbook Chapter 15: Trigonometric Functions & Identities
+(cos , sin )
+Q1: All +
+Q2: sin +
+Q3: tan + Q4: cos +
+Unit Circle & ASTC Quadrant Signs
+a
+b
+R=
+a2 +b2
+asin + bcos = Rsin( + ) [ R, R]
+Auxiliary Angle Triangle
+Figure 15.1: Unit Circle ASTC Quadrant Signs & Auxiliary Angle Triangle (R =
+√
+a2 + b2).
+1.0
+0.5
+0.0
+0.5
+1.0
+Fundamental Periodic Waves: sin x and cos x Bounded in [ 1, 1]
+y = sin x (odd, period 2 )
+y = cos x (even, period 2 )
+Figure 15.2: Fundamental Periodic Waves: sin x and cos x Bounded in [-1, 1].
+Figure 15.2: Fundamental Periodic Waves: sin x and cos x Bounded in [-1, 1].
+• cos 75◦ = cos(45◦ + 30◦) = cos 45◦ cos 30◦ - sin 45◦ sin 30◦ =
+√
+6 -
+√
+4 .
+• Let t = tan 22.5◦ > 0. Then 1 = tan 45◦ = 2t 1 - t2 =⇒ t2 + 2t - 1 = 0 =⇒ t = √ 2 - 1.
+Standard Example (UGA Level) 15.1 (Range of a sin x + b cos x). Problem. Find the maximum and
+minimum values of f (x) = 5 sin x - 12 cos x + 7.
+Solution. By the Auxiliary Angle bound, |5 sin x - 12 cos x| ≤
+√
+52 + (-12)2 = 13. Thus f (x) ∈
+[7 - 13, 7 + 13] = [-6, 20].
+
+@@SECTION@@PROOF@@UGB Proof 15.1 (Exact Value of sin 18◦ =
+√
+5-1
+4 ). 1. Let θ = 18◦. Then 5θ = 90◦ =⇒ 2θ = 90◦ - 3θ.
+2. Take sin on both sides: sin 2θ = cos 3θ.
+3. Expand: 2 sin θ cos θ = 4 cos3 θ - 3 cos θ. Since cos 18◦ ̸= 0, divide by cos θ:
+4. 2 sin θ = 4 cos2 θ - 3 = 4(1 - sin2 θ) - 3 = 1 - 4 sin2 θ.
+5. Let s = sin 18◦ > 0: 4s2 + 2s - 1 = 0 =⇒ s = -2 + √ 4 + 16 8 = √ 5 - 1 4 .
+■
+
+@@SECTION@@PROOF@@UGB Proof 15.2 (Conditional Triangle Identity (A + B + C = π)). Statement: If A + B + C = π (non-right
+triangle), prove tan A + tan B + tan C = tan A tan B tan C.
+1. Since A + B = π - C, take tan on both sides: tan(A + B) = tan(π - C) = - tan C.
+2. Expand LHS: tan A + tan B 1 - tan A tan B = - tan C.
+3. Cross-multiply: tan A + tan B = - tan C + tan A tan B tan C =⇒ tan A + tan B + tan C =
+tan A tan B tan C.
+■
+
+@@SECTION@@PROOF@@UGB Proof 15.3 (Telescoping Sine Series & Cosine Product Series). 1. Sine Series: Let S = ∑n-1 k=0 sin(α +
+kβ) (with sin(β/2) ̸= 0). Multiply by 2 sin(β/2) and apply 2 sin u sin v = cos(u - v) - cos(u +
+v):
+2 sin
+( β
+)
+S =
+n-1
+∑
+k=0
+[
+cos
+(
+α +
+(
+k - 1 2 ) β ) - cos ( α + ( k + 1 2 ) β )] .
+2. Telescoping leaves
+cos
+(
+α - β 2 ) - cos ( α + ( n - 1 2 ) β ) = 2 sin ( nβ 2 ) sin ( α + (n - 1)β 2 ) .
+3. Dividing by 2 sin(β/2) yields
+S = sin(nβ/2) sin(β/2) sin ( α + (n - 1)β 2 ) .
+4. Cosine Product: Let P = ∏n-1 k=0 cos(2kθ) (with sin θ ̸= 0). Multiply by 2n sin θ: repeatedly
+collapsing 2 sin(2kθ) cos(2kθ) = sin(2k+1θ) gives 2n sin θ · P = sin(2nθ) =⇒ P = sin(2nθ) 2n sin θ .
+■
+ISI Past-Year Pattern Master Problem 15.1 (Telescoping Cosecant & Secant-Product Sums — ISI UGA/UGB
+Pattern). Problem.
+1. Evaluate the finite telescoping sum Sn = ∑n k=1 csc(2kx) for x not an integer multiple of π/2n.
+2. Prove that for 0 < θ < π 2n ,
+n
+∑
+k=1
+cos(kθ) cos((k + 1)θ) = tan((n + 1)θ) - tan θ sin θ .
+Solution.
+Part 1. Rewrite the general term csc(2kx) as a difference of cotangents:
+cot(2k-1x) - cot(2kx) = cos(2k-1x) sin(2k-1x) - cos(2kx) sin(2kx) = sin(2kx) cos(2k-1x) - cos(2kx) sin(2k-1x) sin(2k-1x) sin(2kx) .
+By the sine difference formula, the numerator is sin(2kx - 2k-1x) = sin(2k-1x), which cancels the
+factor sin(2k-1x) in the denominator! Hence
+csc(2kx) = cot(2k-1x) - cot(2kx).
+Summing from k = 1 to n telescopes immediately:
+Sn =
+n
+∑
+k=1
+[
+cot(2k-1x) - cot(2kx) ] = cot x - cot(2nx).
+Part 2. Multiply and divide each term by sin θ = sin
+(
+(k + 1)θ - kθ
+)
+:
+sin θ
+cos(kθ) cos((k + 1)θ) = sin((k + 1)θ) cos(kθ) - cos((k + 1)θ) sin(kθ) cos(kθ) cos((k + 1)θ) = tan((k + 1)θ) - tan(kθ).
+Dividing by sin θ and summing from k = 1 to n telescopes to
+n
+∑
+k=1
+cos(kθ) cos((k + 1)θ) = 1 sin θ n ∑ k=1 [ tan((k + 1)θ) - tan(kθ) ] = tan((n + 1)θ) - tan θ sin θ .■
+ISI Past-Year Pattern Master Problem 15.2 (Exact Evaluation of ∑n k=1 tan kπ 2n+1 Bridge & Cubic Cosine Roots
+— ISI UGB Pattern). Problem. Prove that cos 2π 7 + cos 4π 7 + cos 6π 7 = - 1 2 and cos 2π 7 cos 4π 7 cos 6π 7 = 1 8 .
+Solution.
+Sum via Telescoping. Let S = cos 2π 7 + cos 4π 7 + cos 6π 7 . Multiply both sides by 2 sin π 7 ̸= 0 and apply
+2 sin u cos v = sin(u + v) + sin(u - v) (equivalently 2 cos v sin u = sin(v + u) - sin(v - u)):
+2 sin π 7 S = ( sin 3π 7 - sin π 7 ) + ( sin 5π 7 - sin 3π 7 ) + ( sin 7π 7 - sin 5π 7 ) .
+Interior terms telescope cleanly, leaving
+2 sin π 7 S = sin π - sin π 7 = - sin π 7 =⇒ S = - 1 2.
+Product via Double-Angle Collapse. Observe that cos 6π 7 = - cos π 7 and cos 8π 7 = cos 6π 7 . Thus
+P = cos 2π 7 cos 4π 7 cos 6π 7 = cos 2π 7 cos 4π 7 cos 8π 7 .
+Applying the Cosine Product formula (UGB Proof 15.3) with θ = 2π 7 and n = 3:
+P = sin(8 · 2π/7) 23 sin(2π/7) = sin(16π/7) 8 sin(2π/7) = sin(2π + 2π/7) 8 sin(2π/7) = sin(2π/7) 8 sin(2π/7) = 1 8.■
+ISI Exam Trap 15.1 (Assuming max(a sin x + b cos y) =
+√
+a2 + b2). The bound √ a2 + b2 applies ONLY
+when the same angle x appears in both terms! For independent variables x, y, max(a sin x + b cos y) =
+|a| + |b|!
+
+@@SECTION@@EXERCISE@@Quick Practice 15.1. 1. Evaluate cos 20◦ cos 40◦ cos 80◦.
+(Answer: sin(8 · 20◦) 8 sin 20◦ = sin 160◦ 8 sin 20◦ = 1 8.)
+
+@@SECTION@@THEOREM@@15.2 Chapter 15 Graded Exercises & Complete Solutions
+Easy
+1. Find the range of 3 cos x + 4 sin x - 2.
+Medium (ISI UGA Level)
+1. Evaluate sin π 7 + sin 2π 7 + · · · + sin 6π 7 using the telescoping sine series formula.
+Hard (ISI UGB Level)
+1. Prove |a sin x + b cos x| ≤
+√
+a2 + b2 using Cauchy–Schwarz.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 15 Exercises
+1. [-5 - 2, 5 - 2] = [-7, 3].
+2. With α = β = π 7 and n = 6:
+sin(3π/7)
+sin(π/14) sin
+( π
+7 + 5π 14 ) = sin(3π/7) sin(π/14) sin ( π 2 ) = cos(π/14) sin(π/14) = cot π 14.
+3. By Cauchy–Schwarz: (a sin x + b cos x)2 ≤ (a2 + b2)(sin2 x + cos2 x) = a2 + b2 =⇒ |a sin x +
+b cos x| ≤
+√
+a2 + b2. ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Auxiliary Angle Bound: |a sin θ + b cos θ| ≤
+√
+a2 + b2 (same angle θ only); proved in one line by
+Cauchy–Schwarz.
+• Exact Values: sin 15◦ =
+√
+6-
+√
+4 , sin 18◦ =
+√
+5-1
+4 , cos 36◦ =
+√
+5+1
+4 , tan 22.5◦ = √ 2 - 1.
+• Telescoping Engines: Multiply ∑ sin(α + kβ) by 2 sin(β/2), and multiply ∏n-1 k=0 cos(2kθ) by 2n sin θ
+to get sin(2nθ) 2n sin θ .

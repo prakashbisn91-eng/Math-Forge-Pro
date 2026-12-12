@@ -1,0 +1,481 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 05 — Full Textbook Notes
+CHAPTER 5
+Logarithms
+Strict Domain, Fundamental Laws, Graphs & Monotonicity, Inequalities, Digit Counting & Proofs
+Phase 1 • Chapter 05 • 6 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+A logarithm is the inverse of an exponential function: loga b asks, “To what power must we raise a to
+obtain b?” In ISI B.Stat and B.Math, logarithms are famous for domain traps, inequality sign flips
+when 0 < a < 1, extraneous roots, and crisp UGB proofs involving irrationality and base-interchange
+identities.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Order axioms and Wavy Curve from Chapter
+02; inverse functions, floor/fractional part, and monotonicity from Chapter 04.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: On UGA, always enforce the 3-Lock Domain Gate (b > 0, a > 0, a ̸= 1) before
+applying any logarithm law; when solving variable-base inequalities logh(x) f (x) > k, split cleanly into
+h(x) > 1 (keep sign) and 0 < h(x) < 1 (flip sign) and take their union. On UGB, master irrationality
+
+@@SECTION@@PROOF@@proofs via Unique Prime Factorization (logp q /∈ Q), rational-bridge comparisons (log2 3 > 3 2 > log3 5),
+and reciprocal-base telescoping/factorial sums.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 5: Logarithms
+PHASE 1 • CHAPTER 05
+Logarithms
+Strict Domain, Fundamental Laws, Graphs & Monotonicity, Inequalities, Digit
+Counting & Proofs
+4 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Alogarithmistheinverseofanexponentialfunction: loga b asks, ”To what power must
+we raise a to obtain b?” In ISI B.Stat and B.Math, logarithms are famous for domain
+traps, inequality sign flips when 0 < a < 1, extraneous roots,andcrispUGBproofs
+involvingirrationalityandbase-interchangeidentities.
+Conceptual Architecture of Chapter 05: Logarithms (Final Chapter of Phase 1)
+1. Def. & Domain
+loga b = x ⇔ ax = b
+b > 0, a > 0, a 1
+2. Laws & Base Change
+Product, Quotient, Power,
+Base Power, Change-of-Base
+& alogc b = b logc a
+3. Graphs & Sign Rule
+a > 1 (increasing)
+0 < a < 1 (decreasing)
+Same/Opposite Side of 1
+4. Equations & Ineq.
+Extraneous Root Trap,
+Sign Flip (0 < a < 1),
+Variable-Base Split
+5. Characteristic & Mantissa
+log10 x = I + f, Number of Digits
+⌊log10 N⌋ + 1 & Leading Zeros
+6. All 5 Must-Do UGB Proofs
+Base Change, log2 3 ,
+loga b + logb a ≥ 2, log2 3 > log3 5,
+∑ 1
+logr N
+Figure5.1: Chapter05ConceptualRoadmap: Logarithms.
+
+@@SECTION@@THEOREM@@5.1 Definition, Strict Domain & Fundamental Laws
+Figure 5.1: Chapter 05 Conceptual Roadmap: Logarithms.
+
+@@SECTION@@THEOREM@@Theorem 5.1 (Logarithm Definition, Domain & Fundamental Laws).
+loga b = x ⇐⇒ ax = b, Domain: b > 0, a > 0, a ̸= 1.
+Assuming all expressions are well-defined:
+1. loga 1 = 0, loga a = 1, aloga b = b.
+2. loga(MN) = loga M + loga N; loga(M/N) = loga M - loga N.
+3. Power Rules: logak (bm) = m k loga b (k ̸= 0).
+4. Change-of-Base: loga b = logc b logc a = 1 logb a (requiring b ̸= 1 for the reciprocal form).
+5. Base–Argument Interchange: alogc b = blogc a.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Why is a = 1 banned? Because 1x = 1 for every x, so log1 5 has zero solutions
+and log1 1 has infinitely many! And since a > 0, ax is always strictly positive, forcing b > 0.
+LOCK 1: Argument
+b > 0
+Strictly positive;
+loga 0 & loga (¡)
+undefined in ℝ
+LOCK 2: Base Sign
+a > 0
+Ensures ay is real
+for all y 2 ℝ
+LOCK 3: Unit Base
+a ≠ 1
+Prevents 1y = 1
+(non-invertible
+constant function)
+ISI Rule: Solve ALL 3 domain inequalities FIRST, then intersect with the algebraic solution!
+The 3-Lock Domain Security Gate for y = loga b , ay = b
+Figure 5.2: The 3-Lock Domain Security Gate for y = loga b ⇐⇒ ay = b (b > 0, a > 0, a ̸= 1).
+Easy Warm-Up Example 5.1. Problem. Evaluate: (a) log2 32, (b) log4 1 8 , (c) log7 1, (d) log-2 4.
+Solution. (a) 25 = 32 =⇒ 5. (b) log22 (2-3) = - 3 2 . (c) 0. (d) Undefined (base -2 ≤ 0).
+Standard Example (UGA Level) 5.1. Problem. Compute log8 25 · log125 16.
+Solution. log23 (52) · log53 (24) = ( 2 3 log2 5 ) ( 4 3 log5 2 ) = 8 9 · 1 = 8 9 .
+Challenging Example (UGB Bridge) 5.1. Problem. Compute 811/ log5 3 + 27log9 36 + 34/ log7 9.
+Solution.
+• Term 1: 81log3 5 = (34)log3 5 = (3log3 5)4 = 54 = 625.
+• Term 2: (33) 1 2 log3 36 = 3log3(363/2) = 63 = 216.
+• Term 3: 34 log9 7 = 32 log3 7 = 72 = 49.
+Total = 625 + 216 + 49 = 890.
+
+@@SECTION@@PROOF@@UGB Proof 5.1 (Change-of-Base & Base–Argument Interchange). Statement: For a, b, c > 0 with a ̸= 1
+and c ̸= 1: (a) loga b = logc b logc a , and (b) alogc b = blogc a. Proof Method: Direct Algebraic Deduction Using Exponential Definition & Injectivity of logc.
+1. Part (a): Let x = loga b =⇒ ax = b. Take logc on both sides: x logc a = logc b.
+2. Since a ̸= 1, logc a ̸= 0, so dividing yields x = logc b logc a , i.e., loga b = logc b logc a .
+3. Part (b): Let P = alogc b and Q = blogc a (both strictly positive since a, b > 0).
+4. Taking logc of both: logc P = (logc b)(logc a) and logc Q = (logc a)(logc b), so logc P = logc Q.
+5. Since logc is strictly monotonic (hence injective), P = Q, i.e., alogc b = blogc a.
+■
+ISI Exam Trap 5.1 (Writing loga(x2) = 2 loga x). This shrinks the domain from x ̸= 0 to x > 0! Always
+write loga(x2) = 2 loga |x|.
+
+@@SECTION@@EXERCISE@@Quick Practice 5.1. 1. Simplify 5log25 9.
+2. Find the domain of f (x) = logx-1(5 - x).
+(Answers: 1. 5
+2 log5 9 = 3; 2. x ∈ (1, 2) ∪ (2, 5).)
+
+@@SECTION@@THEOREM@@Theorem 5.2 (Monotonicity & Sign Quadrant Rule). • If a > 1: y = loga x is strictly increasing
+(loga u > loga v ⇐⇒ u > v > 0).
+• If 0 < a < 1: y = loga x is strictly decreasing (loga u > loga v ⇐⇒ 0 < u < v — Sign Flips!).
+• Sign Rule: loga b > 0 ⇐⇒ a and b lie on the same side of 1; loga b < 0 ⇐⇒ opposite sides of
+1.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. When the base is a fraction like 1 2 , raising it to a bigger power makes the result
+smaller ((1/2)3 < (1/2)1). That is why fractional bases always reverse log inequalities!
+Easy Warm-Up Example 5.2. Problem. Solve log1/2(x - 3) ≥ -2.
+Solution. Domain: x > 3. Since base 1 2 < 1, flip ≥ to ≤: x - 3 ≤ (1/2)-2 = 4 =⇒ x ≤ 7. Intersecting
+with x > 3 gives x ∈ (3, 7].
+Standard Example (UGA Level) 5.2. Problem. Solve log2(x - 1) + log2(x - 3) = 3.
+Solution. Domain: x - 1 > 0 and x - 3 > 0 =⇒ x > 3. Combine: (x - 1)(x - 3) = 23 = 8 =⇒
+x2 - 4x - 5 = 0 =⇒ (x - 5)(x + 1) = 0 =⇒ x ∈ {5, -1}. Filter by domain x > 3: reject extraneous
+root x = -1. Unique solution: x = 5.
+0 1 2 3 4 5
+x
+-2
+-1
+y
+Fixed pivot (1; 0)
+Logarithm Graphs & Inequality Direction Rule
+y = log2 x (a > 1: strictly increasing)
+y = log1=2 x (0 < a < 1: strictly decreasing)
+Figure 5.3: Logarithm Monotonicity: Strictly Increasing (a > 1) vs. Strictly Decreasing (0 < a < 1).
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 5: Logarithms
+Formal Theorem (Theorem 5.2 — Monotonicity & Sign Quadrant Rule)
+• If a > 1: y = loga x isstrictly increasing (loga u > loga v ⇐⇒ u > v > 0).
+• If 0 < a < 1: y = loga x isstrictly decreasing (loga u > loga v ⇐⇒ 0 < u < v
+— Sign Flips!).
+• Sign Rule: loga b > 0 ⇐⇒ a and b lieonthe same side of 1;loga b < 0 ⇐⇒
+opposite sides of 1.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Whenthebaseisafractionlike 1 2 ,raisingittoa bigger powermakestheresult
+smaller ((1/2)3 < (1/2)1). Thatiswhyfractionalbasesalwaysreverseloginequal-
+ities!
+0 1 2 3 4 5 6
+(1, 0)
+Strictly Increasing
+(Sign Preserved!)
+(a) Base a > 1 (e.g., y = log2 x)
+0 1 2 3 4 5 6
+(1, 0)
+Strictly Decreasing
+(Inequality FLIPS!)
+(b) Base 0 < a < 1 (e.g., y = log1/2 x)
+Figure5.2: LogarithmMonotonicity: StrictlyIncreasing(a>1)vs. Decreasing(0<a<1).
+Sign Rule Shortcut for loga b (a > 0, a 1, b > 0)
+BOTH > 1:  a > 1, b > 1
+loga b > 0  (Positive!)
+OPPOSITE:  a > 1, 0 < b < 1
+loga b < 0  (Negative!)
+OPPOSITE:  0 < a < 1, b > 1
+loga b < 0  (Negative!)
+BOTH in (0, 1):  0 < a < 1, 0 < b < 1
+loga b > 0  (Positive!)
+Figure5.3: SignQuadrantShortcutforDeterminingtheSignofloga b.
+Figure 5.4: Sign Quadrant Shortcut for Determining the Sign of loga b.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 5: Logarithms
+Solve logh(x) f(x) > k  (Domain: f(x) > 0, h(x) > 0, h(x) 1)
+Case 1: h(x) > 1 (Sign Preserved)
+Solve f(x) > [h(x)]k and intersect with h(x) > 1
+Case 2: 0 < h(x) < 1 (SIGN FLIPS!)
+Solve 0 < f(x) < [h(x)]k and intersect with 0 < h(x) < 1
+Final Answer = (Solution of Case 1) ∪ (Solution of Case 2)
+Figure5.4: DecisionFlowchartforSolvingConstant-BaseandVariable-BaseLogInequalities.
+Easy Warm-Up Example (Example 5.4)
+Problem: Solvelog1/2(x - 3) ≥ -2.
+Solution: Domain: x > 3. Sincebase 1 2 < 1,flip ≥ to ≤: x - 3 ≤ (1/2)-2 = 4 =⇒
+x ≤ 7. Intersectingwith x > 3 gives x ∈ (3, 7].
+Standard Example (Example 5.5 — UGA Level)
+Problem: Solvelog2(x - 1) + log2(x - 3) = 3.
+Solution: Domain: x - 1 > 0 and x - 3 > 0 =⇒ x > 3. Combine: (x - 1)(x - 3) =
+23 = 8 =⇒ x2 - 4x - 5 = 0 =⇒ (x - 5)(x + 1) = 0 =⇒ x ∈ {5, -1}. Filterbydomain
+x > 3: rejectextraneousroot x = -1. Uniquesolution: x = 5.
+Challenging Example (Example 5.6 — UGB Bridge: Variable-Base Inequality)
+Problem: Solvelogx(2x - 1) > 1.
+Solution: Domain: x > 0, x ⁄= 1, 2x - 1 > 0 =⇒ x ∈ ( 1 2 , 1) ∪ (1, ∞).
+• Case 1 (x > 1): Keep sign =⇒ 2x - 1 > x =⇒ x > 1. Intersect with
+x > 1 =⇒ (1, ∞).
+• Case 2 ( 1 2 < x < 1): Flip sign =⇒ 2x - 1 < x =⇒ x < 1. Intersect with
+( 1 2 , 1) =⇒ ( 1 2 , 1).
+Takingtheunionofbothcases: x ∈
+( 1
+2 , 1
+)
+∪ (1, ∞).
+
+@@SECTION@@TRAP@@Common Mistake & ISI Exam Trap
+Trap 5.2 — Accepting Extraneous Roots in Log Equations: Mergingloga f +
+loga g = loga(f g) secretlyallows f < 0, g < 0 (since (-)(-) = (+)). Alwayscheck
+everysolutionbackinthe original equation!
+Figure 5.5: Decision Flowchart for Solving Constant-Base and Variable-Base Log Inequalities.
+Challenging Example (UGB Bridge) 5.2 (Variable-Base Inequality). Problem. Solve logx(2x - 1) > 1.
+Solution. Domain: x > 0, x ̸= 1, 2x - 1 > 0 =⇒ x ∈
+( 1
+2 , 1
+)
+∪ (1, ∞).
+• Case 1 (x > 1): Keep sign =⇒ 2x - 1 > x =⇒ x > 1. Intersect with x > 1 =⇒ (1, ∞).
+• Case 2 ( 1 2 < x < 1): Flip sign =⇒ 2x - 1 < x =⇒ x < 1. Intersect with ( 1 2 , 1 ) =⇒ ( 1 2 , 1 ) .
+Taking the union of both cases: x ∈
+( 1
+2 , 1
+)
+∪ (1, ∞).
+ISI Exam Trap 5.2 (Accepting Extraneous Roots in Log Equations). Merging loga f + loga g = loga( f g)
+secretly allows f < 0, g < 0 (since (-)(-) = (+)). Always check every solution back in the original
+equation!
+
+@@SECTION@@EXERCISE@@Quick Practice 5.2. 1. State the sign of log0.4(0.7) and log5(0.2).
+2. Solve log3(2x - 1) < 2.
+(Answers: 1. Positive, Negative; 2. x ∈
+( 1
+2 , 5
+)
+.)
+
+@@SECTION@@THEOREM@@Definition 5.1 (Characteristic & Mantissa). For N > 0, write log10 N = c + m, where c =
+⌊
+log10 N
+⌋
+∈ Z
+is the characteristic and m =
+{
+log10 N
+}
+∈ [0, 1) is the mantissa.
+• Number of digits in N ∈ N: c + 1 =
+⌊
+log10 N
+⌋
++ 1.
+• Number of leading zeros after the decimal point in 0 < N < 1: |c| - 1 = -c - 1.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. A d-digit integer satisfies 10d-1 ≤ N < 10d. Taking log10 gives d - 1 ≤
+log10 N < d, so
+⌊
+log10 N
+⌋
+= d - 1, meaning d =
+⌊
+log10 N
+⌋
++ 1!
+Easy Warm-Up Example 5.3. Problem. Given log10 2 ≈ 0.30103, find the number of digits in 250.
+Solution. log10(250) = 50(0.30103) = 15.0515 =⇒ c = 15 =⇒ 15 + 1 = 16 digits.
+Standard Example (UGA Level) 5.3. Problem. Given log10 3 ≈ 0.47712, find the number of leading zeros
+immediately after the decimal point in 3-20.
+Solution. log10(3-20) = -20(0.47712) = -9.5424 = -10 + 0.4576 =⇒ c = -10. Leading zeros
+= | - 10| - 1 = 9.
+Challenging Example (UGB Bridge) 5.3. Problem. Find the first (most significant) digit of 2100 using
+log10 2 ≈ 0.30103 and log10 3 ≈ 0.47712.
+Solution. log10(2100) = 30.103, so mantissa m = 0.103. Thus 2100 = 100.103 × 1030. Since log10 1 = 0 <
+0.103 < 0.30103 = log10 2, we have 1 < 100.103 < 2. Hence the first digit of 2100 is 1.
+1-digit
+[1; 10)
+c = 0
+2-digit
+[10; 102)
+c = 1
+3-digit
+[102; 103)
+c = 2
+4-digit
+[103; 104)
+c = 3
+103 104
+log10 N = c + m where c = blog10 Nc 2 ℤ (Characteristic) and m 2 [0; 1) (Mantissa)
+Base-10 Logarithmic Scale & Digit-Count Bands: N has blog10 Nc + 1 Digits
+Figure 5.6: Base-10 Logarithmic Scale & Digit-Count Bands: N has ⌊log10 N⌋ + 1 Digits.
+
+@@SECTION@@PROOF@@UGB Proof 5.2 (Irrationality of log2 3 (and General Distinct Primes logp q)). Statement: log2 3 /∈ Q (and
+more generally, logp q /∈ Q for any distinct primes p, q).
+
+@@SECTION@@PROOF@@Proof Method: Proof by Contradiction via Unique Prime Factorization.
+1. Suppose, for the sake of contradiction, that log2 3 ∈ Q. Since 3 > 21, log2 3 > 1 > 0.
+2. Write log2 3 = m n for positive integers m, n ∈ N.
+3. By definition of logarithm: 2m/n = 3 =⇒ 2m = 3n.
+4. Since m ≥ 1, LHS = 2m is even (divisible by 2), while for n ≥ 1, RHS = 3n is odd (not divisible
+by 2)—contradicting Unique Prime Factorization!
+5. Hence log2 3 is irrational. (For any distinct primes p, q, pm = qn with m, n ∈ N similarly contradicts
+Unique Prime Factorization since p | LHS while p ∤ RHS.)
+■
+
+@@SECTION@@PROOF@@UGB Proof 5.3 (Reciprocal Sum Inequality: loga b + logb a ≥ 2 (a, b > 1)). Statement: For all real a, b > 1
+(or more generally, a, b on the same side of 1 with a, b > 0, ̸= 1), loga b + logb a ≥ 2, with equality iff
+a = b.
+
+@@SECTION@@PROOF@@Proof Method: Substitution + Completing the Square (x + 1 x ≥ 2).
+1. Set x = loga b. Since a, b > 1, the Sign Rule gives x > 0.
+2. By reciprocal change-of-base, logb a = 1 x .
+3. By UGB Proof 2.4(a), x + 1 x ≥ 2 for all x > 0, with equality iff x = 1 ⇐⇒ loga b = 1 ⇐⇒ a = b.
+■
+
+@@SECTION@@PROOF@@UGB Proof 5.4 (Comparing Logs Without Tables: log2 3 > log3 5). Statement: Prove log2 3 > log3 5
+without numerical tables.
+
+@@SECTION@@PROOF@@Proof Method: Rational Bridge r = 3 2 .
+1. Compare 32 = 9 and 23 = 8: since 9 > 8, we have 32 > 23 =⇒ 3 > 23/2 =⇒ log2 3 > 3 2 (base
+2 > 1 preserves order). (1)
+2. Compare 52 = 25 and 33 = 27: since 25 < 27, we have 52 < 33 =⇒ 5 < 33/2 =⇒ log3 5 < 3 2
+(base 3 > 1 preserves order). (2)
+3. Combining (1) and (2): log2 3 > 3 2 > log3 5.
+■
+
+@@SECTION@@PROOF@@UGB Proof 5.5 (Factorial Reciprocal Log Sum). Statement: For any N > 0 (N ̸= 1) and integer k ≥ 2,
+prove
+k
+∑
+r=2
+logr N = 1 logk! N .
+
+@@SECTION@@PROOF@@Proof Method: Reciprocal Change-of-Base + Product Rule.
+1. Apply 1 logr N = logN r to each term (r ≥ 2, N > 0, N ̸= 1):
+k
+∑
+r=2
+logr N = logN 2 + logN 3 + · · · + logN k.
+2. By the Product Rule (common base N): logN(2 · 3 · · · k) = logN(k!).
+3. Apply reciprocal change-of-base once more (since k! ≥ 2 ̸= 1): logN(k!) = 1 logk! N .
+■
+ISI Exam Trap 5.3 (Taking Characteristic of -9.54 as -9). Remember the mantissa must be non-negative
+(∈ [0, 1))! Write -9.54 = -10 + 0.46, so the characteristic is -10, NOT -9.
+
+@@SECTION@@EXERCISE@@Quick Practice 5.3. 1. Prove log3 4 > log4 5 using the bridge r = 5 4 .
+2. Simplify 1 log2 60 + 1 log3 60 + 1 log5 60 + 1 log2 60 .
+(Answers: 1. 44 = 256 > 243 = 35 =⇒ log3 4 > 5 4 ; 54 = 625 < 1024 = 45 =⇒ log4 5 < 5 4 ; 2.
+log60(2 · 3 · 5 · 2) = log60 60 = 1.)
+
+@@SECTION@@THEOREM@@5.4 ISI Past-Year Pattern Master Problems (Chapter 05)
+ISI Past-Year Pattern Master Problem 5.1 (Combined Digit Count of 2n and 5n (ISI UGA Classic)). Problem.
+For any positive integer n ∈ N, let d2(n) be the number of digits of 2n and d5(n) be the number of
+digits of 5n in base 10. Prove that d2(n) + d5(n) = n + 1 for every n ∈ N.
+Solution. Let α = log10(2n) = n log10 2 and β = log10(5n) = n log10 5. Notice:
+α + β = n(log10 2 + log10 5) = n log10 10 = n ∈ N.
+Can α be an integer? If α = m ∈ N, then 2n = 10m = 2m5m, impossible by Unique Prime Factorization
+since 5 ∤ 2n. Thus α /∈ Z (and similarly β = n - α /∈ Z).
+Write α = ⌊α⌋ + f with f = {α} ∈ (0, 1). Then β = n - ⌊α⌋ - f = (n - ⌊α⌋ - 1) + (1 - f ). Since
+1 - f ∈ (0, 1), we have ⌊β⌋ = n - ⌊α⌋ - 1, so ⌊α⌋ + ⌊β⌋ = n - 1. Therefore:
+d2(n) + d5(n) = (⌊α⌋ + 1) + (⌊β⌋ + 1) = (n - 1) + 2 = n + 1. ■
+ISI Past-Year Pattern Master Problem 5.2 (Nested Variable-Base Logarithmic Inequality (ISI UGB Pattern)).
+Problem. Solve the inequality logx
+(
+log2(4x - 6) ) ≤ 1 over R.
+Solution.
+Step 1: Enforce All Domain Gates.
+1. Base x > 0 and x ̸= 1.
+2. Inner argument 4x - 6 > 0 =⇒ 4x > 6 =⇒ x > log4 6 = 1 2 log2 6 > 1 2 log2 4 = 1.
+3. Outer argument log2(4x - 6) > 0 =⇒ 4x - 6 > 20 = 1 =⇒ 4x > 7 =⇒ x > log4 7.
+Observe that log4 7 > log4 4 = 1 automatically forces x > 1! Hence the entire domain is x ∈ (log4 7, ∞),
+and we ONLY have the x > 1 (sign-preserving) case!
+Step 2: Solve the Inequality on (log4 7, ∞). Since x > 1, exponentiating base x preserves the inequality:
+log2(4x - 6) ≤ x1 = x ⇐⇒ 4x - 6 ≤ 2x.
+Set t = 2x > 0 (with t2 = 4x > 7, so t > √ 7):
+t2 - t - 6 ≤ 0 =⇒ (t - 3)(t + 2) ≤ 0 =⇒ -2 ≤ t ≤ 3.
+Intersecting with t >
+√
+7 gives
+√
+7 < 2x ≤ 3 =⇒ log2 √ 7 < x ≤ log2 3. Since log2 √ 7 = 1 2 log2 7 =
+log4 7, the exact solution set is (log4 7, log2 3].
+
+@@SECTION@@THEOREM@@5.5 Chapter 05 Graded Exercises & Complete Solutions
+Easy
+1. Evaluate log3 27 + log1/2 8 - log5 1.
+2. Solve log2(3x - 5) = 4.
+Medium (ISI UGA Level)
+1. Solve log3(x + 2) + log3(x - 4) = 3.
+2. Solve log0.5(x2 - 5x + 6) ≥ -1.
+Hard (ISI UGB Level)
+1. Prove that log5 7 is irrational.
+2. Solve xlog10 x = 100x.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 05 Exercises
+1. 3 + (-3) - 0 = 0.
+2. 3x - 5 = 24 = 16 =⇒ 3x = 21 =⇒ x = 7.
+3. Domain: x > 4. (x + 2)(x - 4) = 27 =⇒ x2 - 2x - 35 = 0 =⇒ x ∈ {7, -5}. Reject
+-5 =⇒ x = 7.
+4. Domain: (x - 2)(x - 3) > 0 =⇒ (-∞, 2) ∪ (3, ∞). Flip sign: x2 - 5x + 6 ≤ (0.5)-1 = 2 =⇒
+(x - 1)(x - 4) ≤ 0 =⇒ [1, 4]. Intersection: [1, 2) ∪ (3, 4].
+5. Assume log5 7 = m/n (m, n ∈ N) =⇒ 5m = 7n, impossible by Unique Prime Factorization
+(LHS divisible by 5, RHS not). ■
+6. Domain: x > 0. Take log10: (log10 x)2 = 2 + log10 x. Let t = log10 x: t2 - t - 2 = 0 =⇒
+(t - 2)(t + 1) = 0 =⇒ t ∈ {2, -1} =⇒ x ∈ {100, 0.1}.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Key Takeaway: Check all 3 domain rules first; flip inequalities for 0 < a < 1; reject extraneous roots;
+keep mantissa ∈ [0, 1).
+• Core Formulas: logak (bm) = m k loga b; loga b = logc b logc a = 1 logb a ; alogc b = blogc a; Digits = ⌊ log10 N ⌋ + 1;
+Leading zeros = |
+⌊
+log10 N
+⌋
+| - 1.
+Phase 1 Master Formula Sheet & Must-Do UGB Proof List
+A. Complete Phase 1 Formula Sheet (Chapters 01–05)
+Chapter High-Yield Formulas & Identities
+Ch. 01: Sets |P (A)| = 2n; Proper subsets = 2n - 1; |A × B| = mn; Relations = 2mn; Reflexive = 2n2-n;
+Symmetric = 2n(n+1)/2; |A ∪ B| = |A| + |B| - |A ∩ B|; (A ∪ B)c = Ac ∩ Bc; (A ∩ B)c =
+Ac ∪ Bc; A \ B = A ∩ Bc.
+Ch. 02: Reals Terminating ⇐⇒ reduced q = 2m5n (exact max(m, n) places); √ x2 = |x|; |x - a| ≤
+r ⇐⇒ a - r ≤ x ≤ a + r; |x + y| ≤ |x| + |y|;
+⏐⏐|x| - |y| ⏐⏐ ≤ |x - y|; x + 1 x ≥ 2 (x > 0);
+a2 + b2 + c2 ≥ ab + bc + ca.
+Ch. 03: Induction ∑n r=1 r = n(n+1) 2 ; ∑n r=1 r2 = n(n+1)(2n+1) 6 ; ∑n r=1 r3 = [ n(n+1) 2 ]2 ; (1 + x)n ≥ 1 + nx (x > -1);
+2n > n2 (n ≥ 5); n! > 2n (n ≥ 4).
+Ch. 04: Functions |A| = m, |B| = n: Total nm, One-One nPm, Bijections n! (m = n), Onto ∑n r=0(-1)r(n r)(n -
+r)m; {x} = x - ⌊x⌋ ∈ [0, 1); ⌊x⌋ + ⌊ x + 1 2 ⌋ = ⌊2x⌋; (g ◦ f )-1 = f -1 ◦ g-1; Period of
+f (ax + b) is T/|a|.
+Ch. 05: Logs Domain: b > 0, a > 0, a ̸= 1; logak (bm) = m k loga b; loga b = logc b logc a = 1 logb a ; alogc b = blogc a;
+Digits =
+⌊
+log10 N
+⌋
++ 1; Leading zeros = |
+⌊
+log10 N
+⌋
+| - 1.
+B. Complete Must-Do UGB Proof List (28 Core Proofs)
+Ch. Proof # Theorem / Proof Target Primary Proof Method
+01 1–4 ∅ ⊆ A; |P (A)| = 2n; De Morgan’s
+Laws; Distributive Laws
+Contradiction, Counting, Double Inclusion
+01 5–6 A ⊆ B ⇐⇒ Bc ⊆ Ac; Equivalence
+Relation Z (mod 3) Partition
+Contrapositive, Direct Verification
+02 7–9 Terminating Decimal Criterion (exact
+max(m, n)); Irrationality of √p; Com-
+pound 2 + 3
+√
+5,
+√
+2 +
+√
+Euclid’s Lemma, Contradiction
+02 10–12 x + 1 x ≥ 2 & a2 + b2 + c2 ≥ ab + bc + ca;
+Triangle & Reverse Triangle; Density of
+Q
+Completing Squares, Order Axioms, Archimedean
+03 13–15 ∑ r2 & ∑ r3; Divisibility 4 | (7n - 3n) &
+3 | (n3 + 2n); Bernoulli’s Inequality
+First Principle (Weak Induction)
+03 16–18 Shifted Base 2n > n2 (n ≥ 5) & n! >
+2n (n ≥ 4); Fibonacci Fn < 2n; Prime
+Factorization
+Shifted Weak Induction, Strong Induction
+04 19–21 Bijectivity of x-2 x-3 ; Hermite’s Identity
+⌊x⌋ +
+⌊
+x + 1 2
+⌋
+= ⌊2x⌋; g ◦ f Inj./Surj.
+Direct Algebra, Case Split on {x}
+04 22–24 Shoes-and-Socks (g ◦ f )-1 = f -1 ◦ g-1;
+Unique Even–Odd Split; f (x) + 2 f (1 -
+x) = x2
+Identity Composition, Substitution + Check
+05 25–28 Change-of-Base & alogc b = blogc a;
+log2 3 /∈ Q; loga b + logb a ≥ 2; log2 3 >
+log3 5; ∑ 1 logr N = 1 logk! N
+Contradiction, AM–GM/Square, Rational Bridge

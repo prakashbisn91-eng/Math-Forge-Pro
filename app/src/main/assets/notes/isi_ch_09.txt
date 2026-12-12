@@ -1,0 +1,317 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 09 — Full Textbook Notes
+CHAPTER 9
+Inequalities — AM–GM–HM & Cauchy–Schwarz
+AM–GM–HM, Optimization Splitting, Cauchy–Schwarz, Titu’s Lemma & Cyclic Inequalities
+3 Vector Diagrams • 9-Part Sequence • 4 Must-Do UGB Proofs • 2 ISI Master Problems
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Classical inequalities are the crown jewel of ISI UGB algebra. Two powerhouse tools—AM–GM–HM
+and Cauchy–Schwarz (plus Titu’s Lemma)—solve nearly every optimization and algebraic inequality
+problem in Phase 2 without needing calculus!
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. From Phase 1 & Ch. 06: You build directly on the elementary
+square inequalities x + 1 x ≥ 2 and a2 + b2 + c2 ≥ ab + bc + ca (Chapter 02), Mathematical Induction
+(Chapter 03), and the non-negative quadratic discriminant criterion ∆ ≤ 0 (Chapter 06).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: In UGA optimization problems, match variable exponents by splitting terms
+equally before applying AM–GM, and always verify that the equality condition is attainable in the
+domain. In UGB proofs, whenever you see a sum of fractions with positive denominators, immediately
+test Titu’s Lemma (Engel form of Cauchy–Schwarz) before attempting messy algebraic expansions.
+
+@@SECTION@@THEOREM@@Theorem 9.1 (AM–GM–HM & Weighted AM–GM). For any n positive real numbers a1, a2, . . . , an > 0:
+a1 + a2 + · · · + an
+n| {z }
+AM
+≥ (a1a2 · · · an)1/n | {z }
+GM
+≥ n 1
+a1 + 1 a2 + · · · + 1 an | {z }
+HM
+.
+Equality holds if and only if a1 = a2 = · · · = an. Weighted AM–GM: For wi > 0 with ∑n i=1 wi = 1,
+∑n i=1 wiai ≥ ∏n i=1 awi i , with equality iff a1 = · · · = an.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). AM–GM turns sums into products and products
+into sums:
+• If a product is constant, AM–GM gives the minimum sum.
+• If a sum is constant, AM–GM gives the maximum product.
+• Always check if your equality condition (a1 = a2 = · · · = an) is actually achievable!
+Easy Warm-Up Example 9.1. Problem. Find the minimum value of 3x + 12 x for x > 0.
+Solution. By AM–GM on 3x and 12 x (both > 0):
+3x + 12/x
+2 ≥
+√
+3x · 12 x = √ 36 = 6 =⇒ 3x + 12 x ≥ 12
+(attained at 3x = 12 x =⇒ x = 2).
+ISI B.Stat & B.Math — Phase 2 Official TextbookChapter 9: Inequalities — AM–GM–HM & Cauchy–Schwarz
+a bCenter
+Geometric Proof on a Semicircle of Diameter a + b: AM GM HM
+GM = ab = 2.65
+AM = a + b 2 = 3.00
+HM = 2ab a + b = 2.35
+Figure 9.1: Classic Semicircle Geometric Proof of AM ≥ GM ≥ HM for a,b> 0.
+Standard Example (Example 9.2 — UGA Level: Splitting Terms)
+Problem: Maximize x2y3 for x,y > 0 subject to 2x + 3y = 10.
+Solution: Split 2x into 2 equal parts (x,x) and 3y into 3 equal parts (y,y,y) so the
+exponents match! Apply 5-variable AM–GM to {x,x,y,y,y}:
+x + x + y + y + y
+5 ≥ (x2y3)1/5 =⇒ 10 5 ≥ (x2y3)1/5 =⇒ 25 ≥ x2y3 =⇒ x2y3 ≤ 32.
+Equality holds when x = y = 2 (which satisfies 2(2) + 3(2) = 10).
+Challenging Example (Example 9.3 — UGB Bridge: Factorial Bound)
+Problem: Prove that for all integers n ≥ 2,
+(n + 1
+)n
+>n!.
+Solution: Apply AM–GM to the n distinct positive integers 1, 2, 3,...,n:
+1 + 2 + · · · + n
+n > (1 · 2 · · · n)1/n =⇒ n(n + 1)/2 n > (n!)1/n =⇒ n + 1 2 > (n!)1/n.
+The inequality is strict because n ≥ 2 implies the numbers 1, 2,...,n are not all
+equal! Raising to the n-th power gives
+( n+1
+)n >n!. ■
+Figure 9.1: Classic Semicircle Geometric Proof of AM ≥ GM ≥ HM for a, b > 0.
+a b
+GMAM
+Geometric Proof of AM ¸ GM ¸ HM in a Semicircle of Diameter a + b
+GM =
+p
+ab
+AM = a + b 2  (radius)
+HM = 2ab a + b
+Figure 9.2: Annotated Geometric Construction Comparing AM, GM, and HM on a Semicircle of Diameter a + b.
+Standard Example (UGA Level) 9.1 (Splitting Terms). Problem. Maximize x2y3 for x, y > 0 subject to
+2x + 3y = 10.
+Solution. Split 2x into 2 equal parts (x, x) and 3y into 3 equal parts (y, y, y) so the exponents match!
+Apply 5-variable AM–GM to {x, x, y, y, y}:
+x + x + y + y + y
+5 ≥ (x2y3)1/5 =⇒ 10 5 ≥ (x2y3)1/5 =⇒ 25 ≥ x2y3 =⇒ x2y3 ≤ 32.
+Equality holds when x = y = 2 (which satisfies 2(2) + 3(2) = 10).
+Challenging Example (UGB Bridge) 9.1 (Factorial Bound). Problem. Prove that for all integers n ≥ 2,( n + 1
+)n
+> n!.
+Solution. Apply AM–GM to the n distinct positive integers 1, 2, 3, . . . , n:
+1 + 2 + · · · + n
+n > (1 · 2 · · · n)1/n =⇒ n(n + 1)/2 n > (n!)1/n =⇒ n + 1 2 > (n!)1/n.
+The inequality is strict because n ≥ 2 implies the numbers 1, 2, . . . , n are not all equal! Raising to the
+n-th power gives
+( n+1
+)n
+> n!. ■
+
+@@SECTION@@PROOF@@Verification)). Statement: For any n ∈ N and positive reals a1, . . . , an > 0,
+a1 + a2 + · · · + an
+n ≥ (a1a2 · · · an)1/n,
+with equality if and only if a1 = a2 = · · · = an. (The case n = 1 is trivial: a1 = a1.)
+1. Base Case (k = 1, i.e., n = 2): For a1, a2 > 0,
+a1 + a2
+2 - √a1a2 = (√a1 - √a2)2 2 ≥ 0.
+Equality holds ⇐⇒ (√a1 - √a2)2 = 0 ⇐⇒ √a1 = √a2 ⇐⇒ a1 = a2.
+2. Forward Step (n = 2k =⇒ n = 2k+1): Assume AM–GM (including its equality condition) holds
+for n = 2k positive reals. Given 2k+1 positive reals a1, . . . , a2k+1 , split them into two halves of size
+2k, and set
+G1 =
+(
+2k
+∏
+i=1
+ai
+)1/2k
+, G2 =
+(
+2k+1
+∏
+i=2k+1
+ai
+)1/2k
+.
+Applying the 2k-variable hypothesis to each half, followed by the 2-variable base case to G1 and
+G2:
+2k+1
+2k+1
+∑
+i=1
+ai = 1 2
+(
+2k
+2k
+∑
+i=1
+ai + 1 2k 2k+1 ∑ i=2k+1 ai ) (A) ≥ G1 + G2 2 (B) ≥ √ G1G2 = ( 2k+1 ∏ i=1 ai )1/2k+1 .
+Equality verification for n = 2k+1: Equality holds throughout iff both (A) and (B) are equalities.
+By the inductive hypothesis, equality in (A) holds iff a1 = · · · = a2k (say = u) and a2k+1 =
+· · · = a2k+1 (say = v). Then G1 = u and G2 = v, and by the base case, equality in (B) holds iff
+G1 = G2 ⇐⇒ u = v. Hence equality holds iff a1 = a2 = · · · = a2k+1 . By PMI, AM–GM (with
+exact equality condition) holds for all n = 2k (k ≥ 1).
+3. Backward Step (n =⇒ n - 1, for n ≥ 2): Assume AM–GM (including its equality condition)
+holds for n positive reals. Given n - 1 positive reals a1, . . . , an-1 > 0, set A = a1+···+an-1 n-1 > 0 and
+append the n-th term an = A.
+4. Apply the n-variable AM–GM to a1, . . . , an-1, A:
+(a1 + · · · + an-1) + A
+n = (n - 1)A + A n = A ≥ (a1 · · · an-1 · A)1/n.
+5. Raise both positive sides to the n-th power: An ≥ a1 · · · an-1 · A. Dividing by A > 0 gives
+An-1 ≥ a1 · · · an-1, so
+A ≥ (a1 · · · an-1)1/(n-1).
+Equality verification for n - 1: Equality holds in the last step iff A = (a1 · · · an-1 · A)1/n, which by
+the n-variable equality condition holds iff a1 = a2 = · · · = an-1 = A. Since A is the average of
+a1, . . . , an-1, this holds iff a1 = a2 = · · · = an-1.
+6. Conclusion: For any integer m ≥ 1, choose k ∈ N with 2k ≥ m. Starting from n = 2k (Step 2) and
+applying the backward step 2k - m times establishes AM–GM—and its exact equality condition
+a1 = · · · = am—for every m ∈ N. (Moreover, applying AM ≥ GM to the reciprocals 1 a1 , . . . , 1 an
+yields GM ≥ HM with the same equality condition.)
+■
+ISI Exam Trap 9.1 (Applying AM–GM to Negative Numbers or Unachievable Equality). AM–GM strictly
+requires positive terms (ai > 0). Also, for x2 + 2 + 1 x2+2 , AM–GM gives ≥ 2, but equality requires
+x2 + 2 = 1 =⇒ x2 = -1 (impossible in R!), so the true minimum is 2 + 1 2 = 2.5 at x = 0!
+
+@@SECTION@@EXERCISE@@Quick Practice 9.1. 1. Prove (a + b + c)
+( 1
+a + 1 b + 1 c ) ≥ 9 for a, b, c > 0.
+2. Find the maximum value of x(6 - x) for 0 < x < 6 using AM–GM.
+(Answers: 1. AM ≥ HM =⇒ a+b+c 3 ≥ 3 1/a+1/b+1/c ; 2. ( x+(6-x) 2 )2 = 9.)
+
+@@SECTION@@THEOREM@@Theorem 9.2 (Cauchy–Schwarz & Titu’s Lemma). 1. Cauchy–Schwarz: For all real numbers a1, . . . , an
+and b1, . . . , bn:
+(a2 1 + a2 2 + · · · + a2 n)(b2 1 + b2 2 + · · · + b2 n) ≥ (a1b1 + a2b2 + · · · + anbn)2,
+with equality iff (a1, . . . , an) and (b1, . . . , bn) are proportional (i.e., ai/bi is constant when bi ̸= 0).
+2. Titu’s Lemma (Engel Form): For all real ai and positive bi > 0:
+a2 1
+b1
++ a2 2
+b2
++ · · · + a2 n
+bn
+≥ (a1 + a2 + · · · + an)2
+b1 + b2 + · · · + bn
+,
+with equality iff a1 b1 = a2 b2 = · · · = an bn .
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Unlike AM–GM, Cauchy–Schwarz works for any
+real numbers (even negative or zero!). And Titu’s Lemma is a magical fraction-combiner: it lets you
+merge a sum of fractions with squares on top into ONE single fraction in a single line!
+ISI B.Stat & B.Math — Phase 2 Official TextbookChapter 9: Inequalities — AM–GM–HM & Cauchy–Schwarz
+Formal Theorem (Theorem 9.2 — Cauchy–Schwarz & Titu’s Lemma)
+1. Cauchy–Schwarz: For all real numbers a1,...,an and b1,...,bn:
+(a2 1 + a2 2 + · · · + a2 n)(b2 1 + b2 2 + · · · + b2 n) ≥ (a1b1 + a2b2 + · · · + anbn)2,
+with equality iff ai/bi is constant (proportional).
+1. Titu’s Lemma (Engel Form): For all real ai and positive bi > 0:
+a2 1
+b1
++ a2 2
+b2
++ · · · + a2 n
+bn
+≥ (a1 + a2 + · · · + an)2
+b1 + b2 + · · · + bn
+.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Unlike AM–GM, Cauchy–Schwarz works for any real numbers (even negative
+or zero!). And Titu’s Lemma is a magical fraction-combiner: it lets you merge a
+sum of fractions with squares on top into ONE single fraction in a single line!
+0 1 2 3
+Quadratic Discriminant Proof of Cauchy Schwarz: f(x) 0 0
+General case: f(x) = (aix bi)2 > 0 < 0
+Equality (ai/bi constant): touches x-axis ( = 0)
+Figure 9.2: Non-Negative Quadratic Discriminant Proof of the Cauchy–Schwarz Inequality (∆ ≤
+0).
+Easy Warm-Up Example (Example 9.4)
+Problem: If x2 + y2 = 25, find the maximum value of 3x + 4y.
+Solution: By Cauchy–Schwarz: (32 + 42)(x2 + y2) ≥ (3x + 4y)2 =⇒ 25 · 25 ≥ (3x +
+4y)2 =⇒ 3x + 4y ≤ 25 (attained at x = 3,y = 4).
+Figure 9.3: Non-Negative Quadratic Discriminant Proof of the Cauchy–Schwarz Inequality (∆ ≤ 0).
+Easy Warm-Up Example 9.2. Problem. If x2 + y2 = 25, find the maximum value of 3x + 4y.
+Solution. By Cauchy–Schwarz: (32 + 42)(x2 + y2) ≥ (3x + 4y)2 =⇒ 25 · 25 ≥ (3x + 4y)2 =⇒
+3x + 4y ≤ 25 (attained at x = 3, y = 4).
+Standard Example (UGA Level) 9.2. Problem. For a, b, c > 0 with a + b + c = 1, find the minimum value
+of 1 a + 4 b + 9 c .
+Solution. Apply Titu’s Lemma directly with numerators 12, 22, 32:
+a + 22 b + 32 c ≥ (1 + 2 + 3)2 a + b + c = 36 1 = 36.
+Equality holds when 1 a = 2 b = 3 c =⇒ (a, b, c) = ( 1 6 , 2 6 , 3 6 ) .
+
+@@SECTION@@PROOF@@UGB Proof 9.2 (Cauchy–Schwarz via Non-Negative Quadratic). 1. Consider the quadratic function
+f (x) = ∑n i=1(aix - bi)2 for x ∈ R.
+2. Since f (x) is a sum of squares, f (x) ≥ 0 for all x ∈ R.
+3. Expanding gives f (x) = Ax2 - 2Bx + C ≥ 0, where A = ∑ a2 i , B = ∑ aibi, C = ∑ b2 i .
+4. If A = 0, every ai = 0 and both sides equal 0. If A > 0, a quadratic that is always ≥ 0 must have
+discriminant ∆ ≤ 0:
+5. ∆ = (-2B)2 - 4AC ≤ 0 =⇒ 4B2 ≤ 4AC =⇒ B2 ≤ AC, i.e., (∑ aibi)2 ≤ ( ∑ a2 i ) ( ∑ b2 i ) , with
+equality iff ∆ = 0 ⇐⇒ ∃x0 ∈ R with aix0 = bi for all i.
+■
+UGB Proof 9.3 (Nesbitt’s Inequality: a b + c + b c + a + c a + b ≥ 3 2 (a, b, c > 0)). Proof (2-Line Titu’s Lemma
+Masterpiece).
+1. Rewrite each term with a square on top by multiplying top and bottom by a, b, c:
+LHS = a2
+ab + ac + b2 bc + ba + c2 ca + cb.
+2. Apply Titu’s Lemma (valid since all denominators are positive):
+LHS ≥ (a + b + c)2
+2(ab + bc + ca) .
+3. From Chapter 02, (a + b + c)2 ≥ 3(ab + bc + ca), so
+LHS ≥ 3(ab + bc + ca) 2(ab + bc + ca) = 3 2,
+with equality iff a = b = c.
+■
+ISI Exam Trap 9.2 (Using Titu’s Lemma With Negative Denominators). Titu’s Lemma requires bi > 0
+(because we take √bi in Cauchy–Schwarz!). Never apply it if a denominator bi can be negative.
+
+@@SECTION@@EXERCISE@@Quick Practice 9.2. 1. If x + y + z = 6, find the minimum value of x2 + y2 + z2.
+(Answer: By Cauchy–Schwarz, (12 + 12 + 12)(x2 + y2 + z2) ≥ 62 =⇒ x2 + y2 + z2 ≥ 12.)
+ISI Past-Year Pattern Master Problem 9.1 (ISI UGB Pattern — Symmetric Cyclic Inequality via AM–GM +
+Titu). Problem. Let a, b, c > 0 satisfy abc = 1. Prove that
+a3(b + c) + 1 b3(c + a) + 1 c3(a + b) ≥ 3 2.
+Solution. Substitute x = 1 a , y = 1 b , z = 1 c (so x, y, z > 0 and xyz = 1). Then b + c = 1 y + 1 z = y+z yz =
+x(y + z), so
+a3(b + c) = x3 x(y + z) = x2 y + z.
+Hence the LHS transforms into
+x2
+y + z + y2 z + x + z2 x + y.
+By Titu’s Lemma and 3-variable AM–GM (using xyz = 1):
+x2
+y + z + y2 z + x + z2 x + y ≥ (x + y + z)2 2(x + y + z) = x + y + z 2 ≥ 3(xyz)1/3 2 = 3 2.
+Equality holds iff x = y = z = 1, i.e., a = b = c = 1. ■
+ISI Past-Year Pattern Master Problem 9.2 (ISI UGA/UGB Pattern — Constrained Radical Maximum via
+Cauchy–Schwarz). Problem. Find the maximum value of S = √ 2x + 1 + √ 2y + 1 + √ 2z + 1 for non-
+negative reals x, y, z ≥ 0 satisfying x + y + z = 4, and determine when equality holds.
+Solution. Apply Cauchy–Schwarz to (1, 1, 1) and (√ 2x + 1, √ 2y + 1, √ 2z + 1):
+S2 = ( 1 · √ 2x + 1 + 1 · √ 2y + 1 + 1 · √ 2z + 1 )2 ≤ (12 + 12 + 12) [ (2x + 1) + (2y + 1) + (2z + 1) ] .
+Substituting x + y + z = 4:
+S2 ≤ 3 ( 2(4) + 3 ) = 3 · 11 = 33 =⇒ S ≤ √ 33.
+Equality holds iff
+√
+2x + 1 =
+√
+2y + 1 = √ 2z + 1 ⇐⇒ x = y = z = 4 3 (which satisfies x, y, z ≥ 0).
+Thus the exact maximum is
+√
+33.
+
+@@SECTION@@THEOREM@@9.3 Chapter 09 Graded Exercises & Complete Solutions
+Easy
+1. Find the minimum value of x2 + 16 x2 for x ̸= 0.
+2. If a, b > 0 and a + b = 10, find the maximum value of ab.
+Medium (ISI UGA Level)
+3. Maximize x3y2 for x, y > 0 given x + y = 5.
+4. Find the minimum value of a b + b c + c d + d a for a, b, c, d > 0.
+Hard (ISI UGB Level)
+5. Prove that for all positive reals a, b, c > 0, a2
+b + b2 c + c2 a ≥ a + b + c.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 09 Exercises
+1. AM–GM: ≥ 2
+√
+16 = 8 (at x = ±2).
+2.
+√
+ab ≤ 10 2 = 5 =⇒ ab ≤ 25.
+3. Split into x 3 , x 3 , x 3 , y 2 , y 2 : 5 5 ≥ ( x3y2 27·4 )1/5 =⇒ x3y2 ≤ 108 (at x = 3, y = 2).
+4. 4-variable AM–GM: ≥ 4
+(
+a
+b · b c · c d · d a
+)1/4
+= 4.
+5. By Titu’s Lemma directly: a2 b + b2 c + c2 a ≥ (a+b+c)2 b+c+a = a + b + c. ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: AM ≥ GM ≥ HM (positive reals, equality iff all equal);
+(
+∑ a2 i ) ( ∑ b2 i ) ≥ (∑ aibi)2;
+Titu’s Lemma: ∑ a2 i bi ≥ (∑ ai)2 ∑ bi (bi > 0).

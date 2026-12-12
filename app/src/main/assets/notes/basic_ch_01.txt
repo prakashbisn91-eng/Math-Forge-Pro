@@ -1,0 +1,418 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 01 — Full Textbook Notes
+Chapter 1
+Numbers, Mathematical Language,
+Operations, and BODMAS
+Priority: [ESSENTIAL] Difficulty: Beginner Study Time: 6 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Distinguish N, W, Z; read place/face value; order numbers on a number line;
+compute accurately with negative numbers and BODMAS.
+Mastery Requirement: Score ≥ 85% on Mastery Test with zero sign or order-of-operations errors.
+Higher Mathematics Connection: Algebraic manipulation, sign charts in inequalities, and error-free
+computation in ISI UGA/UGB.
+
+@@SECTION@@THEOREM@@1.1 Chapter Introduction
+Every branch of higher mathematics—from calculus to number theory—rests on how numbers behave.
+Many students think they are “weak in Class 11 mathematics” when the real culprit is a tiny hesitation
+with negative signs or bracket order. In this chapter, we build mathematical language from the ground
+up: how numbers are grouped, how the number line gives every integer a physical direction, and why
+the order of operations (BODMAS) removes all ambiguity from formulas.
+
+@@SECTION@@THEOREM@@1.2 Prerequisite Knowledge
+No prior mathematical formulas are assumed. You only need to recognize the ten decimal digits
+0, 1, 2, 3, 4, 5, 6, 7, 8, 9 and know basic single-digit addition and multiplication tables up to 12 × 12.
+
+@@SECTION@@THEOREM@@1.3 Conceptual Explanation
+1.3.1 Mathematical Language and Number Sets
+Mathematics uses precise symbols so that one short line can express a complete sentence:
+• = means “is equal to”; ̸= means “is not equal to”.
+• < means “is strictly less than”; ≤ means “is less than or equal to”; > and ≥ mean greater than /
+greater than or equal to.
+• ∈ means “belongs to” (e.g., 5 ∈ N), and /∈ means “does not belong to” (e.g., -3 /∈ N).
+Numbers are organized into nested families:
+1. Natural Numbers (N): The counting numbers {1, 2, 3, 4, . . . }. Notice 0 is not in N in standard
+Indian school and NCERT convention.
+2. Whole Numbers (W): Natural numbers together with zero: {0, 1, 2, 3, . . . }.
+3. Integers (Z): Whole numbers together with negative counting numbers: {. . . , -3, -2, -1, 0, 1, 2, 3, . . . }.
+Zero is neither positive nor negative.
+1.3.2 Place Value and Face Value
+Our number system is base-10 (decimal). In the number 47,285:
+47,285 = 4 × 104 + 7 × 103 + 2 × 102 + 8 × 101 + 5 × 100.
+The face value of the digit 7 is simply 7. Its place value is 7 × 1,000 = 7,000. Understanding expanded
+decimal form (100a + 10b + c for a 3-digit number) is essential later in Number Theory and divisibility
+
+@@SECTION@@PROOF@@proofs.
+1.3.3 Number Line and Ordering of Numbers
+Draw a horizontal straight line, mark 0 at the center, place positive integers equally spaced to the right,
+and negative integers equally spaced to the left. Rule of ordering: A number a is less than b (a < b) if
+and only if a lies strictly to the left of b. Thus -10 < -2 even though 10 > 2, because -10 lies farther
+left than -2.
+1.3.4 Four Fundamental Operations and Sign Rules
+Addition moves right on the number line when adding a positive number and left when adding a negative
+number. Subtraction is simply adding the opposite: a - b = a + (-b), and crucially a - (-b) = a + b.
+For multiplication and division of nonzero integers:
+• Same signs → Positive: (+)(+) = (+) and (-)(-) = (+).
+• Opposite signs → Negative: (+)(-) = (-) and (-)(+) = (-).
+Why does (-1) × (-1) = +1? To keep the distributive law a(b + c) = ab + ac alive:
+0 = (-1) · 0 = (-1)(1 + (-1)) = (-1)(1) + (-1)(-1) = -1 + (-1)(-1).
+Adding 1 to both sides forces (-1)(-1) = +1. Never treat sign rules as magic; they are forced by logic!
+1.3.5 BODMAS and Order of Operations
+Without a universal reading order, 2 + 3 × 4 could mean 20 or 14. Mathematicians agree on BODMAS
+(also called PEMDAS):
+1. Brackets: innermost first, working outward from ( ) → { } → [ ].
+2. Orders: powers, exponents, and roots (e.g., 32, √ 16).
+3. Division and Multiplication: equal priority, evaluated strictly left to right.
+4. Addition and Subtraction: equal priority, evaluated strictly left to right.
+Note carefully: -32 = -(32) = -9, whereas (-3)2 = (-3)(-3) = +9.
+
+@@SECTION@@THEOREM@@1.4 Visual Learning
+Integers (Z):  ..., -3, -2, -1, 0, 1, 2, 3, ...
+Whole Numbers (W):  0, 1, 2, 3, ...
+Natural Numbers (N):  1, 2, 3, 4, ...
+Nested Number Sets and the Directed Number Line
+-5 -4 -3 -2 -1 0 1 2 3 4 5
+Add +4 (move right)
+Figure 1.1: Nested sets N ⊂ W ⊂ Z and integer movement on the directed number line.
+
+@@SECTION@@THEOREM@@1.5 Formula and Rule Boxes
+Formula / Rule: Distributive Law of Multiplication over Addition
+a(b + c) = ab + ac and a(b - c) = ab - ac
+Symbols: a, b, c are any real numbers (integers here).
+Why It Works: Grouping a copies of (b + c) gives a copies of b plus a copies of c.
+When to Use: Mental arithmetic, factoring common terms, and expanding algebraic brackets.
+Quick Example: 37 × 98 = 37(100 - 2) = 3700 - 74 = 3626.
+Formula / Rule: Properties of Zero and One
+a + 0 = a, a · 1 = a, a · 0 = 0, 0 a = 0 (a ̸= 0), a 0 is UNDEFINED
+Symbols: a is any number.
+Why It Works: 0 is the additive identity; 1 is the multiplicative identity. Division by 0 has no unique
+inverse.
+When to Use: Simplifying expressions and checking restricted values in equations.
+Quick Example: 0 ÷ (-7) = 0, whereas (-7) ÷ 0 is undefined.
+
+@@SECTION@@EXAMPLE@@Example 1.1 (Easy — Signed Addition)
+Problem: Evaluate (-17) + 9 + (-5).
+Solution: Step 1: Add from left to right: (-17) + 9 = -8. Step 2: (-8) + (-5) = -13.
+Method & Rule: Number-line movement / grouping negatives (-17 - 5) + 9 = -22 + 9 = -13. Watch Out
+/ Alternative: Do not multiply signs when adding: (-17) + (-5) is -22, NOT +22. Example 1.2 (Easy —
+Subtracting a Negative)
+Problem: Evaluate 14 - (-19).
+Solution: Step 1: Subtracting -19 is equivalent to adding +19. Step 2: 14 + 19 = 33.
+Method & Rule: Rule a - (-b) = a + b. Watch Out / Alternative: Watch out for dropping the second minus
+sign. Example 1.3 (Easy — Place Value)
+Problem: Find the difference between the place value and face value of 6 in 36,412.
+Solution: Place value = 6,000; face value = 6. Difference = 6,000 - 6 = 5,994.
+Method & Rule: Base-10 expanded notation. Watch Out / Alternative: Do not confuse place value (6,000)
+with position name (“thousands”). Example 1.4 (Easy — Basic BODMAS)
+Problem: Evaluate 24 - 4 × 5 + 6.
+Solution: Step 1 (Multiply): 4 × 5 = 20. Step 2 (Left-to-right +, -): 24 - 20 + 6 = 4 + 6 = 10.
+Method & Rule: BODMAS: multiplication before subtraction/addition. Watch Out / Alternative: Never
+compute 24 - 4 = 20 first! Example 1.5 (Easy — Left-to-Right Division)
+Problem: Evaluate 48 ÷ 6 × 2.
+Solution: Step 1: Division and multiplication share equal priority, so work left to right: 48 ÷ 6 = 8.
+Step 2: 8 × 2 = 16.
+Method & Rule: Left-to-right rule for ÷ and ×. Watch Out / Alternative: A classic mistake is doing 6 × 2 = 12
+first to get 4.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 1.6 (Moderate — Nested Brackets)
+Problem: Simplify 80 - [15 + {24 - (18 - 7)}].
+Solution: Step 1: (18 - 7) = 11. Step 2: {24 - 11} = 13. Step 3: [15 + 13] = 28. Step 4: 80 - 28 = 52.
+Method & Rule: Innermost-to-outermost bracket evaluation. Watch Out / Alternative: Rewrite the full line
+at each step to prevent sign loss. Example 1.7 (Moderate — Exponents vs. Minus Sign)
+Problem: Evaluate -42 + (-4)2 - (-2)3.
+Solution: Step 1: -42 = -16, (-4)2 = +16, (-2)3 = -8. Step 2: -16 + 16 - (-8) = 0 + 8 = 8.
+Method & Rule: Order of operations: exponent binds before unary minus unless parenthesized. Watch Out /
+Alternative: -42 ̸= (-4)2. Always check parentheses! Example 1.8 (Moderate — Smart Distributivity)
+Problem: Compute 68 × 105 - 68 × 5 mentally.
+Solution: Factor out 68: 68(105 - 5) = 68 × 100 = 6,800.
+Method & Rule: Reverse distributive law ab - ac = a(b - c). Watch Out / Alternative: Direct multiplication
+takes 4x longer and invites arithmetic slips. Example 1.9 (Moderate — Alternating Sum)
+Problem: Evaluate 1 - 2 + 3 - 4 + · · · + 49 - 50.
+Solution: Group into 25 pairs: (1 - 2) + (3 - 4) + · · · + (49 - 50) = 25 × (-1) = -25.
+Method & Rule: Associativity of integer addition. Watch Out / Alternative: Alternative: sum of odds 625
+minus sum of evens 650 = -25. Example 1.10 (Moderate — Integer Word Problem)
+Problem: In a test of 20 questions, +5 marks are given for correct answers, -2 for wrong answers, and
+0 for skipped. Riya answers 13 correctly, 4 wrongly, and skips 3. Find her score.
+Solution: Score = 13(5) + 4(-2) + 3(0) = 65 - 8 + 0 = 57.
+Method & Rule: Translating text into signed linear combination. Watch Out / Alternative: Verify total
+questions: 13 + 4 + 3 = 20.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 1.11 (Challenging — Digit Reversal Property)
+Problem: Show that for any 2-digit number, the difference between the number and its reverse is
+always divisible by 9.
+Solution: Let the number be 10a + b; its reverse is 10b + a. Their difference is (10a + b) - (10b + a) =
+9a - 9b = 9(a - b), which is always a multiple of 9.
+Method & Rule: Place-value representation 10a + b. Watch Out / Alternative: Works identically for 3-digit
+numbers: (100a + 10b + c) - (100c + 10b + a) = 99(a - c). Example 1.12 (Challenging — Counting Integers
+in Range)
+Problem: How many integers n satisfy -23 ≤ n < 19?
+Solution: The integers run from -23 to 18 inclusive. Count = 18 - (-23) + 1 = 42.
+Method & Rule: Inclusive count formula b - a + 1. Watch Out / Alternative: Forgetting the +1 (fencepost
+error) is the #1 counting trap. Example 1.13 (Challenging — Integer Divisors)
+Problem: For how many integers n is 10 n-2 an integer?
+Solution: The denominator n - 2 must be an integer divisor of 10, namely ±1, ±2, ±5, ±10. Each of
+the 8 divisors gives a unique integer n = 2 + d, so there are 8 values of n.
+Method & Rule: Translating divisibility into finite factor enumeration. Watch Out / Alternative: Beginners
+often forget the 4 negative divisors! Example 1.14 (Challenging — Sign Analysis)
+Problem: If a < b < 0 < c, determine the sign of (a-b)(b-c) ac .
+Solution: a - b < 0, b - c < 0, so numerator (a - b)(b - c) > 0. Denominator a < 0, c > 0 =⇒ ac < 0.
+Positive divided by negative is negative.
+Method & Rule: Order properties and sign multiplication. Watch Out / Alternative: Quick check with
+concrete values: a = -2, b = -1, c = 1 =⇒ (-1)(-2) -2 = -1 < 0. Example 1.15 (Challenging — Telescoping
+Squares)
+Problem: Evaluate 502 - 492 + 482 - 472 + · · · + 22 - 12.
+Solution: Using x2 - y2 = (x - y)(x + y) on each pair gives (50 + 49) + (48 + 47) + · · · + (2 + 1) =
+1 + 2 + · · · + 50 = 50×51 2 = 1,275.
+Method & Rule: Difference of squares + triangular number sum. Watch Out / Alternative: Avoid computing
+50 separate squares!
+
+@@SECTION@@THEOREM@@1.7 Concept Connection
+Integers & Sign Rules -→ Algebraic Expressions (Ch. 6) -→ Sign Charts for Inequalities (Ch. 8) -→
+Real Analysis & Calculus.
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Confusing addition and multiplication sign rules: Writing (-5) + (-3) = +8. Fix: Two
+negatives make a positive ONLY in multiplication/division; adding two debts gives a deeper
+debt (-8).
+• Violating left-to-right priority: Computing 24 ÷ 6 × 2 as 24 ÷ 12 = 2. Fix: ÷ and × have equal
+rank; move strictly left to right (4 × 2 = 8).
+• Dropping parentheses on negative bases: Writing -52 = 25. Fix: -52 = -25, whereas
+(-5)2 = 25.
+
+@@SECTION@@THEOREM@@1.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Hierarchy: N = {1, 2, . . . } ⊂ W = {0, 1, 2, . . . } ⊂ Z = {. . . , -1, 0, 1, . . . }.
+Key Rules: (1) a < b ⇐⇒ a is left of b; (2) a - (-b) = a + b; (3) BODMAS with left-to-right ties for
+(÷, ×) and (+, -); (4) Distributive law a(b ± c) = ab ± ac; (5) Division by 0 is strictly undefined.
+Concept Map: Digits & Place Value → Signed Number Line → Four Operations → BODMAS →
+Symbolic Algebra.
+Chapter 1 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Evaluate (-14) + (9).
+2. Evaluate (-23) + (-17).
+3. Evaluate (18) + (-31).
+4. Evaluate (-45) + (45).
+5. Evaluate (-12) + (29).
+6. Evaluate (0) + (-19).
+7. Compute (12) - (-8).
+8. Compute (-15) - (-22).
+9. Compute (-9) - (14).
+10. Compute (0) - (-27).
+11. Find the product (-6) × (7).
+12. Find the product (-9) × (-8).
+13. Find the product (11) × (-5).
+14. Find the product (-4) × (0).
+15. Divide (-72) ÷ (9).
+16. Divide (-84) ÷ (-7).
+17. Divide (96) ÷ (-12).
+18. Find the difference between the place value and face value of 7 in 47,285.
+19. Arrange -7, 4, -12, 0, -1, 9 in ascending order.
+20. State whether 0 is a natural number, a whole number, or an integer.
+Level B — Concept Application (20 Questions)
+21. Evaluate 18 + 6 × 4.
+22. Evaluate 48 ÷ 6 × 2.
+23. Evaluate 35 - 3 × (4 + 5).
+24. Evaluate 72 ÷ (12 - 3) + 5.
+25. Evaluate -20 + 4 × (-3) - (-10).
+26. Evaluate 100 - [20 + {15 - (8 - 3)}].
+27. Evaluate 60 ÷ 5(7 - 5).
+28. Evaluate (-3)2 - 4 × (-5).
+29. Evaluate -32 + (-3)2.
+30. Evaluate 84 - 7 × 8 + 12 ÷ 3.
+31. Evaluate (-2) × (-3) × (-4) × (-5).
+32. Evaluate (-1)15 + (-1)24.
+33. Evaluate 25 × 98 (using distributivity).
+34. Evaluate 37 × 64 + 37 × 36.
+35. Evaluate 125 × 16 × 5.
+36. Evaluate (-48) ÷ [(-12) ÷ 3].
+37. Evaluate 9 × [6 - (11 - 15)].
+38. Evaluate 144 ÷ 12 ÷ 3.
+39. Evaluate |-14| - |-9|.
+40. Evaluate 50 - 2 × [18 - 3(4 - 1)].
+Level C — Moderate Problems (15 Questions)
+41. The temperature in Leh is -7◦C at dawn, rises by 13◦C by noon, and drops by 9◦C at night. Find
+the night temperature.
+42. A submarine sits 240 m below sea level, ascends 85 m, then descends 115 m. Find its new depth.
+43. In a quiz, +4 marks are awarded for each correct answer and -2 for each wrong answer. A
+student answers 14 correctly and 6 wrongly. Find the score.
+44. Evaluate 1 - 2 + 3 - 4 + · · · + 99 - 100.
+45. Find the integer x such that x + (-18) = -5.
+46. Evaluate 999 × 47 without long multiplication.
+47. Simplify 120 - [36 ÷ {24 - (24 - 12 ÷ 2)}].
+48. If a = -3, b = 4, c = -2, evaluate a2 - 2bc + c3.
+49. How many integers lie strictly between -15 and 12?
+50. What must be subtracted from -37 to obtain 15?
+51. Insert one pair of brackets in 24 ÷ 6 - 2 × 3 to get 18.
+52. Find the sum of all integers from -10 to 14 inclusive.
+53. Evaluate (-2)5 + (-3)3 - (-4)2.
+54. A lift starts at ground floor (0), goes up 11 floors, down 7, up 5, down 12. Which floor is it on?
+55. Find the largest 4-digit number with all distinct digits whose digit sum is 15.
+Level D — Challenging Problems (10 Questions)
+56. Find all pairs of integers (a, b) such that a × b = -12 and a + b = 1.
+57. Compute 20262 - 20252 mentally using integer structure.
+58. Evaluate (1 - 2) + (3 - 4) + (5 - 6) + · · · + (2025 - 2026).
+59. If x and y are integers with x < y < 0, determine the sign of (x - y)(x + y).
+60. Find the units digit of 71 + 72 + 73 + 74 + · · · + 720.
+61. A 3-digit number abc minus its reverse cba equals 594. Find a - c.
+62. Prove or find: for how many integers n is 12 n-3 an integer?
+63. Find the smallest positive integer k such that (-1)k + (-1)2k + (-1)3k = -1.
+64. Evaluate 1002 - 992 + 982 - 972 + · · · + 22 - 12.
+65. In a list of 9 consecutive integers, the middle integer is -4. Find their sum.
+Level E — Mathematical Reasoning (5 Questions)
+66. Explain why division by zero (a ÷ 0) is undefined in mathematics, considering both a ̸= 0 and
+a = 0.
+67. Why must (-1) × (-1) = +1 if the distributive law a(b + c) = ab + ac is to hold for all integers?
+68. Is subtraction associative on Z? Prove your answer with a counterexample.
+69. If n is any integer, prove that n(n + 1) is always even.
+70. Explain why the set of whole numbers W is closed under addition and multiplication, but not
+under subtraction.
+Chapter 1: Answer Key & Detailed Solutions
+1. Ans: -5. Combine signed integers on the num-
+ber line: -14 + (9) = -5.
+2. Ans: -40. Combine signed integers on the num-
+ber line: -23 + (-17) = -40.
+3. Ans: -13. Combine signed integers on the num-
+ber line: 18 + (-31) = -13.
+4. Ans: 0. Combine signed integers on the number
+line: -45 + (45) = 0.
+5. Ans: 17. Combine signed integers on the number
+line: -12 + (29) = 17.
+6. Ans: -19. Combine signed integers on the num-
+ber line: 0 + (-19) = -19.
+7. Ans: 20. Subtracting -8 adds 8: 12 + (8) = 20.
+8. Ans: 7. Subtracting -22 adds 22: -15+(22) = 7.
+9. Ans: -23. Subtracting 14 adds -14: -9 +
+(-14) = -23.
+10. Ans: 27. Subtracting -27 adds 27: 0 + (27) = 27.
+11. Ans: -42. Apply sign rules: product is -42.
+12. Ans: 72. Apply sign rules: product is 72.
+13. Ans: -55. Apply sign rules: product is -55.
+14. Ans: 0. Apply sign rules: product is 0.
+15. Ans: -8. Quotient with sign rule gives -8.
+16. Ans: 12. Quotient with sign rule gives 12.
+17. Ans: -8. Quotient with sign rule gives -8.
+18. Ans: 6,993. Place value is 7,000; face value is 7;
+7,000 - 7 = 6,993.
+19. Ans: -12 < -7 < -1 < 0 < 4 < 9. Left to right
+on the number line gives ascending order.
+20. Ans: Whole number and integer (not natu-
+ral). N = {1, 2, . . . }, W = {0, 1, 2, . . . }, Z =
+{. . . , -1, 0, 1, . . . }.
+21. Ans: 42. Multiply first: 18 + 24 = 42.
+22. Ans: 16. Left-to-right for ÷ and ×: 8 × 2 = 16.
+23. Ans: 8. Bracket first (9), multiply (27), subtract:
+35 - 27 = 8.
+24. Ans: 13. Bracket (9), divide (8), add 5: 13.
+25. Ans: -22. -20 - 12 + 10 = -22.
+26. Ans: 70. Innermost (8 - 3) = 5, then 15 - 5 = 10,
+then 20 + 10 = 30, finally 100 - 30 = 70.
+27. Ans: 24. Evaluate bracket (2), then left-to-right:
+12 × 2 = 24.
+28. Ans: 29. (-3)2 = 9 and -4(-5) = +20, sum is
+29.
+29. Ans: 0. -32 = -9 whereas (-3)2 = 9; sum is 0.
+30. Ans: 32. 84 - 56 + 4 = 32.
+31. Ans: 120. Four negative factors give positive
+product 120.
+32. Ans: 0. Odd power gives -1, even power gives
++1; sum is 0.
+33. Ans: 2450. 25(100 - 2) = 2500 - 50 = 2450.
+34. Ans: 3700. Factor out 37: 37(64 + 36) = 37 ×
+100 = 3700.
+35. Ans: 10000. 125 × 8 = 1000, then 1000 × 2 × 5 =
+10000.
+36. Ans: 12. Inside bracket: -12 ÷ 3 = -4; then
+-48 ÷ (-4) = 12.
+37. Ans: 90. 11-15 = -4, 6-(-4) = 10, 9×10 = 90.
+38. Ans: 4. Left-to-right: 12 ÷ 3 = 4.
+39. Ans: 5. 14 - 9 = 5.
+40. Ans: 32. 4 - 1 = 3, 3(3) = 9, 18 - 9 = 9,
+2(9) = 18, 50 - 18 = 32.
+41. Ans: -3◦C. -7 + 13 - 9 = -3◦C.
+42. Ans: 270 m below sea level. -240 + 85 - 115 =
+-270 m.
+43. Ans: 44. 14(4) + 6(-2) = 56 - 12 = 44.
+44. Ans: -50. Group into 50 pairs (1 - 2) + (3 - 4) +
+· · · + (99 - 100) = 50(-1) = -50.
+45. Ans: 13. x = -5 + 18 = 13.
+46. Ans: 46,953. (1000 - 1) × 47 = 47000 - 47 =
+46953.
+47. Ans: 114. 12 ÷ 2 = 6, 24 - 6 = 18, 24 - 18 = 6,
+36 ÷ 6 = 6, 120 - 6 = 114.
+48. Ans: 17. (-3)2 -2(4)(-2)+(-2)3 = 9+16-8 =
+17.
+49. Ans: 26. From -14 to 11: 11 - (-14) + 1 = 26.
+50. Ans: -52. -37 - x = 15 =⇒ x = -52.
+51. Ans: 24 ÷ (6 - 2) × 3. 24 ÷ 4 × 3 = 6 × 3 = 18.
+52. Ans: 50. Pairs -10 to +10 cancel to 0; remaining
+11 + 12 + 13 + 14 = 50.
+53. Ans: -75. -32 - 27 - 16 = -75.
+54. Ans: Floor -3 (3rd basement). 0 + 11 - 7 + 5 -
+12 = -3.
+55. Ans: 9,510. Choose leftmost digits as large as
+possible while leaving distinct remaining digits:
+9, 5, 1, 0 gives 9 + 5 + 1 + 0 = 15.
+56. Ans: (4, -3) and (-3, 4). Factor pairs of -12
+summing to 1 are 4 and -3.
+57. Ans: 4,051. a2 - b2 = (a - b)(a + b) = 1 × 4051 =
+4051.
+58. Ans: -1,013. There are 1013 pairs, each equal to
+-1.
+59. Ans: Positive. Both x - y < 0 and x + y < 0, so
+their product is positive.
+60. Ans: 0. Units digits cycle 7, 9, 3, 1 (sum 20 ≡ 0
+(mod 10)); 5 full cycles end in 0.
+61. Ans: 6. (100a + 10b + c) - (100c + 10b + a) =
+99(a - c) = 594 =⇒ a - c = 6.
+62. Ans: 12 integers. n - 3 can be any of
+the 12 positive or negative divisors of 12:
+±1, ±2, ±3, ±4, ±6, ±12.
+63. Ans: k = 1. For odd k, -1 + 1 - 1 = -1; smallest
+positive odd integer is 1.
+64. Ans: 5,050. Pairs give 199 + 195 + · · · + 3 =
+1 + 2 + · · · + 100 = 5050.
+65. Ans: -36. Symmetric pairs around -4 average
+-4, so sum = 9 × (-4) = -36.
+66. Ans: No unique quotient exists. If a/0 = q with
+a ̸= 0, then 0 · q = a, impossible. If a = 0, every
+q satisfies 0 · q = 0, violating uniqueness.
+67. Ans: Forced by distributivity. 0 = (-1)(1 +
+(-1)) = (-1)(1) + (-1)(-1) = -1 + (-1)(-1),
+hence (-1)(-1) = 1.
+68. Ans: No. (10 - 5) - 2 = 3 ̸= 7 = 10 - (5 - 2).
+69. Ans: One of n, n + 1 is even. Every two consec-
+utive integers contain one even integer, so their
+product is divisible by 2.
+70. Ans: Counterexample: 3 - 5 = -2 /∈ W. Adding
+or multiplying non-negative integers stays non-
+negative, but subtracting a larger from a smaller
+produces a negative integer.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Evaluate 90 - [18 + {20 - 3(7 - 2)}].
+2. Compute (-3)3 - (-4)2 + 52.
+3. Evaluate 72 ÷ 9 × 4 - 36 ÷ 6 ÷ 2.
+4. Find the difference between the place value and face value of 8 in 58,341.
+5. How many integers satisfy -18 < n ≤ 14?
+6. Evaluate 49 × 103 - 49 × 3 using distributivity.
+7. Compute 1 - 2 + 3 - 4 + · · · + 199 - 200.
+8. If a = -4, b = 3, c = -2, evaluate a2 - bc + c3.
+9. For how many integers n is 15 n+1 an integer?
+10. Prove using the distributive law why (-2) × (-3) = +6.
+Mastery Key: (1) 67; (2) -18; (3) 29; (4) 7,992; (5) 32; (6) 4,900; (7) -100; (8) 14; (9) 8 values; (10)
+(-2)(3 + (-3)) = 0 =⇒ -6 + (-2)(-3) = 0 =⇒ (-2)(-3) = 6.
+MATHEMATICAL THINKING LAB
+Challenge 1 (Four Fours): Using exactly four 4s and +, -, ×, ÷, and brackets, construct the numbers
+0, 1, 2, 3, 4, 5. Sample: 0 = (4-4)+(4-4), 1 = (4+4)÷(4+4), 2 = (4÷4)+(4÷4), 3 = (4+4+4)÷4.
+Challenge 2 (Parity Invariant): Write the numbers 1, 2, 3, . . . , 10 on a board. In one move, erase
+any two numbers a, b and write |a - b|. Can the final remaining number be 0? Hint: Track the parity
+(even/odd) of the total sum! Initially 1 + 2 + · · · + 10 = 55 (odd). Replacing a, b by |a - b| changes
+the sum by an even number, so the final number MUST be odd—never 0!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: This chapter builds zero-error arithmetic fluency, place-value decomposi-
+tion, and parity invariants. In ISI UGA and UGB, you will never be asked a raw BODMAS question,
+but place-value algebra (100a + 10b + c), parity arguments, and divisor-counting ( k n-a ∈ Z) appear
+constantly in ISI Number Theory and Combinatorics.

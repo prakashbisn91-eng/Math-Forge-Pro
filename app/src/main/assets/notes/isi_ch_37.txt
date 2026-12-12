@@ -1,0 +1,263 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 37 — Full Textbook Notes
+CHAPTER 37
+Differential Equations
+Separable, Homogeneous, Linear Integrating Factor, Bernoulli, Exact & Orthogonal Trajectories
+Vector Diagram • 9-Part Sequence • 3 Must-Do UGB Proofs • 2 ISI Master Problems • 6 Graded Exercises
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Differential equations relate a function to its own rate of change. In ISI B.Stat and B.Math, you must
+solve first-order equations (Separable, Homogeneous, Linear Integrating Factor, Bernoulli, Exact),
+compute orthogonal trajectories, and prove uniqueness via the exponential integrating-factor trick.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Conic Sections (Chapters 24–27), Indefinite
+Integration (Chapter 35), and Newton–Leibniz (Chapter 36).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy:
+• UGA Speed: Classify any first-order DE in 10 seconds: Separable → Homogeneous (y = vx)
+→ Linear (y′ + P(x)y = Q(x), or flip to dx dy + P(y)x = Q(y)!) → Bernoulli (v = y1-n) → Exact
+differentials ( d(xy), d(y/x), d(tan-1(y/x)), d(ln(x2 + y2))).
+• UGB Rigor: When separating variables dy dx = g(x)h(y), ALWAYS check singular constant
+solutions h(y) = 0 before dividing! For uniqueness proofs (e.g. f ′(x) = k f (x) or f ′(x) +
+P(x) f (x) = 0), multiply by µ(x) = eA(x) > 0 so the equation becomes d dx [µ f ] = 0 with
+reversible equivalence.
+
+@@SECTION@@THEOREM@@Theorem 37.1 (Theorem 37.1 — Master First-Order DE Methods (Audited)). 1. Separable ( dy dx = g(x)h(y)):
+Check singular constant solutions h(y) = 0 separately before dividing by h(y); then separate as
+dy
+h(y) = g(x) dx and integrate both sides.
+2. Homogeneous ( dy dx = f (y/x)): Substitute y = vx =⇒ dy dx = v + x dv dx , which always reduces
+to a separable equation in (x, v).
+3. Linear ( dy dx + P(x)y = Q(x)): Fix an antiderivative A(x) of P(x) (so A′(x) = P(x)) and define
+the Integrating Factor µ(x) = eA(x) > 0. The exact general solution is
+y(x) · µ(x) =
+∫
+Q(x)µ(x) dx + C.
+4. Bernoulli ( dy dx + P(x)y = Q(x)yn, n ̸= 0, 1): Check y ≡ 0 (if n > 0); divide by yn and substitute
+v = y1-n ( dv dx = (1 - n)y-n dy dx ) to convert into a linear DE in v.
+5. Orthogonal Trajectories: Differentiate the given one-parameter family to eliminate the parameter
+and obtain its DE F(x, y, dy dx ) = 0; replace dy dx ↦→ - dx dy , and solve!
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Multiplying y′ + P(x)y = Q(x) by µ(x) = eA(x)
+(where A′ = P) is simply reverse-engineering the Product Rule: because µ′ = Pµ and µ(x) > 0
+everywhere, the messy left-hand side collapses cleanly and reversibly into ONE single derivative
+d
+dx [yµ(x)]!
+-3 -2 -1 0 1 2 3
+x
+-3
+-2
+-1
+3yOrthogonal Trajectories: x2 + y2 = c2 (Circles) ⟂  y = kx (Rays)
+Figure 37.1: Orthogonal Trajectories: Parabolas y2 = 4ax Intersecting Ellipses 2x2 + y2 = c at 90◦.
+Easy Warm-Up Example 37.1 (Example 37.1 — Linear First-Order DE). Problem. Solve dy dx + y x = x2 for x > 0.
+Solution. Linear with P(x) = 1 x and Q(x) = x2. Choose antiderivative A(x) = ln x, giving integrating
+factor µ(x) = eln x = x > 0. Multiply through by x:
+d
+dx (xy) = x3 =⇒ xy = x4 4 + C =⇒ y = x3 4 + C x .
+Standard Example (UGA Level) 37.1 (Example 37.2 — UGA Level: Flipping to Linear in x(y)). Problem.
+Solve (1 + y2) dx = (tan-1 y - x) dy.
+Solution. As a DE for y(x) this is nonlinear, so flip to dx dy :
+dx
+dy + 1 1 + y2 x = tan-1 y 1 + y2 .
+This is linear in x! Integrating factor: µ(y) = etan-1 y. Thus:
+xetan-1 y = ∫ tan-1 y 1 + y2 etan-1 y dy = ∫ tet dt = (t - 1)et + C (t = tan-1 y).
+Dividing by etan-1 y > 0 gives x = tan-1 y - 1 + Ce- tan-1 y.
+Challenging Example (UGB Bridge) 37.1 (Example 37.3 — UGB Bridge: Bernoulli Equation with Singular
+Solution Check). Problem. Solve dy dx + y x = x2y2 for x > 0.
+Solution. First check y ≡ 0: it trivially satisfies the DE (singular solution!). For y ̸= 0, divide by y2:
+y-2 dy dx + 1 x y-1 = x2.
+Substitute v = y-1, so dv dx = -y-2 dy dx , giving the linear equation dv dx - 1 x v = -x2. Integrating factor:
+µ(x) = e- ln x = 1 x > 0:
+d
+dx
+( v
+x
+)
+= -x =⇒ v x = - x2 2 + C =⇒ y = 1 x(C - x2/2) or y ≡ 0.
+
+@@SECTION@@PROOF@@UGB Proof 37.1 (UGB Proof 37.1 — Derivation of the Integrating Factor µ(x) = eA(x) (Audited & Re-
+versible)). Prove that for continuous functions P, Q on an open interval I, the linear differential
+equation dy dx + P(x)y = Q(x) is equivalent to d dx [ µ(x)y(x) ] = µ(x)Q(x) where µ(x) = eA(x) for any
+fixed antiderivative A(x) of P(x).
+1. Since P is continuous on the open interval I, fix any single antiderivative A(x) on I satisfying
+A′(x) = P(x) for all x ∈ I (e.g., A(x) = ∫ x x0 P(t) dt for a fixed x0 ∈ I).
+2. Define µ(x) = eA(x) on I. Crucially, µ(x) > 0 for all x ∈ I (never zero!), and by the Chain Rule
+µ′(x) = eA(x) A′(x) = µ(x)P(x).
+3. Because µ(x) > 0 everywhere on I, multiplying the DE by µ(x) is a reversible equivalence (no
+extraneous solutions introduced and none lost):
+dy
+dx + P(x)y = Q(x) ⇐⇒ µ(x) dy dx + µ(x)P(x)y = µ(x)Q(x).
+4. Substituting µ(x)P(x) = µ′(x) and recognizing the Product Rule on the left-hand side:
+µ(x) dy dx + µ′(x)y = µ(x)Q(x) ⇐⇒ d dx [ µ(x)y(x) ] = µ(x)Q(x).
+5. Integrating both sides on the interval I gives µ(x)y(x) = ∫ µ(x)Q(x) dx + C, and dividing by
+µ(x) > 0 yields the unique general solution y(x) = ¯(x)-1(∫ ¯(x)Q(x) dx + C ) .
+■
+
+@@SECTION@@PROOF@@UGB Proof 37.2 (UGB Proof 37.2 — Orthogonal Trajectories of Parabolas y2 = 4ax). Find the orthogonal
+trajectories of the family of confocal parabolas y2 = 4ax (a ∈ R \ {0}).
+1. Differentiate y2 = 4ax implicitly with respect to x: 2y dy dx = 4a.
+2. Eliminate the parameter 4a = y2 x :
+2y dy dx = y2 x =⇒ dy dx = y 2x (x, y ̸= 0).
+3. Replace dy dx by - dx dy to obtain the DE of the orthogonal family:
+- dx dy = y 2x =⇒ 2x dx + y dy = 0.
+4. Integrate directly: x2 + y2 2 = C1 =⇒ 2x2 + y2 = c (c > 0), a family of concentric ellipses!
+■
+
+@@SECTION@@PROOF@@UGB Proof 37.3 (UGB Proof 37.3 — Uniqueness of Exponential Growth ( f ′(x) = k f (x) =⇒ f (x) = f (0)ekx)).
+Prove that if f : R → R is differentiable everywhere and satisfies f ′(x) = k f (x) for a constant k ∈ R,
+then f (x) = f (0)ekx for all x ∈ R.
+1. Define the auxiliary function g(x) = f (x)e-kx on R.
+2. Differentiate g using the Product Rule:
+g′(x) = f ′(x)e-kx - k f (x)e-kx = [ f ′(x) - k f (x) ] e-kx = 0 (∀x ∈ R).
+3. By LMVT (Chapter 32), a function with identically zero derivative on the interval R is constant:
+g(x) = g(0) = f (0)e0 = f (0) for all x ∈ R.
+4. Multiplying both sides of f (x)e-kx = f (0) by ekx yields f(x) = f(0)ekx for all x ∈ R.
+■
+ISI Past-Year Pattern Master Problem 37.1 (ISI Past-Year Pattern Master Problem 37.1 — Differential
+Inequality (Gronwall-Type Bound)). Problem. Let f : [0, ∞) → R be differentiable with f (0) = 0 and
+f ′(x) ≤ 2 f (x) for all x ≥ 0. Prove that f (x) ≤ 0 for all x ≥ 0.
+Solution. Multiply by the positive integrating factor e-2x > 0 and define g(x) = f (x)e-2x on [0, ∞).
+1. Differentiate: g′(x) = [ f ′(x) - 2 f (x)]e-2x ≤ 0 for all x ≥ 0 (since f ′(x) - 2 f (x) ≤ 0 and
+e-2x > 0).
+2. Hence g is non-increasing on [0, ∞), so for every x ≥ 0, g(x) ≤ g(0) = f (0)e0 = 0.
+3. Multiplying f (x)e-2x ≤ 0 by e2x > 0 yields f(x) ≤ 0 for all x ≥ 0.
+ISI Past-Year Pattern Master Problem 37.2 (ISI Past-Year Pattern Master Problem 37.2 — Self-Orthogonal
+Confocal Parabolas). Problem. Show that the family of confocal parabolas y2 = 4a(x + a) (a ̸= 0) is
+self-orthogonal (its orthogonal trajectories are the exact same family of curves!).
+Solution.
+1. Differentiate y2 = 4a(x + a): 2yy′ = 4a =⇒ a = 1 2 yy′.
+2. Substitute a = 1 2 yy′ back into the original equation:
+y2 = 2yy′
+(
+x + 1 2yy′
+)
+= 2xyy′ + y2(y′)2 =⇒ y(y′)2 + 2xy′ - y = 0.
+3. Replace y′ by - 1 y′ for the orthogonal family:
+y
+(
+- 1 y′
+)2
++ 2x
+(
+- 1 y′
+)
+- y = 0.
+Multiply through by -(y′)2: y(y′)2 + 2xy′ - y = 0—the exact same differential equation!
+Hence the family is self-orthogonal.
+ISI Exam Trap 37.1 (Trap 37.1 — Finding Degree of a Non-Polynomial Differential Equation). For d2y dx2 +
+sin
+( dy
+dx
+)
+= 0, the order is 2, but the degree is UNDEFINED because sin(y′) cannot be written as a
+polynomial in derivatives! Always clear fractional powers/radicals of derivatives before reading the
+degree, and declare it undefined if any derivative sits inside sin, cos, e(·), ln.
+
+@@SECTION@@EXERCISE@@Quick Practice 37.1 (Quick Practice 37.1). 1. Solve x dy - y dx = (x2 + y2) dx by recognizing the
+exact differential d
+(
+tan-1(y/x) ) .
+(Answer: Divide by x2 + y2: x dy-y dx x2+y2 = dx =⇒ d(tan-1(y/x)) = dx =⇒ tan-1(y/x) = x + C =⇒
+y = x tan(x + C).)
+
+@@SECTION@@THEOREM@@37.2 Chapter 37 Graded Exercises & Complete Solutions
+Easy
+1. Find the order and degree of
+( d2y
+dx2
+)3
++ x
+( dy
+dx
+)4
+= y.
+2. Solve the separable equation dy dx = y2 sin x (including any singular solution!).
+Medium (ISI UGA Level)
+3. Solve the homogeneous DE x dy dx = y + √ x2 + y2 for x > 0.
+4. Solve the initial value problem cos x dy dx + y sin x = 1 with y(0) = 2 on ( - π 2 , π 2 ) .
+Hard (ISI UGB Level)
+5. Find the orthogonal trajectories of the family of rectangular hyperbolas xy = c (c ̸= 0).
+6. Let f : R → R be twice differentiable with f ′′(x) + f (x) = 0 for all x ∈ R, f (0) = 0, and
+f ′(0) = 0. Prove that f (x) ≡ 0 for all x ∈ R using the energy function E(x) = [ f (x)]2 + [ f ′(x)]2.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 37 Exercises
+1. Highest derivative is d2y dx2 raised to power 3: Order = 2, Degree = 3.
+2. Singular solution: h(y) = y2 = 0 =⇒ y ≡ 0. For y ̸= 0: ∫ y-2 dy = ∫ sin x dx =⇒ - 1 y =
+- cos x + C =⇒ y = 1 cos x - C (together with y ≡ 0).
+3. Divide by x > 0 and set y = vx (y′ = v + xv′): v + xv′ = v + √ 1 + v2 =⇒ dv√ 1+v2 = dx x .
+Integrating gives ln(v +
+√
+1 + v2) = ln x + ln C =⇒ y + √ x2 + y2 = Cx2.
+4. Divide by cos x > 0: y′ + (tan x)y = sec x. Integrating factor: µ(x) = e ∫ tan x dx = sec x > 0.
+Thus d dx (y sec x) = sec2 x =⇒ y sec x = tan x + C =⇒ y = sin x + C cos x. Using y(0) = 2
+gives C = 2 =⇒ y = sin x + 2 cos x.
+5. Differentiate xy = c: xy′ + y = 0 =⇒ y′ = - y x . Replace y′ ↦→ - 1 y′ : - dx dy = - y x =⇒ x dx =
+y dy =⇒ x2 - y2 = k (orthogonal rectangular hyperbolas rotated by 45◦!).
+6. Differentiate E(x) = [ f (x)]2 + [ f ′(x)]2:
+E′(x) = 2 f (x) f ′(x) + 2 f ′(x) f ′′(x) = 2 f ′(x) [ f (x) + f ′′(x) ] = 0 (∀x ∈ R).
+Thus E(x) is constant on R, so E(x) = E(0) = [ f (0)]2 + [ f ′(0)]2 = 0. Since [ f (x)]2 ≥ 0 and
+[ f ′(x)]2 ≥ 0, their sum being 0 forces f(x) = 0 for all x ∈ R.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Classification: Separable (check h(y) = 0 first!) → Homogeneous (y = vx) → Linear (µ =
+eA(x) > 0) → Bernoulli (v = y1-n) → Orthogonal Trajectories (y′ ↦→ -1/y′).
+• Uniqueness Engine: Multiply by eA(x) > 0 (or build an energy invariant E(x) = f 2 + ( f ′)2) and
+show the derivative is 0 (or ≤ 0).
+Appendix: Phase 6 Master Formula Sheet & Must-Do UGB Proof
+List
+A. Complete Phase 6 Formula Sheet (Chapters 30–37)
+Chapter High-Yield Formulas & Identities
+Ch. 30: Sequences MCT (monotone + bounded =⇒ convergent); lim n1/n = 1; lim(1 + 1/n)n =
+e; Cesàro 1 n ∑ ak → L; an+1 an → L =⇒ a1/n n → L.
+Ch. 31: Limits/Cont. limx→0 sin x x = tan x x = ln(1+x) x = 1; 1-cos x x2 → 1 2 ; 1∞ → elim g( f -1); IVT
+( f (a) f (b) < 0 =⇒ root); EVT on [a, b].
+Ch. 32: Diff. & MVT (uv)(n) = ∑ (n r)u(n-r)v(r); Rolle f ′(c) = 0; LMVT f ′(c) = f (b)- f (a) b-a ; x 1+x <
+ln(1 + x) < x and x 1+x2 < tan-1 x < x (x > 0).
+Ch. 33: Extrema f ′(c) = 0 (Fermat); f ′′ > 0 convex (Jensen); eπ > πe; ex ≥ 1 + x; sin x > x - x3 6
+(x > 0); 2 π < sin x x < 1 on (0, π 2 ).
+Ch. 34: Sketching Oblique asymptote m = lim f (x) x , c = lim( f (x) - mx); Inflection requires sign
+change of f ′′; Slice g(x) = k with y = k for roots.
+Ch. 35: Indef. Int.
+∫
+u dv = uv - ∫ v du (ILATE); ∫ ex[ f + f ′] dx = ex f + C; Weierstrass t =
+tan(x/2); In(sin) = - sinn-1 x cos x n + n-1 n In-2.
+Ch. 36: Def. Int. 1 n ∑ f ( r n ) → ∫ 1 0 f ; King ∫ b a f (x) = ∫ b a f (a + b - x); ∫ π/2 0 ln sin x = - π 2 ln 2;
+Leibniz d dx ∫ h g f = f (h)h′ - f (g)g′; Integral C–S.
+Ch. 37: Diff. Eq. Separable dy dx = g(x)h(y) (check h(y) = 0); Linear y′ + Py = Q: µ = eA(x) > 0,
+yµ = ∫ Qµ + C; Homogeneous y = vx; Orthogonal dy dx ↦→ - dx dy .
+B. Complete Phase 6 Must-Do UGB Proof List (26 Core Proofs)
+Ch. Proof Targets Covered (All 26 Must-Do
+
+@@SECTION@@PROOF@@UGB Proofs)
+Primary Technique
+30 Recursive √2 + an → 2; (1 + 1/n)n con-
+vergence (k! ≥ 2k-1); lim n1/n = 1;
+∑n k=1 1√ n2+k → 1
+Induction + MCT, Binomial + Squeeze
+31 limx→0 sin x x = 1; Fixed-Point f (c) = c; An-
+tipodal f (c) = f (c + 1 2 ); Rational–Irrational
+Continuity only at 0
+Unit Circle Area Squeeze, IVT, Density
+32 Diff. =⇒ Cont.; LMVT from Rolle; x 1+x <
+ln(1 + x) < x & tan-1 x; Root via ∑ ak k+1 = 0
+Auxiliary Function h(x), Antiderivative Rolle
+33 eπ > πe via ln x x ; ex ≥ 1 + x & sin x > x - x3 6 ;
+Fermat Stationary Point Theorem
+Monotonicity ( f ′ > 0), One-Sided Limits
+34 Complete Sketch & Root Count of xe-x = k;
+Oblique Asymptote of y = x2+1 x
+f ′, f ′′ Sign Charts, Limit Asymptotes
+∫
+ex[ f + f ′] dx = ex f + C; Reduction For-
+mula for
+∫
+sinn x dx
+Integration by Parts
+36 King’s Property +
+∫ π/2
+0 ln sin x; ∑ 1 n+r →
+ln 2; 1 2 < ∫ 1 0 dx√ 4-x2+x3 < π 6 ; Integral C–S Substitution, Riemann Sum, Discriminant ∆ ≤ 0
+37 Integrating Factor Derivation (µ = eA(x) >
+0); Orthogonal Trajectories (y2 = 4ax →
+2x2 + y2 = c); f ′ = k f =⇒ f (0)ekx
+Product Rule, - dx dy , Auxiliary f (x)e-kx

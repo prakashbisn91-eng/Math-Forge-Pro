@@ -1,0 +1,320 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 29 — Full Textbook Notes
+CHAPTER 29
+Matrices
+Transpose, Trace, Special Classes, Adjoint, Inverses, Nilpotent Powers & Cayley–Hamilton
+Exact Vector Diagram · 9-Part Sequence · 4 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Matrices are the language of linear transformations. In ISI B.Stat and B.Math, you must master matrix
+non-commutativity, trace, transpose, special classes (orthogonal, idempotent, nilpotent), adjoint
+identities, inverses, and Cayley–Hamilton.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Function composition and the Shoes-and-Socks
+inverse law (Chapter 4), Mathematical Induction (Chapter 3), Binomial Theorem (Chapter 10), and
+Determinants (Chapter 28).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: For computing high matrix powers An, always choose the fastest of four ISI engines:
+(1) Nilpotent Split A = λI + N with Nk = O + Binomial Theorem; (2) Cayley–Hamilton polynomial
+division (A2 = tr(A)A - |A|I); (3) Rank-1 / Outer-Product Trick (A = uvT =⇒ An = (vTu)n-1 A);
+or (4) Induction for rotation/trigonometric matrices.
+
+@@SECTION@@THEOREM@@Theorem 29.1 (Master Matrix Identities for n × n Matrices). 1. Transpose & Trace: (AB)T = BT AT;
+tr(AB) = tr(BA); tr(A + B) = tr(A) + tr(B).
+2. Special Classes: Symmetric (AT = A); Skew-Symmetric (AT = -A); Orthogonal (AT A =
+I =⇒ |A| = ±1); Idempotent (A2 = A); Involutory (A2 = I); Nilpotent (Ak = O).
+3. Adjoint & Inverse: A(adj A) = (adj A)A = |A|I; | adj A| = |A|n-1; adj(adj A) = |A|n-2 A;
+A-1 = 1 |A| adj A (|A| ̸= 0); (AB)-1 = B-1 A-1.
+4. Cayley–Hamilton Theorem: Every square matrix satisfies its own characteristic polynomial
+|A - λI| = 0 (for 2 × 2: A2 - tr(A)A + |A|I = O).
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Matrix multiplication is function composition in disguise! That is why
+(AB)-1 = B-1 A-1 and (AB)T = BT AT obey the exact same Shoes-and-Socks Reversal Law you
+proved in Chapter 04!
+Easy Warm-Up Example 29.1. Problem. If A is a 3 × 3 matrix with |A| = 4, compute | adj A|, |A-1|, and
+| adj(adj A)|.
+Solution. | adj A| = 43-1 = 16; |A-1| = 1 4; | adj(adj A)| = 4(3-1)2 = 44 = 256.
+ISI B.Stat & B.Math — Phase 5 Official Textbook Chapter 29: Matrices
+Any Square A
+A = P + Q
+P = A + AT 2  (Sym)
+Q = A AT 2  (Skew)
+Adjoint & Inverse
+A(adj A) = |A|I
+|adj A| = |A|n 1
+(AB) 1 = B 1A 1
+Special Classes
+Orthogonal: ATA = I
+Idempotent: A2 = A
+Involutory: A2 = I
+Matrix Algebra Master Architecture: Decomposition, Adjoint/Inverse & Special Classes
+Figure 29.1: Matrix Algebra Master Architecture: Symmetric/Skew Decomposition, Adjoint/In-
+verse & Special Classes.
+Standard Example (Example 29.2 — UGA Level: Nilpotent Binomial Trick)
+Problem: Compute An for A =
+(
+1 2
+0 1
+)
+.
+Solution: Split A = I + N where N =
+(
+0 2
+0 0
+)
+satisfies N 2 = O (nilpotent!). Since I
+and N commute, the Binomial Theorem gives: An = (I +N )n = I +nN +0 =
+(
+1 2n
+0 1
+)
+.
+Figure 29.1: Matrix Algebra Master Architecture: Symmetric/Skew Decomposition, Adjoint/Inverse & Special Classes.
+Standard Example (UGA Level) 29.1. Problem. Compute An for A =
+(
+1 2
+0 1
+)
+.
+Solution. Split A = I + N where N =
+(
+0 2
+0 0
+)
+satisfies N2 = O (nilpotent!). Since I and N commute,
+the Binomial Theorem gives:
+An = (I + N)n = I + nN + 0 =
+(
+1 2n
+0 1
+)
+.
+Challenging Example (UGB Bridge) 29.1. Problem. Prove that if A is an n × n real matrix satisfying
+A2 = I and A ̸= I, then A cannot be simultaneously nilpotent; moreover, if A is idempotent (A2 = A)
+and invertible, prove that A = I.
+Solution. For the first claim: if A were nilpotent (Ak = O), taking determinants gives |A|k = 0 =⇒
+|A| = 0, whereas A2 = I =⇒ |A|2 = 1 =⇒ |A| = ±1 ̸= 0, a contradiction. For the second claim: if
+A2 = A and A is invertible, multiply both sides on the left by A-1:
+A-1 A2 = A-1 A =⇒ IA = I =⇒ A = I.
+(Thus every non-identity idempotent matrix is necessarily singular, |A| = 0!)
+ISI Past-Year Pattern Master Problem 29.1 (ISI B.Stat/B.Math UGB Pattern — Trace Impossibility AB - BA = I).
+Problem. Prove that there do NOT exist two n × n real (or complex) matrices A and B such that
+AB - BA = In.
+Solution. Suppose for the sake of contradiction that AB - BA = In for some n × n matrices A, B. Take
+the trace of both sides, using linearity of trace and the cyclic property tr(AB) = tr(BA):
+tr(AB - BA) = tr(AB) - tr(BA) = 0.
+On the other hand, tr(In) = 1 + 1 + · · · + 1 = n ≥ 1. Thus 0 = n, a contradiction! Hence no such
+matrices A, B exist.
+ISI Past-Year Pattern Master Problem 29.2 (ISI B.Math UGA/UGB Pattern — High Matrix Power via Cay-
+ley–Hamilton). Problem. Let A =
+(
+2 1
+-1 4
+)
+. Use the Cayley–Hamilton Theorem to express An (n ∈ N)
+in the form αn A + βn I, and compute A10.
+Solution. Compute tr(A) = 6 and |A| = 8 - (-1) = 9. By Cayley–Hamilton, A2 - 6A + 9I = O =⇒
+(A - 3I)2 = O. Let N = A - 3I =
+(
+-1 1
+-1 1
+)
+; then N2 = O! Writing A = 3I + N (which commute):
+An = (3I + N)n = 3n I + n · 3n-1 N = 3n I + n3n-1(A - 3I) = n3n-1A + (1 - n)3nI.
+For n = 10: A10 = 10 · 39 A - 9 · 310 I = 39
+(
+-7 10
+-10 13
+)
+.
+
+@@SECTION@@PROOF@@UGB Proof 29.1 (Unique Symmetric + Skew-Symmetric Decomposition). 1. Existence: For any square
+matrix A, define P = 1 2 (A + AT) and Q = 1 2 (A - AT). Clearly P + Q = A, PT = 1 2 (AT + A) = P
+(symmetric), and QT = 1 2 (AT - A) = -Q (skew-symmetric).
+2. Uniqueness: Suppose A = P1 + Q1 with PT 1 = P1 and QT 1 = -Q1. Taking the transpose of both
+sides gives AT = PT 1 + QT 1 = P1 - Q1.
+3. Adding A + AT = 2P1 gives P1 = 1 2 (A + AT) = P; subtracting A - AT = 2Q1 gives Q1 = 1
+2 (A - AT) = Q. Hence the decomposition is unique.
+■
+
+@@SECTION@@PROOF@@UGB Proof 29.2 (Reversal Law (AB)-1 = B-1 A-1). 1. Let A and B be invertible n × n matrices.
+Multiply (AB) on the right by (B-1 A-1):
+(AB)(B-1 A-1) = A(BB-1)A-1 = AIA-1 = AA-1 = I.
+2. Similarly, multiply on the left:
+(B-1 A-1)(AB) = B-1(A-1 A)B = B-1 IB = B-1B = I.
+3. By uniqueness of the matrix inverse, (AB)-1 = B-1 A-1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 29.3 (| adj A| = |A|n-1 & Orthogonal Matrix |A| = ±1). 1. Take determinants of the fun-
+damental adjoint identity A(adj A) = |A|In:
+|A| · | adj A| =
+⏐⏐|A|In ⏐⏐ = |A|n · |In| = |A|n.
+2. For |A| ̸= 0, dividing both sides by |A| gives | adj A| = |A|n-1. (For |A| = 0 and n ≥ 2, both
+sides equal 0 by continuity of determinants or rank ≤ 1 of adj A.)
+3. If A is orthogonal (AT A = I), taking determinants gives |AT||A| = |I| =⇒ |A|2 = 1 =⇒
+|A| = ±1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 29.4 (Rotation Matrix Power by Induction). Statement: For A(θ) =
+(
+cos θ - sin θ
+sin θ cos θ
+)
+, prove
+A(θ)n = A(nθ) for all n ∈ N.
+1. Base Case (n = 1): A(θ)1 = A(1 · θ). Holds trivially.
+2. Inductive Hypothesis: Assume A(θ)k = A(kθ) for some k ≥ 1.
+3. Inductive Step (k → k + 1):
+A(θ)k+1 = A(kθ)A(θ) =
+(
+cos kθ - sin kθ
+sin kθ cos kθ
+) (
+cos θ - sin θ
+sin θ cos θ
+)
+=
+(
+cos kθ cos θ - sin kθ sin θ - cos kθ sin θ - sin kθ cos θ
+sin kθ cos θ + cos kθ sin θ - sin kθ sin θ + cos kθ cos θ
+)
+=
+(
+cos(k + 1)θ - sin(k + 1)θ
+sin(k + 1)θ cos(k + 1)θ
+)
+= A
+(
+(k + 1)θ
+)
+.
+4. By the Principle of Mathematical Induction, A(θ)n = A(nθ) for all n ∈ N.
+■
+ISI Exam Trap 29.1 (Expanding (A + B)2 = A2 + 2AB + B2). FALSE for general matrices! Because
+matrix multiplication is non-commutative (AB ̸= BA), ALWAYS write
+(A + B)2 = A2 + AB + BA + B2.
+You may use the Binomial Theorem on (A + B)n ONLY after explicitly verifying that AB = BA!
+
+@@SECTION@@EXERCISE@@Quick Practice 29.1. 1. Use Cayley–Hamilton on A =
+(
+3 1
+2 4
+)
+to express A-1 in terms of A and I.
+(Answer: tr(A) = 7, |A| = 10 =⇒ A2 - 7A + 10I = O =⇒ A-1 = 1 10 (7I - A).)
+
+@@SECTION@@THEOREM@@29.2 Chapter 29 Graded Exercises & Complete Solutions
+Easy
+1. If A =
+(
+1 2
+3 4
+)
+, decompose A uniquely into the sum of a symmetric matrix P and a skew-
+symmetric matrix Q.
+2. If A is a 3 × 3 orthogonal matrix, find all possible values of | adj(2A)|.
+Medium (ISI UGA Level)
+3. Let A =
+
+ 1 1 1 1 1 1
+1 1 1
+
+. Compute An for all n ∈ N.
+4. If A and B are symmetric matrices of the same order, prove that AB is symmetric if and only if
+A and B commute (AB = BA).
+Hard (ISI UGB Level)
+5. Let A be an n × n real matrix such that AT A = O. Prove that A = O.
+6. If A is an n × n skew-symmetric matrix such that I - A is invertible, prove that the Cayley
+transform Q = (I + A)(I - A)-1 is an orthogonal matrix (QT Q = I).
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 29 Exercises:
+1. P = 1 2 (A + AT) =
+(
+1 5/2
+5/2 4
+)
+, Q = 1 2 (A - AT) =
+(
+0 -1/2
+1/2 0
+)
+.
+2. |A| = ±1 =⇒ |2A| = 23|A| = ±8 =⇒ | adj(2A)| = |2A|3-1 = (±8)2 = 64.
+3. Notice A2 = 3A. By induction, An = 3n-1A for all n ∈ N.
+4. Given AT = A, BT = B: (AB)T = BT AT = BA. Hence AB is symmetric ⇐⇒ (AB)T =
+AB ⇐⇒ BA = AB.
+5. The (i, i)-diagonal entry of AT A is ∑n k=1 a2 ki. Taking the trace gives tr(AT A) = ∑n i=1 ∑n k=1 a2 ki = 0.
+Since each aki ∈ R, every a2 ki ≥ 0, forcing aki = 0 for all i, k, i.e., A = O.
+6. Notice I + A and I - A commute, so (I + A)(I - A)-1 = (I - A)-1(I + A). Since AT = -A,
+we have QT = ( (I - A)-1)T (I + A)T = (I + A)-1(I - A). Therefore
+QT Q = (I + A)-1(I - A)(I - A)-1(I + A) = (I + A)-1 I(I + A) = I.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: (AB)T = BT AT; (AB)-1 = B-1 A-1; tr(AB) = tr(BA); A(adj A) = |A|I; | adj A| =
+|A|n-1; adj(adj A) = |A|n-2 A; 2 × 2 Cayley–Hamilton: A2 - tr(A)A + |A|I = O.
+• UGB Habit: Never assume AB = BA; use tr(AT A) = ∑ a2 ij to force real matrices to zero, and use
+tr(AB) = tr(BA) for commutator impossibilities.
+Phase 5 Master Formula Sheet & Must-Do UGB Proof List
+A. Complete Phase 5 Formula Sheet (Chapters 20–29)
+Chapter
+High-Yield Formulas & Identities
+Ch. 20: Plane Geom. Angle Bisector BD DC = AB AC ; Power of a Point PA · PB = PC · PD = PT2; Ptolemy
+AC · BD = AB · CD + BC · AD; Ceva ∏ BD DC = 1.
+Ch. 21: Mensuration Frustum V = 1 3 πh(R2 + r2 + Rr), CSA = πℓ(R + r); Max cylinder in cone
+Vmax = 4 9 Vcone; Cylinder net √ (2πr)2 + h2.
+Ch. 22: Coord/Polar Shoelace ∆ = 1 2 | ∑ xi(yi+1 - yi-1)|; Rotation x = X cos θ - Y sin θ,
+y = X sin θ + Y cos θ; Polar d =
+√
+r2 1 + r2 2 - 2r1r2 cos ∆θ.
+Ch. 23: Lines d = |ax1+by1+c|√ a2+b2 ; Image x2-x1 a = y2-y1 b = -2 ax1+by1+c a2+b2 ; Family L1 + λL2 = 0.
+Ch. 24: Circle Tangent T = 0; Midpoint chord T = S1; Director x2 + y2 = 2r2; Orthogonal
+2g1g2 + 2 f1 f2 = c1 + c2; Radical Axis S1 - S2 = 0.
+Ch. 25: Parabola y2 = 4ax: (at2, 2at); Focal chord t1t2 = -1; Tangent ty = x + at2; Tangents meet at
+(at1t2, a(t1 + t2)); Normal y + tx = 2at + at3.
+Ch. 26: Ellipse b2 = a2(1 - e2); SP + S′ P = 2a; Slope tangent y = mx ± √ a2m2 + b2; Director
+x2 + y2 = a2 + b2; p1 p2 = b2.
+Ch. 27: Hyperbola b2 = a2(e2 - 1); |SP - S′ P| = 2a; 1 e2 1 + 1 e2 2 = 1; xy = c2: tangent x t + yt = 2c, triangle
+area = 2c2, H lies on xy = c2.
+Ch. 28: Determinants |kA| = kn|A|; |AB| = |A||B|; Vandermonde ∏i<j(xj - xi); Odd skew-symmetric
+|A| = 0; Cramer ∆ ̸= 0 =⇒ unique.
+Ch. 29: Matrices (AB)T = BT AT; (AB)-1 = B-1 A-1; | adj A| = |A|n-1; Orthogonal |A| = ±1; 2 × 2
+C–H: A2 - tr(A)A + |A|I = O.
+B. Complete Phase 5 Must-Do UGB Proof List (36 Core Proofs)
+Ch.
+
+@@SECTION@@PROOF@@Proof Targets Covered Primary Technique
+20 Angle Bisector; Power of a Point; Alternate Segment; Ptolemy;
+Orthocentre Reflection; Ceva
+Similar Triangles, Cyclic Angles, Area
+Ratios
+21 Frustum Volume & CSA; Max Cylinder in Cone ( 4 9 V); Shortest
+Path on Cone/Cylinder Net
+Similar Triangles + AM–GM, 2D
+Unfolding
+22 Lattice Equilateral Triangle Impossibility; Incentre Formula;
+Rotation Invariance x2 + y2
+Rational vs. Irrational Area, Trig
+Identities
+23 Perpendicular Distance; Angle Bisectors Perpendicular;
+Concurrency Determinant
+Normal Vector Dot Product, Linear
+Elimination
+24 Orthogonality 2g1g2 + 2 f1 f2 = c1 + c2; Radical Axis/Centre;
+Midpoint Chord T = S1; Director Circle
+Pythagoras d2 = r2 1 + r2 2, Vieta
+m1m2 = -1
+25 Focal Chord t1t2 = -1; ⊥ Tangents on Directrix; Foot on x = 0;
+Reflection Property
+Parametric Algebra, Isosceles △STP
+26 SP + S′ P = 2a; Tangency c2 = a2m2 + b2 & Director Circle;
+Focal Perpendicular Product p1 p2 = b2
+Focus–Directrix, Discriminant ∆ = 0
+27 1 e2 1 + 1 e2 2 = 1; Constant Area 2c2 on xy = c2; Orthocentre on
+xy = c2
+Parametric Slopes & Altitude
+Intersection
+28 Vandermonde Determinant; Odd-Order Skew-Symmetric
+|A| = 0; Cyclic Determinant
+Row/Col Operations, |AT| = | - A|
+29 Unique Sym+Skew Split; (AB)-1 = B-1 A-1; | adj A| = |A|n-1
+& Orthogonal |A| = ±1; A(θ)n = A(nθ)
+Transpose Algebra, Induction

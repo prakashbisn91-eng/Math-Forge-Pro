@@ -1,0 +1,514 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 16 — Full Textbook Notes
+Chapter 16
+Cartesian Coordinate System, Distance,
+Midpoint, and Section Formula
+Priority: [ESSENTIAL] Difficulty: Beginner–Intermediate Study Time: 8 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Plot points in four quadrants; compute distances, midpoints, internal/external
+section points, centroids, and polygon areas via coordinates.
+Mastery Requirement: Score ≥ 85% on Mastery Test and translate geometric conditions into
+coordinate equations.
+Higher Mathematics Connection: Direct foundation for Straight Lines, Conics, Vectors, and Calculus
+graphs.
+
+@@SECTION@@THEOREM@@16.1 Chapter Introduction
+René Descartes united Algebra (Book 2) and Geometry (Book 3) with one stroke of genius: place two
+perpendicular number lines—the x-axis and y-axis—crossing at the origin (0, 0). Suddenly every point
+becomes an ordered pair (x, y), every distance becomes Pythagoras’ theorem, and every geometric
+puzzle can be solved algebraically.
+
+@@SECTION@@THEOREM@@16.2 Prerequisite Knowledge
+Signed number lines (Chapter 1), Pythagoras Theorem and similar triangles (Chapter 13).
+
+@@SECTION@@THEOREM@@16.3 Conceptual Explanation
+16.3.1 Axes, Quadrants, and Ordered Pairs
+The two axes divide the plane into four quadrants:
+• QI: (+, +); QII: (-, +); QIII: (-, -); QIV: (+, -).
+In an ordered pair (x, y), x is the abscissa (signed distance from the y-axis) and y is the ordinate
+(signed distance from the x-axis). Order matters: (2, 5) ̸= (5, 2).
+16.3.2 Distance, Midpoint, Section, Centroid, and Area
+For A(x1, y1) and B(x2, y2):
+• Distance Formula: AB =
+√
+(x2 - x1)2 + (y2 - y1)2 (Pythagoras on horizontal leg |x2 - x1| and
+vertical leg |y2 - y1|).
+• Internal Section Formula (ratio m : n): P =
+(
+mx2+nx1
+m+n , my2+ny1 m+n
+)
+(and external division
+replaces + by - for m ̸= n).
+• Midpoint Formula (m = n = 1): M =
+( x1+x2
+2 , y1+y2 2 ) .
+• Centroid of △ABC: G =
+( x1+x2+x3
+3 , y1+y2+y3 3 ) .
+• Area of △ABC (Shoelace Formula): ∆ = 1 2 |x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|. Three
+points are collinear iff ∆ = 0.
+
+@@SECTION@@THEOREM@@16.4 Visual Learning
+0 1 2 3 4 5 6
+A(1, 1)
+B(5, 4)
+Midpoint M(3, 2.5)
+x = 4
+y = 3
+d = 5
+Distance Formula via Right Triangle on the Cartesian Plane
+Figure 16.1: The Distance Formula is literally Pythagoras’ Theorem applied to ∆x = x2 - x1 and
+∆y = y2 - y1.
+
+@@SECTION@@THEOREM@@16.5 Formula and Rule Boxes
+Formula / Rule: Section Formula (Internal & External)
+Pint =
+( mx2+nx1
+m+n , my2+ny1 m+n ) , Pext = ( mx2-nx1 m-n , my2-ny1 m-n )
+Symbols: P divides segment AB from A(x1, y1) to B(x2, y2) in ratio AP : P B = m : n.
+Why It Works: Similar right triangles projecting onto the x- and y-axes separately.
+When to Use: Finding trisection points, axis-crossing ratios, and centroids.
+Quick Example: Ratio 1 : 2 from (1, 2) to (7, 8):
+(
+1(7)+2(1)
+3 , 1(8)+2(2) 3
+)
+= (3, 4).
+
+@@SECTION@@EXAMPLE@@Example 16.1 (Easy — Distance Formula)
+Problem: Find the distance between (-3, 4) and (5, -2).
+Solution:
+√
+(5 - (-3))2 + (-2 - 4)2 = √ 82 + (-6)2 = √ 100 = 10.
+Method & Rule: Distance formula. Watch Out / Alternative: Always put parentheses around negative
+coordinates. Example 16.2 (Easy — Missing Endpoint)
+Problem: Midpoint of A(2, -1) and B is M (5, 3). Find B.
+Solution: 2+x 2 = 5 =⇒ x = 8; -1+y 2 = 3 =⇒ y = 7. Thus B(8, 7).
+Method & Rule: Reverse midpoint: B = 2M - A. Watch Out / Alternative: Quick check: (2 + 8)/2 = 5,
+(-1 + 7)/2 = 3. Example 16.3 (Easy — Internal Section)
+Problem: Find the point dividing (2, 1) and (6, 9) in ratio 1 : 3.
+Solution:
+(
+1(6)+3(2)
+4 , 1(9)+3(1) 4
+)
+= (3, 3).
+Method & Rule: Weighted average: closer to (2, 1), so (2, 1) gets weight 3! Watch Out / Alternative: Never
+swap m and n! Example 16.4 (Easy — Centroid)
+Problem: Find the centroid of △ABC with A(1, 2), B(5, -4), C(3, 8).
+Solution:
+( 1+5+3
+3 , 2-4+8 3 ) = (3, 2).
+Method & Rule: Average of the three vertices. Watch Out / Alternative: Divides every median 2 : 1. Example
+16.5 (Easy — Collinearity Test)
+Problem: Check if (1, 2), (3, 6), (5, 10) are collinear.
+Solution: Area = 1 2 |1(6 - 10) + 3(10 - 2) + 5(2 - 6)| = 1 2 | - 4 + 24 - 20| = 0. Yes, collinear!
+Method & Rule: Zero triangle area. Watch Out / Alternative: Also all lie on y = 2x.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 16.6 (Moderate — Fourth Vertex of Parallelogram)
+Problem: Three vertices of parallelogram ABCD are A(1, 1), B(5, 2), C(7, 6). Find D.
+Solution: Diagonals AC and BD share the same midpoint: A + C = B + D =⇒ D = (1 + 7 - 5, 1 +
+6 - 2) = (3, 5).
+Method & Rule: Midpoint equality of parallelogram diagonals. Watch Out / Alternative: Works in 10 seconds
+with zero distance radicals! Example 16.7 (Moderate — Equidistant Point on Axis)
+Problem: Find the point on the x-axis equidistant from (1, 3) and (5, 7).
+Solution: Let P (x, 0): (x-1)2 +9 = (x-5)2 +49 =⇒ -2x+10 = -10x+74 =⇒ 8x = 64 =⇒ x = 8,
+so (8, 0).
+Method & Rule: Equate squared distances (x2 cancels!). Watch Out / Alternative: Always square both sides
+first to avoid roots. Example 16.8 (Moderate — Axis Division Ratio)
+Problem: In what ratio does the x-axis divide the segment joining (2, -3) and (5, 6)?
+Solution: Let ratio be k : 1. Set y-coordinate = 0: 6k-3 k+1 = 0 =⇒ k = 1 2 , i.e., 1 : 2 internally.
+Method & Rule: Use k : 1 so only ONE unknown k appears! Watch Out / Alternative: Positive k =⇒
+internal; negative k =⇒ external. Example 16.9 (Moderate — Triangle Area)
+Problem: Find the area of △ABC with A(-2, 1), B(4, 3), C(2, -5).
+Solution: 1 2 |(-2)(3 - (-5)) + 4(-5 - 1) + 2(1 - 3)| = 1 2 | - 16 - 24 - 4| = 22.
+Method & Rule: Shoelace formula. Watch Out / Alternative: Absolute value guarantees a positive area.
+
+@@SECTION@@EXAMPLE@@Example 16.10 (Moderate — Classifying a Quadrilateral)
+Problem: Check what shape (0, 0), (4, 0), (5, 3), (1, 3) forms.
+Solution: Opposite sides have equal vectors (4, 0) and (1, 3), so it’s a parallelogram. Adjacent lengths
+are 4 and
+√
+10 (unequal), diagonals
+√
+34 and
+√
+18 (unequal): a non-rectangular, non-rhombic parallel-
+ogram.
+Method & Rule: Compare side lengths and diagonal lengths. Watch Out / Alternative: Always check
+diagonals to distinguish rectangle/square.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 16.11 (Challenging — Shortest Reflection Path)
+Problem: Find P (x, 0) on the x-axis minimizing P A + P B for A(1, 2) and B(7, 6).
+Solution: Reflect A(1, 2) across the x-axis to A′(1, -2). Since P A = P A′, P A + P B = P A′ + P B
+is minimized when A′, P, B are collinear! Line A′B has slope 6-(-2) 7-1 = 4 3 and meets y = 0 at
+x = 1 + 2 4/3 = 2.5, so P (2.5, 0).
+Method & Rule: Heron’s reflection principle! Watch Out / Alternative: Turns a calculus optimization problem
+into a 3-line geometric gem. Example 16.12 (Challenging — Geometric Minimum of Radicals)
+Problem: Find the minimum value of
+√
+x2 + 1 + √ (x - 4)2 + 4 for x ∈ R.
+Solution: Interpret as distance from (0, 1) to (x, 0) to (4, -2). The straight-line distance from (0, 1) to
+(4, -2) is
+√
+42 + (-3)2 = 5!
+Method & Rule: Coordinate distance interpretation + Triangle Inequality. Watch Out / Alternative: A classic
+ISI UGA/UGB stunner! Example 16.13 (Challenging — Apollonius Circle Locus)
+Problem: Find the locus of P (x, y) such that P A = 3 P B where A(0, 0) and B(4, 0).
+Solution: x2 + y2 = 9[(x - 4)2 + y2] =⇒ 8x2 + 8y2 - 72x + 144 = 0 =⇒ x2 + y2 - 9x + 18 = 0, a
+circle centered at (4.5, 0) with radius 1.5.
+Method & Rule: Squaring distance ratio. Watch Out / Alternative: Notice: P A/P B = 1 gives a line;
+P A/P B = k ̸= 1 ALWAYS gives a circle! Example 16.14 (Challenging — Minimizing Sum of Squared
+Distances)
+Problem: Find the point P (x, y) that minimizes P A2 + P B2 + P C2 for any triangle ABC.
+Solution: P A2 + P B2 + P C2 = ∑3 i=1[(x - xi)2 + (y - yi)2] = 3(x - ¯x)2 + 3(y - ¯y)2 + const, uniquely
+minimized at the centroid G(¯x, ¯y)!
+Method & Rule: Completing the square in x and y independently. Watch Out / Alternative: Connects statistics
+(mean minimizes squared error!) to geometry! Example 16.15 (Challenging — No Lattice Equilateral
+Triangle)
+Problem: Prove no equilateral triangle can have all three vertices at integer lattice points.
+Solution: By Shoelace formula, any lattice triangle has area 1 2 × integer ∈ Q. Yet an equilateral
+triangle with integer vertices has integer s2 = (x2 - x1)2 + (y2 - y1)2, giving irrational area
+√
+4 s2 /∈ Q—
+contradiction!
+Method & Rule: Rationality vs. irrationality contradiction. Watch Out / Alternative: A famous ISI UGB proof!
+
+@@SECTION@@THEOREM@@16.7 Concept Connection
+Cartesian Coordinates -→ Straight Lines (Ch. 17) -→ Circles & Parabolas (Ch. 18) -→ Vectors, 3D
+Geometry & Calculus.
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Swapping weights in the section formula: Multiplying m by x1 instead of x2 flips the ratio
+from m : n to n : m.
+• Forgetting absolute value in area: Leaving area as -14 instead of +14.
+
+@@SECTION@@THEOREM@@16.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Formulas: d =
+√
+(x2 - x1)2 + (y2 - y1)2; Midpoint ( x1+x2 2 , y1+y2 2 ) ; Section(
+mx2±nx1
+m±n , my2±ny1 m±n
+)
+; Centroid
+( ∑ xi
+3 ,
+∑ yi
+)
+; Shoelace Area.
+Chapter 16 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Identify the quadrant of (-3, 5).
+2. Identify the quadrant of (-4, -7).
+3. Identify the quadrant of (6, -2).
+4. Where does (0, -5) lie?
+5. Find the distance of (3, -4) from the origin.
+6. Find the distance between (1, 2) and (4, 6).
+7. Find the distance between (-2, 3) and (3, -9).
+8. Find the midpoint of (2, 6) and (8, 10).
+9. Find the midpoint of (-5, 4) and (3, -2).
+10. Find the distance of (7, -9) from the x-axis.
+11. Find the distance of (7, -9) from the y-axis.
+12. Find the reflection of (4, -3) across the x-axis.
+13. Find the reflection of (4, -3) across the y-axis.
+14. Find the reflection of (4, -3) through the origin.
+15. Find the point dividing (1, 2) and (7, 8) internally in ratio 1 : 2.
+16. Find the centroid of △ABC with A(0, 0), B(6, 0), C(3, 9).
+17. Find a if the distance between (a, 0) and (0, 4) is 5.
+18. If M (4, 5) is the midpoint of A(2, 3) and B, find B.
+19. Find the distance between (a, b) and (-a, -b).
+20. Find the perimeter of the triangle with vertices (0, 0), (3, 0), (0, 4).
+Level B — Concept Application (20 Questions)
+21. Check whether (1, 5), (2, 3), (-2, -11) are collinear using distances.
+22. Find a point on the x-axis equidistant from (2, -5) and (-2, 9).
+23. Find a point on the y-axis equidistant from (6, 5) and (-4, 3).
+24. Find the ratio in which the y-axis divides the segment joining (-3, 5) and (6, -4).
+25. Find the coordinates of the points of trisection of (2, -2) and (-7, 4).
+26. Show that (1, 7), (4, 2), (-1, -1), (-4, 4) form a square.
+27. Find the fourth vertex D of parallelogram ABCD given A(1, 2), B(4, 3), C(6, 6).
+28. Find the area of △ABC with A(1, -1), B(-4, 6), C(-3, -5).
+29. Find k so that (2, 3), (4, k), (6, -3) are collinear.
+30. Find the point dividing (2, 3) and (5, 9) externally in ratio 2 : 1.
+31. The midpoints of the sides of a triangle are (1, 1), (2, -3), (3, 4). Find its vertices.
+32. Find the circumcenter of the right triangle with vertices (0, 0), (8, 0), (0, 6).
+33. Check whether (2, 1), (5, 5), (-2, 4) form a right triangle.
+34. Find the ratio in which (4, 5) divides the line segment joining (1, 2) and (7, 8).
+35. Find the area of quadrilateral ABCD with A(0, 0), B(4, 0), C(5, 3), D(1, 4).
+36. If P (x, y) is equidistant from A(3, 6) and B(-3, 4), find the linear relation between x and y.
+37. Find the center of a circle passing through (6, -6), (3, -7), (3, 3).
+38. Find the coordinates of the point on the x-axis at distance 10 from (2, 6).
+39. What is the area of the triangle formed by (0, 0), (a, 0), (0, b)?
+40. Find the incenter of the triangle with vertices (0, 0), (3, 0), (0, 4).
+Level C — Moderate Problems (15 Questions)
+41. Find the locus of a point P (x, y) such that P A = 2 P B where A(0, 0), B(3, 0).
+42. Find the locus of P (x, y) moving so that P A2 + P B2 = 26 for A(-2, 0), B(2, 0).
+43. Prove using coordinates that the diagonals of a rectangle are equal.
+44. Prove using coordinates that the midpoint of the hypotenuse of a right triangle is equidistant
+from all three vertices.
+45. A line segment of length 10 slides with its endpoints on the x- and y-axes. Find the locus of its
+midpoint.
+46. Find the ratio in which the line 2x + y = 4 divides the segment joining A(2, -2) and B(3, 7).
+47. Find the centroid of the triangle formed by the midpoints of the sides of △ABC with A(1, 4), B(5, -2), C(3, 7).
+48. If (1, 2), (4, y), (x, 6), (3, 5) are vertices of a parallelogram in order, find x and y.
+49. Find the minimum value of
+√
+x2 + 4 + √ (x - 5)2 + 9.
+50. Using coordinates, prove that the area of the midpoint triangle is 1 4 of the original triangle.
+51. Find the orthocenter of △ABC with A(0, 0), B(6, 0), C(2, 4).
+52. If A(1, 1), B(5, 1), C(3, 1 + 2
+√
+3), prove △ABC is equilateral.
+53. What is the maximum area of a triangle with vertices (0, 0), (4, 0), and (x, y) on the circle
+x2 + y2 = 9?
+54. Find the coordinates of the point P on the x-axis that minimizes P A + P B for A(1, 2) and B(5, 6).
+55. If the vertices of a triangle have integer coordinates, can it be equilateral?
+Level D — Challenging Problems (10 Questions)
+56. Prove that for any three points A(x1, y1), B(x2, y2), C(x3, y3), the Shoelace formula gives Area =
+2 |(x2 - x1)(y3 - y1) - (x3 - x1)(y2 - y1)|.
+57. Find the locus of P (x, y) such that the sum of its distances from (3, 0) and (-3, 0) is 10.
+58. Prove using coordinates that the centroid G, circumcenter O, and orthocenter H of △ABC with
+A(0, 0), B(6, 0), C(2, 4) are collinear with HG = 2GO.
+59. Find the minimum value of
+√
+x2 + y2 + √ (x - 3)2 + (y - 4)2 + √ (x - 6)2 + y2? No: minimize
+|x - 1| + |x - 4| + |y - 2| + |y - 5| in Manhattan distance.
+60. How many lattice points (integer coordinates) lie strictly inside the triangle with vertices
+(0, 0), (6, 0), (0, 6)?
+61. Verify Pick’s Theorem (A = I + B/2 - 1) on the triangle (0, 0), (6, 0), (0, 6).
+62. Find the point P that minimizes P A2 + P B2 + P C2 for any triangle ABC.
+63. A point P moves so that ∠AP B = 90◦ for fixed A(-a, 0), B(a, 0). Find its locus using distances.
+64. Find the area of the polygon with vertices (0, 0), (4, 1), (3, 5), (1, 4), (-1, 2).
+65. If A(x1, y1), B(x2, y2) are fixed, describe the set of all points (1 - t)A + tB for 0 ≤ t ≤ 1.
+Level E — Mathematical Reasoning (5 Questions)
+66. Why does the distance formula work identically in all four quadrants even when coordinates are
+negative?
+67. How did Descartes’ coordinate system revolutionize geometry?
+68. Why does the section formula (mx2 + nx1)/(m + n) give a weighted average?
+69. Why is external division in ratio 1 : 1 impossible?
+70. Explain why reflection across the line y = x swaps (a, b) to (b, a).
+Chapter 16: Answer Key & Detailed Solutions
+1. Ans: Quadrant II. x < 0, y > 0.
+2. Ans: Quadrant III. x < 0, y < 0.
+3. Ans: Quadrant IV. x > 0, y < 0.
+4. Ans: Negative y-axis. x = 0 and y < 0.
+5. Ans: 5.
+√
+32 + (-4)2 = 5.
+6. Ans: 5.
+√
+32 + 42 = 5.
+7. Ans: 13.
+√
+52 + (-12)2 = 13.
+8. Ans: (5, 8).
+( 2+8
+2 , 6+10 2 ) .
+9. Ans: (-1, 1).
+( -2
+2 , 2 2 ) = (-1, 1).
+10. Ans: 9. Distance from x-axis is |y| = 9.
+11. Ans: 7. Distance from y-axis is |x| = 7.
+12. Ans: (4, 3). Negate y-coordinate.
+13. Ans: (-4, -3). Negate x-coordinate.
+14. Ans: (-4, 3). Negate both coordinates.
+15. Ans: (3, 4).
+(
+1(7)+2(1)
+3 , 1(8)+2(2) 3
+)
+= (3, 4).
+16. Ans: (3, 3).
+( 0+6+3
+3 , 0+0+9 3 ) = (3, 3).
+17. Ans: a = ±3. a2 + 16 = 25 =⇒ a = ±3.
+18. Ans: (6, 7). B = (2(4) - 2, 2(5) - 3) = (6, 7).
+19. Ans: 2
+√
+a2 + b2. √ (2a)2 + (2b)2 = 2 √ a2 + b2.
+20. Ans: 12. Sides 3, 4, 5; perimeter 12.
+21. Ans: No. d1 =
+√
+5, d2 =
+√
+212, d3 =
+√
+265;√
+5 +
+√
+212 ̸=
+√
+265.
+22. Ans: (-7, 0). (x - 2)2 + 25 = (x + 2)2 + 81 =⇒
+-8x = 56 =⇒ x = -7.
+23. Ans: (0, 9). 36 + (y - 5)2 = 16 + (y - 3)2 =⇒
+4y = 36 =⇒ y = 9.
+24. Ans: 1 : 2. Set x = 6k-3 k+1 = 0 =⇒ k = 1/2.
+25. Ans: (-1, 0) and (-4, 2). Use ratios 1 : 2 and
+2 : 1.
+26. Ans: All sides
+√
+34, diagonals
+√
+68. Equal sides
+and equal diagonals prove it is a square.
+27. Ans: (3, 5). Diagonals share midpoint: D =
+A + C - B = (3, 5).
+28. Ans: 24. 1 2 |1(11) - 4(-4) - 3(-7)| = 1 2 |11 + 16 +
+21| = 24.
+29. Ans: k = 0. Area = 0: 2(k + 3) + 4(-6) + 6(3 -
+k) = -4k = 0 =⇒ k = 0.
+30. Ans: (8, 15).
+(
+2(5)-1(2)
+2-1 , 2(9)-1(3) 2-1
+)
+= (8, 15).
+31. Ans: (2, 8), (0, -6), (4, 0). Vertex A = M2 +M3 -
+M1 cyclically.
+32. Ans: (4, 3). Midpoint of hypotenuse (8, 0) to
+(0, 6).
+33. Ans: Yes, right angle at (2, 1). Squared lengths:
+25, 25, 50; 25 + 25 = 50.
+34. Ans: 1 : 1 (midpoint). (1 + 7)/2 = 4, (2 + 8)/2 =
+5.
+35. Ans: 14.5. Shoelace formula: 1 2 |(0 + 12 + 20 +
+0) - (0 + 0 + 3 + 0)| = 29 2 = 14.5.
+36. Ans: 3x + y = 5. Simplify (x - 3)2 + (y - 6)2 =
+(x + 3)2 + (y - 4)2.
+37. Ans: (3, -2). Equidistant from (3, -7) and (3, 3)
+forces y = -2; equate squared distances to
+(6, -6) to get x = 3.
+38. Ans: (10, 0) and (-6, 0). (x-2)2 +36 = 100 =⇒
+x - 2 = ±8.
+39. Ans: 1 2 |ab|. Right triangle with legs |a| and |b|.
+40. Ans: (1, 1). Sides a = 5, b = 4, c = 3; I =(
+3(4)+0
+12 , 4(3)+0 12
+)
+= (1, 1).
+41. Ans: x2 + y2 - 8x + 12 = 0 (circle). x2 + y2 =
+4[(x - 3)2 + y2] =⇒ 3x2 + 3y2 - 24x + 36 = 0.
+42. Ans: x2 + y2 = 9. (x + 2)2 + y2 + (x - 2)2 + y2 =
+26 =⇒ 2x2 + 2y2 + 8 = 26.
+43. Ans:
+√
+a2 + b2 = √ a2 + b2. Place vertices at
+(0, 0), (a, 0), (a, b), (0, b) and compute both diago-
+nal lengths.
+44. Ans: All three distances = 1 2 √ a2 + b2. Place ver-
+tices at (0, 0), (a, 0), (0, b); midpoint is (a/2, b/2).
+45. Ans: x2 + y2 = 25. Endpoints (2h, 0) and (0, 2k)
+satisfy (2h)2 + (2k)2 = 100 =⇒ h2 + k2 = 25.
+46. Ans: 2 : 9. Substitute
+(
+3k+2
+k+1 , 7k-2 k+1
+)
+into 2x+y =
+4: 13k + 2 = 4k + 4 =⇒ k = 2/9.
+47. Ans: (3, 3). Same centroid as △ABC:
+( 9
+3 , 9 3 ) =
+(3, 3).
+48. Ans: x = 6, y = 3. Midpoints coincide:
+(1 + x)/2 = 7/2 =⇒ x = 6; (2 + 6)/2 =
+(y + 5)/2 =⇒ y = 3.
+49. Ans: 5
+√
+2. Interpret as distance from (0, 2) to
+(x, 0) to (5, -3): straight line =
+√
+52 + 52 = 5 √ 2.
+50. Ans: Determinant scales by 1 4 . Place
+A(0, 0), B(2b, 0), C(2c, 2d); original area 2bd,
+midpoint triangle area 1 2 bd.
+51. Ans: (2, 2). Altitude from C is x = 2; slope of
+BC is -1, so altitude from A is y = x, meeting
+at (2, 2).
+52. Ans: All three sides equal 4. AB = 4, AC =
+√4 + 12 = 4, BC = √4 + 12 = 4.
+53. Ans: 6. Base = 4, max height |y| = 3, area
+= 1 2 (4)(3) = 6.
+54. Ans: (2, 0). Reflect A to A′(1, -2); line A′B has
+slope 2 and crosses x-axis at (2, 0).
+55. Ans: No. Area of integer triangle is rational ( 1 2
+integer), while equilateral area
+√
+4 s2 is irrational
+for integer s2.
+56. Ans: Translate A to origin. Subtract A
+from all vertices and decompose into trapezi-
+ums/rectangles.
+57. Ans: x2 25 + y2 16 = 1 (ellipse). Isolate one radical
+and square twice to clear square roots.
+58. Ans: O(3, 1), G(8/3, 4/3), H(2, 2). Check (2O +
+H)/3 = (8/3, 4/3) = G (Euler Line).
+59. Ans: 6. Achieved for any (x, y) in the rectangle
+[1, 4] × [2, 5].
+60. Ans: 10. Points with x ≥ 1, y ≥ 1, x + y ≤ 5:
+4 + 3 + 2 + 1 = 10.
+61. Ans: 18 = 10+18/2-1. I = 10, boundary points
+B = 18, 10 + 9 - 1 = 18 = 1 2 (6)(6).
+62. Ans: The centroid G. Complete the square in x
+and y: ∑(x - xi)2 = 3(x - ¯x)2 + const.
+63. Ans: x2 + y2 = a2 (excluding A, B). P A2 +
+P B2 = AB2 =⇒ (x + a)2 + y2 + (x - a)2 + y2 =
+4a2 =⇒ x2 + y2 = a2.
+64. Ans: 15. Shoelace: 1 2 |(0 + 20 + 12 + 2 + 0) - (0 +
+3 + 5 - 4 + 0)| = 1 2 |34 - 4| = 15.
+65. Ans: Closed line segment AB. Convex combina-
+tion parameterizes every point from A (t = 0) to
+B (t = 1).
+66. Ans: Squaring eliminates sign differences. (x2 -
+x1)2 = (x1 - x2)2 ≥ 0 always represents squared
+horizontal separation.
+67. Ans: Turned geometric proofs into algebra.
+Points became ordered pairs, lines became linear
+equations, and circles became quadratic equa-
+tions.
+68. Ans: Divides total weight m + n. The closer the
+point is to A, the larger the weight n placed on
+A.
+69. Ans: Denominator m - n = 0. No finite point on
+line AB outside segment AB can be equidistant
+from A and B.
+70. Ans: Axes exchange roles symmetrically. The
+midpoint ((a + b)/2, (a + b)/2) lies on y = x
+and the segment has slope -1, perpendicular to
+y = x.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the distance and midpoint between (-4, 5) and (2, -3).
+2. Find the point dividing (1, -2) and (6, 8) internally in ratio 2 : 3.
+3. Find the point on the y-axis equidistant from (3, 4) and (-5, 2).
+4. Find the fourth vertex D of parallelogram ABCD with A(2, 3), B(6, 1), C(8, 5).
+5. Find the area of △ABC with A(1, 2), B(5, 4), C(3, 9).
+6. Find the ratio in which the y-axis divides (-4, 3) and (6, 8).
+7. Find the minimum value of
+√
+x2 + 9 + √ (x - 8)2 + 9.
+8. (Mixed Review, Ch. 15) A chord of length 12 is 8 units from the center. Find the radius.
+9. Find the locus of P (x, y) such that P A2 + P B2 = 34 for A(-3, 0), B(3, 0).
+10. Prove no equilateral triangle can have all vertices with integer coordinates.
+Mastery Key: (1) d = 10, M (-1, 1); (2) (3, 2); (3) (0, -1); (4) (4, 7); (5) 12; (6) 2 : 3; (7) 10; (8) 10; (9)
+x2 + y2 = 8; (10) Rational Shoelace area vs. irrational
+√
+4 s2.
+MATHEMATICAL THINKING LAB
+Taxicab vs. Euclidean Distance: A bird flies straight from (0, 0) to (3, 4) in distance
+√
+32 + 42 = 5. A
+taxi on a rectangular city grid must drive 3 blocks east and 4 blocks north: |3| + |4| = 7! In taxicab
+geometry, a “circle” |x| + |y| = r is actually a tilted diamond square!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Coordinate re-interpretation of radical minima (
+√
+x2 + a2 +√
+(x - c)2 + b2), centroid minimization, and lattice-point Shoelace proofs are quintessential ISI
+UGA/UGB problem-solving weapons.

@@ -1,0 +1,276 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 07 — Full Textbook Notes
+CHAPTER 7
+Polynomials
+Division Algorithm, Remainder/Factor Theorems, Vieta, Rational Roots, Z[x] Divisibility & Descartes
+2 Vector Diagrams • 9-Part Sequence • 5 Must-Do UGB Proofs • 2 ISI Master Problems
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Polynomials generalize quadratics to arbitrary degree n. In ISI B.Stat and B.Math, polynomials are a
+premier UGB proof topic—especially the Integer Divisibility Property (a - b) | (P(a) - P(b)), the
+Rational Root Theorem, Vieta’s Formulas, and Repeated Root Derivative Tests.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. From Phase 1 & Ch. 06: You build directly on quadratic
+roots, Vieta’s formulas, and the Identity Theorem (Chapter 06), together with Euclid’s Lemma and
+divisibility proofs by contradiction (Chapter 02).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Whenever an ISI UGB problem gives a polynomial P(x) ∈ Z[x] taking specified
+integer values at several points, your first instinct should be (a - b) | (P(a) - P(b)). For root-power
+sums ∑ αk i , combine Vieta’s formulas with direct substitution P(αi) = 0 rather than expanding
+symmetric polynomials from scratch.
+
+@@SECTION@@THEOREM@@Theorem 7.1 (Division Algorithm, Remainder, Factor & Vieta). For P(x) = anxn + · · · + a1x + a0 (an ̸= 0)
+and D(x) ̸= 0:
+1. Division Algorithm: Unique polynomials Q(x), R(x) exist with P(x) = D(x)Q(x) + R(x),
+where R(x) = 0 or deg(R) < deg(D).
+2. Remainder Theorem: Remainder of P(x) ÷ (x - a) is P(a).
+3. Factor Theorem: (x - a) | P(x) ⇐⇒ P(a) = 0.
+4. Identity Theorem: If two polynomials of degree ≤ n agree at n + 1 distinct points, they are
+identically equal.
+5. Vieta’s Formulas (Degree n, roots α1, . . . , αn):
+∑ αi = - an-1 an , ∑ i<j αiαj = an-2 an , . . . , α1α2 · · · αn = (-1)n a0 an .
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Dividing P(x) by a quadratic (x - a)(x - b) leaves a
+linear remainder R(x) = px + q. Plugging in x = a and x = b kills the quotient Q(x) instantly and
+gives two simple equations for p and q!
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 7: Polynomials
+Division Algorithm
+P(x) = D(x)Q(x) + R(x)
+deg(R) < deg(D)
+Remainder Theorem
+Set D(x) = x a
+Remainder R = P(a)
+Factor Theorem
+P(a) = 0 (x a) P(x)
+Basis of Root Finding
+Figure 7.1: Logical Flow: Polynomial Division Algorithm → Remainder Theorem → Factor The-
+orem.
+Easy Warm-Up Example (Example 7.1)
+Problem: Find the remainder when P (x) = x3 - 4x2 + 5x - 7 is divided by (x - 2).
+Solution: By the Remainder Theorem, R = P (2) = 8 - 16 + 10 - 7 = -5.
+Standard Example (Example 7.2 — UGA Level)
+Problem: A polynomial P (x) leaves remainder 3 when divided by (x - 1) and
+remainder 7 when divided by (x - 3). Find the remainder when P (x) is divided by
+(x - 1)(x - 3).
+Solution: Write P (x) = (x - 1)(x - 3)Q(x) + (px + q).
+• x = 1: P (1) = p + q = 3.
+• x = 3: P (3) = 3p + q = 7.
+Subtracting: 2p = 4 =⇒ p = 2,q = 1. Remainder is 2x + 1.
+Challenging Example (Example 7.3 — UGB Bridge: Cubic Vieta & Root-Squared
+Equation)
+Problem: If α,β,γ are roots of x3 + px2 + qx + r = 0, find ∑α2 and form the cubic
+whose roots are α2,β2,γ2.
+Solution: By Vieta: ∑α = -p, ∑αβ = q, αβγ = -r.
+• ∑α2 = (∑α)2 - 2 ∑αβ = p2 - 2q.
+• For the equation with roots y = x2, substitute x = √y: y√y + py + q√y + r =
+0 =⇒ √y(y + q) = -(py + r).
+Squaring both sides: y(y + q)2 = (py + r)2 =⇒
+y3 + (2q - p2)y2 + (q2 - 2pr)y - r2 = 0.
+Figure 7.1: Logical Flow: Polynomial Division Algorithm → Remainder Theorem → Factor Theorem.
+Easy Warm-Up Example 7.1. Problem. Find the remainder when P(x) = x3 - 4x2 + 5x - 7 is divided
+by (x - 2).
+Solution. By the Remainder Theorem, R = P(2) = 8 - 16 + 10 - 7 = -5.
+Standard Example (UGA Level) 7.1. Problem. A polynomial P(x) leaves remainder 3 when divided
+by (x - 1) and remainder 7 when divided by (x - 3). Find the remainder when P(x) is divided by
+(x - 1)(x - 3).
+Solution. Write P(x) = (x - 1)(x - 3)Q(x) + (px + q).
+• x = 1: P(1) = p + q = 3.
+• x = 3: P(3) = 3p + q = 7.
+Subtracting: 2p = 4 =⇒ p = 2, q = 1. Remainder is 2x + 1.
+Challenging Example (UGB Bridge) 7.1 (Cubic Vieta & Root-Squared Equation). Problem. If α, β, γ are
+roots of x3 + px2 + qx + r = 0, find ∑ α2 and form the cubic whose roots are α2, β2, γ2.
+Solution. By Vieta: ∑ α = -p, ∑ αβ = q, αβγ = -r.
+• ∑ α2 = (∑ α)2 - 2 ∑ αβ = p2 - 2q.
+• For the equation with roots y = x2, substitute x = √y: y√y + py + q√y + r = 0 =⇒ √y(y +
+q) = -(py + r).
+Squaring both sides: y(y + q)2 = (py + r)2 =⇒ y3 + (2q - p2)y2 + (q2 - 2pr)y - r2 = 0.
+
+@@SECTION@@PROOF@@UGB Proof 7.1 (Remainder & Factor Theorems). 1. By the Division Algorithm for D(x) = x - a
+(deg D = 1), P(x) = (x - a)Q(x) + R, where R is a constant (deg R < 1 or R = 0).
+2. Evaluate both sides at x = a: P(a) = (a - a)Q(a) + R = 0 + R = R. (Proves Remainder Theorem)
+3. Hence P(x) = (x - a)Q(x) + P(a), so (x - a) | P(x) ⇐⇒ R = 0 ⇐⇒ P(a) = 0. (Proves Factor
+
+@@SECTION@@THEOREM@@Theorem)
+■
+ISI Exam Trap 7.1 (Missing Powers in Vieta’s Formulas). In x3 - 5x + 2 = 0, the x2 term is missing! Its
+coefficient is 0, so α + β + γ = 0 (NOT +5!).
+
+@@SECTION@@EXERCISE@@Quick Practice 7.1. 1. Find the sum and product of the roots of 2x4 - 6x3 + x - 8 = 0.
+2. Find k so (x + 2) is a factor of x3 + kx2 - x + 6.
+(Answers: 1. Sum = 3, Product = -4; 2. P(-2) = -8 + 4k + 2 + 6 = 0 =⇒ k = 0.)
+
+@@SECTION@@THEOREM@@Theorem 7.2 (Rational Roots, Z[x] Divisibility, Derivative Test & Descartes). 1. Rational Root Theo-
+rem: If P(x) = anxn + · · · + a0 ∈ Z[x] has a rational root p/q (gcd(p, q) = 1), then p | a0 and
+q | an.
+2. Integer Divisibility Property: For every P(x) ∈ Z[x] and distinct a, b ∈ Z, (a - b) | (P(a) -
+P(b)).
+3. Odd-Degree Real Polynomials: Every odd-degree polynomial in R[x] has at least one real root.
+4. Repeated Root Test: α is a repeated root of P(x) = 0 ⇐⇒ P(α) = 0 and P′(α) = 0.
+5. Descartes’ Rule of Signs: The number of positive real roots of P(x) = 0 is at most the number of
+sign changes in the non-zero coefficients of P(x) (and differs from it by an even integer). Apply
+to P(-x) for negative real roots.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). The Integer Divisibility Property (a - b) | (P(a) -
+P(b)) is one of the sharpest weapons in ISI UGB: it immediately blocks impossible integer-polynomial
+values (e.g., no P ∈ Z[x] can satisfy P(1) = 2 and P(3) = 5, because 3 - 1 = 2 does not divide
+5 - 2 = 3!).
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 7: Polynomials
+Formal Theorem (Theorem 7.2 — Rational Roots, Z[x] Divisibility, Derivative Test
+& Descartes)
+1. Rational Root Theorem: If P (x) = anxn + · · · + a0 ∈ Z[x] has a rational root
+p/q (gcd(p,q) = 1), then p | a0 and q | an.
+2. Integer Divisibility Property: For every P (x) ∈ Z[x] and distinct a,b ∈ Z,
+(a - b) | (P (a) - P (b)).
+3. Odd-Degree Real Polynomials: Every odd-degree polynomial in R[x] has
+at least one real root.
+4. Repeated Root Test: α is a repeated root of P (x) = 0 ⇐⇒ P (α) = 0 and
+P ′(α) = 0.
+5. Descartes’ Rule of Signs: The number of positive real roots of P (x) = 0 is
+at most the number of sign changes in the non-zero coefficients of P (x) (and
+differs from it by an even integer). Apply to P (-x) for negative real roots.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+The Integer Divisibility Property (a - b) | (P (a) - P (b)) is one of the sharpest
+weapons in ISI UGB: it immediately blocks impossible integer-polynomial val-
+ues (e.g., no P ∈ Z[x] can satisfy P (1) = 2 and P (3) = 5, because 3 - 1 = 2 does not
+divide 5 - 2 = 3!).
+0 1 2
+4 +
+Odd-Degree Real Polynomial
+Always Crosses x-axis (At Least 1 Real Root)
+1.5
+1.0
+0.5
+0.0 0.5 1.0 1.5 2.0 2.5
+Repeated Root = 1
+P(1) = 0 & P′(1) = 0
+Derivative Test for Repeated Roots
+Horizontal Tangent at x =
+Figure 7.2: Odd-Degree Real Root Guarantee & Repeated Root Horizontal Tangent (P (α) =
+P ′(α) = 0).
+Figure 7.2: Odd-Degree Real Root Guarantee & Repeated Root Horizontal Tangent (P(α) = P′(α) = 0).
+Easy Warm-Up Example 7.2 (Systematic Rational Root Testing). Problem. List all possible rational roots
+of P(x) = 2x3 - 3x2 - 8x + 3 = 0 and determine whether any rational root exists.
+Solution. By the Rational Root Theorem, for any rational root p/q with gcd(p, q) = 1, we must have
+p | a0 = 3 (so p ∈ {±1, ±3}) and q | a3 = 2 (so q ∈ {1, 2}). This yields exactly 8 rational candidates:
+±1, ±3, ± 1 2, ± 3 2.
+Evaluating P(x) = 2x3 - 3x2 - 8x + 3 systematically at all 8 candidates:
+P(1) = 2 - 3 - 8 + 3 = -6 ̸= 0, P(-1) = -2 - 3 + 8 + 3 = 6 ̸= 0,
+P(3) = 54 - 27 - 24 + 3 = 6 ̸= 0, P(-3) = -54 - 27 + 24 + 3 = -54 ̸= 0,
+P
+( 1
+)
+= 1 4 - 3 4 - 4 + 3 = - 3 2 ̸= 0, P ( - 1 2 ) = - 1 4 - 3 4 + 4 + 3 = 6 ̸= 0,
+P
+( 3
+)
+= 27 4 - 27 4 - 12 + 3 = -9 ̸= 0, P ( - 3 2 ) = - 27 4 - 27 4 + 12 + 3 = 3 2 ̸= 0.
+Since none of the 8 candidates gives 0, P(x) = 0 has no rational roots. Moreover, since P(-2) =
+-9 < 0, P(-1) = 6 > 0, P(0) = 3 > 0, P(1) = -6 < 0, and P(3) = 6 > 0, by the Intermediate Value
+
+@@SECTION@@THEOREM@@Theorem P(x) has three distinct real roots—and all three roots are irrational.
+Standard Example (UGA Level) 7.2. Problem. Find the number of real roots of P(x) = x5 + 2x3 + 4x -
+1 = 0 using Descartes’ Rule and monotonicity.
+Solution.
+• Sign changes in P(x) (+, +, +, -): 1 sign change =⇒ exactly 1 positive real root.
+• P(-x) = -x5 - 2x3 - 4x - 1 (-, -, -, -): 0 sign changes =⇒ 0 negative real roots.
+• P(0) = -1 ̸= 0. Thus P(x) has exactly 1 real root (and 4 non-real roots).
+Challenging Example (UGB Bridge) 7.2. Problem. Does there exist a polynomial P(x) ∈ Z[x] such that
+P(1) = 3, P(2) = 5, and P(3) = 10?
+Solution. Check the Integer Divisibility Property on a = 3, b = 1: We must have (3 - 1) | (P(3) - P(1)),
+i.e., 2 | (10 - 3) = 7. Impossible! Therefore no such integer polynomial exists.
+
+@@SECTION@@PROOF@@UGB Proof 7.2 (Rational Root Theorem). 1. Suppose P(p/q) = 0 with gcd(p, q) = 1: an(p/q)n +
+an-1(p/q)n-1 + · · · + a1(p/q) + a0 = 0.
+2. Multiply through by qn: an pn + an-1 pn-1q + · · · + a1 pqn-1 + a0qn = 0. · · · (1)
+3. Isolate a0qn: p(an pn-1 + · · · + a1qn-1) = -a0qn =⇒ p | a0qn.
+4. Since gcd(p, q) = 1, gcd(p, qn) = 1, so by Euclid’s Lemma p | a0.
+5. Similarly, isolate an pn: q(an-1 pn-1 + · · · + a0qn-1) = -an pn =⇒ q | an pn =⇒ q | an.
+■
+
+@@SECTION@@PROOF@@UGB Proof 7.3 (Integer Divisibility Property: (a - b) | (P(a) - P(b))). 1. Write P(x) = ∑n k=0 ckxk with
+ck ∈ Z.
+2. Then P(a) - P(b) = ∑n k=1 ck(ak - bk). (Constant term c0 cancels)
+3. For every k ≥ 1, the identity ak - bk = (a - b)(ak-1 + ak-2b + · · · + bk-1) shows (a - b) |
+(ak - bk).
+4. Since (a - b) divides every term in the integer linear combination, (a - b) | (P(a) - P(b)).
+■
+
+@@SECTION@@PROOF@@UGB Proof 7.4 (No Non-Constant Prime-Generating Polynomial in Z[x]). Proof (By Contradiction).
+1. Suppose P(x) ∈ Z[x] is non-constant and P(n) is prime for every n ∈ N.
+2. Pick n0 = 1, and let p = P(1) (a prime number, so p ≥ 2).
+3. For every integer k ∈ N, consider n = 1 + kp ∈ N.
+4. By UGB Proof 7.3, (n - 1) | (P(n) - P(1)), i.e., kp | (P(1 + kp) - p), so p | P(1 + kp).
+5. Since P(1 + kp) is assumed to be prime, we must have P(1 + kp) = p for infinitely many k ∈ N.
+6. Thus the non-constant polynomial Q(x) = P(x) - p has infinitely many roots—impossible!
+Contradiction!
+■
+ISI Exam Trap 7.2 (Assuming Descartes Gives the Exact Root Count). Descartes’ Rule only gives an
+upper bound (differing by an even integer 0, 2, 4, . . . because non-real roots come in conjugate pairs).
+Only when the number of sign changes is 0 or 1 is the count exact!
+
+@@SECTION@@EXERCISE@@Quick Practice 7.2. 1. Find k so x3 - 3x + k = 0 has a repeated root.
+2. Using Descartes’ Rule, what is the maximum number of positive real roots of x4 + 3x2 + 5 = 0?
+(Answers: 1. P′(x) = 3x2 - 3 = 0 =⇒ x = ±1 =⇒ k = ±2; 2. 0 sign changes =⇒ 0 positive roots.)
+ISI Past-Year Pattern Master Problem 7.1 (ISI UGB Pattern — Four Distinct Integer Values Equal to 5).
+Problem. Let P(x) ∈ Z[x] be a polynomial such that P(a) = P(b) = P(c) = P(d) = 5 for four distinct
+integers a, b, c, d. Prove that there is no integer k such that P(k) = 8.
+Solution. Consider Q(x) = P(x) - 5 ∈ Z[x]. Since a, b, c, d are four distinct integer roots of Q(x), by
+the Factor Theorem over Z[x] (since (x - a) is monic, polynomial division keeps coefficients in Z), we
+can write
+P(x) - 5 = (x - a)(x - b)(x - c)(x - d)R(x)
+for some R(x) ∈ Z[x]. Suppose for contradiction that P(k) = 8 for some k ∈ Z. Then
+(k - a)(k - b)(k - c)(k - d)R(k) = 8 - 5 = 3.
+Here k - a, k - b, k - c, k - d are four distinct integers dividing 3. However, the integer 3 has only
+four integer divisors in total: {-3, -1, 1, 3}, whose product is (-3)(-1)(1)(3) = 9 ̸= ±3. Thus no
+four distinct integers can multiply (together with R(k) ∈ Z) to give 3. Contradiction! Hence no integer
+k satisfies P(k) = 8. ■
+ISI Past-Year Pattern Master Problem 7.2 (ISI UGA/UGB Pattern — Polynomial Interpolation via Identity
+
+@@SECTION@@THEOREM@@Theorem). Problem. A polynomial P(x) of degree n satisfies P(k) = k k+1 for k = 0, 1, 2, . . . , n. Find
+P(n + 1).
+Solution. Define the auxiliary polynomial Q(x) = (x + 1)P(x) - x. Since deg P = n, we have
+deg Q = n + 1. For each k ∈ {0, 1, . . . , n}, Q(k) = (k + 1) · k k+1 - k = 0. Hence Q(x) has n + 1 distinct
+roots 0, 1, . . . , n, so by the Factor Theorem:
+Q(x) = c x(x - 1)(x - 2) · · · (x - n)
+for some constant c ∈ R. Setting x = -1 eliminates P(-1):
+Q(-1) = 0 · P(-1) - (-1) = 1 = c(-1)(-2) · · · (-1 - n) = c(-1)n+1(n + 1)!,
+so c = (-1)n+1
+(n + 1)! . Now evaluate at x = n + 1:
+(n + 2)P(n + 1) - (n + 1) = Q(n + 1) = (-1)n+1
+(n + 1)! · (n + 1)! = (-1)n+1.
+Therefore:
+P(n + 1) = n + 1 + (-1)n+1
+n + 2 =
+
+
+
+n
+n + 2, n even,
+1, n odd.
+
+@@SECTION@@THEOREM@@7.3 Chapter 07 Graded Exercises & Complete Solutions
+Easy
+1. Find the remainder when x100 - 2x51 + 1 is divided by x2 - 1.
+2. Find all rational roots of x3 - 6x2 + 11x - 6 = 0.
+Medium (ISI UGA Level)
+3. If α, β, γ are roots of x3 - 2x2 + 3x - 4 = 0, compute α3 + β3 + γ3.
+4. Prove that P(x) = x4 - 4x + 5 = 0 has no real roots.
+Hard (ISI UGB Level)
+5. Let P(x) ∈ Z[x]. If P(0) and P(1) are both odd integers, prove that P(x) = 0 has no integer
+roots.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 07 Exercises
+1. Write R(x) = ax + b. P(1) = 1 - 2 + 1 = 0 =⇒ a + b = 0; P(-1) = 1 + 2 + 1 = 4 =⇒
+-a + b = 4. Thus b = 2, a = -2 =⇒ R(x) = -2x + 2.
+2. Divisors of 6: x = 1, 2, 3 all satisfy P(x) = (x - 1)(x - 2)(x - 3) = 0.
+3. Use P(α) = 0 =⇒ α3 = 2α2 - 3α + 4. Summing over α, β, γ: ∑ α3 = 2 ∑ α2 - 3 ∑ α + 12. Since
+∑ α = 2, ∑ αβ = 3, ∑ α2 = 4 - 6 = -2. Thus ∑ α3 = 2(-2) - 3(2) + 12 = 2.
+4. Rewrite P(x) = (x4 - 4x + 3) + 2 = (x - 1)2(x2 + 2x + 3) + 2 = (x - 1)2[(x + 1)2 + 2] + 2 ≥
+2 > 0 for all x ∈ R. ■
+5. Suppose k ∈ Z satisfies P(k) = 0. If k is even, (k - 0) | (P(k) - P(0)) =⇒ 2 | -P(0), impossible
+since P(0) is odd! If k is odd, (k - 1) | (P(k) - P(1)) =⇒ 2 | -P(1), impossible since P(1) is
+odd! Hence no integer roots exist. ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: P(x) = D(x)Q(x) + R(x); (a - b) | (P(a) - P(b)) in Z[x]; Rational root p/q =⇒
+p | a0, q | an; Repeated root ⇐⇒ P(α) = P′(α) = 0.

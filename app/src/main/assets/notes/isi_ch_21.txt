@@ -1,0 +1,220 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 21 — Full Textbook Notes
+CHAPTER 21
+Mensuration
+2D Polygons, 3D Solids, Frustums, Inscribed Volume Extrema & 2D Unfolded Nets
+Exact Vector Diagram · 9-Part Sequence · 3 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Mensuration applies 2D geometry, similar triangles, and AM–GM to volumes, surface areas, frustums,
+inscribed solids, and unfolding 3D surfaces into flat 2D nets to find shortest paths.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: AM–GM optimization splitting (Chapter 9),
+Pythagoras’s Theorem, and similar triangles (Chapter 20).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Never attack a 3D inscribed-solid optimization problem blindly in 3D space. Slice
+the figure with a vertical plane through its axis of symmetry to obtain a 2D cross-section, relate radius
+and height via similar triangles or r2 + y2 = R2, and optimize in two lines using AM–GM (no calculus
+required!). For surface-path problems, always unfold the faces into a flat 2D net.
+21.1 2D/3D Solids, Frustums, Inscribed Extrema & 2D Nets
+
+@@SECTION@@THEOREM@@Theorem 21.1 (Essential Solid Formulas). • Regular n-gon (side a): Area = n 4 a2 cot π n ; Circular
+segment area = 1 2r2(θ - sin θ) (θ in radians).
+• Cone: V = 1 3 πr2h, CSA = πrℓ (ℓ = √ r2 + h2).
+• Frustum of Cone: V = 1 3 πh(R2 + r2 + Rr), CSA = πℓ(R + r) (ℓ = √ h2 + (R - r)2).
+• Sphere: V = 4 3 πr3, SA = 4πr2; Hemisphere: V = 2 3 πr3, TSA = 3πr2.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Almost every “hard” 3D ISI mensuration problem collapses to a 2D cross-
+section (using similar triangles) or an unfolded flat sheet (where the shortest curve becomes a straight
+hypotenuse!).
+Easy Warm-Up Example 21.1. Problem. Find the volume of a frustum of height 6 cm and radii R = 5 cm,
+r = 2 cm.
+Solution. V = 1 3 π(6)(25 + 4 + 10) = 2π(39) = 78π cm3.
+Standard Example (UGA Level) 21.1. Problem. Find the maximum volume of a right circular cylinder
+inscribed in a sphere of radius R using AM–GM.
+ISI B.Stat & B.Math — Phase 5 Official Textbook Chapter 21: Mensuration
+h y
+y = h/3
+x = 2r/3
+Max Cylinder in Cone: Vmax = 4 9 Vcone
+Unfolded Circumference = 2 r
+h
+Shortest Path = (2 r)2 +h2
+Unfolding a Cylinder Into a Flat 2D Net
+Figure 21.1: Maximum Cylinder in a Cone (Vmax = 4 9 Vcone) & Unfolded Cylinder 2D Net.
+Standard Example & Line-by-Line Proofs (UGB Proofs 21.1–21.2)
+
+@@SECTION@@PROOF@@UGB Proof 21.1 — Maximum Volume Cylinder Inscribed in a Cone (Vmax =
+9 Vcone)
+
+@@SECTION@@PROOF@@Proof (Similar Triangles + AM–GM):
+1. Let the cone have radius r, height h, and inscribed cylinder have radius x,
+height y.
+2. By similar triangles in the vertical cross-section: x r = h-y h =⇒ x r + y h = 1.
+3. Cylinder volume V = πx2y = πr2h ( x r )2 ( y h ) .
+4. Split x r into two equal halves and apply 3-variable AM–GM to { x 2r , x 2r , y h }
+(whose sum is 1):
+( x
+2r · x 2r · y h )1/3 ≤ 1 3 =⇒ x2y 4r2h ≤ 1 27 =⇒ V ≤ 4 27 πr2h = 4 9 ( 1 3 πr2h ) .
+1. Equality holds iff x 2r = y h = 1 3 =⇒ y = h 3 , x = 2r 3 . ■
+
+@@SECTION@@PROOF@@Proof:
+1. An ant climbs from the bottom of a cylinder (radius r, height h) to the point
+directly above it after making one full revolution around the curved surface.
+2. Cut the cylinder vertically along the starting generator and unfold it into a
+flat rectangle of width 2πr and height h.
+3. The shortest path in a flat plane is the straight diagonal: d =
+√
+(2πr)2 + h2. ■
+Figure 21.1: Maximum Cylinder in a Cone (Vmax = 4 9 Vcone) & Unfolded Cylinder 2D Net.
+Solution. Let the cylinder have radius r and height 2y (with y > 0). By Pythagoras in the vertical
+cross-section, r2 + y2 = R2, so V = 2πr2y = 2π(R2 - y2)y. Maximize V2 = 4π2(R2 - y2)2y2. Split 2y2
+into 2y2 and (R2 - y2) twice:
+(R2 - y2) + (R2 - y2) + 2y2
+3 = 2R2 3 ≥ ( (R2 - y2)2 · 2y2)1/3 .
+Cubing gives 2y2(R2 - y2)2 ≤ 8R6
+27 =⇒ y2(R2 - y2)2 ≤ 4R6 27 , with equality iff R2 - y2 = 2y2 =⇒
+y = R√
+. Thus
+Vmax = 2π
+√
+4R6
+27 = 4πR3 3 √ 3 .
+Challenging Example (UGB Bridge) 21.1. Problem. A right circular cone has base radius r = 1 and slant
+height ℓ = 3. An ant starts at a point A on the base rim and walks around the lateral surface of the
+cone, returning to A. Find the shortest possible length of its path.
+Solution. Cut the cone along the slant generator VA (where V is the apex) and unfold the lateral surface
+into a flat circular sector of radius ℓ = 3 and arc length 2πr = 2π. The central angle of this sector is
+θ = arc length radius = 2π 3 = 120◦.
+The starting point A splits into the two endpoints A1, A2 of the sector arc, with VA1 = VA2 = 3 and
+∠A1VA2 = 120◦. The shortest path is the straight chord A1 A2:
+A1 A2 = 2 · 3 sin 60◦ = 3 √ 3.
+ISI Past-Year Pattern Master Problem 21.1 (ISI B.Stat/B.Math UGB Pattern — Maximum Cone in a Sphere).
+Problem. Prove without calculus that the maximum volume of a right circular cone inscribed in a
+sphere of radius R is 8 27 of the volume of the sphere.
+Solution. Let the cone have height h (0 < h < 2R) and base radius r. In the vertical circular cross-
+section, the base chord lies at distance |h - R| from the centre, so by Power of a Point (intersecting
+chords), r2 = h(2R - h). Hence
+Vcone = 1 3 πr2h = 1 3 πh2(2R - h).
+Apply 3-variable AM–GM to
+{ h
+2, h 2, 2R - h } , whose sum is the constant 2R:
+( h
+2 · h 2 · (2R - h) )1/3 ≤ 2R 3 =⇒ h2(2R - h) 4 ≤ 8R3 27 =⇒ h2(2R - h) ≤ 32R3 27 .
+Therefore
+Vcone ≤ 1 3 π · 32R3 27 = 8 27 ( 4 3 πR3 ) = 8 27 Vsphere,
+attained when h 2 = 2R - h =⇒ h = 4R 3 .
+ISI Past-Year Pattern Master Problem 21.2 (ISI B.Math UGA Pattern — Shortest Path on a Cuboid). Problem.
+A spider sits at one corner of a closed rectangular box of dimensions a × b × c with a ≥ b ≥ c > 0.
+What is the shortest distance it must crawl along the surface to reach the diagonally opposite corner?
+Solution. Unfolding two adjacent faces sharing an edge of length x ∈ {a, b, c} yields a rectangle whose
+diagonal has squared length x2 + (y + z)2 = a2 + b2 + c2 + 2yz. Since a2 + b2 + c2 is fixed, minimizing
+the distance is equivalent to minimizing the product yz of the two dimensions not shared by the
+crossed edge. Because a ≥ b ≥ c > 0, the smallest pairwise product is bc (crossing the longest edge a).
+Hence the shortest surface distance is
+dmin =
+√
+a2 + (b + c)2.
+
+@@SECTION@@PROOF@@UGB Proof 21.1 (Frustum Volume & Curved Surface Area via Similar Cones). 1. Extend a frustum of
+base radius R, top radius r (R > r), height h, and slant height ℓ to a full cone of total height H
+and total slant height L, removing a smaller top cone of height H - h and slant height L - ℓ.
+2. By similar triangles in the vertical cross-section:
+H - h
+H = r R =⇒ H = Rh R - r , L - ℓ L = r R =⇒ L = Rℓ R - r .
+3. Subtracting the top cone’s volume from the full cone’s volume:
+V = 1 3 πR2 H - 1 3 πr2(H - h) = 1 3 πh · R3 - r3 R - r = 1 3 πh(R2 + Rr + r2).
+4. Similarly, subtracting the curved surface areas:
+CSA = πRL - πr(L - ℓ) = πℓ · R2 - r2
+R - r = πℓ(R + r),
+where ℓ =
+√
+h2 + (R - r)2 by Pythagoras. (When R = r, the frustum is a cylinder and both
+formulas reduce cleanly to πR2h and 2πRh.)
+■
+
+@@SECTION@@PROOF@@UGB Proof 21.2 (Maximum Volume Cylinder Inscribed in a Cone (Vmax = 4 9 Vcone)). 1. Let the cone have
+base radius r and height h, and let the inscribed cylinder have radius x and height y.
+2. By similar triangles in the vertical cross-section: x r = h - y h =⇒ x r + y h = 1.
+3. The cylinder’s volume is V = πx2y = πr2h ( x r )2 ( y h ) .
+4. Split x r into two equal halves and apply 3-variable AM–GM to { x 2r , x 2r , y h } (whose sum is 1):
+( x
+2r · x 2r · y h )1/3 ≤ 1 3 =⇒ x2y 4r2h ≤ 1 27 =⇒ V ≤ 4 27 πr2h = 4 9 ( 1 3 πr2h ) .
+5. Equality holds if and only if x 2r = y h = 1 3 =⇒ y = h 3 and x = 2r 3 .
+■
+
+@@SECTION@@PROOF@@UGB Proof 21.3 (Shortest Path on a Cylinder Surface). 1. An ant climbs from a point A on the bot-
+tom rim of a cylinder (radius r, height h) to the point B directly above A on the top rim after
+making one full revolution around the curved surface.
+2. Cut the cylinder vertically along the starting generator AB and unfold the curved lateral surface
+without stretching into a flat rectangle of width 2πr and height h.
+3. Because unfolding is an isometry (preserves all surface distances), the shortest path on the
+cylinder is the straight diagonal of this rectangle:
+d =
+√
+(2πr)2 + h2.
+■
+ISI Exam Trap 21.1 (Forgetting the Flat Circular Base in Hemisphere TSA). The curved surface area of a
+hemisphere is 2πr2, but its Total Surface Area (TSA) includes the flat circular disk πr2, giving 3πr2!
+
+@@SECTION@@EXERCISE@@Quick Practice 21.1. 1. Find the shortest distance along the surface of a cube of side 1 from one
+corner to the opposite corner.
+(Answer: Unfold two adjacent faces into a 2 × 1 rectangle =⇒
+√
+22 + 12 = √ 5.)
+
+@@SECTION@@THEOREM@@21.2 Chapter 21 Graded Exercises & Complete Solutions
+Easy
+1. Find the ratio of volumes of a cone, hemisphere, and cylinder sharing the same base radius r
+and height h = r.
+2. A solid metallic sphere of radius 6 cm is melted and recast into small spheres of radius 2 cm.
+How many small spheres are formed?
+Medium (ISI UGA Level)
+3. A regular hexagon and an equilateral triangle have the same perimeter P. Find the ratio of their
+areas.
+4. An ant crawls around a cylinder of radius r = 2 π and height h = 6, making two complete
+revolutions from the bottom rim to the point directly above it on the top rim. Find the shortest
+path length.
+Hard (ISI UGB Level)
+5. Prove that among all right circular cones of fixed slant height ℓ, the maximum volume occurs
+when the semi-vertical angle is arctan
+√
+2.
+6. A cone of height h is cut by a plane parallel to its base so that the top smaller cone and the
+bottom frustum have equal volumes. Find the distance of the cutting plane from the apex.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 21 Exercises:
+1. Volumes are 1 3 πr3 : 2 3 πr3 : πr3 = 1 : 2 : 3.
+2. Number of spheres =
+3 π(63)
+3 π(23) =
+( 6
+)3
+= 27.
+3. Hexagon side a = P/6, area 6 ·
+√
+4 (P/6)2 =
+√
+24 P2. Triangle side b = P/3, area
+√
+4 (P/3)2 =
+√
+36 P2.
+Ratio = 1/24 1/36 = 3 : 2.
+4. Unfolding two revolutions gives a rectangle of width 2(2πr) = 4π · 2 π = 8 and height 6. Shortest
+path =
+√
+82 + 62 = 10.
+5. Let semi-vertical angle be θ ∈ (0, π/2). Then r = ℓ sin θ and h = ℓ cos θ, so V = 1 3 πℓ3 sin2 θ cos θ.
+Maximizing V2 ∝ (sin2 θ)2 cos2 θ: by 3-variable AM–GM on { sin2 θ 2 , sin2 θ 2 , cos2 θ } (sum = 1),
+maximum occurs iff sin2 θ 2 = cos2 θ =⇒ tan2 θ = 2 =⇒ ` = arctan √ 2.
+6. Since volume scales as the cube of linear dimensions,
+( h1
+h
+)3
+= 1 2 =⇒ h1 = h 21/3 .
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: Frustum V = 1 3 πh(R2 + Rr + r2), CSA = πℓ(R + r); Max cylinder in cone = 4 9 Vcone;
+Max cone in sphere = 8 27 Vsphere; Cylinder 1-turn net diagonal = √ (2πr)2 + h2.
+• UGB Habit: Always reduce 3D optimization to 2D cross-sections + AM–GM splitting, and 3D shortest
+surface paths to isometric 2D nets.

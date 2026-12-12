@@ -1,0 +1,440 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 12 — Full Textbook Notes
+Chapter 12
+Basic Geometrical Concepts: Points, Lines,
+Angles, and Transversals
+Priority: [ESSENTIAL] Difficulty: Beginner Study Time: 6 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Classify angles; apply linear pair, vertically opposite, and parallel-line transver-
+sal theorems; write clean step-by-step angle-chasing proofs.
+Mastery Requirement: Score ≥ 85% on Mastery Test and justify every angle step with a named
+
+@@SECTION@@THEOREM@@theorem.
+Higher Mathematics Connection: Foundation of Euclidean deductive reasoning, triangles, circles,
+and coordinate geometry.
+
+@@SECTION@@THEOREM@@12.1 Chapter Introduction
+Geometry is the art of seeing logic in pictures. Rather than memorizing isolated formulas, we start
+with a handful of simple axioms about points, lines, and angles, and deduce every geometric fact step
+by step. This habit of justifying every claim is the exact discipline required in ISI UGB proofs.
+
+@@SECTION@@THEOREM@@12.2 Prerequisite Knowledge
+Solving simple linear equations ax + b = c (Chapter 8).
+
+@@SECTION@@THEOREM@@12.3 Conceptual Explanation
+12.3.1 Points, Lines, Rays, Line Segments, and Angles
+A point has position only; a line extends infinitely in both directions; a ray starts at one endpoint
+and extends infinitely in one direction; a line segment has two endpoints and finite length. Two rays
+sharing a vertex form an angle:
+• Acute: 0◦ < θ < 90◦; Right: θ = 90◦; Obtuse: 90◦ < θ < 180◦; Straight: 180◦; Reflex:
+180◦ < θ < 360◦.
+• Complementary: α + β = 90◦; Supplementary: α + β = 180◦.
+• Linear Pair: Two adjacent angles on a straight line sum to 180◦.
+• Vertically Opposite Angles: Opposite angles formed by two intersecting lines are equal.
+12.3.2 Parallel Lines, Perpendicular Lines, and Transversals
+Two coplanar lines are parallel (ℓ1 ∥ ℓ2) if they never meet, and perpendicular (ℓ1 ⊥ ℓ2) if they meet
+at 90◦. When a transversal t cuts ℓ1 ∥ ℓ2:
+1. Corresponding angles are equal (α = α).
+2. Alternate interior angles are equal (α = α).
+3. Co-interior (consecutive interior) angles are supplementary (α + β = 180◦).
+Equally important is the converse: if any ONE of these three angle conditions holds, then ℓ1 ∥ ℓ2!
+
+@@SECTION@@THEOREM@@12.4 Visual Learning
+t
+Parallel lines ( 1 2): Corresponding & Alternate Interior angles equal ( ), Co-interior sum + = 180 .
+Angle Relationships Formed by a Transversal
+Figure 12.1: Parallel lines ℓ1 ∥ ℓ2 cut by transversal t: all eight angles take only two supplementary
+values α and β.
+
+@@SECTION@@THEOREM@@12.5 Formula and Rule Boxes
+Formula / Rule: Parallel Line Transversal Equivalence
+ℓ1 ∥ ℓ2 ⇐⇒ Corresponding = ⇐⇒ Alt. Interior = ⇐⇒ Co-interior sum = 180◦
+Symbols: ℓ1, ℓ2 coplanar lines cut by transversal t.
+Why It Works: Euclid’s Parallel Postulate fixes the tilt of ℓ1 and ℓ2 relative to t identically.
+When to Use: Angle chasing in triangles, parallelograms, and zigzags.
+Quick Example: If co-interior angles are 3x and 2x + 30◦, then 5x + 30◦ = 180◦ =⇒ x = 30◦.
+
+@@SECTION@@EXAMPLE@@Example 12.1 (Easy — Linear Pair)
+Problem: Angles (3x + 10)◦ and (2x - 5)◦ form a linear pair. Find both angles.
+Solution: 5x + 5 = 180 =⇒ x = 35. Angles are 115◦ and 65◦.
+Method & Rule: Linear pair sum = 180◦. Watch Out / Alternative: Check: 115 + 65 = 180◦. Example 12.2
+(Easy — Complement & Supplement)
+Problem: An angle is 30◦ less than twice its complement. Find the angle.
+Solution: x = 2(90 - x) - 30 =⇒ 3x = 150 =⇒ x = 50◦.
+Method & Rule: Translate complement as 90◦ - x. Watch Out / Alternative: Check: complement is 40◦;
+2(40) - 30 = 50◦. Example 12.3 (Easy — Transversal Angles)
+Problem: Parallel lines are cut by a transversal forming an acute angle of 54◦. Find all eight angles.
+Solution: Four angles equal 54◦; four angles equal 180◦ - 54◦ = 126◦.
+Method & Rule: Vertical + corresponding + linear pair. Watch Out / Alternative: Only two distinct measures
+appear when ℓ1 ∥ ℓ2. Example 12.4 (Easy — Angles Around a Point)
+Problem: Four rays from O form angles x, 2x, 3x, 6x. Find each angle.
+Solution: 12x = 360◦ =⇒ x = 30◦; angles are 30◦, 60◦, 90◦, 180◦.
+Method & Rule: Full turn around a point = 360◦. Watch Out / Alternative: Verify total = 360◦. Example
+12.5 (Easy — Parallel Test)
+Problem: Two lines cut by a transversal give co-interior angles 76◦ and 104◦. Are they parallel?
+Solution: 76◦ + 104◦ = 180◦, so YES, the lines are parallel.
+Method & Rule: Converse of co-interior angle theorem. Watch Out / Alternative: If the sum were 179◦, they
+would eventually intersect.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 12.6 (Moderate — Auxiliary Parallel Line)
+Problem: Between parallel lines ℓ1 ∥ ℓ2, a bent path forms 35◦ with ℓ1 and 48◦ with ℓ2. Find the interior
+bend angle.
+Solution: Draw a helper line ℓ3 ∥ ℓ1 through the bend vertex. By alternate interior angles, the bend
+splits into 35◦ + 48◦ = 83◦.
+Method & Rule: Auxiliary parallel construction. Watch Out / Alternative: Drawing a helper parallel line
+solves every zigzag problem instantly. Example 12.7 (Moderate — Clock Hands Angle)
+Problem: Find the acute angle between the hour and minute hands at 4:40.
+Solution: Minute hand at 40 × 6◦ = 240◦; hour hand at 4 × 30◦ + 40 × 0.5◦ = 140◦. Difference = 100◦.
+Method & Rule: Speeds: minute 6◦/min, hour 0.5◦/min. Watch Out / Alternative: Never forget the hour
+hand moves 0.5◦ every minute! Example 12.8 (Moderate — Bisectors of Linear Pair)
+Problem: Prove that the angle bisectors of a linear pair are perpendicular.
+Solution: Let linear pair be α + β = 180◦. The angle between their bisectors is α 2 + β 2 = α+β 2 = 90◦.
+Method & Rule: Algebraic halving of linear pair. Watch Out / Alternative: A crisp 2-line deductive proof.
+
+@@SECTION@@EXAMPLE@@Example 12.9 (Moderate — Co-interior Bisectors)
+Problem: Prove that the bisectors of a pair of co-interior angles on parallel lines meet at 90◦.
+Solution: Co-interior angles satisfy α + β = 180◦. In the triangle formed with the transversal, the two
+base angles are α 2 and β 2 , summing to 90◦, so the third angle is 180◦ - 90◦ = 90◦.
+Method & Rule: Co-interior sum + triangle angle sum. Watch Out / Alternative: Leads directly to proving all
+4 bisectors form a rectangle. Example 12.10 (Moderate — Supplement vs. Complement)
+Problem: Find the angle whose supplement is 5 times its complement.
+Solution: 180 - x = 5(90 - x) =⇒ 4x = 270 =⇒ x = 67.5◦.
+Method & Rule: Linear equation setup. Watch Out / Alternative: Check: supplement 112.5◦ = 5 × 22.5◦.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 12.11 (Challenging — Plane Regions by n Lines)
+Problem: Into how many maximum regions can 5 straight lines divide a plane?
+Solution: Each k-th line crosses all k - 1 previous lines, adding k new regions: R5 = 1 + (1 + 2 + 3 +
+4 + 5) = 16.
+Method & Rule: Incremental counting recurrence Rk = Rk-1 + k. Watch Out / Alternative: Formula
+Rn = 1 + n(n+1) 2 is a classic ISI combinatorics gem. Example 12.12 (Challenging — Perpendicular Mirrors)
+Problem: A laser ray strikes two perpendicular mirrors sequentially. Prove the exiting ray is parallel to
+the incoming ray.
+Solution: Let incidence angle with Mirror 1 be α. By law of reflection, deviation at Mirror 1 is 2α. The
+ray hits Mirror 2 at 90◦ - α, deviating by 2(90◦ - α). Total turn = 2α + 180◦ - 2α = 180◦, so outgoing
+ray is antiparallel!
+Method & Rule: Angle chasing + law of reflection. Watch Out / Alternative: This is how bicycle retroreflec-
+tors bounce headlights straight back! Example 12.13 (Challenging — Counting Lines from Points)
+Problem: Out of 8 points in a plane, 4 are collinear and no other 3 are collinear. How many distinct
+lines do they determine?
+Solution:
+(8
+)
+-
+(4
+)
++ 1 = 28 - 6 + 1 = 23 lines.
+Method & Rule: Subtract overcounted pairs on the collinear line, then add back the 1 line itself. Watch Out /
+Alternative: Forgetting the +1 is the classic error! Example 12.14 (Challenging — Vertical Angle Bisectors)
+Problem: Prove that the bisectors of a pair of vertically opposite angles lie on the same straight line.
+Solution: Let vertical angles be α and the adjacent angle be β (α + β = 180◦). Sweeping from one
+bisector across β to the opposite bisector covers α 2 + β + α 2 = α + β = 180◦, forming a straight line!
+Method & Rule: Straight angle criterion (180◦). Watch Out / Alternative: Clean Euclidean proof. Example
+12.15 (Challenging — Parallel-Arm Angles)
+Problem: Prove that two angles whose arms are pairwise parallel are either equal or supplementary.
+Solution: Extend one arm of the second angle to intersect the non-parallel arm of the first. Applying
+corresponding/alternate interior angles transfers the angle directly (equal) or to its linear pair (supple-
+mentary).
+Method & Rule: Extension + transversal theorem. Watch Out / Alternative: Used throughout physics and
+vector geometry.
+
+@@SECTION@@THEOREM@@12.7 Concept Connection
+Lines & Transversals -→ Triangles (Ch. 13) -→ Straight Lines & Slopes (Ch. 17) -→ Olympiad
+Geometry & Combinatorial Geometry (ISI).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Assuming lines are parallel from how they look: Never use alternate interior angles unless
+parallelism is given or proved.
+• Swapping complementary (90◦) and supplementary (180◦): Memory aid: C comes before S
+just as 90 comes before 180.
+
+@@SECTION@@THEOREM@@12.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Key Facts: Linear pair = 180◦; vertical angles equal; parallel lines ⇐⇒ equal corresponding/alternate
+angles ⇐⇒ co-interior sum 180◦; n lines create max 1 + n(n+1) 2 regions.
+Chapter 12 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Classify the angle 65◦ as acute, right, obtuse, straight, or reflex.
+2. Classify 135◦.
+3. Classify 240◦.
+4. Find the complement of 37◦.
+5. Find the supplement of 112◦.
+6. Two angles form a linear pair. One is 58◦. Find the other.
+7. Two lines intersect forming one angle of 74◦. Find the vertically opposite angle.
+8. Find all four angles formed when two lines intersect at 50◦.
+9. Parallel lines ℓ1 ∥ ℓ2 are cut by a transversal. One acute angle is 62◦. Find its corresponding angle.
+10. In the previous setup, find the alternate interior angle to 62◦.
+11. In the previous setup, find the co-interior angle paired with 62◦.
+12. How many lines pass through two distinct points?
+13. What is the sum of angles around a single point?
+14. Solve for x if (3x)◦ and (2x + 10)◦ are complementary.
+15. Solve for x if (4x - 10)◦ and (2x + 40)◦ form a linear pair.
+16. What is the angle between two perpendicular lines?
+17. Define collinear points.
+18. If ℓ1 ∥ ℓ2 and ℓ2 ∥ ℓ3, what is the relation between ℓ1 and ℓ3?
+19. Find the reflex angle corresponding to 110◦.
+20. What is the difference between a ray and a line segment?
+Level B — Concept Application (20 Questions)
+21. An angle is 20◦ more than its complement. Find the angle.
+22. An angle is twice its supplement. Find the angle.
+23. Two supplementary angles are in the ratio 4 : 5. Find them.
+24. Parallel lines are cut by a transversal with co-interior angles (3x - 15)◦ and (2x + 25)◦. Find x
+and both angles.
+25. Four rays meet at a point forming angles x, 2x, 3x, 4x. Find the largest angle.
+26. Prove that the bisectors of a linear pair of angles are perpendicular.
+27. Two lines ℓ1 ∥ ℓ2. A zigzag between them makes 40◦ with ℓ1 and 55◦ with ℓ2. Find the interior
+bend angle.
+28. What is the acute angle between the hour and minute hands of a clock at 3:30?
+29. Find the angle between clock hands at 4:20.
+30. If ℓ1 ⊥ t and ℓ2 ⊥ t in a plane, what is the relation between ℓ1 and ℓ2?
+31. Points A, B, C are collinear with B between A and C. If AB = 2x + 3, BC = 3x - 1, and
+AC = 22, find x.
+32. Two alternate interior angles are (5x - 20)◦ and (3x + 18)◦. Find x if the lines are parallel.
+33. If the supplement of an angle is 4 times its complement, find the angle.
+34. How many line segments are determined by 5 distinct collinear points?
+35. Find the maximum number of intersection points of 4 distinct straight lines.
+36. Ray OC bisects ∠AOB = 130◦ and ray OD bisects ∠AOC. Find ∠DOB.
+37. If two lines are cut by a transversal so that co-interior angles are 72◦ and 108◦, are the lines
+parallel?
+38. Find the angle whose complement is one-third of its supplement.
+39. Two parallel lines have a transversal. Show that the bisectors of a pair of co-interior angles meet
+at 90◦.
+40. What is the angle between two rays pointing North-East and South-East?
+Level C — Moderate Problems (15 Questions)
+41. Prove that the bisectors of two alternate interior angles formed by a transversal on parallel lines
+are parallel.
+42. Three parallel lines are cut by two transversals. Segments on the first transversal are 4 cm and
+6 cm. If the first segment on the second transversal is 5 cm, find the second.
+43. A light ray reflects off two mirrors inclined at 60◦. If it strikes the first mirror at angle 40◦ to the
+mirror, find the angle it makes with the second mirror.
+44. Find the maximum number of regions into which 4 straight lines can divide a plane.
+45. Between 2:00 and 3:00, at what exact time do the hands of a clock coincide?
+46. Two lines ℓ1 ∥ ℓ2 have a 3-segment zigzag between them with left angles 35◦, 50◦ and right angle
+x◦ and 25◦. Find x.
+47. If n lines pass through a single point, how many pairs of vertically opposite angles are formed?
+48. Two lines intersect at O. Prove that the bisectors of a pair of vertically opposite angles form a
+single straight line.
+49. In a plane, 6 points are placed with no three collinear. How many distinct lines do they determine?
+50. If 6 points have exactly 3 of them collinear and no other three collinear, how many distinct lines
+do they determine?
+51. Prove that if two angles have their arms pairwise parallel, the angles are either equal or supple-
+mentary.
+52. A ray of light reflects off two perpendicular mirrors. Prove that the outgoing ray is parallel to the
+incoming ray.
+53. Find the reflex angle between clock hands at 8:20.
+54. Five lines lie in a plane, with exactly two of them parallel and no three concurrent. How many
+intersection points exist?
+55. Prove that two lines in a plane cannot intersect at more than one point.
+Level D — Challenging Problems (10 Questions)
+56. How many regions do n lines in general position divide a plane into? Prove Rn = 1 + n(n+1) 2 .
+57. Two mirrors meet at angle θ. A ray enters parallel to one mirror, reflects twice, and exits parallel
+to the other. Find θ.
+58. Prove that the angle bisectors of all four pairs of co-interior angles of two parallel lines cut by a
+transversal form a rectangle.
+59. In a plane, 10 lines are drawn: 4 are parallel to each other, and the remaining 6 are in general
+position (none parallel to the 4 or to each other, no three concurrent). Find the number of
+intersection points.
+60. Find the maximum number of triangles formed by 4 lines in general position.
+61. Prove that if a line is perpendicular to one of two parallel lines, it is perpendicular to the other.
+62. At how many times between 12:00 and 12:00 (12 hours) are clock hands perpendicular?
+63. Three lines ℓ1, ℓ2, ℓ3 are concurrent at O. Six angles are formed. If three non-adjacent angles are
+2x, 3x, 4x, find x.
+64. Given n points on a line, prove the total number of segments is n(n-1) 2 .
+65. Can two lines in 3D space neither intersect nor be parallel? What are they called?
+Level E — Mathematical Reasoning (5 Questions)
+66. Why are ’point’ and ’line’ treated as undefined terms in Euclidean geometry?
+67. What is the difference between a postulate (axiom) and a theorem?
+68. Why does the parallel postulate fail on the surface of a sphere?
+69. Why is a diagram alone never a valid proof in geometry?
+70. Explain why ’vertical angles are equal’ is a theorem rather than an axiom.
+Chapter 12: Answer Key & Detailed Solutions
+1. Ans: Acute. 0◦ < 65◦ < 90◦.
+2. Ans: Obtuse. 90◦ < 135◦ < 180◦.
+3. Ans: Reflex. 180◦ < 240◦ < 360◦.
+4. Ans: 53◦. 90◦ - 37◦ = 53◦.
+5. Ans: 68◦. 180◦ - 112◦ = 68◦.
+6. Ans: 122◦. 180◦ - 58◦ = 122◦.
+7. Ans: 74◦. Vertically opposite angles are equal.
+8. Ans: 50◦, 130◦, 50◦, 130◦. Adjacent angles are
+supplementary.
+9. Ans: 62◦. Corresponding angles on parallel lines
+are equal.
+10. Ans: 62◦. Alternate interior angles are equal.
+11. Ans: 118◦. Co-interior angles sum to 180◦:
+180 - 62 = 118◦.
+12. Ans: Exactly 1. Fundamental Euclidean postu-
+late.
+13. Ans: 360◦. One full revolution.
+14. Ans: x = 16. 5x + 10 = 90 =⇒ x = 16.
+15. Ans: x = 25. 6x + 30 = 180 =⇒ x = 25.
+16. Ans: 90◦. Definition of perpendicularity.
+17. Ans: Points lying on a single straight line. At
+least three points are tested for collinearity.
+18. Ans: ℓ1 ∥ ℓ3. Parallelism is transitive in Euclidean
+plane.
+19. Ans: 250◦. 360◦ - 110◦ = 250◦.
+20. Ans: Ray extends infinitely in 1 direction; seg-
+ment has 2 endpoints. A line has 0 endpoints,
+ray has 1, segment has 2.
+21. Ans: 55◦. x + (x - 20) = 90 =⇒ x = 55◦.
+22. Ans: 120◦. x = 2(180 - x) =⇒ 3x = 360 =⇒
+x = 120◦.
+23. Ans: 80◦, 100◦. 9k = 180 =⇒ k = 20.
+24. Ans: x = 34; 87◦, 93◦. 5x + 10 = 180 =⇒ x =
+34.
+25. Ans: 144◦. 10x = 360 =⇒ x = 36◦; 4x = 144◦.
+26. Ans: α 2 + β 2 = 90◦. Since α + β = 180◦, halving
+gives 90◦.
+27. Ans: 95◦. Draw a third parallel line through the
+bend: angle = 40◦ + 55◦ = 95◦.
+28. Ans: 75◦. Minute hand at 180◦, hour hand at
+90 + 15 = 105◦; difference = 75◦.
+29. Ans: 10◦. Minute at 120◦, hour at 120 + 10 =
+130◦; difference = 10◦.
+30. Ans: ℓ1 ∥ ℓ2. Corresponding angles are both 90◦.
+31. Ans: x = 4. 5x + 2 = 22 =⇒ x = 4.
+32. Ans: x = 19. 5x - 20 = 3x + 18 =⇒ 2x =
+38 =⇒ x = 19.
+33. Ans: 60◦. 180 - x = 4(90 - x) =⇒ 3x =
+180 =⇒ x = 60◦.
+34. Ans: 10.
+(5
+)
+= 5×4 2 = 10.
+35. Ans: 6.
+(4
+)
+= 6.
+36. Ans: 97.5◦. ∠AOC = 65◦, ∠DOC = 32.5◦,
+∠DOB = 32.5 + 65 = 97.5◦.
+37. Ans: Yes. 72◦ + 108◦ = 180◦ satisfies the parallel
+criterion.
+38. Ans: 45◦. 90 - x = 1 3 (180 - x) =⇒ 270 - 3x =
+180 - x =⇒ 2x = 90.
+39. Ans: α+β 2 = 90◦. The two half-angles sum to 90◦,
+leaving 90◦ for the third angle of the triangle.
+40. Ans: 90◦. 45◦ above East plus 45◦ below East
+= 90◦.
+41. Ans: Equal alternate angles α/2. Halving equal
+alternate interior angles produces equal alternate
+interior angles for the bisectors.
+42. Ans: 7.5 cm. Intercept theorem: 4 6 = 5 x =⇒
+x = 7.5 cm.
+43. Ans: 80◦. Triangle with mirrors has angles 60◦
+and 40◦, leaving 180 - 100 = 80◦.
+44. Ans: 11. Rn = 1 + n(n+1) 2 = 1 + 10 = 11.
+45. Ans: 2:10 10 11 . Hour hand at 60 + 0.5m, minute at
+6m: 5.5m = 60 =⇒ m = 120 11 .
+46. Ans: 60◦. Sum of left angles equals sum of right
+angles: 35 + 50 = x + 25 =⇒ x = 60◦.
+47. Ans: n(n - 1). Each of
+(n
+)
+pairs of lines forms
+2 pairs of vertically opposite angles: 2
+(n
+)
+=
+n(n - 1).
+48. Ans: Sum of angles on one side is 180◦. If ver-
+tical angles are α and adjacent is β, half-angles
+plus β give α 2 + β + α 2 = α + β = 180◦.
+49. Ans: 15.
+(6
+)
+= 15.
+50. Ans: 13.
+(6
+)
+-
+(3
+)
++ 1 = 15 - 3 + 1 = 13.
+51. Ans: Extend one arm to intersect. Correspond-
+ing/alternate angles give equality; adjacent lin-
+ear pairs give supplements.
+52. Ans: Co-interior sum is 180◦. Angles with
+mirrors are α and 90◦ - α; total deviation is
+2α + 2(90◦ - α) = 180◦.
+53. Ans: 230◦. Smaller angle is |240 + 10 - 120| =
+130◦; reflex = 360 - 130 = 230◦.
+54. Ans: 9.
+(5
+)
+- 1 = 9.
+55. Ans: Uniqueness of line through 2 points. If they
+met at A and B, both would be the unique line
+AB.
+56. Ans: 1 + n(n+1) 2 . The k-th line crosses (k - 1)
+previous lines, splitting k existing regions: Rn =
+1 + ∑n k=1 k.
+57. Ans: 60◦. Tracing angles gives 3θ = 180◦ =⇒
+θ = 60◦.
+58. Ans: All four interior angles are 90◦. Each vertex
+is the intersection of bisectors of a co-interior pair
+(90◦) or linear pair (90◦).
+59. Ans: 39.
+(10
+)
+-
+(4
+)
+= 45 - 6 = 39.
+60. Ans: 4. Every 3 of the 4 lines form a triangle:(4
+)
+= 4.
+61. Ans: Corresponding angle is 90◦. Corresponding
+angles on parallel lines are equal, so both are
+90◦.
+62. Ans: 22 times. Relative speed is 11 revolutions
+per 12 hours; perpendicular twice per revolution
+=⇒ 22.
+63. Ans: 20◦. Vertically opposite angles are equal,
+so 2(2x + 3x + 4x) = 360◦ =⇒ 9x = 180◦ =⇒
+x = 20◦.
+64. Ans: n(n-1) 2 . Each unordered pair of distinct
+points uniquely defines one segment.
+65. Ans: Yes: skew lines. Euclidean parallel postu-
+late applies only within a single 2D plane.
+66. Ans: Prevents circular definitions. Every defini-
+tion relies on simpler words, so axioms start with
+primitive undefined notions.
+67. Ans: Axiom is assumed; theorem is proved. The-
+orems are deduced logically from axioms and
+earlier theorems.
+68. Ans: Great circles always intersect. On a sphere,
+any two ’straight lines’ (great circles) meet at two
+antipodal points.
+69. Ans: Diagrams can hide special assumptions. A
+drawing might look like a right angle or isosce-
+les triangle when the given hypotheses do not
+guarantee it.
+70. Ans: Follows from linear pairs. Both α+β = 180◦
+and γ + β = 180◦, so subtracting β proves α = γ.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the angle that equals 4 times its complement.
+2. Co-interior angles on parallel lines are (4x - 10)◦ and (3x + 15)◦. Find both angles.
+3. Find the acute angle between clock hands at 2:30.
+4. A zigzag between parallel lines makes 42◦ with the top line and 58◦ with the bottom line. Find
+the interior bend angle.
+5. How many maximum regions do 6 straight lines create in a plane?
+6. Out of 7 points, 3 are collinear. How many distinct lines do they determine?
+7. Prove that the bisectors of alternate interior angles on parallel lines are parallel.
+8. (Mixed Review, Ch. 11) Find the 12th term of the AP 5, 9, 13, . . . .
+9. Three lines meet at one point; three non-adjacent angles are x, 2x, 3x. Find x.
+10. Why is ’vertical angles are equal’ a theorem rather than an axiom?
+Mastery Key: (1) 72◦; (2) 90◦, 90◦ (x = 25); (3) 105◦; (4) 100◦; (5) 22; (6) 19; (7) Equal half-angles α/2; (8)
+49; (9) 30◦; (10) Deduced from two linear pairs summing to 180◦.
+MATHEMATICAL THINKING LAB
+Euclid’s Fifth Postulate Mystery: For 2,000 years mathematicians tried to prove the Parallel Postulate
+from the other four axioms—and failed! In the 1800s, Bolyai, Lobachevsky, and Riemann discovered
+that changing it creates Non-Euclidean Geometry (spherical and hyperbolic), which Einstein later
+used for General Relativity!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Angle chasing and auxiliary parallel lines are the first step of nearly every
+ISI geometry problem, while counting regions (1 + n(n+1) 2 ) and line intersections belong directly to
+ISI Combinatorial Geometry.

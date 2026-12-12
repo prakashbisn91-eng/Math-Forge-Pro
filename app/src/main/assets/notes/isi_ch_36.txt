@@ -1,0 +1,477 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 36 — Full Textbook Notes
+CHAPTER 36
+Definite Integration & Area Under Curves
+Riemann Sums, King/Queen Properties, Newton–Leibniz, Walli’s Formula, Integral C–S & Areas
+Vector Diagram • 9-Part Sequence • 4 Must-Do UGB Proofs • 2 ISI Master Problems • 6 Graded Exercises
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Definite Integration is the single highest-scoring calculus chapter in ISI. Mastering King’s Property,
+Riemann Limit of a Sum, the Newton–Leibniz Rule, Walli’s Formula, and Integral Inequalities
+(including Cauchy–Schwarz) turns intimidating integrals into 3-line gems!
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Sequences & Squeeze Theorem (Chapter 30),
+Cauchy–Schwarz Inequality (Chapter 09), Curve Sketching (Chapter 34), and Indefinite Integration
+(Chapter 35).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy:
+• UGA Speed: Before finding an antiderivative, ALWAYS test (1) even/odd symmetry on [-a, a],
+(2) King’s Property x ↦→ a + b - x (and Queen’s x ↦→ 2a - x), (3) periodicity
+∫ nT
+0 f = n
+∫ T
+0 f , and
+(4) Walli’s formula for
+∫ π/2
+0 sinm x cosn x dx.
+• UGB Rigor: For Riemann sums, factor out 1 n and rewrite every term as a function of r n ; for
+integral equations or limits involving
+∫ h(x)
+g(x) f (t) dt, differentiate using Newton–Leibniz; for
+integral inequalities without closed-form antiderivatives, bound the integrand pointwise or
+apply Integral Cauchy–Schwarz.
+
+@@SECTION@@THEOREM@@Theorem 36.1 (Theorem 36.1 — Definite Integration Master Laws). 1. Riemann Limit of a Sum: For
+any continuous (or Riemann-integrable) function f on [0, 1]:
+lim
+n→∞
+n
+n
+∑
+r=1
+f
+( r
+n
+)
+=
+∫ 1
+f (x) dx.
+2. King’s & Queen’s Properties:
+∫ b
+a
+f (x) dx =
+∫ b
+a
+f (a + b - x) dx (King),
+∫ 2a
+f (x) dx =
+∫ a
+[
+f (x) + f (2a - x)
+]
+dx (Queen).
+3. Newton–Leibniz Rule: If f is continuous and g, h are differentiable:
+d
+dx
+∫ h(x)
+g(x)
+f (t) dt = f (h(x)) h′(x) - f (g(x)) g′(x).
+4. Walli’s Formula: For n ∈ N,
+∫ π/2
+sinn x dx =
+∫ π/2
+cosn x dx = (n - 1)(n - 3) · · · n(n - 2) · · · · K, K =
+{
+π/2, n even,
+1, n odd.
+5. Integral Inequalities: If m ≤ f (x) ≤ M on [a, b], then m(b - a) ≤ ∫ b a f (x) dx ≤ M(b - a);
+triangle inequality
+⏐⏐⏐ ∫ b a f ⏐⏐⏐ ≤ ∫ b a | f |; and Integral Cauchy–Schwarz:
+(∫ b
+a
+f (x)g(x) dx
+)2
+≤
+(∫ b
+a
+f (x)2 dx
+) (∫ b
+a
+g(x)2 dx
+)
+.
+6. Geometric Area Between Curves: Area =
+∫ b
+a
+| f (x) - g(x)| dx.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). King’s Property just flips the interval [a, b] backwards
+(x ↦→ a + b - x), which leaves the area untouched—and adding the original integral I to the flipped
+copy I often collapses a terrifying integrand to a constant!
+0.0 0.2 0.4 0.6 0.8 1.0
+x
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Riemann Sum
+X 1
+n + k ! ln 2
+f(x) = 1 1 + x
+0.0 0.2 0.4 0.6 0.8 1.0
+x
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+Area = 1 3
+Bounded Area Between y = x2 & y = p x
+y = x2
+y = p x
+Figure 36.1: Riemann Limit of a Sum (ln 2) & Area Bounded Between y = √x and y = x2.
+Easy Warm-Up Example 36.1 (Example 36.1 — Instant King’s Property Collapse). Problem. Evaluate
+I =
+∫ π/2
+sin5 x
+sin5 x + cos5 x dx.
+Solution. Apply King’s Property (x ↦→ π 2 - x):
+I =
+∫ π/2
+cos5 x
+cos5 x + sin5 x dx.
+Adding the two expressions for I: 2I = ∫ π/2 0 1 dx = π 2 =⇒ I = π 4 .
+Standard Example (UGA Level) 36.1 (Example 36.2 — UGA Level: Newton–Leibniz + L’Hôpital Limit).
+Problem. Evaluate lim
+x→0
+∫ x2
+0 sin(
+√
+t) dt
+x3 .
+Solution. This is a 0/0 indeterminate form. Apply L’Hôpital’s Rule with Newton–Leibniz in the
+numerator (for x > 0,
+√
+x2 = x; note the integrand is defined for t ≥ 0):
+lim
+x→0+
+sin(x) · 2x
+3x2 = lim x→0+
+3 · sin x x = 2 3.
+Challenging Example (UGB Bridge) 36.1 (Example 36.3 — UGB Bridge: Eliminating x via King’s Property).
+Problem. Evaluate I =
+∫ π
+x sin x
+1 + cos2 x dx.
+Solution. Apply King’s Property (x ↦→ π - x):
+I =
+∫ π
+(π - x) sin x
+1 + cos2 x dx =⇒ 2I = π
+∫ π
+sin x
+1 + cos2 x dx.
+Substitute u = cos x ( du = - sin x dx; x = 0 → u = 1, x = π → u = -1):
+2I = π
+∫ 1
+-1
+du
+1 + u2 = π
+[
+tan-1 u ]1
+-1
+= π
+( π
+4 -
+(
+- π 4 )) = π2 2 =⇒ I = π2 4 .
+
+@@SECTION@@PROOF@@UGB Proof 36.1 (UGB Proof 36.1 — King’s Property & Classic
+∫ π/2
+0 ln(sin x) dx = - π 2 ln 2). Prove King’s
+Property and use it to evaluate Euler’s Log-Sine Integral I =
+∫ π/2
+ln(sin x) dx.
+1. King’s Property: Substitute t = a + b - x (so dt = - dx; when x = a, t = b; when x = b, t = a):
+∫ b
+a
+f (x) dx = -
+∫ a
+b
+f (a + b - t) dt =
+∫ b
+a
+f (a + b - t) dt =
+∫ b
+a
+f (a + b - x) dx.
+2. Euler’s Log-Sine Integral: Let I = ∫ π/2 0 ln(sin x) dx (convergent improper integral). By King’s
+Property (x ↦→ π 2 - x), I = ∫ π/2 0 ln(cos x) dx.
+3. Adding both expressions:
+2I =
+∫ π/2
+ln(sin x cos x) dx =
+∫ π/2
+ln
+( sin 2x
+)
+dx =
+∫ π/2
+ln(sin 2x) dx - π 2 ln 2.
+4. Substitute u = 2x ( dx = 1 2 du) in the first integral:
+∫ π/2
+ln(sin 2x) dx = 1 2 ∫ π 0 ln(sin u) du = ∫ π/2 0 ln(sin u) du = I
+(using Queen’s Property since sin(π - u) = sin u is symmetric about π 2 ).
+5. Hence 2I = I - π 2 ln 2 =⇒ I = - π 2 ln 2.
+■
+
+@@SECTION@@PROOF@@UGB Proof 36.2 (UGB Proof 36.2 — Limit of a Sum: limn→∞
+( 1
+n+1 + · · · + 1 2n ) = ln 2). Prove using
+Riemann sums that lim
+n→∞
+n
+∑
+r=1
+n + r = ln 2.
+1. Factor 1 n from each term: n
+∑
+r=1
+n + r = 1 n n ∑ r=1 1 1 + r/n.
+2. Recognize this as the right-endpoint Riemann sum of the continuous function f (x) = 1 1+x on
+[0, 1].
+3. Passing to the limit as n → ∞:
+lim
+n→∞
+n
+n
+∑
+r=1
+1 + r/n =
+∫ 1
+dx
+1 + x =
+[
+ln(1 + x)
+]1
+= ln 2.
+■
+
+@@SECTION@@PROOF@@UGB Proof 36.3 (UGB Proof 36.3 — Integral Bounds: 1 2 < ∫ 1 0 dx√ 4-x2+x3 < π 6 ). Prove without evaluating
+the integral that 1 2 < ∫ 1 0 dx√ 4 - x2 + x3 < π 6 .
+1. For every x ∈ (0, 1), we have 0 < x3 < x2, which gives both x3 - x2 < 0 and x3 > 0.
+2. Adding 4 and 4 - x2 respectively gives the strict double inequality 4 - x2 < 4 - x2 + x3 < 4 on
+(0, 1).
+3. Taking positive square roots and reciprocals reverses the inequalities:
+2 < 1√ 4 - x2 + x3 < 1√ 4 - x2 ∀x ∈ (0, 1).
+4. Integrating all three continuous functions over [0, 1] preserves strict inequalities:
+∫ 1
+2 dx < I <
+∫ 1
+dx√
+4 - x2 =
+[
+sin-1 x 2 ]1 0 = π 6 .
+Therefore 1 2 < I < π 6 .
+■
+
+@@SECTION@@PROOF@@UGB Proof 36.4 (UGB Proof 36.4 — Cauchy–Schwarz Inequality for Integrals (Restored Complete Proof)).
+Let f , g : [a, b] → R be continuous. Prove that
+(∫ b
+a
+f (x)g(x) dx
+)2
+≤
+(∫ b
+a
+f (x)2 dx
+) (∫ b
+a
+g(x)2 dx
+)
+.
+1. Degenerate Case: If
+∫ b
+a g(x)2 dx = 0, then since g2 ≥ 0 is continuous, g(x) ≡ 0 on [a, b], so both
+sides equal 0 and the inequality holds trivially.
+2. Non-Degenerate Case (
+∫ b
+a g2 > 0): For any real λ ∈ R, consider the non-negative integral
+Q(λ) =
+∫ b
+a
+(
+f (x) + λg(x)
+)2
+dx ≥ 0.
+3. Expanding by linearity yields a non-negative quadratic polynomial in λ:
+Q(λ) = λ2
+(∫ b
+a
+g(x)2 dx
+)
++ 2λ
+(∫ b
+a
+f (x)g(x) dx
+)
++
+(∫ b
+a
+f (x)2 dx
+)
+≥ 0 (∀λ ∈ R).
+4. Since the leading coefficient
+∫ b
+a g2 > 0 and Q(λ) ≥ 0 for all λ ∈ R, its discriminant must satisfy
+∆ ≤ 0:
+(∫ b
+a
+f (x)g(x) dx
+)2
+- 4
+(∫ b
+a
+f (x)2 dx
+) (∫ b
+a
+g(x)2 dx
+)
+≤ 0.
+5. Dividing by 4 and rearranging yields
+(∫ b
+a f(x)g(x) dx
+)2
+≤
+(∫ b
+a f(x)2 dx ) (∫ b a g(x)2 dx ) .
+■
+ISI Past-Year Pattern Master Problem 36.1 (ISI Past-Year Pattern Master Problem 36.1 — Functional Integral
+Equation via Newton–Leibniz). Problem. Find all differentiable functions f : [0, ∞) → R satisfying
+f (x) = 1 +
+∫ x
+t f (t) dt for all x ≥ 0.
+Solution.
+1. Evaluate at x = 0: f (0) = 1 + 0 = 1.
+2. Differentiate both sides with respect to x using Newton–Leibniz:
+f ′(x) = x f (x) (∀x ≥ 0).
+3. Multiply by the integrating factor e-x2/2 > 0: d dx ( f (x)e-x2/2 ) = ( f ′(x) - x f (x))e-x2/2 = 0.
+4. Hence f (x)e-x2/2 = C = f (0)e0 = 1, giving the unique solution f(x) = ex2/2.
+ISI Past-Year Pattern Master Problem 36.2 (ISI Past-Year Pattern Master Problem 36.2 — Product-to-Rieman-
+n-Sum Limit). Problem. Evaluate L = lim
+n→∞
+( (2n)!
+n! nn
+)1/n
+using Riemann sums (verifying our Chapter 30
+answer!).
+Solution. Take the natural logarithm to convert the product into a Riemann sum:
+ln L = lim
+n→∞
+n ln
+(
+n
+∏
+r=1
+n + r
+n
+)
+= lim
+n→∞
+n
+n
+∑
+r=1
+ln
+(
+1 + r n ) = ∫ 1 0 ln(1 + x) dx.
+Using
+∫
+ln u du = u ln u - u:
+∫ 1
+ln(1 + x) dx =
+[
+(1 + x) ln(1 + x) - (1 + x)
+]1
+= (2 ln 2 - 2) - (0 - 1) = 2 ln 2 - 1 = ln
+( 4
+e
+)
+.
+Exponentiating gives L = 4 e.
+ISI Exam Trap 36.1 (Trap 36.1 — Integrating Signed Area Instead of | f (x)|).
+∫ 2π
+sin x dx = 0 (positive
+and negative lobes cancel), whereas the geometric area bounded by y = sin x and the x-axis on [0, 2π]
+is
+∫ 2π
+|sin x| dx = 2
+∫ π
+sin x dx = 4!
+
+@@SECTION@@EXERCISE@@Quick Practice 36.1 (Quick Practice 36.1). 1. Use the Newton–Leibniz Rule to compute d dx ∫ x2 x cos(t2) dt.
+(Answer: 2x cos(x4) - cos(x2).)
+
+@@SECTION@@THEOREM@@36.2 Chapter 36 Graded Exercises & Complete Solutions
+Easy
+1. Evaluate
+∫ π/2
+√
+sin x√
+sin x + √cos x dx.
+2. Find the area bounded by the parabolas y = x2 and y = √x for x ≥ 0.
+Medium (ISI UGA Level)
+3. Evaluate lim
+n→∞
+n
+∑
+r=1
+n
+n2 + r2 .
+4. Evaluate
+∫ 1
+-1
+(
+x5 cos x + √ 1 - x2 ) dx.
+Hard (ISI UGB Level)
+5. Let f : [0, 1] → (0, ∞) be continuous. Prove using Integral Cauchy–Schwarz that
+(∫ 1
+f (x) dx
+) (∫ 1
+f (x) dx
+)
+≥ 1.
+6. Evaluate I =
+∫ π/4
+ln(1 + tan x) dx using King’s Property.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 36 Exercises
+1. By King’s Property (x ↦→ π 2 - x), 2I = ∫ π/2 0 1 dx = π 2 =⇒ I = π 4 .
+2. Intersections at x = 0, 1; √x ≥ x2 on [0, 1]. Area = ∫ 1 0 (x1/2 - x2) dx = [ 2 3 x3/2 - x3 3 ]1 0 = 1 3 .
+3. Factor 1 n : 1 n ∑n r=1 1 1+(r/n)2 → ∫ 1 0 dx 1+x2 = [ tan-1 x ]1 0 = π 4 .
+4. x5 cos x is odd on [-1, 1] (integrates to 0); √ 1 - x2 is the upper unit semicircle of area π 2 .
+5. Apply Integral Cauchy–Schwarz to u(x) =
+√
+f (x) and v(x) = 1√
+f (x) on [0, 1]:
+1 =
+(∫ 1
+1 dx
+)2
+=
+(∫ 1
+u(x)v(x) dx
+)2
+≤
+(∫ 1
+f (x) dx
+) (∫ 1
+f (x) dx
+)
+.
+6. By King’s Property (x ↦→ π 4 - x), note 1 + tan ( π 4 - x ) = 1 + 1-tan x 1+tan x = 2 1+tan x . Hence
+I =
+∫ π/4
+ln
+( 2
+1 + tan x
+)
+dx = π 4 ln 2 - I =⇒ 2I = π 4 ln 2 =⇒ I = π 8 ln 2.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Top 4 ISI Weapons: King’s Property (x ↦→ a + b - x), Riemann Sum ( 1 n ∑ f (r/n) → ∫ 1 0 f ), Newton–
+Leibniz ( d dx ∫ h g f = f (h)h′ - f (g)g′), and Integral Cauchy–Schwarz.
+• Area Hygiene: Always split at x-intercepts and integrate | f (x) - g(x)| for geometric area.

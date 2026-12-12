@@ -1,0 +1,319 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 08 — Full Textbook Notes
+CHAPTER 8
+Arithmetic & Geometric Progressions
+AP, GP, Infinite GP, HP, AGP, Power Sums & Method of Differences (Telescoping Series)
+2 Vector Diagrams • 9-Part Sequence • 4 Must-Do UGB Proofs • 2 ISI Master Problems
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Sequences and series bridge discrete algebra and continuous calculus. In ISI B.Stat and B.Math,
+you must master Arithmetic (AP), Geometric (GP), Harmonic (HP), and Arithmetico-Geometric
+(AGP) progressions, alongside telescoping sums (Method of Differences) and classic UGB non-AP
+irrationality proofs.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. From Phase 1: Summation formulas ∑ r, ∑ r2, ∑ r3 proved by
+Mathematical Induction (Chapter 03) and irrationality arguments (Chapter 02) feed directly into series
+evaluations and non-AP proofs.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: In UGA, whenever you see a rational sum with consecutive linear factors in the
+denominator, immediately split via the Method of Differences and check the outer-factor gap d. In
+UGB, never quote S∞ = a 1-r without explicitly verifying |r| < 1, and for an = Sn - Sn-1, always check
+n = 1 separately!
+
+@@SECTION@@THEOREM@@Theorem 8.1 (Core Progression Formulas). 1. Arithmetic Progression (AP): an = a + (n - 1)d;
+Sn = n 2 [2a + (n - 1)d] = n 2 (a + l); an = Sn - Sn-1 (n ≥ 2). Inserting n AMs between a, b:
+d = b-a n+1 , sum of n AMs = n ( a+b 2 ) .
+2. Geometric Progression (GP): an = arn-1 (a, r ̸= 0); Sn = a(1-rn) 1-r (r ̸= 1). Infinite GP converges
+iff |r| < 1, with S∞ = a 1 - r . Product of n GMs between a, b > 0 is ( √ ab)n.
+3. Harmonic Progression (HP): a1, a2, . . . is in HP ⇐⇒ 1 a1 , 1 a2 , . . . is in AP.
+4. AGP: Tn = [a + (n - 1)d]rn-1. Compute Sn - rSn to collapse to a GP; for |r| < 1,
+S∞ = a 1 - r + dr (1 - r)2 .
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). An AP grows by a constant step (+d), whereas a GP
+grows by a constant multiplier (×r). When |r| < 1, the GP terms shrink so rapidly that even infinitely
+many of them add up to a finite ceiling a/(1 - r)!
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 8: Arithmetic & Geometric Progressions
+1 2 3 4 5 6 7
+Term index n
+20Value
+Linear AP vs. Exponential GP Growth
+AP: an = 2 + 3(n 1)
+GP: an = 2(1.5)n 1
+2 4 6 8 10
+n
+1.00
+1.25
+1.50
+1.75
+2.00
+2.25
+Convergent Infinite GP (|r| < 1)
+Partial sum Sn =
+n 1
+k = 0
+(1/2)k
+Limit S = 1 1 1/2 = 2
+Figure 8.1: Linear AP vs. Exponential GP Growth & Convergence of Infinite GP (|r| < 1).
+Easy Warm-Up Example (Example 8.1)
+Problem: Find the sum of the infinite GP 6 + 3 + 3 2 + 3 4 + ...
+Solution: Here a = 6 and r = 1 2 . Since |r| = 1 2 < 1, S∞ = 6 1 - 1/2 = 12.
+Standard Example (Example 8.2 — UGA Level)
+Problem: Find the infinite AGP sum S = 1 + 4 3 + 7 9 + 10 27 + ...
+Solution: Here a = 1,d = 3,r = 1 3 (|r| < 1). Using the shift-and-subtract method:
+S = 1 + 4 3 + 7 9 + ... , 1 3 S = 1 3 + 4 9 + 7 27 + ... . Subtracting: 2 3 S = 1 + ( 3 3 + 3 9 + 3 27 + ... ) =
+1 + 1 1-1/3 = 1 + 3 2 = 5 2 =⇒ S = 15 4 .
+Challenging Example (Example 8.3 — UGB Bridge)
+Problem: If Sn = 3n2 + 5n is the sum of the first n terms of a sequence, find its
+n-th term an and show it is an AP.
+Solution: a1 = S1 = 8. For n ≥ 2: an = Sn - Sn-1 = (3n2 + 5n) - [3(n - 1)2 + 5(n - 1)] =
+3(2n-1)+5 = 6n+2. Checking n = 1: 6(1)+2 = 8 = a1. Since an -an-1 = 6 (constant),
+it is an AP with a = 8,d = 6.
+Figure 8.1: Linear AP vs. Exponential GP Growth & Convergence of Infinite GP (|r| < 1).
+Easy Warm-Up Example 8.1. Problem. Find the sum of the infinite GP 6 + 3 + 3 2 + 3 4 + . . .
+Solution. Here a = 6 and r = 1 2 . Since |r| = 1 2 < 1, S∞ = 6 1 - 1/2 = 12.
+Standard Example (UGA Level) 8.1. Problem. Find the infinite AGP sum S = 1 + 4 3 + 7 9 + 10 27 + . . .
+Solution. Here a = 1, d = 3, r = 1 3 (|r| < 1). Using the shift-and-subtract method: S = 1 + 4 3 + 7 9 + . . . ,
+3 S = 1 3 + 4 9 + 7 27 + . . . . Subtracting: 2 3 S = 1 + ( 3 3 + 3 9 + 3 27 + . . . ) = 1 + 1 1-1/3 = 1 + 3 2 = 5 2 =⇒
+S = 15 4 .
+Challenging Example (UGB Bridge) 8.1. Problem. If Sn = 3n2 + 5n is the sum of the first n terms of a
+sequence, find its n-th term an and show it is an AP.
+Solution. a1 = S1 = 8. For n ≥ 2: an = Sn - Sn-1 = (3n2 + 5n) - [3(n - 1)2 + 5(n - 1)] =
+3(2n - 1) + 5 = 6n + 2. Checking n = 1: 6(1) + 2 = 8 = a1. Since an - an-1 = 6 (constant), it
+is an AP with a = 8, d = 6.
+
+@@SECTION@@PROOF@@UGB Proof 8.1 (Characterization of AP via Sn = An2 + Bn). 1. (⇒) If {an} is an AP with first term
+a and difference d, then Sn = n 2 [2a + (n - 1)d] = d 2 n2 + ( a - d 2 ) n = An2 + Bn (zero constant
+term!).
+2. (⇐) Suppose Sn = An2 + Bn for all n ∈ N. Then a1 = S1 = A + B.
+3. For n ≥ 2: an = Sn - Sn-1 = A
+(
+n2 - (n - 1)2) + B ( n - (n - 1) ) = 2An + (B - A), which also
+matches a1 at n = 1.
+4. Thus an+1 - an = 2A (independent of n), proving {an} is an AP with common difference d = 2A.
+■
+
+@@SECTION@@PROOF@@UGB Proof 8.2 (Classic ISI Proof:
+√
+2,
+√
+3,
+√
+5 Cannot Belong to Any AP). Proof (By Contradiction).
+1. Suppose
+√
+2,
+√
+3,
+√
+5 are the p-th, q-th, and r-th terms of some AP with common difference d ̸= 0
+(p, q, r ∈ N distinct).
+2. Then
+√
+3 -
+√
+2 = (q - p)d and
+√
+5 -
+√
+3 = (r - q)d.
+3. Dividing the two equations eliminates d:
+√
+3 -
+√
+2√
+5 -
+√
+= q - p r - q = k ∈ Q (k ̸= 0).
+4. Rearranging:
+√
+3 -
+√
+2 = k
+√
+5 - k
+√
+3 =⇒ (1 + k)
+√
+3 -
+√
+2 = k
+√
+5.
+5. Square both sides: 3(1 + k)2 + 2 - 2(1 + k) √ 6 = 5k2.
+6. Since 1 + k ̸= 0 (otherwise -
+√
+2 = -
+√
+5, impossible!), we can solve for
+√
+6:
+√
+6 = 3(1 + k)2 + 2 - 5k2
+2(1 + k) ∈ Q.
+7. This contradicts the irrationality of
+√
+6! Hence
+√
+2,
+√
+3,
+√
+5 can never belong to the same AP.
+■
+ISI Exam Trap 8.1 (Using S∞ = a 1-r When |r| ≥ 1). Never apply S∞ = a 1-r blindly! For 1 + 2 + 4 + . . .
+(r = 2), the formula gives -1 (nonsense!) because the series diverges. Always check |r| < 1 first!
+
+@@SECTION@@EXERCISE@@Quick Practice 8.1. 1. If Sn = n2 + 3n + 1, is the sequence an AP?
+2. Find the sum of 10 AMs inserted between 3 and 25.
+(Answers: 1. No! Non-zero constant term +1 breaks a1 (it is an AP only from n ≥ 2); 2. 10 × 3+25 2 = 140.)
+
+@@SECTION@@THEOREM@@Theorem 8.2 (Telescoping Sum Principle). If the k-th term of a series can be written as Tk = Vk - Vk-1,
+then all interior terms cancel in pairs:
+n
+∑
+k=1
+Tk =
+n
+∑
+k=1
+(Vk - Vk-1) = Vn - V0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Like a collapsible pocket telescope, every middle
+term appears once with a + sign and once with a - sign, collapsing a sum of n terms down to just
+two boundary terms!
+Easy Warm-Up Example 8.2. Problem. Evaluate ∑99 k=1 1√ k + 1 + √ k .
+Solution. Rationalize the denominator: 1√ k+1+ √ k = √ k + 1 - √ k. Telescoping sum = ( √ 2 - √ 1) +
+(
+√
+3 -
+√
+2) + · · · + (
+√
+100 -
+√
+99) =
+√
+100 -
+√
+1 = 10 - 1 = 9.
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 8: Arithmetic & Geometric Progressions
+
+@@SECTION@@EXERCISE@@Quick Practice 8.1
+1. If Sn = n2 + 3n + 1, is the sequence an AP?
+2. Find the sum of 10 AMs inserted between 3 and 25.
+(Answers: 1. No! Non-zero constant term +1 breaks a1 (it’s an AP only from
+n ≥ 2); 2. 10 × 3+25 2 = 140.)
+
+@@SECTION@@THEOREM@@8.2 Method of Differences (Telescoping Series)
+Formal Theorem (Theorem 8.2 — Telescoping Sum Principle)
+If the k-th term of a series can be written as Tk = Vk - Vk-1, then all interior terms
+cancel in pairs:
+n∑
+k=1
+Tk =
+n∑
+k=1
+(Vk - Vk-1) = Vn - V0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Like a collapsible pocket telescope, every middle term appears once with a + sign
+and once with a - sign, collapsing a sum of n terms down to just two boundary
+terms!
+V1 V0
++V2 V1
++V3 V2
++ +
+Vn Vn 1
+All red interior terms cancel in pairs
+n
+k = 1
+(Vk Vk 1) = Vn V0 (only green endpoints survive!)
+Figure 8.2: Method of Differences (Telescoping Cancellation): Interior Terms Vanish in Pairs.
+Easy Warm-Up Example (Example 8.4)
+Problem: Evaluate ∑99 k=1 1√ k + 1 + √ k .
+Solution: Rationalize the denominator: 1√ k+1+ √ k = √ k + 1 - √ k. Telescoping sum
+= (
+√
+2 -
+√
+1) + (
+√
+3 -
+√
+2) + · · · + (
+√
+100 -
+√
+99) =
+√
+100 -
+√
+1 = 10 - 1 = 9.
+Figure 8.2: Method of Differences (Telescoping Cancellation): Interior Terms Vanish in Pairs.
+Standard Example (UGA Level) 8.2. Problem. Compute ∑n k=1 k(k + 1)(k + 2).
+Solution. Write k(k + 1)(k + 2) = 1 4 [ k(k + 1)(k + 2)(k + 3) - (k - 1)k(k + 1)(k + 2) ] = Vk - Vk-1.
+Telescoping gives Vn - V0 = n(n + 1)(n + 2)(n + 3) 4 .
+
+@@SECTION@@PROOF@@UGB Proof 8.3 (Triple-Factor Telescoping). Statement: Prove ∑n k=1 1 k(k + 1)(k + 2) = 1 4 - 1 2(n + 1)(n + 2)
+and find its infinite sum as n → ∞.
+1. Split using the outer factors (k + 2) - k = 2:
+k(k + 1)(k + 2) = 1 2 [ (k + 2) - k k(k + 1)(k + 2) ] = 1 2 [ 1 k(k + 1) - 1 (k + 1)(k + 2) ] .
+2. Let Wk = 1 2k(k+1) ; then Tk = Wk - Wk+1.
+3. Summing from k = 1 to n telescopes to
+W1 - Wn+1 = 1 2(1)(2) - 1 2(n + 1)(n + 2) = 1 4 - 1 2(n + 1)(n + 2) .
+4. As n → ∞, 1 2(n+1)(n+2) → 0, so the infinite sum is 1 4.
+■
+ISI Exam Trap 8.2 (Forgetting the Factor of 1 2 (or 1 d ) When Splitting). 1 k(k+2) ̸= 1 k - 1 k+2 ! Always check the
+numerator difference: (k + 2) - k = 2, so you must divide by 2: 1 2 ( 1 k - 1 k+2 ) .
+
+@@SECTION@@EXERCISE@@Quick Practice 8.2. 1. Evaluate ∑∞ k=1 1 k(k+2) .
+(Answer: 1 2 [( 1 + 1 2 ) - 0 ] = 3 4 .)
+ISI Past-Year Pattern Master Problem 8.1 (ISI UGA/UGB Pattern — Telescoping Quartic Denominator).
+Problem. Evaluate the finite sum Sn = ∑n k=1 k k4 + k2 + 1 and deduce limn→∞ Sn.
+Solution. Factor the denominator using Sophie Germain’s identity:
+k4 + k2 + 1 = (k2 + 1)2 - k2 = (k2 - k + 1)(k2 + k + 1).
+Notice the difference between the two factors is (k2 + k + 1) - (k2 - k + 1) = 2k, which is twice the
+numerator! Thus
+k
+k4 + k2 + 1 = 1 2 ( 1 k2 - k + 1 - 1 k2 + k + 1 ) .
+Setting Vk = 1 k2+k+1 , we observe Vk-1 = 1 (k-1)2+(k-1)+1 = 1 k2-k+1 . Therefore Tk = 1 2 (Vk-1 - Vk), and
+telescoping gives
+Sn = 1 2 (V0 - Vn) = 1 2 ( 1 - 1 n2 + n + 1 ) = n2 + n 2(n2 + n + 1) .
+Taking n → ∞ gives limn→∞ Sn = 1 2 .
+ISI Past-Year Pattern Master Problem 8.2 (ISI UGB Pattern — AP, GP & HP Simultaneous Characterization).
+Problem. Suppose a, b, c are positive real numbers that form an AP, a GP, and an HP simultaneously
+(or even just any two of AP, GP, HP). Prove that a = b = c.
+Solution.
+1. AP and GP: 2b = a + c and b2 = ac. Then (a - c)2 = (a + c)2 - 4ac = 4b2 - 4b2 = 0 =⇒ a = c,
+whence b = a+c 2 = a.
+2. GP and HP: b2 = ac and b = 2ac a+c . Substituting ac = b2 into the HP relation gives b = 2b2 a+c =⇒
+a + c = 2b (since b > 0), reducing directly to Case 1 and giving a = b = c.
+3. AP and HP: 2b = a + c and b = 2ac a+c . Multiplying gives 2b2 = 2ac =⇒ b2 = ac, again reducing
+to Case 1 and forcing a = b = c. ■
+
+@@SECTION@@THEOREM@@8.3 Chapter 08 Graded Exercises & Complete Solutions
+Easy
+1. Find the sum of the first 20 terms of the AP 5, 9, 13, . . .
+2. Find the 6-th term of the HP 1 2 , 1 5 , 1 8 , . . .
+Medium (ISI UGA Level)
+3. Evaluate ∑∞ k=1 k 2k .
+4. Evaluate ∑n k=1 1 (2k - 1)(2k + 1) .
+Hard (ISI UGB Level)
+5. Derive the finite AGP sum Sn = ∑n k=1[a + (k - 1)d]rk-1 (r ̸= 1) and deduce S∞ for |r| < 1.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 08 Exercises
+1. S20 = 20 2 [10 + 19(4)] = 10(86) = 860.
+2. Reciprocals are AP 2, 5, 8, · · · =⇒ a6 = 2 + 5(3) = 17 =⇒ HP term is 1 17 .
+3. AGP with a = 1, d = 1, r = 1 2 (scaled by 1 2 ): 1 2
+[
+1/2 + 1/2 1/4
+]
+= 1 2 (2 + 2) = 2.
+4. 1 2 ∑n k=1 ( 1 2k-1 - 1 2k+1 ) = 1 2 ( 1 - 1 2n+1 ) = n 2n+1 .
+5. Sn - rSn = a + d(r + r2 + · · · + rn-1) - [a + (n - 1)d]rn = a + dr(1-rn-1) 1-r - [a + (n - 1)d]rn.
+Dividing by 1 - r gives
+Sn = a 1 - r + dr(1 - rn-1) (1 - r)2 - [a + (n - 1)d]rn 1 - r .
+For |r| < 1, rn → 0 and nrn → 0, giving S∞ = a 1 - r + dr (1 - r)2 . ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: AP Sn = n 2 [2a + (n - 1)d]; GP S∞ = a 1-r (|r| < 1); AGP S∞ = a 1-r + dr (1-r)2 ;
+Telescoping ∑(Vk - Vk-1) = Vn - V0.

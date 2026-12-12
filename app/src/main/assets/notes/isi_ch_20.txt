@@ -1,0 +1,206 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 20 — Full Textbook Notes
+CHAPTER 20
+Plane Geometry
+Triangles, Centres, Euler Line, Ceva/Menelaus, Power of a Point, Alternate Segment & Ptolemy
+Exact Vector Diagram · 9-Part Sequence · 6 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Classical Euclidean geometry is a favorite of ISI UGB: a 5-line synthetic argument using similar
+triangles, cyclic quadrilaterals, Power of a Point, Ptolemy, or Ceva often crushes problems that would
+take pages in coordinates.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Triangle similarity (AA/SAS/SSS), inscribed-
+angle theorem, and the Sine/Cosine Rules from Chapter 18.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: In UGA, Power of a Point (PA · PB = PC · PD = PT2) and Angle Bisector ratios
+yield 30-second solutions. In UGB, always hunt for cyclic quadrilaterals (four points sharing a circle)
+before introducing coordinates: opposite angles summing to 180◦ or equal angles subtending a shared
+segment unlock angle-chasing, orthocentre reflections, and Ptolemy’s Theorem immediately.
+
+@@SECTION@@THEOREM@@Theorem 20.1 (Master Euclidean Theorems). 1. Triangle Theorems: Angle Bisector Theorem
+( BD
+DC = AB AC ) ;
+Apollonius’s Median Theorem
+(
+AB2 + AC2 = 2(AD2 + BD2) ) ; Euler Line (O, G, H are collinear
+with HG = 2GO).
+2. Ceva (Concurrency) & Menelaus (Collinearity): Cevians AD, BE, CF of △ABC are concurrent
+if and only if
+BD
+DC · CE EA · AF FB = 1.
+For Menelaus’s Theorem, points D, E, F on the (extended) sidelines BC, CA, AB are collinear if
+and only if BD DC · CE EA · AF FB = -1 (with directed lengths).
+3. Circles: Alternate Segment Theorem (the angle between a tangent and a chord through the point
+of contact equals the inscribed angle in the alternate segment); Cyclic Quadrilateral opposite
+angles sum to 180◦.
+4. Power of a Point: For intersecting chords, PA · PB = PC · PD; for a secant PAB and tangent PT
+from an external point P, PT2 = PA · PB.
+5. Ptolemy’s Theorem: In any cyclic quadrilateral ABCD,
+AC · BD = AB · CD + BC · AD.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Whenever you see a circle with crossing lines, immediately look for similar
+triangles created by equal inscribed angles—that single observation proves Power of a Point, Alternate
+Segment, AND Ptolemy’s Theorem!
+P
+T
+A
+B
+O
+Power of a Point: PT 2 = PA ¢ PB = PO 2 ¡ R 2
+Tangent PT
+Secant PAB
+Figure 20.1: Power of a Point (PA · PB = PC · PD, PT2 = PA · PB) & Ptolemy’s Theorem on a Cyclic Quadrilateral.
+Easy Warm-Up Example 20.1. Problem. Chords AB and CD of a circle intersect at P. If PA = 4, PB = 9,
+PC = 6, find PD.
+Solution. By Power of a Point, PA · PB = PC · PD =⇒ 4(9) = 6 · PD =⇒ PD = 6.
+Standard Example (UGA Level) 20.1. Problem. Point P lies on the minor arc BC of the circumcircle of
+equilateral △ABC. Prove that PA = PB + PC.
+Solution. Apply Ptolemy’s Theorem to the cyclic quadrilateral ABPC (where AB = BC = CA = s):
+PA · BC = PB · AC + PC · AB =⇒ PA · s = PB · s + PC · s =⇒ PA = PB + PC.
+Challenging Example (UGB Bridge) 20.1. Problem. In △ABC, let I be the incentre and let the internal
+angle bisector AI meet the circumcircle again at M. Prove the Incentre–Excentre Lemma: MB =
+MI = MC.
+Solution. Let ∠A = 2α, ∠B = 2β, ∠C = 2γ. Since M lies on the circumcircle and ∠BAM = ∠CAM =
+α, the chords subtending equal inscribed angles are equal: MB = MC. Next, ∠MBI = ∠MBC +
+∠CBI = ∠MAC + β = α + β (since ∠MBC and ∠MAC subtend the same arc MC). On the other hand,
+∠MIB is an exterior angle of △AIB, so ∠MIB = ∠IAB + ∠IBA = α + β. Hence ∠MBI = ∠MIB,
+making △MBI isosceles with MB = MI. Combining both equalities gives MB = MI = MC.
+ISI Past-Year Pattern Master Problem 20.1 (ISI B.Stat/B.Math UGB Pattern — Circumcircle & Orthocentre).
+Problem. In an acute-angled △ABC, the altitudes AD, BE, CF concur at the orthocentre H. Prove that
+the circumradii of △BHC, △CHA, and △AHB are all equal to the circumradius R of △ABC.
+Solution. In △ABC, ∠HBD = 90◦ - C and ∠HCD = 90◦ - B, so in △BHC,
+∠BHC = 180◦ - (90◦ - C) - (90◦ - B) = B + C = 180◦ - A.
+Hence sin(∠BHC) = sin(180◦ - A) = sin A. By the Extended Sine Rule applied to △BHC, its
+circumradius RBHC satisfies
+2RBHC = BC sin(∠BHC) = a sin A = 2R =⇒ RBHC = R.
+(Alternatively, by UGB Proof 20.5, reflecting H across BC maps △BHC to △BH′C, which is inscribed
+in the circumcircle of △ABC!) By symmetry, RCHA = RAHB = R.
+ISI Past-Year Pattern Master Problem 20.2 (ISI B.Math UGA/UGB Pattern — Ceva & Menelaus Ratio).
+Problem. In △ABC, points D on BC and E on CA satisfy BD : DC = 2 : 3 and CE : EA = 3 : 4. If AD
+and BE intersect at P, find the ratio AP : PD.
+Solution. Apply Menelaus’s Theorem to △ADC intersected by the transversal line B–P–E (lying on
+sidelines DC, AD, CA respectively). Taking positive lengths along the segments:
+CB
+BD · DP PA · AE EC = 1.
+Here BD : DC = 2 : 3 =⇒ CB : BD = 5 : 2, and CE : EA = 3 : 4 =⇒ AE : EC = 4 : 3. Substituting:
+2 · DP PA · 4 3 = 1 =⇒ 10 3 · DP PA = 1 =⇒ AP PD = 10 3 .
+Thus AP : PD = 10 : 3.
+
+@@SECTION@@PROOF@@UGB Proof 20.1 (Angle Bisector Theorem). Statement: If the internal bisector AD of ∠A in △ABC
+meets BC at D, then BD DC = AB AC .
+1. Let internal bisector AD of ∠A meet BC at D, with ∠BAD = ∠CAD = α.
+2. Apply the Sine Rule to △ABD and △ACD:
+BD
+sin α = AB sin(∠ADB) and DC sin α = AC sin(∠ADC) .
+3. Since ∠ADB + ∠ADC = 180◦, we have sin(∠ADB) = sin(∠ADC). Dividing the two equations
+cancels sin α and sin(∠ADB), giving BD DC = AB AC .
+■
+
+@@SECTION@@PROOF@@UGB Proof 20.2 (Power of a Point (PA · PB = PC · PD & PT2 = PA · PB)). 1. Intersecting Chords: Join
+AC and BD. Since ∠CAP = ∠BDP (inscribed angles subtending the same arc BC) and
+∠APC = ∠DPB (vertically opposite), △PAC ∼ △PDB by AA similarity.
+2. Equating ratios of corresponding sides gives PA PD = PC PB =⇒ PA · PB = PC · PD.
+3. Secant–Tangent: For tangent PT and secant PAB from external point P, ∠PTA = ∠PBT (by the
+Alternate Segment Theorem) and ∠P is common to △PTA and △PBT. Hence △PTA ∼ △PBT
+(AA), yielding PT PB = PA PT =⇒ PT2 = PA · PB.
+■
+
+@@SECTION@@PROOF@@UGB Proof 20.3 (Alternate Segment Theorem). Statement: Let PT be tangent to a circle at T and TA be
+a chord. For any point B on the major arc TA (the alternate segment), ∠PTA = ∠TBA.
+1. Let O be the centre of the circle and draw the diameter TD through T; join DA.
+2. Since PT is tangent at T, radius OT ⊥ PT, so ∠PTD = 90◦, giving ∠PTA = 90◦ - ∠ATD.
+3. Since TD is a diameter, ∠TAD = 90◦ (angle in a semicircle). In right △TAD, ∠TDA = 90◦ -
+∠ATD.
+4. Therefore ∠PTA = ∠TDA. Finally, ∠TDA = ∠TBA (inscribed angles subtending the same arc
+TA), so ∠PTA = ∠TBA. (The obtuse-angle case follows by taking supplements 180◦ - ∠PTA.)
+■
+
+@@SECTION@@PROOF@@UGB Proof 20.4 (Ptolemy’s Theorem (AC · BD = AB · CD + BC · AD)). 1. Pick point E on diagonal
+AC such that ∠ABE = ∠DBC.
+2. Since ∠BAE = ∠BDC (inscribed angles subtending the same arc BC), we have △ABE ∼ △DBC
+(AA similarity), giving
+AE
+CD = AB BD =⇒ AE · BD = AB · CD. (1)
+3. Adding ∠EBD to both sides of ∠ABE = ∠DBC gives ∠ABD = ∠EBC. Also ∠ADB = ∠ECB
+(same arc AB), so △ABD ∼ △EBC (AA), giving
+EC
+AD = BC BD =⇒ EC · BD = BC · AD. (2)
+4. Adding (1) and (2): (AE + EC)BD = AB · CD + BC · AD =⇒ AC · BD = AB · CD + BC · AD.
+■
+
+@@SECTION@@PROOF@@UGB Proof 20.5 (Orthocentre Reflection Lies on the Circumcircle). Statement: In △ABC with ortho-
+centre H, let altitude AD (extended) meet the circumcircle at H′. Prove that HD = DH′ (so H′ is the
+reflection of H across BC).
+1. Assume △ABC is acute (the obtuse case is analogous using directed angles). In right △BEC,
+∠HBD = ∠EBC = 90◦ - C.
+2. Since A, B, H′, C lie on the circumcircle, ∠H′ BC = ∠H′ AC (same arc H′C). In right △ADC,
+∠H′ AC = ∠DAC = 90◦ - C.
+3. Thus ∠HBD = ∠H′ BD = 90◦ - C. Moreover, ∠HDB = ∠H′ DB = 90◦ and BD is common.
+4. By ASA congruence, △HBD ∼= △H′ BD, whence HD = DH′. Therefore H′ is the exact reflection
+of H across BC.
+■
+
+@@SECTION@@PROOF@@UGB Proof 20.6 (Ceva’s Theorem). Statement: Cevians AD, BE, CF of △ABC concur at an interior
+point P if and only if BD DC · CE EA · AF FB = 1.
+1. Necessity ( =⇒ ): Suppose AD, BE, CF concur at P. Triangles sharing the same altitude have
+areas proportional to their bases:
+BD
+DC = [ABD] [ACD] = [PBD] [PCD] = [ABD] - [PBD] [ACD] - [PCD] = [ABP] [ACP] .
+2. Analogously, CE EA = [BCP] [BAP] and AF FB = [CAP] [CBP] .
+3. Multiplying all three ratios cyclically cancels every triangle area:
+BD
+DC · CE EA · AF FB = [ABP] [ACP] · [BCP] [ABP] · [ACP] [BCP] = 1.
+4. Sufficiency (⇐=): Suppose BD DC · CE EA · AF FB = 1. Let AD and BE meet at P, and let line CP
+meet AB at F′. By the necessity direction just proved, BD DC · CE EA · AF′ F′ B = 1. Comparing with the
+hypothesis gives AF′
+F′ B = AF FB , so F′ = F and AD, BE, CF concur at P.
+■
+ISI Exam Trap 20.1 (Applying Ptolemy to Non-Cyclic Quadrilaterals). For a general quadrilateral, Ptolemy’s
+Inequality holds: AC · BD ≤ AB · CD + BC · AD; equality holds if and only if ABCD is cyclic! Never
+invoke equality without first proving concyclicity.
+
+@@SECTION@@EXERCISE@@Quick Practice 20.1. 1. From external point P, tangent PT = 6 and secant PAB has PA = 4. Find
+AB.
+(Answer: PT2 = PA · PB =⇒ 36 = 4(4 + AB) =⇒ AB = 5.)
+
+@@SECTION@@THEOREM@@20.2 Chapter 20 Graded Exercises & Complete Solutions
+Easy
+1. A tangent PT of length 12 and a secant PAB with PA = 8 are drawn from P to a circle. Find AB.
+2. In △ABC, AB = 6, AC = 9, and BC = 10. The internal angle bisector of ∠A meets BC at D.
+Find BD and DC.
+Medium (ISI UGA Level)
+3. Prove using Ceva’s Theorem that the three medians of any triangle are concurrent.
+4. In △ABC, AB = 7, BC = 8, CA = 9. Find the length of the median AD to side BC.
+Hard (ISI UGB Level)
+5. Let ABCD be a cyclic quadrilateral with AB = 3, BC = 4, CD = 5, and DA = 6. Find the ratio
+of its diagonals AC : BD.
+6. Prove that the internal angle bisectors of a triangle are concurrent using Ceva’s Theorem and the
+Angle Bisector Theorem.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 20 Exercises:
+1. By Power of a Point, PT2 = PA · PB =⇒ 144 = 8(8 + AB) =⇒ 18 = 8 + AB =⇒ AB = 10.
+2. By the Angle Bisector Theorem, BD DC = AB AC = 6 9 = 2 3. Since BD + DC = 10, we get BD = 4 and
+DC = 6.
+3. Let D, E, F be the midpoints of BC, CA, AB. Then BD DC = CE EA = AF FB = 1, so their product is
+1 · 1 · 1 = 1. By Ceva’s Theorem, the medians AD, BE, CF are concurrent.
+4. By Apollonius’s Theorem, AB2 + AC2 = 2(AD2 + BD2) with BD = BC 2 = 4. Thus 49 + 81 =
+2(AD2 + 16) =⇒ 65 = AD2 + 16 =⇒ AD2 = 49 =⇒ AD = 7.
+5. By Ptolemy’s Second Theorem (ratio of diagonals in a cyclic quadrilateral, derived by compar-
+ing areas 1 2 AB · AD sin A + 1 2 BC · CD sin C = 1 2 AB · BC sin B + 1 2 CD · DA sin D and using the
+Extended Sine Rule sin A = BD 2R , sin B = AC 2R ):
+AC
+BD = AB · AD + BC · CD AB · BC + CD · DA = 3 · 6 + 4 · 5 3 · 4 + 5 · 6 = 18 + 20 12 + 30 = 38 42 = 19 21.
+6. Let internal bisectors AD, BE, CF meet BC, CA, AB at D, E, F. By the Angle Bisector Theorem,
+BD
+DC = AB AC , CE EA = BC BA, and AF FB = CA CB . Multiplying gives
+BD
+DC · CE EA · AF FB = AB AC · BC AB · AC BC = 1.
+By the sufficiency part of Ceva’s Theorem, the three internal angle bisectors concur (at the
+incentre I).
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Synthetic Toolkit: Angle-chasing on cyclic quadrilaterals, Power of a Point (PA · PB =
+PC · PD = PT2), Alternate Segment Theorem, Ptolemy (AC · BD = AB · CD + BC · AD), Ceva
+(concurrency = +1), and Menelaus (collinearity = -1).
+• UGB Habit: Always verify concyclicity before applying Ptolemy’s equality, and remember that
+reflecting the orthocentre H across any side lands on the circumcircle.

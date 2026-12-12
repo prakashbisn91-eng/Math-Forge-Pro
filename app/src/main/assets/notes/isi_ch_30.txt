@@ -1,0 +1,352 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 30 — Full Textbook Notes
+CHAPTER 30
+Sequences
+Boundedness, Monotone Convergence Theorem (MCT), Squeeze Theorem & Cauchy Limit Theorems
+Vector Diagram • 9-Part Sequence • 4 Must-Do UGB Proofs • 2 ISI Master Problems • 6 Graded Exercises
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Sequences are the discrete backbone of Real Analysis. In ISI UGB, recursive sequences like an+1 =√2 + an are a signature favorite: you MUST prove convergence first (via the Monotone Convergence
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Completeness Axiom (sup S and inf S, Chapter
+02), Mathematical Induction (Chapter 03), Binomial Theorem (Chapter 10), and AM–GM Inequality
+(Chapter 09).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy:
+• UGA Speed: Memorize the core growth hierarchy ln n ≪ np ≪ an ≪ n! ≪ nn, standard
+limits lim n1/n = 1 and lim(1 + x/n)n = ex, and Cauchy’s 1st (Cesàro) and 2nd (root-ratio) limit
+
+@@SECTION@@THEOREM@@theorems to crush complicated averages and n-th roots in under 30 seconds.
+• UGB Rigor: For any recursive sequence an+1 = f (an), structure your proof in three non-
+negotiable phases: (1) prove boundedness by induction, (2) prove monotonicity (an+1 ≥ an or
+an+1 ≤ an) by induction or by checking f ′(x) > 0, and (3) invoke MCT to justify lim an = L
+before solving L = f (L) and rejecting extraneous roots using the established bounds.
+
+@@SECTION@@THEOREM@@Theorem 30.1 (Theorem 30.1 — Core Convergence Toolkit). Let {an}, {bn}, and {cn} be real sequences.
+1. ε–N Limit: limn→∞ an = L ⇐⇒ ∀ε > 0, ∃N ∈ N such that |an - L| < ε for all n ≥ N. Every
+convergent sequence is bounded (converse false: (-1)n is bounded yet diverges).
+2. Monotone Convergence Theorem (MCT): Every non-decreasing sequence bounded above
+converges (to supn an); every non-increasing sequence bounded below converges (to infn an).
+3. Squeeze Theorem: If an ≤ bn ≤ cn for all n ≥ N0 and limn→∞ an = limn→∞ cn = L, then
+limn→∞ bn = L.
+4. Standard Limits & Cauchy Limit Theorems:
+lim
+n→∞
+n1/n = 1, lim
+n→∞
+(
+1 + 1 n )n = e.
+• Cauchy’s 1st (Cesàro Mean) Theorem: If an → L, then a1 + a2 + · · · + an n → L.
+• Cauchy’s 2nd (Root–Ratio) Theorem: If an > 0 and an+1 an → L, then a1/n n → L.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Imagine climbing a staircase that always goes UP
+(monotone increasing) inside a room with a ceiling at height 2 (bounded above). You can NEVER
+fall back down and you can NEVER punch through the ceiling—so you MUST approach some fixed
+height L ≤ 2!
+0 5 10 15 20 25
+n
+2.0
+2.2
+2.4
+2.6
+2.8
+3.0
+an
+Monotone Convergence Theorem: Strictly Increasing & Bounded Above by 3
+an = (1 + 1 n )n
+limn!1an = e ¼ 2:71828
+Upper bound 3
+Figure 30.1: Monotone Convergence Theorem (MCT): Increasing & Bounded Above Sequence converging to its supremum.
+Easy Warm-Up Example 30.1 (Example 30.1 — Cesàro Mean Evaluation). Problem. Evaluate lim
+n→∞
+1 + 1 2 + 1 3 + · · · + 1 n
+n
+using Cauchy’s First Limit Theorem.
+Solution. Set an = 1 n . Since limn→∞ an = 0, Cauchy’s First Limit Theorem immediately gives
+lim
+n→∞
+a1 + a2 + · · · + an
+n = 0.
+Standard Example (UGA Level) 30.1 (Example 30.2 — UGA Level: Squeeze with n-th Root of a Sum).
+Problem. Evaluate lim
+n→∞
+(2n + 3n + 5n)1/n.
+Solution. Factor out the dominant term 5n:
+5 = (5n)1/n < (2n + 3n + 5n)1/n < (3 · 5n)1/n = 5 · 31/n.
+Since limn→∞ 31/n = 1, both outer bounds tend to 5. By the Squeeze Theorem, the limit is 5.
+Challenging Example (UGB Bridge) 30.1 (Example 30.3 — UGB Bridge: Ratio Test for Factorial Decay).
+Problem. Prove that for any fixed real number x > 0, lim
+n→∞
+xn
+n! = 0.
+Solution. Let an = xn n! > 0. Choose an integer N > 2x. For all n ≥ N,
+an+1
+an
+= x n + 1 < x N < 1 2.
+By induction for n ≥ N, 0 < an < aN
+( 1
+)n-N
+. Since
+( 1
+)n-N
+→ 0 as n → ∞, the Squeeze Theorem
+forces limn→∞ an = 0.
+
+@@SECTION@@PROOF@@UGB Proof 30.1 (UGB Proof 30.1 — Recursive Sequence Convergence (a1 =
+√
+2, an+1 = √2 + an)).
+Prove that the sequence defined by a1 =
+√
+2 and an+1 = √2 + an (n ≥ 1) converges, and find its exact
+limit.
+1. Bounded Above by 2 (Induction): Base case a1 =
+√
+2 < 2. Assume ak < 2 for some k ≥ 1; then
+ak+1 = √2 + ak < √ 2 + 2 = 2. By induction, an < 2 for all n ∈ N.
+2. Strictly Increasing (Induction): Base case a2 =
+√
+2 +
+√
+2 >
+√
+2 = a1. Assume ak+1 > ak for
+some k ≥ 1; then 2 + ak+1 > 2 + ak =⇒ ak+2 = √2 + ak+1 > √2 + ak = ak+1. By induction,
+{an} is strictly increasing.
+3. Convergence & Limit: By the Monotone Convergence Theorem, L = limn→∞ an exists and
+satisfies L ≥ a1 =
+√
+2 > 0.
+4. Taking limits on both sides of a2 n+1 = 2 + an gives L2 = 2 + L =⇒ (L - 2)(L + 1) = 0. Since
+L > 0, we reject L = -1 and conclude L = 2.
+■
+
+@@SECTION@@PROOF@@UGB Proof 30.2 (UGB Proof 30.2 — Convergence of an =
+(
+1 + 1 n )n ). Prove rigorously that an = ( 1 + 1 n )n
+is strictly increasing and bounded above by 3, hence converges to a finite limit e ∈ (2, 3).
+1. Binomial Expansion: For every n ∈ N, by the Binomial Theorem:
+an =
+n
+∑
+k=0
+(n
+k
+) 1
+nk = 1 + 1 +
+n
+∑
+k=2
+k! · n(n - 1) · · · (n - k + 1) nk
+= 2 +
+n
+∑
+k=2
+k!
+(
+1 - 1 n ) ( 1 - 2 n ) · · · ( 1 - k - 1 n ) .
+2. Term-by-Term Strict Growth (an < an+1): Compare an with
+an+1 = 2 +
+n
+∑
+k=2
+k!
+(
+1 - 1 n + 1 ) · · · ( 1 - k - 1 n + 1 ) + 1 (n + 1)! ( 1 - 1 n + 1 ) · · · ( 1 - n n + 1 ) .
+For every index k ∈ {2, . . . , n} and every j ∈ {1, . . . , k - 1}, we have j n+1 < j n , hence 0 < 1 - j n <
+1 - j n+1 . Taking the product over j = 1, . . . , k - 1 shows that every k-th summand of an+1 strictly
+exceeds the corresponding k-th summand of an. Furthermore, an+1 contains an additional strictly
+positive (n + 1)-th term. Therefore an < an+1 for all n ∈ N, so {an} is strictly increasing.
+3. Auxiliary Induction (k! ≥ 2k-1 for all k ≥ 1):
+• Base case (k = 1): 1! = 1 ≥ 1 = 20.
+• Inductive step: Assume k! ≥ 2k-1 for some k ≥ 1. Since k + 1 ≥ 2, we have (k + 1)! =
+(k + 1) · k! ≥ 2 · 2k-1 = 2k.
+By PMI, k! ≥ 2k-1 for all k ≥ 1, so 1 k! ≤ 1 2k-1 .
+4. Upper Bound by 3: Since every factor 1 - j n < 1, for all n ≥ 2:
+an < 2 +
+n
+∑
+k=2
+k! ≤ 2 +
+n
+∑
+k=2
+2k-1 = 2 +
+(
+1 - 1 2n-1
+)
+< 3.
+5. Conclusion via MCT: Since {an} is strictly increasing with a1 = 2, a2 = 2.25, and bounded
+above by 3, MCT guarantees that e := limn→∞
+(
+1 + 1 n )n exists and satisfies 2.25 < e ≤ 3 (in fact
+e < 3 since 1 3! = 1 6 < 1 4 gives an < 3 - 1 12 for n ≥ 3).
+■
+
+@@SECTION@@PROOF@@UGB Proof 30.3 (UGB Proof 30.3 — Limit limn→∞ n1/n = 1). Prove rigorously that limn→∞ n1/n = 1.
+1. For n ≥ 2, n1/n > 1, so write n1/n = 1 + hn with hn > 0.
+2. Raise both sides to the n-th power and keep only the k = 2 term of the Binomial expansion (all
+terms are positive):
+n = (1 + hn)n >
+(n
+)
+h2 n = n(n - 1) 2 h2 n.
+3. Dividing by n > 0 gives h2 n < 2 n-1 , hence 0 < hn < √ 2 n-1 .
+4. As n → ∞,
+√
+n-1 → 0. By the Squeeze Theorem, hn → 0, and therefore limn→∞ n1/n = 1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 30.4 (UGB Proof 30.4 — Squeeze Sum lim
+n→∞
+n
+∑
+k=1
+1√
+n2 + k = 1). Prove using the Squeeze
+
+@@SECTION@@THEOREM@@Theorem that lim
+n→∞
+n
+∑
+k=1
+1√
+n2 + k = 1.
+1. For each k ∈ {1, 2, . . . , n}, we have n2 + 1 ≤ n2 + k ≤ n2 + n, so taking positive square roots and
+reciprocals yields
+1√
+n2 + n ≤ 1√ n2 + k ≤ 1√ n2 + 1 .
+2. Summing over all n values k = 1, . . . , n gives
+n√
+n2 + n ≤
+n
+∑
+k=1
+1√
+n2 + k ≤ n√ n2 + 1 .
+3. Dividing numerator and denominator of both outer bounds by n:
+1√
+1 + 1/n
+≤
+n
+∑
+k=1
+1√
+n2 + k ≤ 1√ 1 + 1/n2 .
+4. As n → ∞, both outer bounds tend to 1√ 1 = 1. By the Squeeze Theorem, the limit is 1.
+■
+ISI Past-Year Pattern Master Problem 30.1 (ISI Past-Year Pattern Master Problem 30.1 — Heron’s Square–
+Root Iteration). Problem. Let a1 > 0 and define an+1 = 1 2
+(
+an + c an
+)
+for a fixed constant c > 0 and all
+n ≥ 1. Prove that {an} converges and find limn→∞ an.
+Solution.
+1. Bounded Below by √c (for n ≥ 2): By AM–GM on the positive numbers an and c/an,
+an+1 = 1 2 ( an + c an ) ≥ √ an · c an = √ c (∀n ≥ 1).
+Thus an ≥ √c for all n ≥ 2.
+2. Monotone Decreasing (for n ≥ 2): For every n ≥ 2, since a2 n ≥ c:
+an+1 - an = c - a2 n 2an ≤ 0 =⇒ an+1 ≤ an.
+3. Convergence & Limit: For n ≥ 2, {an} is non-increasing and bounded below by √c. By
+MCT, L = limn→∞ an exists and L ≥ √c > 0. Passing to the limit in an+1 = 1 2 ( an + c an ) gives
+L = 1 2 ( L + c L ) =⇒ L2 = c =⇒ L = √c.
+ISI Past-Year Pattern Master Problem 30.2 (ISI Past-Year Pattern Master Problem 30.2 — Subsequential
+Contraction Limit). Problem. Suppose a1 = 1 and an+1 = 1 + 1 1 + an for all n ≥ 1. Prove that {an}
+converges and find its limit.
+Solution. Notice that f (x) = 1 + 1 1+x is decreasing on (0, ∞), so {an} oscillates rather than being
+monotone! We use two clean ISI UGB methods—here, direct contraction:
+1. By induction, an ≥ 1 for all n ≥ 1 (base a1 = 1; if ak ≥ 1, then ak+1 = 1 + 1 1+ak > 1).
+2. Note that L =
+√
+2 is the unique positive fixed point since 1 + 1 1+ √ 2 = 1 + ( √ 2 - 1) = √ 2.
+3. Compute the distance to
+√
+2:
+⏐⏐⏐an+1 - √ 2 ⏐⏐⏐ = ⏐⏐⏐⏐ 1 1 + an - 1 1 + √ 2 ⏐⏐⏐⏐ = ⏐⏐⏐an - √ 2 ⏐⏐⏐ (1 + an)(1 + √ 2) .
+4. Since an ≥ 1, (1 + an)(1 +
+√
+2) ≥ 2(1 +
+√
+2) > 4, so
+⏐⏐⏐an+1 - √ 2 ⏐⏐⏐ ≤ 1 4 ⏐⏐⏐an - √ 2 ⏐⏐⏐.
+5. By induction, 0 ≤
+⏐⏐⏐an - √ 2 ⏐⏐⏐ ≤ 1 4n-1 ⏐⏐⏐a1 - √ 2 ⏐⏐⏐ → 0. By the Squeeze Theorem, limn→∞ an = √ 2.
+ISI Exam Trap 30.1 (Trap 30.1 — Taking Limits Before Proving Convergence). For an+1 = 2an - 1 (a1 = 2),
+blindly setting L = 2L - 1 gives L = 1, yet the actual sequence is 2, 3, 5, 9, 17, · · · → +∞! Always
+prove convergence first before solving L = f (L).
+
+@@SECTION@@EXERCISE@@Quick Practice 30.1 (Quick Practice 30.1). 1. Find lim
+n→∞
+(n!)1/n
+n using Cauchy’s Second Limit Theo-
+rem on an = n! nn .
+(Answer: an+1 an = ( n n+1 )n = 1 (1+1/n)n → 1 e , so the limit is 1 e .)
+
+@@SECTION@@THEOREM@@30.2 Chapter 30 Graded Exercises & Complete Solutions
+Easy
+1. Evaluate lim
+n→∞
+sin(n2) + 3n
+2n + 5 using the Squeeze Theorem.
+2. Evaluate lim
+n→∞
+1 + 21/2 + 31/3 + · · · + n1/n
+n using Cauchy’s First Limit Theorem.
+Medium (ISI UGA Level)
+3. Evaluate lim
+n→∞
+( (2n)!
+n! nn
+)1/n
+using Cauchy’s Second Limit Theorem.
+4. Evaluate lim
+n→∞
+n
+∑
+k=1
+k
+n2 + k .
+Hard (ISI UGB Level)
+5. Let a1 = 1 and an+1 = 3an + 4 an + 3 for n ≥ 1. Prove that {an} converges and find its limit.
+6. Prove that the harmonic partial sums Hn = ∑n k=1 1 k diverge to +∞ by showing H2m ≥ 1 + m 2 for
+all m ≥ 0.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 30 Exercises
+1. Since -1 ≤ sin(n2) ≤ 1, we have 3n-1 2n+5 ≤ sin(n2)+3n 2n+5 ≤ 3n+1 2n+5 . Both outer sequences converge to 3 2 ,
+so by the Squeeze Theorem the limit is 3 2 .
+2. Let ak = k1/k. By UGB Proof 30.3, limk→∞ ak = 1. By Cauchy’s First Limit Theorem, the Cesàro
+average 1 n ∑n k=1 ak also converges to 1.
+3. Set an = (2n)! n! nn . Compute the ratio:
+an+1
+an
+= (2n + 2)(2n + 1) (n + 1) · (n + 1)n+1/nn = 2(2n + 1) n + 1 · 1 (1 + 1/n)n -→ 4 · 1 e = 4 e.
+By Cauchy’s Second Limit Theorem, a1/n n → 4 e .
+4. For 1 ≤ k ≤ n, k n2+n ≤ k n2+k ≤ k n2+1 . Summing over k = 1, . . . , n using ∑n k=1 k = n(n+1) 2 gives
+n(n + 1)
+2(n2 + n) ≤
+n
+∑
+k=1
+k
+n2 + k ≤ n(n + 1) 2(n2 + 1) .
+Both outer bounds converge to 1 2 , so by the Squeeze Theorem the limit is 1 2 .
+5. Rewrite an+1 = 3 - 5 an+3 .
+• Bounded above by 2: a1 = 1 < 2. If ak < 2, then ak + 3 < 5 =⇒ 5 ak+3 > 1 =⇒ ak+1 =
+3 - 5 ak+3 < 2. Also an > 0 trivially.
+• Strictly increasing: an+1 - an = 3an+4-a2 n-3an an+3 = 4-a2 n an+3 > 0 since 0 < an < 2.
+• Limit: By MCT, L = lim an ∈ [1, 2] exists and satisfies L = 3L+4 L+3 =⇒ L2 = 4 =⇒ L = 2.
+6. Base m = 0: H1 = 1 ≥ 1 + 0. Inductive step: assume H2m ≥ 1 + m 2 . Group the next 2m terms
+from k = 2m + 1 to 2m+1, each of which is ≥ 1 2m+1 :
+H2m+1 = H2m +
+2m+1
+∑
+k=2m+1
+k ≥
+(
+1 + m 2 ) + 2m · 1 2m+1 = 1 + m + 1 2 .
+Since {Hn} is increasing and its subsequence H2m → +∞, Hn → +∞.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Golden Recursive Rule: Always establish boundedness and monotonicity (MCT) or contraction before
+writing L = f (L).
+• Core Limits: lim n1/n = 1; lim(1 + x/n)n = ex; lim xn/n! = 0; Cesàro an → L =⇒ 1 n ∑n k=1 ak → L;
+Root–Ratio an+1 an → L =⇒ a1/n n → L.

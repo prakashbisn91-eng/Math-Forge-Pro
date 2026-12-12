@@ -1,0 +1,957 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 01 — Full Textbook Notes
+CHAPTER 1
+Sets & Set Operations
+Fundamentals, Subsets, Power Set, Operations, Set Algebra, Cardinality, Relations & Logic
+Phase 1 • Chapter 01 • Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Every branch of modern mathematics—probability, calculus, linear algebra, and combinatorics—is
+built on the language of sets. In ISI B.Stat and B.Math, set theory serves two critical roles: (1) it powers
+counting problems via the Principle of Inclusion–Exclusion (UGA), and (2) it trains your very first
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Basic integer arithmetic, prime factorization,
+and elementary algebraic manipulation of linear and quadratic equations. No prior formal proof
+background is assumed.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: On UGA, expect 1–2 fast problems testing subset-pair counting (3n or 4n encoding),
+3-set PIE, symmetric difference cancellation, or counting reflexive/symmetric relations. On UGB, set
+equality proofs require element-chasing double inclusion (A ⊆ B and B ⊆ A)—never submit a Venn
+diagram as a proof—and equivalence relation proofs must verify all three axioms (reflexive, symmetric,
+transitive) separately with explicit quantifiers.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 1: Sets & Set Operations
+PHASE 1 • CHAPTER 01
+Sets & Set Operations
+Fundamentals, Subsets, Power Set, Operations, Set Algebra, Cardinality, Re-
+lations & Logic
+19 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Everybranchofmodernmathematics—probability,calculus,linearalgebra,andcombinatorics—
+isbuiltonthelanguageof sets. InISIB.StatandB.Math,settheoryservestwocritical
+roles: (1) it powers counting problems via the Principle of Inclusion–Exclusion (UGA),
+and(2)ittrainsyourveryfirstformalprooftechnique, double inclusion (UGB).
+Conceptual Architecture of Chapter 01: Sets & Set Operations
+1. Fundamentals
+Well-defined sets,
+Roster & Set-builder,
+Number Sets
+2. Subsets & Intervals
+A ⊆ B, A ⊂ B,
+Intervals on
+3. Power Set
+P(A), |P(A)| = 2n,
+Subset Lattice
+4. Set Operations
+∪, ∩ , - , c, ,
+Disjoint Union, Partition
+5. Algebra & Proofs
+De Morgan, Distributive,
+Element-Chasing
+(ISI UGB Core)
+6. Cardinality & PIE
+2-Set & 3-Set PIE,
+Venn Counting
+(ISI UGA Core)
+7. Cartesian Product
+Ordered Pairs,
+A × B, Grids,
+|A × B| = |A||B|
+8 9. Relations & Logic
+Equivalence Classes,
+Partitions, Truth Tables
+& Functions Bridge
+Foundation for ISI B.Stat & B.Math:  Functions (Ch. 4)    Combinatorics & PIE (Ch. 11)    Probability (Ch. 13)    Real Analysis
+Figure1.1: Chapter01ConceptualRoadmap: Sets,Subsets,Operations,Algebra,Cardinality
+&Relations.
+
+@@SECTION@@THEOREM@@1.1 Fundamentals of Sets & Representation
+Figure 1.1: Chapter 01 Conceptual Roadmap: Sets, Subsets, Operations, Algebra, Cardinality & Relations.
+
+@@SECTION@@THEOREM@@1.1 Fundamentals of Sets & Representation
+Definition 1.1 (Set & Well-Defined Collection). A set is a well-defined collection of distinct objects, called its
+elements (or members). A collection is well-defined if, for any given object x, there is an unambiguous,
+objective rule that determines whether x belongs to the collection (x ∈ A) or does not belong to it
+(x /∈ A).
+Two standard ways to represent a set are:
+1. Roster (Tabular) Form: List all distinct elements inside curly braces, separated by commas
+(order and repetition do not matter). Example: A = {2, 4, 6, 8}.
+2. Set-Builder (Rule) Form: Specify a defining property P(x) satisfied by every element: A = {x ∈
+U | P(x)}. Example: A = {x ∈ N | x is even and x ≤ 8}.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Think of a set as a labeled transparent box with a strict bouncer at the door. If
+the rule on the box is “integers between 1 and 5,” every person agrees whether 3 gets in (yes) or 7 gets
+in (no). If the rule is “best cricketers in India,” two people will disagree—so that is not a mathematical
+set.
+Complex Numbers ℂ 3 + 2i; ei¼=3
+Real Numbers ℝ (includes ℝ ∖ ℚ:
+p
+2 ; ¼; e)
+Rational Numbers ℚ ¡3 4 ; 0: 3
+Integers ℤ ¡3; ¡ 2; ¡ 1
+Whole  (0)
+Natural ℕ =
+©
+1; 2; 3; …
+ª
+Nested Hierarchy of Standard Number Systems (ℕ ½  ½ ℤ ½ ℚ ½ ℝ ½ ℂ)
+Figure 1.2: Nested Hierarchy of Standard Number Systems (N ⊂ W ⊂ Z ⊂ Q ⊂ R ⊂ C).
+Easy Warm-Up Example 1.1. Problem. Decide whether each collection is a well-defined set. If yes, write
+it in Roster form. (a) The collection of all vowels in the English alphabet. (b) The collection of all
+“difficult” mathematics problems in a textbook.
+Solution. (a) Yes, it is a set. There is zero ambiguity. In Roster form: V = {a, e, i, o, u}. (b) No, it is not
+a set. “Difficult” is subjective—what is hard for one student may be easy for another.
+Standard Example (UGA Level) 1.1. Problem. Convert between Roster and Set-Builder forms: (a) Write
+A = {x ∈ Z | x2 - 5x + 6 = 0 or x2 = 9} in Roster form. (b) Write B = { 1 2 , 2 3 , 3 4 , 4 5 , 5 6 } in Set-Builder
+form.
+Solution. (a) Solving x2 - 5x + 6 = 0 =⇒ (x - 2)(x - 3) = 0 =⇒ x ∈ {2, 3}. Solving x2 =
+9 =⇒ x ∈ {-3, 3}. Combining without repetition: A = {-3, 2, 3}. (b) Notice each numerator is
+n ∈ {1, 2, 3, 4, 5} and each denominator is n + 1. Thus:
+B =
+{ n
+n + 1
+⏐⏐⏐⏐ n ∈ N, 1 ≤ n ≤ 5 } .
+Challenging Example (UGB Bridge) 1.1. Problem. Express the set S =
+{
+x ∈ Z
+⏐⏐ 2x+7
+x+1 ∈ Z
+}
+in Roster
+form.
+Solution. Perform polynomial division (for x ̸= -1) to separate the integer part:
+2x + 7
+x + 1 = 2(x + 1) + 5 x + 1 = 2 + 5 x + 1.
+Since 2 ∈ Z, this expression is an integer if and only if x + 1 is an integer divisor of 5. The integer
+divisors of 5 (including negative divisors) are {-5, -1, 1, 5}. Solving x + 1 ∈ {-5, -1, 1, 5} yields
+x ∈ {-6, -2, 0, 4}, none of which equals -1. Hence S = {-6, -2, 0, 4}.
+ISI Exam Trap 1.1 (Forgetting Negative Divisors or Repeating Elements). Writing {1, 2, 2, 3} does not
+have 4 elements; a set ignores duplicates, so |{1, 2, 2, 3}| = 3. Also, when x ∈ Z divides 5, always
+include negative divisors (-1, -5) as well as positive ones (1, 5).
+
+@@SECTION@@EXERCISE@@Quick Practice 1.1. 1. Write A = {x ∈ W | x2 < 20} in Roster form.
+2. Write B = {3, 6, 9, 12, 15} in Set-Builder form.
+3. Find the cardinality of C = {x ∈ Z | x2 - 4x + 3 = 0 and x is even}.
+(Answers: 1. {0, 1, 2, 3, 4}; 2. {3n | n ∈ N, 1 ≤ n ≤ 5}; 3. |C| = 0, since x ∈ {1, 3} has no even element.)
+
+@@SECTION@@THEOREM@@Definition 1.2 (Fundamental Types of Sets). • Empty (Null) Set (∅): A set containing no elements
+(|∅| = 0).
+• Singleton Set: A set containing exactly one element (|A| = 1).
+• Finite Set: A set whose elements can be counted to completion (|A| = n ∈ W).
+• Infinite Set: A set that is not finite (counting never terminates).
+• Equal Sets (A = B): Two sets having the exact same elements (∀x, x ∈ A ⇐⇒ x ∈ B).
+• Equivalent Sets (A ∼ B): Two finite sets having the same cardinality (|A| = |B|), regardless of
+what the elements are.
+• Disjoint Sets: Sets with no common elements (A ∩ B = ∅).
+• Overlapping Sets: Sets with at least one common element (A ∩ B ̸= ∅).
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Every pair of equal sets is automatically equivalent (same items means same
+count), but equivalent sets need not be equal: {1, 2, 3} and {a, b, c} both hold 3 items (equivalent), yet
+their items are totally different (not equal).
+Easy Warm-Up Example 1.2 (Dual Form Showcase). Problem. Give an example of (a) an Empty set, (b) a
+Singleton set, and (c) an Infinite set, in both Roster and Set-Builder forms.
+Solution. (a) Empty Set: Roster: {} (or ∅). Set-Builder: {x ∈ R | x2 + 1 = 0}. (b) Singleton Set: Roster:
+{2}. Set-Builder: {x ∈ N | x is an even prime}. (c) Infinite Set: Roster: {2, 4, 6, 8, . . .}. Set-Builder:
+{2n | n ∈ N}.
+Standard Example (UGA Level) 1.2. Problem. Let A = {x ∈ R | x2 - 3x + 2 = 0}, B = {1, 2, 2, 1}, and
+C = {a, b}. Determine which pairs are equal and which pairs are equivalent.
+Solution. Solving x2 - 3x + 2 = 0 =⇒ (x - 1)(x - 2) = 0 gives A = {1, 2}. Removing duplicates
+gives B = {1, 2}.
+• A = B (equal, hence also equivalent since |A| = |B| = 2).
+• A ∼ C and B ∼ C (equivalent since all have cardinality 2), but A ̸= C and B ̸= C.
+Challenging Example (UGB Bridge) 1.2. Problem. Determine whether the set S = {x ∈ Q | 0 < x < 1}
+is finite or infinite, and prove your claim.
+Solution. S is infinite. Proof: For every natural number n ≥ 2, the fraction 1 n is rational and satisfies
+0 < 1 n < 1, so 1 n ∈ S. Furthermore, if m ̸= n are distinct integers ≥ 2, then 1 m ̸= 1 n . Thus the infinite
+subset
+{ 1
+2 , 1 3 , 1 4 , . . . } is contained in S, so S cannot be finite.
+ISI Exam Trap 1.2 (Confusing ∅, {∅}, and {0}). • |∅| = 0 (an empty box).
+• |{∅}| = 1 (a box containing an empty box inside it!).
+• |{0}| = 1 (a box containing the number zero).
+Thus ∅ ̸= {∅} ̸= {0}!
+
+@@SECTION@@EXERCISE@@Quick Practice 1.2. 1. Is {x ∈ N | 1 < x < 2} empty or singleton?
+2. Give two finite sets that are equivalent and disjoint.
+3. True or False: ∅ ∈ {∅} and ∅ ⊆ {∅}.
+(Answers: 1. Empty; 2. e.g., {1, 2} and {3, 4}; 3. Both True!)
+
+@@SECTION@@THEOREM@@Definition 1.3 (Subset, Proper Subset & Intervals). • Subset (A ⊆ B): Every element of A is also an
+element of B:
+A ⊆ B ⇐⇒ (∀x, x ∈ A =⇒ x ∈ B).
+We equivalently say B is a superset of A (B ⊇ A).
+• Proper Subset (A ⊂ B or A ⊊ B): A ⊆ B and A ̸= B (i.e., B has at least one element not in A).
+• Equality via Double Inclusion: A = B ⇐⇒ (A ⊆ B and B ⊆ A).
+• Intervals on R (a < b):
+– Open: (a, b) = {x ∈ R | a < x < b}.
+– Closed: [a, b] = {x ∈ R | a ≤ x ≤ b}.
+– Half-open: [a, b) = {x ∈ R | a ≤ x < b}, (a, b] = {x ∈ R | a < x ≤ b}.
+– Infinite: [a, ∞) = {x ∈ R | x ≥ a}, (-∞, b) = {x ∈ R | x < b}.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. A ⊆ B means “A fits completely inside B.” Every set fits inside itself (A ⊆ A),
+and the empty set ∅ fits inside every set (∅ ⊆ A) because ∅ has no elements that could possibly
+violate the rule (this is called vacuous truth).
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 1: Sets & Set Operations
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+A ⊆ B means”A fitscompletelyinside B.”Everysetfitsinsideitself(A ⊆ A),and
+theemptyset ∅ fitsinsideeveryset(∅ ⊆ A)because ∅ hasnoelementsthatcould
+possiblyviolatetherule(thisiscalled vacuous truth).
+(a) Proper Subset (A ⊂ B)
+U
+A
+1, 2
+B
+3 ∈ B A
+(b) Equal Sets (A = B ⇒ A ⊆ B)
+U
+A = B
+{
+1, 2, 3
+}
+A ⊆ B and B ⊆ A
+(c) Nested Chain (A ⊂ B ⊂ C)
+U
+A
+B
+C
+Figure1.4: NestedSubsetInclusion(A ⊂ B)insideUniversalSetU.
+Open Interval (a, b)
+a < x < b a b
+Closed Interval [a, b]
+a x b
+a b
+Half-Open [a, b)
+a x < b
+a b
+Half-Open (a, b]
+a < x b
+a b
+Infinite [a, ∞)
+x ≥ a a
+Infinite (-∞, b)
+x < b b
+Solid dot (•) = Endpoint Included     |     Hollow dot (◦) = Endpoint Excluded
+Figure1.5: RealNumber-LineRepresentationsofOpen,Closed,Half-Open,andInfiniteInter-
+vals.
+Easy Warm-Up Example (Example 1.7)
+Problem: Let A = {1, 2} and B = {1, 2, 3, 4}. Checkwhether A ⊆ B, A ⊂ B, and
+B ⊆ A.
+Solution: Everyelementof A (1 and 2)liesin B,so A ⊆ B is True. Since 3 ∈ B
+but 3 /∈ A, A ⁄= B,so A ⊂ B is True. Since 3 ∈ B and 3 /∈ A, B ⊆ A is False.
+Figure 1.3: Nested Subset Inclusion (A ⊂ B) inside Universal Set U.
+Easy Warm-Up Example 1.3. Problem. Let A = {1, 2} and B = {1, 2, 3, 4}. Check whether A ⊆ B,
+A ⊂ B, and B ⊆ A.
+Solution. Every element of A (1 and 2) lies in B, so A ⊆ B is True. Since 3 ∈ B but 3 /∈ A, we have
+A ̸= B, so A ⊂ B is True. Since 3 ∈ B and 3 /∈ A, B ⊆ A is False.
+Standard Example (UGA Level) 1.3. Problem. Let X = {1, {2, 3}, 4}. Mark each statement True or False:
+(a) {2, 3} ∈ X, (b) {2, 3} ⊆ X, (c) {{2, 3}} ⊆ X, (d) 2 ∈ X.
+Solution. The three elements of X are 1, the package {2, 3}, and 4.
+1. True — {2, 3} is listed as a single element of X.
+2. False — for {2, 3} ⊆ X, we would need 2 ∈ X and 3 ∈ X, which is false.
+3. True — wrapping an element of X in braces creates a 1-element subset of X.
+4. False — 2 is trapped inside the package {2, 3}, not a direct member of X.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 1: Sets & Set Operations
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+A ⊆ B means”A fitscompletelyinside B.”Everysetfitsinsideitself(A ⊆ A),and
+theemptyset ∅ fitsinsideeveryset(∅ ⊆ A)because ∅ hasnoelementsthatcould
+possiblyviolatetherule(thisiscalled vacuous truth).
+(a) Proper Subset (A ⊂ B)
+U
+A
+1, 2
+B
+3 ∈ B A
+(b) Equal Sets (A = B ⇒ A ⊆ B)
+U
+A = B
+{
+1, 2, 3
+}
+A ⊆ B and B ⊆ A
+(c) Nested Chain (A ⊂ B ⊂ C)
+U
+A
+B
+C
+Figure1.4: NestedSubsetInclusion(A ⊂ B)insideUniversalSetU.
+Open Interval (a, b)
+a < x < b a b
+Closed Interval [a, b]
+a x b
+a b
+Half-Open [a, b)
+a x < b
+a b
+Half-Open (a, b]
+a < x b
+a b
+Infinite [a, ∞)
+x ≥ a a
+Infinite (-∞, b)
+x < b b
+Solid dot (•) = Endpoint Included     |     Hollow dot (◦) = Endpoint Excluded
+Figure1.5: RealNumber-LineRepresentationsofOpen,Closed,Half-Open,andInfiniteInter-
+vals.
+Easy Warm-Up Example (Example 1.7)
+Problem: Let A = {1, 2} and B = {1, 2, 3, 4}. Checkwhether A ⊆ B, A ⊂ B, and
+B ⊆ A.
+Solution: Everyelementof A (1 and 2)liesin B,so A ⊆ B is True. Since 3 ∈ B
+but 3 /∈ A, A ⁄= B,so A ⊂ B is True. Since 3 ∈ B and 3 /∈ A, B ⊆ A is False.
+Figure 1.4: Real Number-Line Representations of Open, Closed, Half-Open, and Infinite Intervals.
+Challenging Example (UGB Bridge) 1.3. Problem. Let A = {4n - 3n - 1 | n ∈ N} and B = {9(n - 1) |
+n ∈ N}. Prove that A ⊂ B (proper subset).
+Solution. Denote an = 4n - 3n - 1 for n ∈ N. We first prove A ⊆ B by separating n = 1 and n ≥ 2:
+• Case n = 1: a1 = 41 - 3(1) - 1 = 0 = 9(1 - 1) ∈ B.
+• Case n ≥ 2: Expand 4n = (1 + 3)n via the Binomial Theorem:
+an = (1 + 3)n - 3n - 1 =
+(
+1 + 3n +
+(n
+)
+32 +
+(n
+)
+33 + · · · + 3n
+)
+- 3n - 1
+= 9
+((n
+)
++ 3
+(n
+)
++ · · · + 3n-2
+)
+.
+Let k = (n 2) + 3(n 3) + · · · + 3n-2. Since n ≥ 2, every term is a positive integer, so k ∈ N and
+an = 9k = 9((k + 1) - 1) ∈ B.
+Hence every element of A belongs to B, proving A ⊆ B.
+To prove proper inclusion (A ̸= B), we first show that {an}n≥1 is strictly increasing. For every n ∈ N:
+an+1 - an =
+(
+4n+1 - 3(n + 1) - 1 ) - (4n - 3n - 1) = 3 · 4n - 3 = 3(4n - 1) > 0,
+because 4n ≥ 4 > 1 for all n ∈ N. Computing the first three elements of A:
+a1 = 0, a2 = 42 - 6 - 1 = 9, a3 = 43 - 9 - 1 = 54.
+Since {an} is strictly increasing, an ≥ a3 = 54 for all n ≥ 3, so no term of A lies strictly between a2 = 9
+and a3 = 54. However, 18 = 9(3 - 1) ∈ B satisfies 9 < 18 < 54, whence 18 /∈ A. Therefore A ⊂ B.
+
+@@SECTION@@PROOF@@Proof (By Contradiction):
+1. Suppose, for the sake of contradiction, that ∅ ̸⊆ A. (Negation of conclusion)
+2. By definition of subset, ∅ ̸⊆ A means there exists an element x ∈ ∅ such that x /∈ A. (Definition
+of ̸⊆)
+3. In particular, there exists at least one element x ∈ ∅. (Consequence of Step 2)
+4. This contradicts the definition of the empty set ∅, which has no elements. (Contradiction)
+5. Therefore, our assumption is false, and ∅ ⊆ A.
+■
+ISI Exam Trap 1.3 (Using ∈ Instead of ⊆ and Square Brackets on ∞). Elements belong (∈) to sets; sets
+are subsets (⊆) of sets. Never write [a, ∞] — infinity is not a real number, so always use an open
+parenthesis: [a, ∞).
+
+@@SECTION@@EXERCISE@@Quick Practice 1.3. 1. Write {x ∈ R | -3 < x ≤ 5} in interval notation.
+2. Is {1, 2} ⊆ {1, 2} true or false? Is {1, 2} ⊂ {1, 2} true or false?
+3. If A = [-2, 4) and B = [0, 6], is A ⊆ B?
+(Answers: 1. (-3, 5]; 2. True, False; 3. No, because -1 ∈ A but -1 /∈ B.)
+
+@@SECTION@@THEOREM@@Definition 1.4 (Power Set). The power set of a set A, denoted P (A), is the set of all subsets of A:
+P (A) = {S | S ⊆ A}.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Imagine ordering a pizza with n available toppings. Each topping gives you a
+simple YES/NO toggle switch. Every possible pizza (from plain cheese ∅ to all n toppings A) is one
+subset, and the complete menu of all possible pizzas is P (A).
+Easy Warm-Up Example 1.4. Problem. List all elements of P (A) for A = {a, b}, and verify |P (A)| = 22.
+Solution. Subsets of size 0: ∅. Subsets of size 1: {a}, {b}. Subsets of size 2: {a, b}. Therefore
+P (A) =
+{
+∅, {a}, {b}, {a, b}
+}
+, which has 4 = 22 elements (and 22 - 1 = 3 proper subsets).
+Standard Example (UGA Level) 1.4. Problem. Find |P (P (P (∅)))|.
+Solution. Work carefully from the inside out:
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 1: Sets & Set Operations
+Size 3: (3 3 ) = 1
+Size 2: (3 2 ) = 3
+Size 1: (3 1 ) = 3
+Size 0: (3 0 ) = 1
+Binary Code
+[b b b ]:
+1 = IN set
+0 = OUT of set
+Total:
+23 = 8 subsets
+Power Set Lattice of A =
+{
+1, 2, 3
+}
+: |P(A)| = 23 = 8
+∅
+[000]
+{
+}
+[100]
+{
+}
+[010]
+{
+}
+[001]
+{
+1, 2
+}
+[110]
+{
+1, 3
+}
+[101]
+{
+2, 3
+}
+[011]
+{
+1, 2, 3
+}
+[111]
+Figure1.6: PowerSetLattice/HasseDiagramof P({1, 2, 3}) showingall 23 = 8 subsets.
+Standard Example (Example 1.11 — UGA Level)
+Problem: Find |P(P(P(∅)))|.
+Solution: Workcarefullyfromtheinsideout:
+• |∅| = 0.
+• P(∅) = {∅} =⇒ |P(∅)| = 20 = 1.
+• |P(P(∅))| = 21 = 2.
+• |P(P(P(∅)))| = 22 = 4.
+Challenging Example (Example 1.12 — UGB Bridge)
+Problem: Twofinitesets A and B have m and n elementsrespectively. Thetotal
+numberofsubsetsof A is 56 morethanthetotalnumberofsubsetsof B. Find m
+and n.
+Solution: Wearegiven 2m - 2n = 56. Clearly m > n,sofactorout 2n:
+2n(2m-n - 1) = 56 = 23 · 7.
+Noticethat 2n isapurepowerof 2,while 2m-n - 1 isstrictlyodd(since m - n ≥ 1).
+ByUniquePrimeFactorization,theevenpartsandoddpartsmustmatch:
+2n = 23 =⇒ n = 3, 2m-n - 1 = 7 =⇒ 2m-n = 8 = 23 =⇒ m - n = 3 =⇒ m = 6.
+Check: 26 - 23 = 64 - 8 = 56.
+Figure 1.5: Power Set Lattice / Hasse Diagram of P ({1, 2, 3}) showing all 23 = 8 subsets.
+• |∅| = 0.
+• P (∅) = {∅} =⇒ |P (∅)| = 20 = 1.
+• |P (P (∅))| = 21 = 2.
+• |P (P (P (∅)))| = 22 = 4.
+Challenging Example (UGB Bridge) 1.4. Problem. Two finite sets A and B have m and n elements
+respectively. The total number of subsets of A is 56 more than the total number of subsets of B. Find m
+and n.
+Solution. We are given 2m - 2n = 56. Clearly m > n ≥ 0, so factor out 2n:
+2n(2m-n - 1) = 56 = 23 · 7.
+Notice that 2n is a pure power of 2, while 2m-n - 1 is strictly odd (since m - n ≥ 1). By Unique Prime
+Factorization, the even parts and odd parts must match:
+2n = 23 =⇒ n = 3, 2m-n - 1 = 7 =⇒ 2m-n = 8 = 23 =⇒ m - n = 3 =⇒ m = 6.
+Check: 26 - 23 = 64 - 8 = 56.
+
+@@SECTION@@PROOF@@UGB Proof 1.2 (Theorem 1.2 — Cardinality of the Power Set). Statement: If a finite set A has |A| = n
+elements (n ≥ 0), then |P (A)| = 2n.
+
+@@SECTION@@PROOF@@Proof (Combinatorial Choice Argument):
+1. If n = 0, then A = ∅, whose only subset is ∅ itself; hence |P (∅)| = 1 = 20. (Base check)
+2. Now let A = {a1, a2, . . . , an} with n ≥ 1. (Labeling elements)
+3. To construct any subset S ⊆ A, we make an independent binary decision for each element ai
+(i = 1, . . . , n): either include ai ∈ S or exclude ai /∈ S. (2 choices per element)
+4. Distinct sequences of n binary decisions produce distinct subsets of A, and every subset of A
+arises from a unique sequence of choices. (Bijection with binary strings of length n)
+5. By the Fundamental Principle of Counting (Multiplication Rule), the total number of subsets is
+2 × 2 × · · · × 2| {z }
+n times
+= 2n. (Product of independent choices)
+6. Therefore, |P (A)| = 2n, and the number of proper subsets is 2n - 1.
+■
+ISI Exam Trap 1.4 (Thinking P (∅) = ∅). False! Every set has at least one subset (itself). So P (∅) = {∅},
+which has 1 element, not 0.
+
+@@SECTION@@EXERCISE@@Quick Practice 1.4. 1. How many non-empty proper subsets does a set of size 5 have?
+2. If A ⊆ B, is P (A) ⊆ P (B) always true?
+3. If |P (A)| = 128, find |A|.
+(Answers: 1. 25 - 2 = 30; 2. Yes; 3. 7.)
+
+@@SECTION@@THEOREM@@Definition 1.5 (All Six Set Operations & Partitions). Let A, B ⊆ U (universal set):
+1. Union: A ∪ B = {x ∈ U | x ∈ A or x ∈ B}.
+2. Intersection: A ∩ B = {x ∈ U | x ∈ A and x ∈ B}.
+3. Difference (Relative Complement): A \ B = {x ∈ U | x ∈ A and x /∈ B}.
+4. Complement: Ac = U \ A = {x ∈ U | x /∈ A}.
+5. Symmetric Difference: A△B = (A \ B) ∪ (B \ A) = (A ∪ B) \ (A ∩ B).
+6. Set Partition: A collection of non-empty subsets {A1, . . . , Ak} of A such that they are pairwise
+disjoint (Ai ∩ Aj = ∅ for i ̸= j) and their union is all of A (⋃k i=1 Ai = A).
+
+@@SECTION@@INTUITION@@Plain-English Intuition. • Union (∪) merges both sets together (“at least one”).
+• Intersection (∩) keeps only the overlap (“both”).
+• Difference (A \ B) starts with A and erases anything that also appears in B.
+• Symmetric Difference (A△B) keeps everything that belongs to exactly one of the two sets (the
+overlap is punched out!).
+Easy Warm-Up Example 1.5. Problem. Let U = {1, 2, 3, 4, 5, 6}, A = {1, 2, 3, 4}, and B = {3, 4, 5}.
+Compute A ∪ B, A ∩ B, A \ B, B \ A, Ac, and A△B.
+Solution.
+• A ∪ B = {1, 2, 3, 4, 5}, A ∩ B = {3, 4}.
+• A \ B = {1, 2}, B \ A = {5}.
+• Ac = U \ A = {5, 6}, A△B = (A \ B) ∪ (B \ A) = {1, 2, 5}.
+BA
+U
+Union A [ B
+BA
+U
+Intersection A \ B
+BA
+U
+Difference A ∖ B
+A
+U
+Complement A c
+BA
+U
+Symmetric Diff. A △ B
+BA
+U
+Disjoint A \ B = ;
+Figure 1.6: Six-Panel Master Venn Diagram Gallery: Union, Intersection, Difference, Complement, Symmetric Difference &
+Partition.
+Standard Example (UGA Level) 1.5. Problem. For real intervals A = [-2, 5) and B = (1, 7], find A ∪ B,
+A ∩ B, A \ B, and A△B.
+Solution. Plot both intervals on the number line:
+• A ∪ B = [-2, 7].
+• A ∩ B = (1, 5).
+• A \ B: keep points in [-2, 5) that are NOT in (1, 7]. Notice 1 /∈ B, so 1 stays! Thus A \ B = [-2, 1].
+• B \ A: keep points in (1, 7] NOT in [-2, 5). Notice 5 /∈ A, so 5 stays! Thus B \ A = [5, 7].
+• A△B = [-2, 1] ∪ [5, 7].
+Challenging Example (UGB Bridge) 1.5. Problem. Prove that for any sets A, B, C, if A△B = A△C, then
+B = C (Cancellation Law for Symmetric Difference).
+Solution. Note three fundamental properties of △: it is associative ((X△Y)△Z = X△(Y△Z), since
+an element lies in either side iff it belongs to an odd number of X, Y, Z), self-inverse (A△A = ∅), and
+has identity ∅ (∅△X = X). Take the symmetric difference with A on the left of both sides:
+1. A△B = A△C. (Given)
+2. A△(A△B) = A△(A△C). (Apply A△(·) to both sides)
+3. (A△A)△B = (A△A)△C. (Associativity of △)
+4. ∅△B = ∅△C. (Self-inverse: A△A = ∅)
+5. B = C. (Identity: ∅△X = X) ■
+ISI Exam Trap 1.5 (Endpoint Errors in Interval Subtraction). When computing [-2, 5) \ (1, 7], students
+often write [-2, 1) by mistake. Check the boundary point x = 1 directly: 1 ∈ A and 1 /∈ B, so 1
+belongs to A \ B!
+
+@@SECTION@@EXERCISE@@Quick Practice 1.5. 1. Compute (0, 4] \ [2, 6).
+2. Simplify A△∅ and A△U.
+3. Does {{1, 2}, {2, 3}} form a partition of {1, 2, 3}? Why or why not?
+(Answers: 1. (0, 2); 2. A and Ac; 3. No, because {1, 2} ∩ {2, 3} = {2} ̸= ∅.)
+
+@@SECTION@@THEOREM@@Theorem 1.1 (Fundamental Laws of Set Algebra). For all subsets A, B, C ⊆ U:
+1. Idempotent: A ∪ A = A, A ∩ A = A.
+2. Identity & Domination: A ∪ ∅ = A, A ∩ U = A, A ∪ U = U, A ∩ ∅ = ∅.
+3. Complement & Involution: A ∪ Ac = U, A ∩ Ac = ∅, (Ac)c = A.
+4. Commutative: A ∪ B = B ∪ A, A ∩ B = B ∩ A.
+5. Associative: (A ∪ B) ∪ C = A ∪ (B ∪ C), (A ∩ B) ∩ C = A ∩ (B ∩ C).
+6. Distributive: A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) and A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).
+7. Absorption: A ∪ (A ∩ B) = A, A ∩ (A ∪ B) = A.
+8. De Morgan’s Laws: (A ∪ B)c = Ac ∩ Bc and (A ∩ B)c = Ac ∪ Bc.
+9. Difference & Contrapositive Inclusion: A \ B = A ∩ Bc, and A ⊆ B ⇐⇒ Bc ⊆ Ac.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. De Morgan’s Laws simply say: “Not (both A and B)” means “either not in
+A, or not in B.” Complement flips ∪ into ∩ and ∩ into ∪, just like negation flips OR into AND in
+everyday English.
+
+@@SECTION@@PROOF@@UGB Proof 1.3 (De Morgan’s Second Law: (A ∩ B)c = Ac ∪ Bc). Proof Method: Vertical Double Inclu-
+sion.
+Forward Inclusion: (A ∩ B)c ⊆ Ac ∪ Bc.
+1. Let x ∈ (A ∩ B)c be arbitrary. (Pick an arbitrary element of LHS)
+2. Then x /∈ A ∩ B. (Definition of complement)
+3. This means x /∈ A or x /∈ B. (Negation of “in both A and B”)
+4. Therefore x ∈ Ac or x ∈ Bc. (Definition of complement)
+5. Hence x ∈ Ac ∪ Bc. (Definition of union)
+6. Thus (A ∩ B)c ⊆ Ac ∪ Bc. (1)
+Reverse Inclusion: Ac ∪ Bc ⊆ (A ∩ B)c.
+1. Let x ∈ Ac ∪ Bc be arbitrary. (Pick an arbitrary element of RHS)
+2. Then x ∈ Ac or x ∈ Bc. (Definition of union)
+3. This means x /∈ A or x /∈ B. (Definition of complement)
+4. Therefore x /∈ A ∩ B. (Cannot be in both A and B)
+5. Hence x ∈ (A ∩ B)c. (Definition of complement)
+6. Thus Ac ∪ Bc ⊆ (A ∩ B)c. (2)
+From (1) and (2), (A ∩ B)c = Ac ∪ Bc. (De Morgan’s First Law (A ∪ B)c = Ac ∩ Bc is proved identically by
+interchanging “and” with “or”.)
+■
+
+@@SECTION@@PROOF@@UGB Proof 1.4 (Distributive Law: A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)). Proof Method: Vertical Double
+Inclusion with Exhaustive Case Analysis.
+Forward Inclusion: A ∪ (B ∩ C) ⊆ (A ∪ B) ∩ (A ∪ C).
+1. Let x ∈ A ∪ (B ∩ C) be arbitrary. (Arbitrary element of LHS)
+2. Then x ∈ A or x ∈ B ∩ C. (Definition of union)
+3. Case 1 (x ∈ A): Then x ∈ A ∪ B and x ∈ A ∪ C, so x ∈ (A ∪ B) ∩ (A ∪ C).
+4. Case 2 (x ∈ B ∩ C): Then x ∈ B and x ∈ C, so x ∈ A ∪ B and x ∈ A ∪ C, hence x ∈
+(A ∪ B) ∩ (A ∪ C).
+5. Thus A ∪ (B ∩ C) ⊆ (A ∪ B) ∩ (A ∪ C). (1)
+Reverse Inclusion: (A ∪ B) ∩ (A ∪ C) ⊆ A ∪ (B ∩ C).
+1. Let x ∈ (A ∪ B) ∩ (A ∪ C) be arbitrary. (Arbitrary element of RHS)
+2. Then x ∈ A ∪ B and x ∈ A ∪ C. (Definition of intersection)
+3. Case 1 (x ∈ A): Immediately x ∈ A ∪ (B ∩ C).
+4. Case 2 (x /∈ A): From x ∈ A ∪ B with x /∈ A we get x ∈ B, and from x ∈ A ∪ C with x /∈ A we
+get x ∈ C; thus x ∈ B ∩ C ⊆ A ∪ (B ∩ C).
+5. Thus (A ∪ B) ∩ (A ∪ C) ⊆ A ∪ (B ∩ C). (2)
+From (1) and (2), A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).
+■
+
+@@SECTION@@PROOF@@UGB Proof 1.5 (Contrapositive Inclusion: A ⊆ B ⇐⇒ Bc ⊆ Ac). Proof Method: Bidirectional Proof
+via Contradiction & Involution.
+1. ( =⇒ ): Assume A ⊆ B, and let x ∈ Bc be arbitrary. (Goal: show x ∈ Ac)
+2. Then x /∈ B. (Definition of complement)
+3. If x ∈ A, then since A ⊆ B, we would have x ∈ B—contradiction! (Contrapositive step)
+4. Thus x /∈ A, so x ∈ Ac. Hence Bc ⊆ Ac.
+5. (⇐=): Assume Bc ⊆ Ac. Applying the already-proved forward direction to Bc and Ac yields
+(Ac)c ⊆ (Bc)c. (Involution Law)
+6. Since (Ac)c = A and (Bc)c = B, we conclude A ⊆ B.
+■
+Easy Warm-Up Example 1.6 (Numerical Verification of De Morgan). Problem. Verify (A ∩ B)c = Ac ∪ Bc
+for U = {1, 2, 3, 4, 5, 6, 7, 8}, A = {1, 2, 3, 4}, B = {3, 4, 5, 6}.
+Solution.
+• A ∩ B = {3, 4} =⇒ LHS = (A ∩ B)c = {1, 2, 5, 6, 7, 8}.
+• Ac = {5, 6, 7, 8} and Bc = {1, 2, 7, 8} =⇒ RHS = Ac ∪ Bc = {1, 2, 5, 6, 7, 8}.
+• LHS = RHS. Verified!
+Standard Example (UGA Level) 1.6. Problem. Simplify
+[
+(A ∪ B) ∩ (A ∪ Bc) ] ∪ (Ac ∩ B) using set algebra
+laws.
+Solution.
+1. By Distributivity: (A ∪ B) ∩ (A ∪ Bc) = A ∪ (B ∩ Bc) = A ∪ ∅ = A.
+2. Substitute back: A ∪ (Ac ∩ B) = (A ∪ Ac) ∩ (A ∪ B) = U ∩ (A ∪ B) = A ∪ B.
+Challenging Example (UGB Bridge) 1.6. Problem. Prove that if A ∪ B = A ∪ C and A ∩ B = A ∩ C, then
+B = C.
+Solution. (Vertical Element-Chase):
+1. Let x ∈ B be arbitrary. We split into two exhaustive cases: x ∈ A or x /∈ A.
+2. Case 1 (x ∈ A): Then x ∈ A ∩ B. Since A ∩ B = A ∩ C, x ∈ A ∩ C =⇒ x ∈ C.
+3. Case 2 (x /∈ A): Since x ∈ B, we have x ∈ A ∪ B = A ∪ C. Because x /∈ A, we must have x ∈ C.
+4. In both cases x ∈ C, so B ⊆ C.
+5. By symmetry (swapping the roles of B and C), C ⊆ B.
+6. Hence B = C. ■
+ISI Exam Trap 1.6 (Submitting a Venn Diagram as a Formal UGB Proof). Venn diagrams are great for
+
+@@SECTION@@EXERCISE@@Quick Practice 1.6. 1. Simplify A ∩ (A ∪ B)c.
+2. Prove (A \ B) \ C = A \ (B ∪ C) algebraically using X \ Y = X ∩ Yc.
+3. Does A ∪ B = A ∪ C alone imply B = C? Give a counterexample.
+(Answers: 1. ∅; 2. (A ∩ Bc) ∩ Cc = A ∩ (Bc ∩ Cc) = A ∩ (B ∪ C)c = A \ (B ∪ C); 3. No: A = {1, 2}, B =
+{1}, C = {2}.)
+
+@@SECTION@@THEOREM@@Theorem 1.2 (Inclusion–Exclusion Principle). For finite sets A, B, C:
+1. Two Sets: |A ∪ B| = |A| + |B| - |A ∩ B|.
+2. Difference: |A \ B| = |A| - |A ∩ B|.
+3. Three Sets:
+|A ∪ B ∪ C| = |A| + |B| + |C| - |A ∩ B| - |B ∩ C| - |C ∩ A| + |A ∩ B ∩ C|.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. When you add |A| + |B|, the overlap A ∩ B gets counted twice—so you subtract
+it once. With three sets, subtracting all pairwise overlaps removes the triple center A ∩ B ∩ C three
+times (after adding it three times), leaving it counted 0 times—so you must add |A ∩ B ∩ C| back once!
+Easy Warm-Up Example 1.7. Problem. In a class of 40 students, 25 like Algebra, 20 like Geometry, and
+10 like both. How many like at least one, and how many like neither?
+Solution.
+• At least one: |A ∪ G| = 25 + 20 - 10 = 35.
+• Neither: 40 - 35 = 5.
+A B
+C
++1 +1
++1
+2 ¡ 1 = 1
+2 ¡ 1 = 1 2 ¡ 1 = 1
+3 ¡ 3 + 1 = 1
+Three-Set Inclusion–Exclusion Principle (PIE) Multiplicity
+Figure 1.7: Two-Set and Three-Set Inclusion–Exclusion Principle (PIE) Region Multiplicity.
+Standard Example (UGA Level) 1.7. Problem. How many integers from 1 to 1000 are divisible by 2, 3, or
+5?
+Solution. Let Ak be the set of multiples of k in {1, . . . , 1000}, so |Ak| = ⌊1000/k⌋:
+• |A2| = 500, |A3| = 333, |A5| = 200.
+• |A2 ∩ A3| = |A6| = 166, |A3 ∩ A5| = |A15| = 66, |A2 ∩ A5| = |A10| = 100.
+• |A2 ∩ A3 ∩ A5| = |A30| = 33.
+• By 3-Set PIE: (500 + 333 + 200) - (166 + 66 + 100) + 33 = 1033 - 332 + 33 = 734.
+Challenging Example (UGB Bridge) 1.7. Problem. In a survey of 100 students, 70 study Math, 75 study
+Physics, and 80 study Chemistry. What is the minimum possible number of students studying all
+three subjects?
+Solution. Count the complements (students NOT studying each subject):
+• |Mc| = 30, |Pc| = 25, |Cc| = 20.
+• The students NOT studying all three form (M ∩ P ∩ C)c = Mc ∪ Pc ∪ Cc.
+• By the union bound: |Mc ∪ Pc ∪ Cc| ≤ |Mc| + |Pc| + |Cc| = 30 + 25 + 20 = 75.
+• Therefore |M ∩ P ∩ C| = 100 - |Mc ∪ Pc ∪ Cc| ≥ 100 - 75 = 25.
+Equality is attained when Mc, Pc, Cc are pairwise disjoint (possible since 30 + 25 + 20 = 75 ≤ 100).
+Hence the minimum is 25.
+ISI Exam Trap 1.7 (Reading “Only A” as “A”). “25 students study Math” means |M| = 25 (including
+those who also study Physics). “Only Math” means |M \ P| = |M| - |M ∩ P|. Read wording carefully!
+
+@@SECTION@@EXERCISE@@Quick Practice 1.7. 1. If |A| = 12, |B| = 15, |A ∪ B| = 22, find |A ∩ B| and |A△B|.
+2. How many integers from 1 to 100 are divisible by neither 2 nor 5?
+(Answers: 1. |A ∩ B| = 5, |A△B| = 17; 2. 100 - (50 + 20 - 10) = 40.)
+
+@@SECTION@@THEOREM@@Definition 1.6 (Cartesian Product, Relation & Equivalence Relation). 1. Cartesian Product: A × B =
+{(a, b) | a ∈ A, b ∈ B}, where (a, b) = (c, d) ⇐⇒ (a = c and b = d). If |A| = m and |B| = n,
+then |A × B| = mn.
+2. Binary Relation: Any subset R ⊆ A × B. The total number of relations from A to B is 2mn.
+3. Properties of a Relation R on A (R ⊆ A × A):
+• Reflexive: (a, a) ∈ R for all a ∈ A.
+• Symmetric: (a, b) ∈ R =⇒ (b, a) ∈ R.
+• Transitive: (a, b) ∈ R and (b, c) ∈ R =⇒ (a, c) ∈ R.
+4. Equivalence Relation: A relation that is simultaneously reflexive, symmetric, and transitive. Its
+equivalence classes [a] = {x ∈ A | (a, x) ∈ R} partition A into disjoint non-empty blocks.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. An equivalence relation is a generalized “=” sign that groups objects into
+non-overlapping buckets. For example, “has the same remainder when divided by 3” slices the entire
+infinite set of integers Z cleanly into 3 buckets: [0], [1], [2].
+Easy Warm-Up Example 1.8. Problem. Let A = {1, 2} and B = {x, y, z}. Find A × B, |A × B|, and the
+total number of relations from A to B.
+Solution.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 1: Sets & Set Operations
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Anequivalencerelationisageneralized”=”signthatgroupsobjectsintonon-
+overlappingbuckets. Forexample,”hasthesameremainderwhendividedby 3”
+slicestheentireinfinitesetofintegers Z cleanlyinto3buckets: [0], [1], [2].
+1 2 3
+Set A =
+{
+1, 2, 3
+}
+a
+bSet B =
+{
+a, b
+}
+(1, a)
+(1, b)
+(2, a)
+(2, b)
+(3, a)
+(3, b)
+(a) Discrete Lattice: A × B (3 × 2 = 6 pairs)
+0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0
+x ∈
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0y ∈
+(b) Continuous Product: [1, 3] × [1, 2.5] ⊂ 2
+[1, 3] × [1, 2.5]
+Figure1.11: CartesianProductGrid AimesB.
+Set A Set B (Codomain)
+Range ⊆ B
+a
+b
+c
+d
+Relation R =
+{
+(1, a), (1, b), (2, b), (3, c)
+}
+⊆ A × B  |  Domain =
+{
+1, 2, 3
+}
+|  Range =
+{
+a, b, c
+}
+|  Codomain =
+{
+a, b, c, d
+}
+Figure1.12: RelationMapping&Domain/RangeDiagram.
+Easy Warm-Up Example (Example 1.22)
+Problem: Let A = {1, 2} and B = {x, y, z}. Find A × B, |A × B|,andthetotalnumber
+ofrelationsfrom A to B.
+Solution:
+• A × B = {(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)}.
+• |A × B| = 2 × 3 = 6.
+• Totalrelations = |P(A × B)| = 26 = 64.
+Figure 1.8: Cartesian Product Grid A × B (Discrete Lattice and Continuous Product).
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 1: Sets & Set Operations
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Anequivalencerelationisageneralized”=”signthatgroupsobjectsintonon-
+overlappingbuckets. Forexample,”hasthesameremainderwhendividedby 3”
+slicestheentireinfinitesetofintegers Z cleanlyinto3buckets: [0], [1], [2].
+1 2 3
+Set A =
+{
+1, 2, 3
+}
+a
+bSet B =
+{
+a, b
+}
+(1, a)
+(1, b)
+(2, a)
+(2, b)
+(3, a)
+(3, b)
+(a) Discrete Lattice: A × B (3 × 2 = 6 pairs)
+0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0
+x ∈
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0y ∈
+(b) Continuous Product: [1, 3] × [1, 2.5] ⊂ 2
+[1, 3] × [1, 2.5]
+Figure1.11: CartesianProductGrid AimesB.
+Set A Set B (Codomain)
+Range ⊆ B
+a
+b
+c
+d
+Relation R =
+{
+(1, a), (1, b), (2, b), (3, c)
+}
+⊆ A × B  |  Domain =
+{
+1, 2, 3
+}
+|  Range =
+{
+a, b, c
+}
+|  Codomain =
+{
+a, b, c, d
+}
+Figure1.12: RelationMapping&Domain/RangeDiagram.
+Easy Warm-Up Example (Example 1.22)
+Problem: Let A = {1, 2} and B = {x, y, z}. Find A × B, |A × B|,andthetotalnumber
+ofrelationsfrom A to B.
+Solution:
+• A × B = {(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)}.
+• |A × B| = 2 × 3 = 6.
+• Totalrelations = |P(A × B)| = 26 = 64.
+Figure 1.9: Relation Mapping & Domain/Range Diagram.
+• A × B = {(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)}.
+• |A × B| = 2 × 3 = 6.
+• Total relations = |P (A × B)| = 26 = 64.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 1: Sets & Set Operations
+Partition of  Induced by Equivalence Relation a ≡ b (mod 3)
+Class [0] (Rem 0)
+{
+, - 6, - 3, 0, 3, 6,
+}
+Class [1] (Rem 1)
+{
+, - 5, - 2, 1, 4, 7,
+}
+Class [2] (Rem 2)
+{
+, - 4, - 1, 2, 5, 8,
+}
+= [0] ⊔ [1] ⊔ [2]   (Mutually Disjoint, Non-Empty, Exhaustive Equivalence Classes)
+3 6
+4 7
+5 8
+Figure1.13: EquivalenceClassesPartitioning Z underCongruenceModulo3.
+Standard Example (Example 1.23 — UGA Level)
+Problem: Let A = {1, 2, 3}. Counthowmanyrelationson A are: (a)reflexive,(b)
+symmetric.
+Solution: The 3 × 3 grid A × A has 9 pairs: 3 diagonalpairs (i, i) and 6 off-diagonal
+pairs(forming 3 symmetricpairs {(1, 2), (2, 1)}, {(1, 3), (3, 1)}, {(2, 3), (3, 2)}).
+• (a) Reflexive: All 3 diagonalpairsareforcedIN(1 choice);the 6 off-diagonal
+pairsarefree(26 choices) =⇒ 26 = 64. (Generalformula: 2n2-n.)
+• (b) Symmetric: The 3 diagonal pairs are free (23 choices); each of the 3
+off-diagonalpairsmustmovetogether(23 choices) =⇒ 23+3 = 64. (General
+formula: 2n(n+1)/2.)
+Figure 1.10: Equivalence Classes Partitioning Z under Congruence Modulo 3.
+Standard Example (UGA Level) 1.8. Problem. Let A = {1, 2, 3}. Count how many relations on A are: (a)
+reflexive, (b) symmetric.
+Solution. The 3 × 3 grid A × A has 9 pairs: 3 diagonal pairs (i, i) and 6 off-diagonal pairs (forming 3
+symmetric pairs {(1, 2), (2, 1)}, {(1, 3), (3, 1)}, {(2, 3), (3, 2)}).
+• (a) Reflexive: All 3 diagonal pairs are forced IN (1 choice); the 6 off-diagonal pairs are free (26
+choices) =⇒ 26 = 64. (General formula: 2n2-n.)
+• (b) Symmetric: The 3 diagonal pairs are free (23 choices); each of the 3 off-diagonal pairs must
+move together (23 choices) =⇒ 23+3 = 64. (General formula: 2n(n+1)/2.)
+
+@@SECTION@@PROOF@@UGB Proof 1.6 (Equivalence Relation & Partition of Z Modulo 3). Problem: Define R on Z by aRb ⇐⇒
+3 | (a - b). Prove R is an equivalence relation and describe its equivalence classes.
+
+@@SECTION@@PROOF@@Proof Method: Direct Verification of Reflexive, Symmetric, and Transitive Axioms.
+1. Reflexive: For any a ∈ Z, a - a = 0 = 3 · 0, so 3 | (a - a), hence (a, a) ∈ R.
+2. Symmetric: Suppose (a, b) ∈ R. Then a - b = 3k for some k ∈ Z. Multiplying by -1 gives
+b - a = 3(-k) with -k ∈ Z, so 3 | (b - a), hence (b, a) ∈ R.
+3. Transitive: Suppose (a, b) ∈ R and (b, c) ∈ R. Then a - b = 3k and b - c = 3m for k, m ∈ Z.
+Adding gives a - c = (a - b) + (b - c) = 3(k + m) with k + m ∈ Z, so (a, c) ∈ R.
+4. Equivalence Classes: By the Division Algorithm, every integer leaves remainder 0, 1, or 2 upon
+division by 3. Thus R induces three non-empty, pairwise disjoint equivalence classes: [0] = {3k |
+k ∈ Z}, [1] = {3k + 1 | k ∈ Z}, and [2] = {3k + 2 | k ∈ Z}, satisfying Z = [0] ⊔ [1] ⊔ [2].
+■
+Connection to Propositional Logic
+Set Expression Propositional Logic Meaning
+A ∪ B, A ∩ B P ∨ Q, P ∧ Q OR / AND
+Ac, A△B ¬P, P ⊕ Q NOT / Exclusive OR
+A ⊆ B, A = B P =⇒ Q, P ⇐⇒ Q Implication / Equivalence
+ISI Exam Trap 1.8 (“Symmetric + Transitive =⇒ Reflexive” Fallacy). Students argue: “(a, b) ∈ R =⇒
+(b, a) ∈ R =⇒ (a, a) ∈ R.” This FAILS if some element a ∈ A is not related to anyone! For example,
+R = ∅ on A = {1} is vacuously symmetric and transitive, yet NOT reflexive.
+
+@@SECTION@@EXERCISE@@Quick Practice 1.8. 1. If (2x - 1, 5) = (7, y + 2), find x and y.
+2. On A = {1, 2}, is R = {(1, 1), (2, 2)} an equivalence relation?
+3. How many reflexive and symmetric relations exist on a 3-element set?
+(Answers: 1. x = 4, y = 3; 2. Yes — the identity relation; 3. 23 = 8.)
+
+@@SECTION@@THEOREM@@1.9 ISI Past-Year Pattern Master Problems (Chapter 01)
+ISI Past-Year Pattern Master Problem 1.1 (Subset Triples with Pairwise Empty Triple Intersection (UGA
+Pattern)). Problem. Let S = {1, 2, . . . , n}. Find the number of ordered triples (A, B, C) of subsets of S
+such that A ∪ B ∪ C = S and A ∩ B ∩ C = ∅.
+Solution. Because membership of each element x ∈ S in (A, B, C) can be chosen independently, encode
+each element x ∈ S by a binary 3-tuple (bA, bB, bC) ∈ {0, 1}3, where 1 denotes membership and 0
+denotes non-membership.
+• Without restriction, there are 23 = 8 possible encodings per element.
+• The condition A ∪ B ∪ C = S forbids (0, 0, 0) (an element in none of the three sets).
+• The condition A ∩ B ∩ C = ∅ forbids (1, 1, 1) (an element in all three sets).
+Thus every element x ∈ S has exactly 8 - 2 = 6 valid independent choices. By the Multiplication Rule,
+the total number of such ordered triples is 6n.
+ISI Past-Year Pattern Master Problem 1.2 (Power Set Intersection vs. Union Identity (UGB Pattern)).
+Problem. For any two sets A and B: (a) Prove that P (A ∩ B) = P (A) ∩ P (B). (b) Prove that P (A) ∪
+P (B) ⊆ P (A ∪ B), and find the exact necessary and sufficient condition on A, B for equality P (A) ∪
+P (B) = P (A ∪ B) to hold.
+Solution.
+Part (a). Let X be any set. By definition of power set and subset:
+X ∈ P (A ∩ B) ⇐⇒ X ⊆ A ∩ B ⇐⇒ (X ⊆ A and X ⊆ B)
+⇐⇒ X ∈ P (A) and X ∈ P (B) ⇐⇒ X ∈ P (A) ∩ P (B).
+Hence P (A ∩ B) = P (A) ∩ P (B).
+Part (b). If X ∈ P (A) ∪ P (B), then either X ⊆ A ⊆ A ∪ B or X ⊆ B ⊆ A ∪ B; in either case X ⊆ A ∪ B,
+so X ∈ P (A ∪ B). Thus P (A) ∪ P (B) ⊆ P (A ∪ B).
+We claim equality holds if and only if A ⊆ B or B ⊆ A:
+• (⇐=): If A ⊆ B, then A ∪ B = B and P (A) ⊆ P (B), so P (A) ∪ P (B) = P (B) = P (A ∪ B).
+Symmetrically if B ⊆ A.
+• ( =⇒ ): Suppose P (A) ∪ P (B) = P (A ∪ B). Since A ∪ B ⊆ A ∪ B, we have A ∪ B ∈ P (A ∪ B) =
+P (A) ∪ P (B). Therefore either A ∪ B ⊆ A (which forces B ⊆ A) or A ∪ B ⊆ B (which forces
+A ⊆ B). ■
+
+@@SECTION@@THEOREM@@1.10 Chapter 01 Graded Exercises & Complete Solutions
+Easy
+1. List all subsets of A = {0, 1, 2} and identify how many are proper subsets.
+2. Given U = {1, . . . , 10}, A = {2, 4, 6, 8}, B = {4, 5, 6, 7}, find (A ∪ B)c and A△B.
+Medium (ISI UGA Level)
+1. How many ordered pairs (A, B) of subsets of S = {1, 2, . . . , n} satisfy A ⊆ B ⊆ S?
+2. How many unordered pairs {A, B} of disjoint subsets of S = {1, 2, . . . , n} exist?
+Hard (ISI UGB Level)
+1. Prove that for any sets A, B, C: A × (B ∩ C) = (A × B) ∩ (A × C).
+2. Define a relation R on N × N by (a, b)R(c, d) ⇐⇒ a + d = b + c. Prove that R is an equivalence
+relation.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 01 Exercises
+1. Subsets: ∅, {0}, {1}, {2}, {0, 1}, {0, 2}, {1, 2}, {0, 1, 2} (8 total; 7 proper).
+2. A ∪ B = {2, 4, 5, 6, 7, 8} =⇒ (A ∪ B)c = {1, 3, 9, 10}. A△B = {2, 8, 5, 7}.
+3. Each of the n elements of S falls into exactly one of 3 disjoint regions: A, B \ A, or S \ B.
+Independent choices give 3n ordered pairs.
+4. For ordered disjoint pairs (A, B), each element has 3 choices (A, B, or neither) =⇒ 3n ordered
+pairs. Only one ordered pair has A = B, namely (∅, ∅). Every other unordered pair is counted
+twice, so the count is 3n-1 2 + 1 = 3n+1 2 .
+5. (x, y) ∈ A × (B ∩ C) ⇐⇒ x ∈ A and y ∈ (B ∩ C) ⇐⇒ (x ∈ A and y ∈ B) and (x ∈
+A and y ∈ C) ⇐⇒ (x, y) ∈ (A × B) ∩ (A × C). ■
+6. Reflexive: a + b = b + a =⇒ (a, b)R(a, b). Symmetric: a + d = b + c =⇒ c + b = d + a =⇒
+(c, d)R(a, b). Transitive: a + d = b + c and c + f = d + e; adding gives a + d + c + f =
+b + c + d + e =⇒ a + f = b + e =⇒ (a, b)R(e, f ). ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Key Takeaway: Every set equality proof reduces to double inclusion (x ∈ LHS ⇐⇒ x ∈ RHS); every
+counting problem on subsets reduces to independent choices or PIE.
+• Core Formulas: |P (A)| = 2n; Proper subsets = 2n - 1; |A × B| = mn; Relations = 2mn; |A ∪ B| =
+|A| + |B| - |A ∩ B|; (A ∪ B)c = Ac ∩ Bc; (A ∩ B)c = Ac ∪ Bc; A \ B = A ∩ Bc.

@@ -1,0 +1,322 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 13 — Full Textbook Notes
+CHAPTER 13
+Basic Probability
+Kolmogorov’s Axioms, Conditional Probability, Independence, Bayes’ Theorem, Bernoulli & Expectation
+3 Vector Diagrams • 9-Part Sequence • 5 Must-Do UGB Proofs • 2 ISI Master Problems
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Probability is the beating heart of the Indian Statistical Institute! Built directly on Set Theory (Chap-
+ter 01) and Combinatorics (Chapter 11), this chapter establishes Kolmogorov’s Axioms, Conditional
+Probability, Independence, Bayes’ Theorem, Bernoulli Trials, and the superpower of Linearity of
+Expectation.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. From Phase 1 & Ch. 10–12: Set partitions, De Morgan’s Laws,
+and PIE (Chapter 01) govern event algebra; Binomial coefficients (Chapter 10) power Bernoulli trials;
+and Counting/Recurrence methods (Chapters 11–12) compute sample space sizes and absorption
+probabilities.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: In UGA, whenever a question asks for an expected count (e.g., expected pairs, fixed
+points, or runs), immediately decompose the count into 0/1 indicator variables and apply Linearity
+of Expectation—never waste time computing the full distribution! In UGB, state the exact partition
+Ω = B1 ⊔ · · · ⊔ Bn before invoking the Law of Total Probability or Bayes’ Theorem.
+
+@@SECTION@@THEOREM@@Theorem 13.1 (Axioms, Independence, Total Probability & Bayes). 1. Kolmogorov’s Axioms: P(E) ≥
+0; P(Ω) = 1; for pairwise disjoint Ei, P(⋃ Ei) = ∑ P(Ei). Consequence: P(Ec) = 1 - P(E),
+P(A ∪ B) = P(A) + P(B) - P(A ∩ B), and Boole’s Inequality P(⋃ Ai) ≤ ∑ P(Ai).
+2. Conditional Probability (P(B) > 0): P(A | B) = P(A ∩ B) P(B) =⇒ P(A ∩ B) = P(B)P(A | B).
+3. Independence: A, B are independent ⇐⇒ P(A ∩ B) = P(A)P(B).
+4. Law of Total Probability & Bayes’ Theorem: For a partition Ω = B1 ⊔ · · · ⊔ Bn (with P(Bi) > 0):
+P(A) =
+n
+∑
+i=1
+P(Bi)P(A | Bi), P(Bk | A) = P(Bk)P(A | Bk) ∑n i=1 P(Bi)P(A | Bi) .
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Conditioning on B simply shrinks the universe from
+Ω down to B! And Bayes’ Theorem is just a “reverse detective” tool: you observe a clue A, and Bayes
+updates the probability of which cause Bk produced it.
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 13: Basic Probability
+B1 B2 B3
+A B1
+A B2
+A B3
+Partition = B1 B2 B3 P(A) = P(Bi)P(A|Bi)
+Law of Total Probability & Bayes' Theorem Partition Geometry
+Figure 13.1: Sample Space Partition Ω = B1 ⊔ B2 ⊔ B3 for Law of Total Probability & Bayes’
+
+@@SECTION@@THEOREM@@Theorem.
+Easy Warm-Up Example (Example 13.1)
+Problem: Two fair dice are rolled. Find the probability that the sum is 8, given
+that both dice show even numbers.
+Solution: Reduced sample space B = {(2, 2), (2, 4), (2, 6), (4, 2), (4, 4), (4, 6), (6, 2), (6, 4), (6, 6)}
+(9 outcomes). Favorable (A ∩ B, sum 8): {(2, 6), (4, 4), (6, 2)} (3 outcomes). Thus
+P (A | B) = 3 9 = 1 3 .
+Standard Example (Example 13.2 — UGA Level: Bayes’ Theorem)
+Problem: Urn I has 3 Red, 2 Blue balls; Urn II has 1 Red, 4 Blue balls. One urn is
+chosen at random and a ball is drawn. It turns out to be Red. Find the probability
+it came from Urn I.
+Solution: P (U1) = P (U2) = 1 2 , P (R | U1) = 3 5 , P (R | U2) = 1 5 . By Bayes: P (U1 | R) = 1
+2 · 3 5
+2 · 3 5 + 1 2 · 1 5 = 3 3 + 1 = 3 4 .
+Figure 13.1: Sample Space Partition Ω = B1 ⊔ B2 ⊔ B3 for Law of Total Probability & Bayes’ Theorem.
+0 1 2 3 4 5 6 7 8 9 10
+Number of successes k
+0.00
+0.05
+0.10
+0.15
+0.20
+0.25
+P(X = k)
+Binomial Probability Distribution X » Bin(10; 0:4)
+Expected Value [X] = np = 4:0
+Figure 13.2: Probability Tree & Partition View of Bayes’ Theorem Updating Prior Probabilities P(Bk) to Posteriors
+P(Bk | A).
+Easy Warm-Up Example 13.1. Problem. Two fair dice are rolled. Find the probability that the sum is 8,
+given that both dice show even numbers.
+Solution. Reduced sample space B = {(2, 2), (2, 4), (2, 6), (4, 2), (4, 4), (4, 6), (6, 2), (6, 4), (6, 6)} (9
+outcomes). Favorable (A ∩ B, sum 8): {(2, 6), (4, 4), (6, 2)} (3 outcomes). Thus P(A | B) = 3 9 = 1 3 .
+Standard Example (UGA Level) 13.1 (Bayes’ Theorem). Problem. Urn I has 3 Red, 2 Blue balls; Urn II
+has 1 Red, 4 Blue balls. One urn is chosen at random and a ball is drawn. It turns out to be Red. Find
+the probability it came from Urn I.
+Solution. P(U1) = P(U2) = 1 2 , P(R | U1) = 3 5 , P(R | U2) = 1 5 . By Bayes’ Theorem:
+P(U1 | R) =
+2 · 3 5
+2 · 3 5 + 1 2 · 1 5 = 3 3 + 1 = 3 4.
+
+@@SECTION@@PROOF@@UGB Proof 13.1 (Independence of Complements). 1. Assume P(A ∩ B) = P(A)P(B).
+2. Partition A = (A ∩ B) ⊔ (A ∩ Bc), so P(A ∩ Bc) = P(A) - P(A ∩ B) = P(A) - P(A)P(B) =
+P(A)[1 - P(B)] = P(A)P(Bc). Thus A and Bc are independent.
+3. Applying the exact same argument to A and Bc (swapping roles) proves Ac and Bc are indepen-
+dent!
+■
+
+@@SECTION@@PROOF@@UGB Proof 13.2 (Bonferroni’s Inequality: P(A ∩ B) ≥ P(A) + P(B) - 1). 1. Since A ∪ B ⊆ Ω, P(A ∪
+B) ≤ 1.
+2. By the Addition Rule, P(A) + P(B) - P(A ∩ B) = P(A ∪ B) ≤ 1.
+3. Rearranging gives P(A ∩ B) ≥ P(A) + P(B) - 1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 13.3 (Pairwise Independence ̸ =⇒ Mutual Independence (Counterexample)). 1. Toss two
+fair coins: Ω = {HH, HT, TH, TT} (each probability 1 4 ).
+2. Define A: 1st coin is H ({HH, HT}); B: 2nd coin is H ({HH, TH}); C: both coins match
+({HH, TT}).
+3. P(A) = P(B) = P(C) = 1 2 , and P(A ∩ B) = P(B ∩ C) = P(C ∩ A) = 1 4 = 1 2 · 1 2 (all pairwise
+independent!).
+4. Yet A ∩ B ∩ C = {HH} has P(A ∩ B ∩ C) = 1 4 ̸= 1 8 = P(A)P(B)P(C) — NOT mutually
+independent!
+■
+ISI Exam Trap 13.1 (Confusing Mutually Exclusive With Independent). If P(A) > 0 and P(B) > 0,
+mutually exclusive events (P(A ∩ B) = 0) can NEVER be independent (since P(A)P(B) > 0 ̸= 0)!
+
+@@SECTION@@EXERCISE@@Quick Practice 13.1. 1. If P(A) = 0.4, P(B) = 0.5 and A, B are independent, find P(A ∪ B).
+(Answer: 0.4 + 0.5 - (0.4)(0.5) = 0.7.)
+
+@@SECTION@@THEOREM@@Theorem 13.2 (Binomial Probability & Linearity of Expectation). 1. Bernoulli / Binomial Probabil-
+ity: In n independent trials with success probability p (q = 1 - p), P(X = k) = (n k)pkqn-k, with
+E[X] = np.
+2. Expected Value: E[X] = ∑ xi P(X = xi).
+3. Linearity of Expectation: E[X1 + X2 + · · · + Xn] = E[X1] + E[X2] + · · · + E[Xn] — holds AL-
+WAYS, even when Xi are dependent!
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Linearity of Expectation is the greatest shortcut in all
+of ISI probability: instead of computing horrifying joint probabilities, break a count X into simple 0/1
+indicator variables Ik and just add up their individual probabilities!
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 13: Basic Probability
+
+@@SECTION@@EXERCISE@@Quick Practice 13.1
+1. If P (A) = 0.4,P (B) = 0.5 and A,B are independent, find P (A ∪ B).
+(Answer: 0.4 + 0.5 - (0.4)(0.5) = 0.7.)
+
+@@SECTION@@THEOREM@@13.2 Bernoulli Trials & Linearity of Expectation
+Formal Theorem (Theorem 13.2 — Binomial Probability & Linearity of Expecta-
+tion)
+1. Bernoulli / Binomial Probability: In n independent trials with success
+probability p (q = 1 - p), P (X = k) =
+(n
+k
+)
+pkqn-k, with E[X] = np.
+2. Expected Value: E[X] = ∑xiP (X = xi).
+3. Linearity of Expectation: E[X1 + X2 + · · · + Xn] = E[X1] + E[X2] + · · · + E[Xn]
+— holds ALWAYS, even when Xi are dependent!
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Linearity of Expectation is the greatest shortcut in all of ISI probability: instead
+of computing horrifying joint probabilities, break a count X into simple 0/1 indi-
+cator variables Ik and just add up their individual probabilities!
+0 1 2 3 4 5 6 7 8 9 10
+Number of Successes k
+0.00
+0.05
+0.10
+0.15
+0.20
+0.25P(X = k)
+Bernoulli Trials: Binomial Distribution X Bin(n = 10, p = 0.4)
+Expected Value E[X] = np = 4.0
+Figure 13.2: Bernoulli Trials: Binomial Probability Distribution & Expected Value E[X] = np.
+Figure 13.3: Bernoulli Trials: Binomial Probability Distribution & Expected Value E[X] = np.
+Easy Warm-Up Example 13.2. Problem. A fair coin is tossed 5 times. Find the probability of getting
+exactly 3 heads and the expected number of heads.
+Solution. P(X = 3) = (5 3) ( 1 2 )5 = 10 32 = 5 16 ; E[X] = 5 · 1 2 = 2.5.
+Standard Example (UGA Level) 13.2. Problem. Find the expected sum of the numbers shown when 3
+fair dice are rolled.
+Solution. For one die, E[X1] = 1+2+3+4+5+6 6 = 3.5. By Linearity: E[X1 + X2 + X3] = 3(3.5) = 10.5.
+
+@@SECTION@@PROOF@@UGB Proof 13.4 (Hat-Check Fixed-Point Expectation). Statement: n people toss their hats into a box and
+draw them back uniformly at random. Prove that the expected number of people who get their own
+hat back is always 1, regardless of n.
+
+@@SECTION@@PROOF@@Proof (Linearity of Expectation).
+1. For each person i ∈ {1, . . . , n}, define the indicator variable Ii = 1 if person i gets their own hat,
+and Ii = 0 otherwise.
+2. Total people getting their own hat is X = I1 + I2 + · · · + In.
+3. By symmetry, person i is equally likely to get any of the n hats, so P(Ii = 1) = 1 n , giving
+E[Ii] = 1 · 1 n + 0 = 1 n .
+4. Even though I1, . . . , In are dependent, Linearity of Expectation applies unconditionally:
+E[X] =
+n
+∑
+i=1
+E[Ii] =
+n
+∑
+i=1
+n = n · 1 n = 1.
+■
+ISI Exam Trap 13.2 (Assuming Linearity Requires Independence). E[XY] = E[X]E[Y] requires indepen-
+dence, whereas E[X + Y] = E[X] + E[Y] NEVER requires independence!
+
+@@SECTION@@EXERCISE@@Quick Practice 13.2. 1. A fair coin is tossed 10 times. Using indicators, find the expected number of
+consecutive HH pairs.
+(Answer: 9 adjacent pairs, each HH with probability 1 4 =⇒ E = 9 4 = 2.25.)
+ISI Past-Year Pattern Master Problem 13.1 (ISI UGA/UGB Pattern — First-Step Conditioning (Gambler’s Coin
+Race)). Problem. Players A and B take turns tossing a biased coin that lands Heads with probability
+p ∈ (0, 1), starting with A. The first player to toss a Head wins. Find the probability that A wins, and
+verify what happens as p → 0+.
+Solution. Let w be the probability that A wins. Condition on the first two tosses (or first toss):
+• With probability p, A tosses Head on turn 1 and wins immediately.
+• With probability (1 - p), A tosses Tail; now B becomes the “first player” in an identical game, so
+B wins with probability w and A wins with probability 1 - w.
+By the Law of Total Probability:
+w = p · 1 + (1 - p)(1 - w) = 1 - (1 - p)w =⇒ w(2 - p) = 1 =⇒ w = 1 2 - p.
+(Alternatively, summing the infinite GP w = p + q2 p + q4 p + · · · = p 1-q2 = p (1-q)(1+q) = 1 2-p .) Note
+w > 1 2 for all p ∈ (0, 1) (first-mover advantage), and limp→0+ w = 1 2 .
+ISI Past-Year Pattern Master Problem 13.2 (ISI UGB Pattern — Expected Number of Empty Bins (Indicator
+Method)). Problem. m distinct balls are distributed independently and uniformly at random into n
+distinct bins. Find the expected number of empty bins, and prove that if m = n, this expectation is
+approximately n/e for large n.
+Solution. For each bin i ∈ {1, 2, . . . , n}, define the indicator random variable
+Ii =
+{
+1, if bin i is empty,
+0, otherwise.
+For bin i to be empty, each of the m independent balls must land in one of the other n - 1 bins, which
+occurs with probability
+( n-1
+n
+)m
+=
+(
+1 - 1 n )m . Hence E[Ii] = ( 1 - 1 n )m . Let X = ∑n i=1 Ii be the total
+number of empty bins. By Linearity of Expectation (despite the Ii being dependent!):
+E[X] =
+n
+∑
+i=1
+E[Ii] = n
+(
+1 - 1 n )m .
+When m = n, E[X] = n
+(
+1 - 1 n )n . Since limn→∞ ( 1 - 1 n )n = e-1, for large n we have E[X] ≈ n e . ■
+
+@@SECTION@@THEOREM@@13.3 Chapter 13 Graded Exercises & Complete Solutions
+Easy
+1. A card is drawn from a 52-card deck. Find the probability it is a King or a Heart.
+2. If P(A) = 0.6, P(B | A) = 0.5, find P(A ∩ B).
+Medium (ISI UGA Level)
+3. A fair die is rolled 4 times. Find the probability of getting a 6 at least once.
+4. Derive the Law of Total Probability & Bayes’ Theorem from Kolmogorov’s Axioms.
+Hard (ISI UGB Level)
+5. A box has n balls numbered 1 to n. Two balls are drawn without replacement. Find the expected
+value of the sum of the two numbers drawn.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 13 Exercises
+1. 4 52 + 13 52 - 1 52 = 16 52 = 4 13 .
+2. P(A ∩ B) = P(A)P(B | A) = 0.6 × 0.5 = 0.3.
+3. Complement: 1 -
+( 5
+)4
+= 671 1296.
+4. Since Bi partition Ω, A = ⨆n i=1(A ∩ Bi) =⇒ P(A) = ∑ P(A ∩ Bi) = ∑ P(Bi)P(A | Bi). Then
+P(Bk | A) = P(A ∩ Bk) P(A) = P(Bk)P(A | Bk) ∑ P(Bi)P(A | Bi) . ■
+5. Let X1, X2 be the 1st and 2nd balls. By symmetry, E[X1] = E[X2] = n+1 2 . By Linearity (despite
+dependence!): E[X1 + X2] = n + 1.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: P(A | B) = P(A∩B) P(B) ; Bayes P(Bk | A) = P(Bk)P(A|Bk) ∑ P(Bi)P(A|Bi) ; Binomial (n k)pkqn-k; E[X + Y] =
+E[X] + E[Y].
+Appendix: Phase 2 Master Formula Sheet & Must-Do UGB Proof List
+A. Complete Phase 2 Formula Sheet (Chapters 06–13)
+Chapter High-Yield Formulas & Identities
+Ch. 06: Quadratics ∆ = b2 - 4ac; α + β = -b/a; αβ = c/a; |α - β| = √ ∆/|a|; Always > 0 ⇐⇒ a >
+0, ∆ < 0; α < k < β ⇐⇒ a f (k) < 0; Unique common root ⇐⇒ a1b2 ̸= a2b1 and
+(c1a2 - c2a1)2 = (b1c2 - b2c1)(a1b2 - a2b1).
+Ch. 07: Polynomials P(x) = D(x)Q(x) + R(x); Remainder = P(a); (a - b) | (P(a) - P(b)) in Z[x]; Rational
+root p/q =⇒ p | a0, q | an; Repeated root ⇐⇒ P(α) = P′(α) = 0.
+Ch. 08: Progressions AP Sn = n 2 [2a + (n - 1)d]; GP S∞ = a 1-r (|r| < 1); AGP S∞ = a 1-r + dr (1-r)2 ; Telescoping
+∑(Vk - Vk-1) = Vn - V0.
+Ch. 09: Inequalities AM ≥ GM ≥ HM (ai > 0, eq. iff all equal); Cauchy–Schwarz
+(
+∑ a2 i ) ( ∑ b2 i ) ≥ (∑ aibi)2;
+Titu ∑ a2 i bi ≥ (∑ ai)2 ∑ bi (bi > 0).
+Ch. 10: Binomial Tr+1 = (n r)an-rbr; ∑ (n r) = 2n; ∑ r(n r) = n2n-1; ∑ r2(n r) = n(n + 1)2n-2; ∑ (n r)2 = (2n n );
+Hockey-Stick ∑n k=r (k r) = (n+1 r+1).
+Ch. 11: P&C & PHP Circular (n - 1)!; Stars & Bars (n+k-1 k-1 ) (≥ 0), (n-1 k-1) (≥ 1); Derangements Dn =
+n! ∑n k=0 (-1)k k! ; PHP ≥ ⌈N/k⌉.
+Ch. 12: Recurrences an = can-1 + d =⇒ an = α + cn(a0 - α); Characteristic r2 - pr - q = 0: Arn 1 + Brn 2
+(distinct) or (A + Bn)rn (repeated); Dn = (n - 1)(Dn-1 + Dn-2).
+Ch. 13: Probability P(A | B) = P(A∩B) P(B) ; Total Prob P(A) = ∑ P(Bi)P(A | Bi); Bayes; Binomial (n k)pkqn-k;
+Linearity E[∑ Xi] = ∑ E[Xi].
+B. Complete Phase 2 Must-Do UGB Proof List (37 Core Proofs)
+Ch. Proof Targets Covered Primary Proof Method
+06 Identity Theorem; Conjugate Surd Roots; Odd Coefficients
+No Rational Root; Sign Definiteness; α < k < β ⇐⇒
+a f (k) < 0; Common Root (a1b2 ̸= a2b1)
+Parity Contradiction, Completing Squares
+07 Remainder & Factor Theorems; Rational Root Theorem;
+(a - b) | (P(a) - P(b)); No Prime-Generating Polynomial;
+Cubic Vieta
+Division Algorithm, Euclid’s Lemma
+08 AP ⇐⇒ Sn = An2 + Bn; √ 2, √ 3, √ 5 Not in Any AP;
+AGP Sn & S∞; Triple-Factor Telescoping
+Contradiction, Shift-Subtract, Telescoping
+09 AM–GM via Cauchy Forward–Backward Induction (with
+equality); Cauchy–Schwarz via ∆ ≤ 0; Nesbitt’s Inequal-
+ity;
+(
+n+1
+)n
+> n!
+Backward Induction, Discriminant, Titu
+10 Binomial Theorem by Induction; Weighted Sums
+∑ r(n r), ∑ r2(n r); Vandermonde; Hockey-Stick; Parity of⌊
+(
+√
+3 + 1)2n
+⌋
+Induction, Differentiation, Conjugate Surd
+11 Combinatorial Pascal’s Identity; Stars & Bars Bijection;
+Derangements via PIE; PHP Classics (n | (a - b), Unit
+Square, x | y in {1, . . . , 2n})
+Double Counting, PIE, Pigeonhole Principle
+12 Binet’s Fibonacci Formula; Ternary No-00 Recurrence;
+Derangement Recurrence Dn = (n - 1)(Dn-1 + Dn-2);
+Plane Division Rn
+Characteristic Equation, Case Conditioning
+13 Independence of Complements; Bonferroni P(A ∩ B) ≥
+P(A) + P(B) - 1; Law of Total Prob & Bayes; Pairwise
+̸ =⇒ Mutual; Hat-Check E[X] = 1
+Probability Axioms, Indicator Linearity

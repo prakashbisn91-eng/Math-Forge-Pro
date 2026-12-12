@@ -1,0 +1,345 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 17 — Full Textbook Notes
+CHAPTER 17
+Inverse Trigonometric Functions
+Principal Value Branches, Zig-Zag Cancellation Traps, Arctan Case-Splits & Telescoping Series
+2 Vector Diagrams · 9-Part Sequence · 4 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Because trig functions are periodic (many-one), we restrict their domains to standard principal value
+branches to make them bijective and invertible. ISI loves testing principal-branch traps (sin-1(sin x) ̸=
+x), the exact case-split of tan-1 x + tan-1 y, and telescoping arctangent series.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Bijections and inverse functions (Ch. 4), tele-
+scoping sums (Ch. 8), and compound/double-angle tangent identities (Ch. 15).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Every inverse-trig problem in ISI is a range-checking problem. Before simpli-
+fying f -1( f (x)) or applying tan-1 x + tan-1 y, write the target principal branch in the margin and
+check which quadrant the angle actually lies in. For infinite ∑ tan-1(· · · ) series, always reshape the
+denominator as 1 + AkBk with numerator Ak - Bk.
+
+@@SECTION@@THEOREM@@Theorem 17.1 (Principal Branches & Addition Rules). 1. Principal Value Branches:
+• sin-1 x : [-1, 1] → [ - π 2 , π 2 ] ; cos-1 x : [-1, 1] → [0, π]; tan-1 x : R → ( - π 2 , π 2 ) .
+• cot-1 x : R → (0, π); sec-1 x : |x| ≥ 1 → [0, π] \ { π 2 } ; csc-1 x : |x| ≥ 1 →[
+- π 2 , π 2 ] \ {0}.
+2. Complementary Identities: sin-1 x + cos-1 x = π 2 , tan-1 x + cot-1 x = π 2 , sec-1 x + csc-1 x = π
+2 (on their respective domains).
+3. Arctangent Addition (x, y > 0):
+tan-1 x + tan-1 y =
+
+
+
+tan-1
+( x + y
+1 - xy
+)
+, xy < 1,
+π
+2 , xy = 1,
+π + tan-1
+( x + y
+1 - xy
+)
+, xy > 1.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Whenever you see tan-1 x + tan-1 y with x, y > 0,
+both angles lie in
+(
+0, π 2 ) , so their sum lies in (0, π). If xy > 1, the sum crosses π 2 into the second
+quadrant, where tan is negative—so tan-1
+(
+x+y
+1-xy
+)
+lands in
+(
+- π 2 , 0 ) , and you MUST add +π to bring
+it back into
+( π
+2 , π
+)
+!
+ISI B.Stat & B.Math — Phase 4 Official Textbook Chapter 17: Inverse Trigonometric Functions
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Whenever you see tan-1 x + tan-1 y with x, y > 0, both angles lie in (0, π 2 ), so their
+sum lies in (0, π). If xy > 1, the sum crosses π 2 into the second quadrant, where
+tan is negative—so tan-1( x+y 1-xy ) lands in (- π 2 , 0), and you MUST add +π to bring it
+back into ( π 2 , π)!
+1.0
+0.5
+0.0 0.5 1.0
+/2
+/2
+y = sin 1 x
+Range [ /2, /2]
+1.0
+0.5
+0.0 0.5 1.0
+/2
+y = cos 1 x
+Range [0, ]
+0 2 4
+/2
+/2
+y = tan 1 x
+Range ( /2, /2)
+Figure 17.1: Principal Value Branches of sin-1 x, cos-1 x, and tan-1 x.
+0 2
+/2
+/2
+Classic ISI Trap: sin 1 (sin x) x Outside [ /2, /2]
+y = sin 1 (sin x) (zig-zag, period 2 )
+Principal branch: y = x ONLY on [ /2, /2]
+Figure 17.2: Classic ISI Trap: Periodic Zig-Zag Graph of y = sin-1(sin x).
+Easy Warm-Up Example (Example 17.1)
+Problem: Evaluate sin-1(sin 5) and tan-1 2 + tan-1 3.
+Solution:
+• Since 5 ∈ [ 3π 2 , 2π] (5 ≈ 1.59π), subtract 2π: 5 - 2π ∈ [- π 2 , π 2 ], so sin-1(sin 5) =
+5 - 2π.
+• Here xy = 2 · 3 = 6 > 1, so add π: π + tan-1
+(
+1-6
+)
+= π + tan-1(-1) = π - π 4 = 3π 4 .
+Figure 17.1: Principal Value Branches of sin-1 x, cos-1 x, and tan-1 x.
+ISI B.Stat & B.Math — Phase 4 Official Textbook Chapter 17: Inverse Trigonometric Functions
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Whenever you see tan-1 x + tan-1 y with x, y > 0, both angles lie in (0, π 2 ), so their
+sum lies in (0, π). If xy > 1, the sum crosses π 2 into the second quadrant, where
+tan is negative—so tan-1( x+y 1-xy ) lands in (- π 2 , 0), and you MUST add +π to bring it
+back into ( π 2 , π)!
+1.0
+0.5
+0.0 0.5 1.0
+/2
+/2
+y = sin 1 x
+Range [ /2, /2]
+1.0
+0.5
+0.0 0.5 1.0
+/2
+y = cos 1 x
+Range [0, ]
+0 2 4
+/2
+/2
+y = tan 1 x
+Range ( /2, /2)
+Figure 17.1: Principal Value Branches of sin-1 x, cos-1 x, and tan-1 x.
+0 2
+/2
+/2
+Classic ISI Trap: sin 1 (sin x) x Outside [ /2, /2]
+y = sin 1 (sin x) (zig-zag, period 2 )
+Principal branch: y = x ONLY on [ /2, /2]
+Figure 17.2: Classic ISI Trap: Periodic Zig-Zag Graph of y = sin-1(sin x).
+Easy Warm-Up Example (Example 17.1)
+Problem: Evaluate sin-1(sin 5) and tan-1 2 + tan-1 3.
+Solution:
+• Since 5 ∈ [ 3π 2 , 2π] (5 ≈ 1.59π), subtract 2π: 5 - 2π ∈ [- π 2 , π 2 ], so sin-1(sin 5) =
+5 - 2π.
+• Here xy = 2 · 3 = 6 > 1, so add π: π + tan-1
+(
+1-6
+)
+= π + tan-1(-1) = π - π 4 = 3π 4 .
+Figure 17.2: Classic ISI Trap: Periodic Zig-Zag Graph of y = sin-1(sin x).
+Easy Warm-Up Example 17.1. Problem. Evaluate sin-1(sin 5) and tan-1 2 + tan-1 3.
+Solution.
+• Since 5 ∈
+[ 3π
+2 , 2π
+]
+(5 ≈ 1.59π), subtract 2π: 5 - 2π ∈
+[
+- π 2 , π 2 ] , so sin-1(sin 5) = 5 - 2π.
+• Here xy = 2 · 3 = 6 > 1, so add π: π + tan-1( 5 1-6 ) = π + tan-1(-1) = π - π 4 = 3π 4 .
+Standard Example (UGA Level) 17.1 (Telescoping Arctan Sum). Problem. Evaluate ∑n k=1 tan-1
+( 1
+k2 + k + 1
+)
+and its limit as n → ∞.
+Solution. Rewrite the denominator as k2 + k + 1 = 1 + k(k + 1) and the numerator as 1 = (k + 1) - k:
+tan-1
+( (k + 1) - k
+1 + k(k + 1)
+)
+= tan-1(k + 1) - tan-1(k).
+Telescoping from k = 1 to n: tan-1(n + 1) - tan-1(1) = tan-1(n + 1) - π 4 . As n → ∞, tan-1(n +
+1) → π 2 , so the infinite sum is π 2 - π 4 = π 4 .
+
+@@SECTION@@PROOF@@UGB Proof 17.1 (Complementary Identity: sin-1 x + cos-1 x = π 2 (x ∈ [-1, 1])). 1. Let θ = sin-1 x.
+By definition of the principal branch, θ ∈
+[
+- π 2 , π 2 ] and sin θ = x.
+2. Then cos
+( π
+2 - θ
+)
+= sin θ = x.
+3. Check the range of π 2 - θ: since - π 2 ≤ θ ≤ π 2 , we have 0 ≤ π 2 - θ ≤ π, which is the exact
+principal branch of cos-1!
+4. Therefore cos-1 x = π 2 - θ = π 2 - sin-1 x =⇒ sin-1 x + cos-1 x = π 2 .
+■
+
+@@SECTION@@PROOF@@UGB Proof 17.2 (Double-Angle Split for 2 tan-1 x). Statement: Prove 2 tan-1 x = sin-1
+(
+2x
+1+x2
+)
+for
+|x| ≤ 1, and 2 tan-1 x = π - sin-1
+(
+2x
+1+x2
+)
+for x > 1.
+1. Let θ = tan-1 x ∈ ( - π 2 , π 2 ) , so x = tan θ and 2x 1 + x2 = 2 tan θ 1 + tan2 θ = sin(2θ).
+2. Case 1 (|x| ≤ 1): Then θ ∈
+[
+- π 4 , π 4 ] =⇒ 2θ ∈ [ - π 2 , π 2 ] (inside sin-1’s principal branch!). Thus
+sin-1(sin 2θ) = 2θ = 2 tan-1 x.
+3. Case 2 (x > 1): Then θ ∈
+( π
+4 , π 2 ) =⇒ 2θ ∈ ( π 2 , π ) =⇒ π - 2θ ∈ ( 0, π 2 ) (inside the
+principal branch!). Since sin(π - 2θ) = sin 2θ, we get sin-1
+(
+2x
+1+x2
+)
+= π - 2θ =⇒ 2 tan-1 x =
+π - sin-1
+(
+2x
+1+x2
+)
+.
+■
+
+@@SECTION@@PROOF@@UGB Proof 17.3 (Arctangent Addition Case Split for x, y > 0). Statement: Prove the three-branch
+formula for tan-1 x + tan-1 y (x, y > 0) in Theorem 17.1.
+1. Let α = tan-1 x ∈ (0, π 2 ) and β = tan-1 y ∈ (0, π 2 ), so α + β ∈ (0, π).
+2. Case 1 (xy = 1): Then y = 1 x = cot α = tan ( π 2 - α ) . Since π 2 - α ∈ (0, π 2 ), β = π 2 - α, giving
+α + β = π 2 .
+3. Case 2 (xy < 1): Here x < 1 y =⇒ tan α < cot β = tan ( π 2 - β ) , so α + β ∈ (0, π 2 ) (inside tan-1’s
+principal branch). Since tan(α + β) = x+y 1-xy , taking tan-1 gives α + β = tan-1
+(
+x+y
+1-xy
+)
+.
+4. Case 3 (xy > 1): Now α + β ∈ ( π 2 , π), so α + β - π ∈ (- π 2 , 0) (inside tan-1’s principal branch).
+Since tan(α + β - π) = tan(α + β) = x+y 1-xy , we obtain α + β - π = tan-1
+(
+x+y
+1-xy
+)
+, i.e., α + β =
+π + tan-1
+(
+x+y
+1-xy
+)
+.
+■
+ISI Past-Year Pattern Master Problem 17.1 (Quartic-Denominator Telescoping Arctan Series — ISI UGB
+Pattern). Problem. Evaluate the infinite series
+S =
+∞
+∑
+k=1
+tan-1
+( 2k
+k4 + k2 + 2
+)
+.
+Solution.
+Step 1 (Factor the Shifted Denominator). Subtract 1 from the denominator to search for a product AkBk:
+(k4 + k2 + 2) - 1 = k4 + k2 + 1 = (k2 + 1)2 - k2 = (k2 + k + 1)(k2 - k + 1).
+Step 2 (Match the Numerator). Compute the difference of these two positive factors:
+(k2 + k + 1) - (k2 - k + 1) = 2k,
+which matches the numerator identically! Because k2 + k + 1 > 0 and k2 - k + 1 > 0 for all k ≥ 1, the
+tan-1 difference identity holds cleanly without any ±π shift:
+tan-1
+( 2k
+k4 + k2 + 2
+)
+= tan-1(k2 + k + 1) - tan-1(k2 - k + 1).
+Step 3 (Telescope). Let ak = k2 - k + 1. Notice that ak+1 = (k + 1)2 - (k + 1) + 1 = k2 + k + 1. Thus the
+n-th partial sum is
+Sn =
+n
+∑
+k=1
+[
+tan-1(ak+1) - tan-1(ak) ] = tan-1(an+1) - tan-1(a1) = tan-1(n2 + n + 1) - tan-1(1).
+Step 4 (Take Limit). As n → ∞, n2 + n + 1 → ∞, so tan-1(n2 + n + 1) → π 2 . Therefore
+S = π 2 - π 4 = π 4 .■
+ISI Past-Year Pattern Master Problem 17.2 (Inverse Trig Equation With Principal-Branch Filtering — ISI
+UGA/UGB Pattern). Problem. Find all real solutions x ∈ R to the equation
+tan-1(x - 1) + tan-1(x) + tan-1(x + 1) = tan-1(3x).
+Solution.
+Step 1 (Isolate Symmetric Terms). Rewrite the equation as
+tan-1(x - 1) + tan-1(x + 1) = tan-1(3x) - tan-1(x).
+Step 2 (Apply tan to Both Sides for Necessary Candidates). Taking tan of both sides (noting that tan(α ± β)
+does not depend on ±π shifts, so this generates all candidate solutions, which we must verify back in
+the original equation!):
+(x - 1) + (x + 1)
+1 - (x - 1)(x + 1) = 3x - x 1 + 3x2 =⇒ 2x 2 - x2 = 2x 1 + 3x2 .
+Step 3 (Factor Without Canceling x!).
+2x
+( 1
+2 - x2 - 1 1 + 3x2
+)
+= 0 =⇒ 2x · 4x2 - 1 (2 - x2)(1 + 3x2) = 0.
+Hence the candidates are x = 0, x = 1 2 , and x = - 1 2 .
+Step 4 (Mandatory Principal-Branch Verification).
+• x = 0: LHS = tan-1(-1) + 0 + tan-1(1) = - π 4 + π 4 = 0 = tan-1(0) = RHS. Valid!
+• x = 1 2 : LHS = tan-1( - 1 2 ) + tan-1( 1 2 ) + tan-1( 3 2 ) = tan-1( 3 2 ) = RHS. Valid!
+• x = - 1 2 : By odd symmetry of tan-1, LHS = tan-1( - 3 2 ) = RHS. Valid!
+All three candidates satisfy the original equation, so x ∈
+{
+- 1 2 , 0, 1 2 } . ■
+ISI Exam Trap 17.1 (Blindly Writing cos-1(-x) = - cos-1 x). FALSE! cos-1 is NOT odd; its range is
+[0, π], so cos-1(-x) = π - cos-1 x!
+
+@@SECTION@@EXERCISE@@Quick Practice 17.1. 1. Evaluate cos-1(cos 4).
+(Answer: 2π - 4 ∈ [0, π].)
+
+@@SECTION@@THEOREM@@17.2 Chapter 17 Graded Exercises & Complete Solutions
+Easy
+1. Evaluate sin
+( π
+3 - sin-1( - 1 2 )) .
+Medium (ISI UGA Level)
+1. Evaluate tan-1 1 2 + tan-1 1 3 .
+Hard (ISI UGB Level)
+1. Evaluate ∑∞ k=1 tan-1
+( 2
+k2
+)
+.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 17 Exercises
+1. sin
+( π
+3 -
+(
+- π 6 )) = sin π 2 = 1.
+2. xy = 1 6 < 1 =⇒ tan-1
+(
+5/6
+5/6
+)
+= tan-1 1 = π 4 .
+3. Write 2 k2 = (k + 1) - (k - 1) 1 + (k + 1)(k - 1) =⇒ Tk = tan-1(k + 1) - tan-1(k - 1). Telescoping (stride 2):
+( π
+2 + π 2 ) - ( tan-1 0 + tan-1 1 ) = π - π 4 = 3π 4 .
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Principal Branches: sin-1 x ∈ [- π 2 , π 2 ], cos-1 x ∈ [0, π], tan-1 x ∈ (- π 2 , π 2 ). Never assume
+f -1( f (x)) = x outside the principal branch.
+• Arctan Case-Split (x, y > 0): Add +π whenever xy > 1. Always verify candidate roots of inverse-trig
+equations directly in the original equation.

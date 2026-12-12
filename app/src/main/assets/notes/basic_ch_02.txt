@@ -1,0 +1,438 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 02 — Full Textbook Notes
+Chapter 2
+Factors, Multiples, Primes, Divisibility,
+HCF, and LCM
+Priority: [ESSENTIAL] Difficulty: Beginner–Intermediate Study Time: 8 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Use divisibility rules; factor integers uniquely into primes; compute HCF and
+LCM by prime factorization and Euclid’s algorithm; count divisors.
+Mastery Requirement: Score ≥ 85% on Mastery Test and factor any 3-digit integer rapidly.
+Higher Mathematics Connection: Core gateway to Elementary Number Theory—one of the highest-
+weight topics in ISI B.Stat/B.Math.
+
+@@SECTION@@THEOREM@@2.1 Chapter Introduction
+Every integer greater than 1 is built from indivisible atoms called prime numbers. Understanding how
+integers divide one another, how prime factorizations control HCF and LCM, and how Euclid’s division
+algorithm works without even factoring is the single cleanest doorway into genuine mathematical proof
+and ISI Number Theory.
+
+@@SECTION@@THEOREM@@2.2 Prerequisite Knowledge
+Fluency with integer multiplication, division with remainder (quotient and remainder), and decimal
+place value from Chapter 1.
+
+@@SECTION@@THEOREM@@2.3 Conceptual Explanation
+2.3.1 Factors, Multiples, Primes, and Composites
+We say d divides n (written d | n) if n = d · k for some integer k. Then d is a factor (divisor) of n, and
+n is a multiple of d.
+• A prime number is an integer p > 1 whose only positive divisors are 1 and p itself (2, 3, 5, 7, 11, 13, 17, 19, 23, . . . ).
+Note that 2 is the only even prime, and 1 is neither prime nor composite.
+• A composite number is an integer n > 1 that has at least one positive divisor other than 1 and n.
+• Two integers a, b are coprime (relatively prime) if HCF(a, b) = 1 (e.g., 8 and 15).
+2.3.2 Divisibility Rules (and Why They Work)
+In base 10, n = ak10k + · · · + 10a1 + a0:
+• By 2, 4, 8: Last 1, 2, or 3 digits divisible by 2, 4, 8 (because 2 | 10, 4 | 100, 8 | 1000).
+• By 3 or 9: Sum of digits divisible by 3 or 9 (because 10k - 1 = 99 . . . 9 is always divisible by 9).
+• By 5 or 10: Last digit is 0 or 5 (for 5), or 0 (for 10).
+• By 6: Divisible by both 2 and 3 (since HCF(2, 3) = 1).
+• By 11: Alternating sum of digits (units - tens + hundreds - . . . ) is a multiple of 11 (including
+0).
+2.3.3 Prime Factorization and the Fundamental Theorem of Arithmetic
+
+@@SECTION@@THEOREM@@Fundamental Theorem of Arithmetic: Every integer n > 1 can be written uniquely (up to order of
+factors) as a product of prime powers:
+n = pa1 1 pa2 2 · · · pak k .
+From this factorization, the total number of positive divisors of n is immediately
+τ (n) = (a1 + 1)(a2 + 1) · · · (ak + 1),
+because for each prime pi we independently choose an exponent from {0, 1, . . . , ai}.
+2.3.4 HCF (GCD), LCM, and Euclid’s Algorithm
+Write a = ∏ pαi i and b = ∏ pβi i (allowing exponent 0). Then:
+HCF(a, b) =
+∏
+pmin(αi,βi) i , LCM(a, b) = ∏ pmax(αi,βi) i .
+Since min(α, β) + max(α, β) = α + β, we immediately obtain the famous identity:
+HCF(a, b) × LCM(a, b) = a × b (for any two positive integers a, b).
+For large numbers where factoring is slow, Euclid’s Division Algorithm uses HCF(a, b) = HCF(b, r)
+where a = bq + r (0 ≤ r < b). Repeat until the remainder is 0; the last nonzero divisor is the HCF!
+
+@@SECTION@@THEOREM@@2.4 Visual Learning
+Factor Tree: 360 = 23 × 32 × 5
+36 10
+4 9 2 5
+2 2 3 3
+2, 2
+3, 5
+Factors of 24 Factors of 180
+HCF = 22 × 3 = 12   |   LCM = 23 × 32 × 5 = 360
+Venn Diagram for HCF and LCM
+Figure 2.1: Prime factor tree of 360 and Venn diagram linking common primes (HCF) and union of
+primes (LCM).
+
+@@SECTION@@THEOREM@@2.5 Formula and Rule Boxes
+Formula / Rule: HCF–LCM Product Identity
+HCF(a, b) × LCM(a, b) = a × b
+Symbols: a, b are positive integers.
+Why It Works: For each prime p, min(α, β) + max(α, β) = α + β.
+When to Use: Finding the missing quantity when three of {a, b, HCF, LCM} are known.
+Quick Example: If HCF(a, 45) = 9 and LCM(a, 45) = 180, then a = 9×180 45 = 36.
+Formula / Rule: Number of Positive Divisors
+τ (n) = (a1 + 1)(a2 + 1) · · · (ak + 1)
+Symbols: n = pa1 1 pa2 2 · · · pak k is the prime factorization of n.
+Why It Works: Each divisor picks an exponent 0 ≤ ei ≤ ai independently.
+When to Use: Counting divisors, checking perfect squares (odd number of divisors!).
+Quick Example: 72 = 23 · 32 =⇒ τ (72) = (3 + 1)(2 + 1) = 12.
+
+@@SECTION@@EXAMPLE@@Example 2.1 (Easy — Prime Factorization)
+Problem: Factor 180 into primes.
+Solution: 180 = 18 × 10 = (2 × 9)(2 × 5) = 22 × 32 × 5.
+Method & Rule: Factor tree splitting into easy pieces. Watch Out / Alternative: Always verify by multiplying
+back: 4 × 9 × 5 = 180. Example 2.2 (Easy — HCF and LCM)
+Problem: Find HCF(24, 36) and LCM(24, 36).
+Solution: 24 = 23 · 31, 36 = 22 · 32. HCF = 22 · 31 = 12; LCM = 23 · 32 = 72.
+Method & Rule: Min exponents for HCF; max exponents for LCM. Watch Out / Alternative: Check:
+12 × 72 = 864 = 24 × 36. Example 2.3 (Easy — Divisibility by 9)
+Problem: Find the digit d so that 6d45 is divisible by 9.
+Solution: Digit sum = 6 + d + 4 + 5 = 15 + d. Next multiple of 9 is 18, so d = 3.
+Method & Rule: Divisibility rule for 9. Watch Out / Alternative: d must be a single digit 0–9. Example 2.4
+(Easy — Primality Test)
+Problem: Is 131 prime?
+Solution:
+√
+131 ≈ 11.4, so test primes ≤ 11: 2, 3, 5, 7, 11. None divides 131, so 131 is prime.
+Method & Rule: Square-root trial division cutoff. Watch Out / Alternative: You never need to test composite
+divisors like 4, 6, 9. Example 2.5 (Easy — Divisor Count)
+Problem: How many positive divisors does 100 have?
+Solution: 100 = 22 · 52 =⇒ τ (100) = (2 + 1)(2 + 1) = 9.
+Method & Rule: Divisor-counting formula. Watch Out / Alternative: Notice 9 is odd because 100 is a perfect
+square!
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 2.6 (Moderate — Euclid’s Algorithm)
+Problem: Find HCF(408, 170).
+Solution: 408 = 2(170) + 68; 170 = 2(68) + 34; 68 = 2(34) + 0. Last nonzero remainder is 34.
+Method & Rule: Euclid’s division algorithm. Watch Out / Alternative: Much faster than factoring large
+numbers. Example 2.7 (Moderate — Synchronizing Events)
+Problem: Three traffic lights change every 48, 72, and 108 seconds. If they change together at 7:00 AM,
+when do they next change together?
+Solution: LCM(48, 72, 108) = LCM(24 · 3, 23 · 32, 22 · 33) = 24 · 33 = 432 s = 7 min 12 s, i.e., 7:07:12
+AM.
+Method & Rule: LCM for repeating cycles. Watch Out / Alternative: Do not confuse HCF (cutting into largest
+equal pieces) with LCM (first common multiple). Example 2.8 (Moderate — Remainder Problem (HCF))
+Problem: Find the largest integer that divides 85 and 123 leaving remainders 5 and 3 respectively.
+Solution: It divides 85 - 5 = 80 and 123 - 3 = 120 exactly. HCF(80, 120) = 40.
+Method & Rule: Subtract remainders first, then take HCF. Watch Out / Alternative: Verify: 85 = 2(40) + 5,
+123 = 3(40) + 3. Example 2.9 (Moderate — Making a Perfect Square)
+Problem: Find the smallest positive integer k such that 126k is a perfect square.
+Solution: 126 = 21 · 32 · 71. To make all exponents even, we need one more 2 and one more 7, so
+k = 2 × 7 = 14.
+Method & Rule: Perfect squares have all even prime exponents. Watch Out / Alternative: Check: 126 × 14 =
+1764 = 422. Example 2.10 (Moderate — Divisibility by 11)
+Problem: Check whether 91,828 is divisible by 11.
+Solution: Alternating sum: (9 + 8 + 8) - (1 + 2) = 25 - 3 = 22, which is divisible by 11. Yes!
+Method & Rule: Rule of 11. Watch Out / Alternative: 91,828 = 11 × 8,348.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 2.11 (Challenging — Common Deficit Remainder)
+Problem: Find the smallest positive integer leaving remainders 3, 4, 5 when divided by 4, 5, 6 respec-
+tively.
+Solution: Each remainder is 1 less than the divisor, so n + 1 is divisible by 4, 5, 6. Thus n =
+LCM(4, 5, 6) - 1 = 60 - 1 = 59.
+Method & Rule: Constant deficit d - r = 1. Watch Out / Alternative: Verify: 59 = 4(14) + 3 = 5(11) + 4 =
+6(9) + 5. Example 2.12 (Challenging — Trailing Zeros in Factorials)
+Problem: How many trailing zeros are at the end of 50!?
+Solution: Count factors of 5 (Legendre’s formula): ⌊50/5⌋ + ⌊50/25⌋ = 10 + 2 = 12 trailing zeros.
+Method & Rule: Factors of 2 outnumber factors of 5, so 5s bottleneck 10 = 2 × 5. Watch Out / Alternative:
+Never forget multiples of 25 contribute an extra factor of 5! Example 2.13 (Challenging — Counting Pairs
+with Given HCF)
+Problem: How many unordered pairs of positive integers {a, b} satisfy HCF(a, b) = 15 and a + b = 150?
+Solution: Write a = 15x, b = 15y with HCF(x, y) = 1 and x + y = 10. Coprime unordered pairs
+summing to 10 are {1, 9} and {3, 7}, giving 2 pairs: {15, 135} and {45, 105}.
+Method & Rule: Factor out HCF to reduce to coprime variables. Watch Out / Alternative: Pair {2, 8} fails
+because HCF(2, 8) = 2 ̸= 1. Example 2.14 (Challenging — Divisibility of n3 - n)
+Problem: Prove that n3 - n is divisible by 6 for every integer n.
+Solution: Factor n3 - n = (n - 1)n(n + 1), the product of three consecutive integers. At least one is
+even (divisible by 2) and exactly one is a multiple of 3. Since HCF(2, 3) = 1, their product is divisible
+by 6.
+Method & Rule: Algebraic factorization + consecutive integer structure. Watch Out / Alternative: This exact
+technique powers dozens of ISI UGB proofs. Example 2.15 (Challenging — Euclid’s Proof of Infinitely Many
+Primes)
+Problem: Prove that there are infinitely many prime numbers.
+Solution: Suppose for contradiction there are only finitely many primes p1, p2, . . . , pk. Consider
+N = p1p2 · · · pk + 1 > 1. By the Fundamental Theorem of Arithmetic, N has some prime divisor q. If q
+were one of p1, . . . , pk, then q would divide both N and p1 · · · pk, hence q would divide their difference
+1, impossible! Thus q is a new prime, contradiction.
+Method & Rule: Proof by contradiction. Watch Out / Alternative: Note: N itself need not be prime (e.g.,
+2 · 3 · 5 · 7 · 11 · 13 + 1 = 30031 = 59 × 509), it merely has a prime factor outside the list.
+
+@@SECTION@@THEOREM@@2.7 Concept Connection
+Prime Factorization & HCF/LCM -→ Reducing Fractions (Ch. 3) -→ Polynomial Factorization (Ch. 7,
+10) -→ Modular Arithmetic & ISI Number Theory.
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Calling 1 a prime number: 1 is neither prime nor composite.
+• Applying HCF × LCM = abc to three numbers: This identity holds ONLY for TWO numbers
+(a, b), never three!
+• Divisibility by composite numbers without coprimality: A number divisible by 4 and 6 is
+NOT necessarily divisible by 24 (e.g., 12), because HCF(4, 6) = 2 ̸= 1. Always split into coprime
+factors (e.g., 24 = 3 × 8).
+
+@@SECTION@@THEOREM@@2.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Theorems: Fundamental Theorem of Arithmetic (unique prime factorization); τ (n) = ∏(ai + 1);
+HCF(a, b) · LCM(a, b) = ab; Euclid’s Algorithm HCF(a, b) = HCF(b, a mod b).
+Concept Map: Divisibility → Primes → Unique Factorization → HCF, LCM & Divisor Counting →
+Number Theory.
+Chapter 2 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Write the prime factorization of 48.
+2. Write the prime factorization of 72.
+3. Write the prime factorization of 90.
+4. Write the prime factorization of 120.
+5. Write the prime factorization of 144.
+6. Write the prime factorization of 180.
+7. Write the prime factorization of 210.
+8. Write the prime factorization of 252.
+9. Write the prime factorization of 300.
+10. Write the prime factorization of 360.
+11. Find HCF(24, 36).
+12. Find HCF(42, 70).
+13. Find HCF(54, 90).
+14. Find HCF(48, 64).
+15. Find HCF(35, 49).
+16. Find LCM(12, 18).
+17. Find LCM(15, 25).
+18. Find LCM(14, 21).
+19. Find LCM(16, 24).
+20. Find LCM(20, 30).
+Level B — Concept Application (20 Questions)
+21. Test whether 4,356 is divisible by 2, 3, 4, 6, 9, and 11.
+22. Find the smallest digit d so that 54d2 is divisible by 3.
+23. Find the digit d so that 7d35 is divisible by 9.
+24. Find the digit d so that 82d4 is divisible by 11.
+25. Find both HCF and LCM of 18, 24, and 36.
+26. Find both HCF and LCM of 20, 30, and 45.
+27. Find both HCF and LCM of 28, 42, and 70.
+28. Find both HCF and LCM of 36, 54, and 90.
+29. Verify HCF(a, b) × LCM(a, b) = a × b for a = 36, b = 48.
+30. If HCF(a, 60) = 12 and LCM(a, 60) = 180, find a.
+31. List all prime numbers between 50 and 80.
+32. How many positive divisors does 72 have?
+33. How many positive divisors does 360 have?
+34. Use Euclid’s division algorithm to find HCF(252, 105).
+35. Use Euclid’s algorithm to find HCF(391, 299).
+36. Are 35 and 64 coprime? Justify.
+37. Find the smallest number divisible by 12, 15, and 20.
+38. Find the largest number that divides 96 and 144 exactly.
+39. Find the prime factorization of 1001.
+40. Check whether 197 is prime.
+Level C — Moderate Problems (15 Questions)
+41. Three bells ring at intervals of 12, 18, and 24 minutes. If they ring together at 8:00 AM, when do
+they next ring together?
+42. Find the greatest number that divides 75 and 115 leaving remainders 3 and 7 respectively.
+43. Find the smallest positive integer which leaves remainder 5 when divided by 12, 16, and 18.
+44. Find the greatest 4-digit number divisible by 15, 24, and 36.
+45. Find the smallest number to multiply 180 by to make it a perfect square.
+46. Find the smallest number to multiply 540 by to make it a perfect cube.
+47. Two numbers are in the ratio 3 : 5 and their HCF is 14. Find the numbers and their LCM.
+48. How many trailing zeros are in 25!?
+49. Find the sum of all positive divisors of 36.
+50. A floor 420 cm × 315 cm is tiled with identical square tiles of maximum size. Find the tile side
+and number of tiles.
+51. Find the smallest digit x (with a corresponding digit y) such that the 5-digit number 4x72y is
+divisible by 36.
+52. What is the highest power of 2 dividing 16!?
+53. Find the smallest positive integer with exactly 6 positive divisors.
+54. If a and b are coprime, find HCF(a + b, a).
+55. Find the remainder when 7100 is divided by 6.
+Level D — Challenging Problems (10 Questions)
+56. How many pairs of positive integers (a, b) satisfy HCF(a, b) = 12 and a + b = 120?
+57. Find the smallest positive integer n that leaves remainder 1 when divided by 2, 2 when divided
+by 3, 3 when divided by 4, and 4 when divided by 5.
+58. Show that n3 - n is always divisible by 6 for every integer n.
+59. Find the number of positive divisors of 1800 that are even.
+60. Find the largest prime factor of 216 - 1.
+61. If p > 3 is prime, prove that p2 - 1 is divisible by 24.
+62. Find all primes p such that p, p + 2, p + 4 are all prime.
+63. What is the smallest positive integer n such that n! is divisible by 1000?
+64. Find HCF(212 - 1, 218 - 1).
+65. How many integers from 1 to 200 are divisible by 2 or 3 but not by 6?
+Level E — Mathematical Reasoning (5 Questions)
+66. Why is 1 not considered a prime number?
+67. Why do we only need to test prime divisors up to √n when checking if n is prime?
+68. Explain why HCF(a, b, c) × LCM(a, b, c) is NOT always equal to abc. Give a counterexample.
+69. Prove that there are infinitely many prime numbers (Euclid’s argument).
+70. Why does the divisibility rule for 9 depend on the sum of digits in base 10?
+Chapter 2: Answer Key & Detailed Solutions
+1. Ans: 24 × 3. Repeatedly divide 48 by smallest
+primes to obtain 24 × 3.
+2. Ans: 23 × 32. Repeatedly divide 72 by smallest
+primes to obtain 23 × 32.
+3. Ans: 2 × 32 × 5. Repeatedly divide 90 by smallest
+primes to obtain 2 × 32 × 5.
+4. Ans: 23 ×3×5. Repeatedly divide 120 by smallest
+primes to obtain 23 × 3 × 5.
+5. Ans: 24 × 32. Repeatedly divide 144 by smallest
+primes to obtain 24 × 32.
+6. Ans: 22 × 32 × 5. Repeatedly divide 180 by small-
+est primes to obtain 22 × 32 × 5.
+7. Ans: 2 × 3 × 5 × 7. Repeatedly divide 210 by
+smallest primes to obtain 2 × 3 × 5 × 7.
+8. Ans: 22 × 32 × 7. Repeatedly divide 252 by small-
+est primes to obtain 22 × 32 × 7.
+9. Ans: 22 × 3 × 52. Repeatedly divide 300 by small-
+est primes to obtain 22 × 3 × 52.
+10. Ans: 23 × 32 × 5. Repeatedly divide 360 by small-
+est primes to obtain 23 × 32 × 5.
+11. Ans: 12. Common prime factors with minimum
+exponents give 12.
+12. Ans: 14. Common prime factors with minimum
+exponents give 14.
+13. Ans: 18. Common prime factors with minimum
+exponents give 18.
+14. Ans: 16. Common prime factors with minimum
+exponents give 16.
+15. Ans: 7. Common prime factors with minimum
+exponents give 7.
+16. Ans: 36. Take highest exponent of each prime
+factor to obtain 36.
+17. Ans: 75. Take highest exponent of each prime
+factor to obtain 75.
+18. Ans: 42. Take highest exponent of each prime
+factor to obtain 42.
+19. Ans: 48. Take highest exponent of each prime
+factor to obtain 48.
+20. Ans: 60. Take highest exponent of each prime
+factor to obtain 60.
+21. Ans: Yes for all (2, 3, 4, 6, 9, 11). Even; digit sum
+18 (div by 3, 9); last two digits 56 (div by 4); alt
+sum (4 + 5) - (3 + 6) = 0 (div by 11).
+22. Ans: d = 1. Digit sum 11 + d must be a multiple
+of 3; smallest is d = 1.
+23. Ans: d = 3. Digit sum 15 + d divisible by 9 gives
+d = 3.
+24. Ans: d = 9. Alternating sum (8+d)-(2+4) = d+
+2 is divisible by 11 when d = 9 (8294 = 11 × 754).
+25. Ans: HCF = 6, LCM = 72. From prime factoriza-
+tions, HCF = 6 and LCM = 72.
+26. Ans: HCF = 5, LCM = 180. From prime factor-
+izations, HCF = 5 and LCM = 180.
+27. Ans: HCF = 14, LCM = 420. From prime factor-
+izations, HCF = 14 and LCM = 420.
+28. Ans: HCF = 18, LCM = 540. From prime factor-
+izations, HCF = 18 and LCM = 540.
+29. Ans: 12 × 144 = 1728 = 36 × 48. HCF = 12, LCM
+= 144; both products equal 1728.
+30. Ans: 36. a = (12 × 180)/60 = 36.
+31. Ans: 53, 59, 61, 67, 71, 73, 79. Test odd numbers
+not ending in 5 against primes ≤ 7.
+32. Ans: 12. 72 = 23 · 32, so (3 + 1)(2 + 1) = 12
+divisors.
+33. Ans: 24. 360 = 23 · 32 · 51 =⇒ (4)(3)(2) = 24.
+34. Ans: 21. 252 = 2(105) + 42; 105 = 2(42) + 21;
+42 = 2(21) + 0 =⇒ 21.
+35. Ans: 23. 391 = 1(299) + 92; 299 = 3(92) + 23;
+92 = 4(23) + 0 =⇒ 23.
+36. Ans: Yes. 35 = 5 · 7 and 64 = 26 share no prime
+factor, so HCF = 1.
+37. Ans: 60. LCM(12, 15, 20) = 60.
+38. Ans: 48. HCF(96, 144) = 48.
+39. Ans: 7 × 11 × 13. 1001 = 7 × 143 = 7 × 11 × 13.
+40. Ans: Yes, prime. No prime ≤ ⌊
+√
+197⌋ = 14
+(2, 3, 5, 7, 11, 13) divides 197.
+41. Ans: 9:12 AM. LCM(12, 18, 24) = 72 min = 1 hr
+12 min.
+42. Ans: 36. It divides 75-3 = 72 and 115-7 = 108;
+HCF(72, 108) = 36.
+43. Ans: 149. LCM(12, 16, 18) + 5 = 144 + 5 = 149.
+44. Ans: 9,720. LCM = 360; ⌊9999/360⌋ × 360 =
+27 × 360 = 9720.
+45. Ans: 5. 180 = 22 · 32 · 51; multiply by 5 to make
+all exponents even.
+46. Ans: 50. 540 = 22 · 33 · 51; need 21 · 52 = 50.
+47. Ans: 42, 70; LCM = 210. Numbers are 3(14) = 42
+and 5(14) = 70; LCM = 3 × 5 × 14 = 210.
+48. Ans: 6. ⌊25/5⌋ + ⌊25/25⌋ = 5 + 1 = 6.
+49. Ans: 91. 36 = 22 ·32; sum = (1+2+4)(1+3+9) =
+7 × 13 = 91.
+50. Ans: Side 105 cm, 12 tiles. HCF(420, 315) = 105;
+(420/105)(315/105) = 4 × 3 = 12.
+51. Ans: x = 1, y = 4. Divisibility by 4 re-
+quires y ∈ {0, 4, 8}; divisibility by 9 requires
+13 + x + y ≡ 0 (mod 9). Minimizing x gives
+x = 1, y = 4 (41724 = 36 × 1159).
+52. Ans: 15. ⌊16/2⌋ + ⌊16/4⌋ + ⌊16/8⌋ + ⌊16/16⌋ =
+8 + 4 + 2 + 1 = 15.
+53. Ans: 12. Exponent patterns (5) gives 25 = 32;
+(2, 1) gives 22 · 31 = 12.
+54. Ans: 1. Any common divisor of a+b and a divides
+(a + b) - a = b, hence divides HCF(a, b) = 1.
+55. Ans: 1. Since 7 = 6 + 1, every power 7k leaves
+remainder 1 upon division by 6.
+56. Ans: 4 ordered pairs (2 unordered). Write a =
+12x, b = 12y with gcd(x, y) = 1 and x + y = 10;
+coprime pairs are (1, 9), (3, 7), (7, 3), (9, 1).
+57. Ans: 59. n + 1 is divisible by 2, 3, 4, 5, so
+n = LCM(2, 3, 4, 5) - 1 = 60 - 1 = 59.
+58. Ans: Product of 3 consecutive integers. n3 - n =
+(n - 1)n(n + 1); among 3 consecutive integers at
+least one is even and one is divisible by 3.
+59. Ans: 27. 1800 = 23 · 32 · 52. Even divisors need
+exponent of 2 in {1, 2, 3}: 3 × 3 × 3 = 27.
+60. Ans: 257. 216 -1 = (28 -1)(28 +1) = 3·5·17·257,
+and 257 is prime.
+61. Ans: Divisible by 8 and 3. p is odd so p - 1, p + 1
+are consecutive even numbers (product div by 8);
+3 ∤ p so 3 | (p - 1)(p + 1).
+62. Ans: p = 3 only. Among p, p + 2, p + 4, one is a
+multiple of 3; for it to be prime, p = 3 (giving
+3, 5, 7).
+63. Ans: n = 15. 1000 = 23 · 53; need three factors
+of 5, first achieved at 15!.
+64. Ans: 63. gcd(2a - 1, 2b - 1) = 2gcd(a,b) - 1 =
+26 - 1 = 63.
+65. Ans: 100. Div by 2: 100; div by 3: 66; div by 6:
+33. Exactly one: (100 - 33) + (66 - 33) = 100.
+66. Ans: Preserves unique prime factorization. If 1
+were prime, 6 = 2 · 3 = 1 · 2 · 3 = 12 · 2 · 3 would
+violate the Fundamental Theorem of Arithmetic.
+67. Ans: At least one factor is ≤ √n. If n = ab with
+a, b > √n, then ab > n, contradiction.
+68. Ans: Counterexample: a = b = c = 2.
+HCF(2, 2, 2) = 2, LCM(2, 2, 2) = 2, product is
+4 ̸= 8 = 2 · 2 · 2.
+69. Ans: Construct N = p1 · · · pk + 1. Any prime divi-
+sor of N cannot be in {p1, . . . , pk}, contradicting
+finiteness.
+70. Ans: Because 10k ≡ 1 (mod 9). Since 10k - 1 =
+99 . . . 9 is divisible by 9, a number and its digit
+sum leave the same remainder mod 9.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Write the prime factorization of 504 and count its positive divisors.
+2. Use Euclid’s algorithm to find HCF(294, 126).
+3. Find HCF and LCM of 36, 48, 60.
+4. Find the digit d so that 73d8 is divisible by 11.
+5. Find the smallest positive integer leaving remainder 4 when divided by 10, 15, 25.
+6. Find the smallest integer k such that 240k is a perfect square.
+7. How many trailing zeros does 35! have?
+8. (Mixed Review, Ch. 1) Evaluate -52 + (-5)2 - 18 ÷ 3 × 2.
+9. If HCF(a, b) = 8 and a + b = 80, find all unordered pairs {a, b}.
+10. Explain why a positive integer has an odd number of positive divisors if and only if it is a perfect
+square.
+Mastery Key: (1) 23 · 32 · 7, 24 divisors; (2) 42; (3) HCF 12, LCM 720; (4) d = 4; (5) 154; (6) 15; (7) 8; (8)
+-12; (9) {8, 72} and {24, 56}; (10) Divisors pair up as (d, n/d) except when d = √n.
+MATHEMATICAL THINKING LAB
+The Locker Puzzle: 100 closed lockers are numbered 1 to 100. Student 1 opens every locker. Student
+2 toggles every 2nd locker. Student 3 toggles every 3rd locker, and so on up to Student 100. Which
+lockers remain OPEN at the end?
+Discovery: Locker k is toggled once for each positive divisor of k. It ends OPEN iff it has an odd
+number of divisors—that is, iff k is a perfect square: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Unique prime factorization, Euclid’s algorithm, divisor counting, and
+Legendre’s factorial formula are the direct launchpad for ISI Number Theory (congruences, Euler’s
+totient, Fermat’s Little Theorem, and Diophantine equations). Mastering this chapter makes Class
+11–12 and ISI number theory feel natural.

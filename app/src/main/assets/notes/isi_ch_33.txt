@@ -1,0 +1,260 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 33 — Full Textbook Notes
+CHAPTER 33
+Tangents, Normals & Maxima–Minima
+Tangents/Normals, Monotonicity, Extrema, Convexity/Jensen & Transcendental Inequalities
+Vector Diagram • 9-Part Sequence • 3 Must-Do UGB Proofs • 2 ISI Master Problems • 6 Graded Exercises
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Derivatives tell you where a function rises, falls, peaks, valleys, and bends. In ISI B.Stat and B.Math,
+monotonicity ( f ′(x) ≥ 0) is the ultimate weapon for proving transcendental inequalities (eπ > πe,
+ex ≥ 1 + x, sin x > x - x3 6 ) and solving global optimization problems, while convexity unlocks Jensen’s
+Inequality.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Straight Lines & Orthogonality (Chapter 23),
+AM–GM Inequality (Chapter 09), Logarithms (Chapter 05), and LMVT (Chapter 32).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy:
+• UGA Speed: For comparing ab vs. ba, immediately recall that f (x) = ln x x increases on (0, e] and
+decreases on [e, ∞). For global extrema on [a, b], build a 3-column table of interior critical points
+( f ′ = 0 or f ′ DNE) and both endpoints a, b.
+• UGB Rigor: To prove g(x) > h(x) on (x0, ∞), define D(x) = g(x) - h(x) and differentiate
+repeatedly until the sign of D(k)(x) is obvious; then climb back up one derivative at a time using
+D(j)(x0) ≥ 0. For sums like ∑ sin Ai, check f ′′(x) ≤ 0 and invoke Jensen’s Inequality!
+
+@@SECTION@@THEOREM@@Theorem 33.1 (Theorem 33.1 — Derivatives, Extrema & Jensen’s Inequality). 1. Tangents & Normals
+at (x1, y1): Tangent line: y - y1 = f ′(x1)(x - x1); Normal line (for f ′(x1) ̸= 0): y - y1 =
+- 1 f ′(x1) (x - x1). Two curves intersect orthogonally iff m1m2 = -1 at every intersection point.
+2. Extrema: Critical points satisfy f ′(c) = 0 or f ′(c) DNE.
+• First Derivative Test: f ′ changes + → - gives a local maximum; - → + gives a local
+minimum; no sign change gives neither.
+• Second Derivative Test: If f ′(c) = 0, then f ′′(c) < 0 =⇒ local max; f ′′(c) > 0 =⇒ local
+min; f ′′(c) = 0 is inconclusive.
+• Global Extrema on [a, b]: Compare ALL critical points in (a, b) AND both endpoints a, b.
+3. Convexity & Jensen’s Inequality: If f ′′(x) ≥ 0 on an interval I ( f is convex), then for all
+x1, . . . , xn ∈ I and weights wi > 0 with ∑n i=1 wi = 1:
+f
+(
+n
+∑
+i=1
+wixi
+)
+≤
+n
+∑
+i=1
+wi f (xi) (in particular, f
+( x1 + · · · + xn
+n
+)
+≤ f (x1) + · · · + f (xn) n ).
+The inequality reverses if f is concave ( f ′′(x) ≤ 0 on I).
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). To prove g(x) ≥ h(x) for x ≥ x0, just define
+f (x) = g(x) - h(x): if f (x0) ≥ 0 and its slope f ′(x) ≥ 0 everywhere after x0, then f starts non-
+negative and only climbs higher—so g(x) ≥ h(x) forever!
+ISI B.Stat & B.Math — Phase 6 Official Textbook Chapter 33: Tangents, Normals & Maxima–Minima
+1 2 3 4 5 6 7 8
+0.1
+0.0
+0.1
+0.2
+0.3
+
+@@SECTION@@THEOREM@@0.4 Global Max at x = e f(e) = 1/e
+x = > e
+ln e
+e > ln e > e
+Classic ISI Monotonicity Proof: f(x) = lnx x  Decreases for x > e e > e
+f(x) = ln x x
+Figure 33.1: Monotonicity of f (x) = ln x x Proving eπ > πe (Global Maximum at x = e).
+Easy Warm-Up Example (Example 33.1)
+Problem: Find the global maximum and minimum of f (x) = x3 - 3x + 1 on [0, 2].
+Solution: f ′(x) = 3x2 - 3 = 0 =⇒ x = 1 ∈ (0, 2). Evaluate at critical point AND
+endpoints: f (0) = 1, f (1) = -1, f (2) = 3. Global min = -1, Global max = 3.
+Figure 33.1: Monotonicity of f (x) = ln x x Proving eπ > πe (Global Maximum at x = e).
+Easy Warm-Up Example 33.1 (Example 33.1 — Global Extrema on a Closed Interval). Problem. Find the
+global maximum and minimum of f (x) = x3 - 3x + 1 on [0, 2].
+Solution. Differentiate: f ′(x) = 3x2 - 3 = 0 =⇒ x = ±1. Only x = 1 ∈ (0, 2). Evaluate at the critical
+point AND both endpoints:
+f (0) = 1, f (1) = -1, f (2) = 3.
+Hence Global min = -1 (at x = 1) and Global max = 3 (at x = 2).
+Standard Example (UGA Level) 33.1 (Example 33.2 — UGA Level: Orthogonal Intersection Condition).
+Problem. Find the condition for the curves ax2 + by2 = 1 and a′ x2 + b′y2 = 1 to intersect orthogonally.
+Solution. Differentiating implicitly gives 2ax + 2byy′ = 0 =⇒ m1 = - ax by , and similarly m2 = - a′ x b′ y .
+Orthogonality (m1m2 = -1) requires aa′ x2 + bb′y2 = 0. Subtracting the two curve equations gives
+(a - a′)x2 + (b - b′)y2 = 0. For a non-trivial intersection (x, y) ̸= (0, 0), the ratio x2/y2 must match:
+a - a′
+aa′ = b - b′ bb′ ⇐⇒ 1 a′ - 1 a = 1 b′ - 1 b.
+Challenging Example (UGB Bridge) 33.1 (Example 33.3 — UGB Bridge: Jensen’s Inequality in a Triangle).
+Problem. Prove that in any triangle △ABC, sin A + sin B + sin C ≤ 3
+√
+2 , with equality iff △ABC is
+equilateral.
+Solution. Consider f (x) = sin x on (0, π). Its second derivative is f ′′(x) = - sin x < 0 on (0, π), so f
+is strictly concave on (0, π). By Jensen’s Inequality applied to A, B, C ∈ (0, π):
+sin A + sin B + sin C
+3 ≤ sin
+( A + B + C
+)
+= sin
+( π
+)
+=
+√
+2 .
+Multiplying by 3 yields sin A + sin B + sin C ≤ 3
+√
+2 , with equality iff A = B = C = π 3 .
+
+@@SECTION@@PROOF@@UGB Proof 33.1 (UGB Proof 33.1 — Comparing eπ and πe (and ab > ba for e ≤ a < b)). Prove that
+eπ > πe, and more generally ab > ba whenever e ≤ a < b.
+1. Consider f (x) = ln x x on (0, ∞).
+2. Differentiate: f ′(x) = 1 - ln x x2 .
+3. For x > e, ln x > 1 =⇒ f ′(x) < 0, so f (x) is strictly decreasing on [e, ∞) (with unique global
+maximum at x = e).
+4. Since e ≤ a < b, strict decrease gives f (a) > f (b) =⇒ ln a a > ln b b =⇒ b ln a > a ln b =⇒
+ab > ba. Setting a = e, b = π yields eπ > πe.
+■
+
+@@SECTION@@PROOF@@UGB Proof 33.2 (UGB Proof 33.2 — Transcendental Inequalities: ex ≥ 1 + x & sin x > x - x3 6 (x > 0)).
+Prove (a) ex ≥ 1 + x for all x ∈ R, and (b) sin x > x - x3 6 for all x > 0.
+1. Part (a) (ex ≥ 1 + x): Set g(x) = ex - 1 - x on R. Then g′(x) = ex - 1, which is < 0 for
+x < 0, 0 at x = 0, and > 0 for x > 0. Hence x = 0 is the unique global minimum of g, giving
+g(x) ≥ g(0) = 0 =⇒ ex ≥ 1 + x for all x ∈ R (equality iff x = 0).
+2. Part (b) (sin x > x - x3 6 for x > 0): Set h(x) = sin x - x + x3 6 . Then h(0) = 0, h′(x) =
+cos x - 1 + x2 2 (with h′(0) = 0), and h′′(x) = - sin x + x.
+3. Since sin x < x for all x > 0 (from Unit Circle geometry, UGB Proof 31.1), we have h′′(x) > 0 for
+all x > 0.
+4. Climbing back up: h′′(x) > 0 =⇒ h′ is strictly increasing on [0, ∞) =⇒ h′(x) > h′(0) = 0
+for all x > 0 =⇒ h is strictly increasing on [0, ∞) =⇒ h(x) > h(0) = 0 for all x > 0. Thus
+sin x > x - x3 6 .
+■
+
+@@SECTION@@PROOF@@UGB Proof 33.3 (UGB Proof 33.3 — Fermat’s Theorem on Stationary Points). Prove that if f has a local
+extremum at an interior point c of its domain and f ′(c) exists, then f ′(c) = 0.
+1. Without loss of generality, suppose f has a local maximum at interior point c (for a local
+minimum, apply the proof to - f ). Then ∃δ > 0 such that f (c + h) ≤ f (c) whenever |h| < δ.
+2. For 0 < h < δ: f (c + h) - f (c) h ≤ 0. Letting h → 0+ preserves the non-strict inequality, giving
+f ′(c) = RHD ≤ 0.
+3. For -δ < h < 0: dividing f (c + h) - f (c) ≤ 0 by h < 0 flips the inequality to f (c + h) - f (c) h ≥
+0. Letting h → 0- gives f ′(c) = LHD ≥ 0.
+4. Since f ′(c) ≤ 0 and f ′(c) ≥ 0 simultaneously, we MUST have f′(c) = 0.
+■
+ISI Past-Year Pattern Master Problem 33.1 (ISI Past-Year Pattern Master Problem 33.1 — Jordan’s Inequality
+π x ≤ sin x ≤ x). Problem. Prove that for all x ∈
+(
+0, π 2 ) , 2 π < sin x x < 1, and deduce that sin x x is
+strictly decreasing on
+(
+0, π 2 ] .
+Solution. Consider g(x) = sin x x on ( 0, π 2 ] . Its derivative is
+g′(x) = x cos x - sin x x2 = cos x(x - tan x) x2 .
+For x ∈
+(
+0, π 2 ) , cos x > 0 and tan x > x (since (tan x - x)′ = sec2 x - 1 = tan2 x > 0 and tan 0 - 0 = 0).
+Hence g′(x) < 0 on ( 0, π 2 ) , so g(x) is strictly decreasing on ( 0, π 2 ] . Consequently, for every x ∈ ( 0, π 2 ) :
+g
+( π
+)
+< g(x) < lim
+t→0+
+g(t) =⇒ 2 π < sin x x < 1.
+ISI Past-Year Pattern Master Problem 33.2 (ISI Past-Year Pattern Master Problem 33.2 — Shortest Distance
+From a Point to a Parabola). Problem. Find the point on the parabola y = x2 that is closest to the point
+P(0, 2), and compute the minimum distance.
+Solution. Minimize the squared distance S(x) = (x - 0)2 + (x2 - 2)2 = x4 - 3x2 + 4 for x ∈ R.
+1. Differentiate: S′(x) = 4x3 - 6x = 2x(2x2 - 3) = 0 =⇒ x ∈
+{
+0, ±
+√
+}
+.
+2. Second derivative: S′′(x) = 12x2 - 6. At x = 0, S′′(0) = -6 < 0 (local max, S(0) = 4). At
+x = ±
+√
+2 , S′′ = 12 > 0 (global minima, since S(x) → +∞ as |x| → ∞).
+3. Closest points:
+(
+±
+√
+2 , 3 2
+)
+, with minimum distance
+√
+S
+(√
+)
+=
+√
+4 - 9 2 + 4 =
+√
+2 .
+ISI Exam Trap 33.1 (Trap 33.1 — Forgetting Endpoints When Finding Global Extrema on [a, b]). A con-
+tinuous function on [a, b] can hit its highest or lowest value at the boundary x = a or x = b where
+f ′(x) ̸= 0, OR at a non-differentiable corner like f (x) = |x| at x = 0! Always check ALL interior
+critical points ( f ′ = 0 and f ′ DNE) AND both endpoints.
+
+@@SECTION@@EXERCISE@@Quick Practice 33.1 (Quick Practice 33.1). 1. Which is larger: 3π or π3?
+(Answer: Since e < 3 < π, f (x) = ln x x strictly decreases on [e, ∞), so ln 3 3 > ln π π =⇒ 3π > π3.)
+
+@@SECTION@@THEOREM@@33.2 Chapter 33 Graded Exercises & Complete Solutions
+Easy
+1. Find the equations of the tangent and normal to y = x3 - 2x + 4 at (1, 3).
+2. Find the intervals where f (x) = 2x3 - 9x2 + 12x + 1 is strictly increasing and strictly decreasing.
+Medium (ISI UGA Level)
+3. Find the maximum volume of a right circular cylinder inscribed in a sphere of fixed radius R.
+4. Find all values of a ∈ R for which f (x) = x3 + ax2 + 3x + 5 is strictly increasing on all of R.
+Hard (ISI UGB Level)
+5. Prove that tan x > x + x3
+3 for all x ∈
+(
+0, π 2 ) .
+6. Using convexity of f (x) = - ln x, prove the Weighted AM–GM Inequality: for ai > 0 and wi > 0
+with ∑n i=1 wi = 1, ∑n i=1 wiai ≥ ∏n i=1 awi i .
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 33 Exercises
+1. y′ = 3x2 - 2, so at x = 1, m = 1. Tangent: y - 3 = 1(x - 1) =⇒ y = x + 2. Normal:
+y - 3 = -1(x - 1) =⇒ x + y = 4.
+2. f ′(x) = 6x2 - 18x + 12 = 6(x - 1)(x - 2). Strictly increasing on (-∞, 1] ∪ [2, ∞); strictly
+decreasing on [1, 2].
+3. Let the cylinder have height h ∈ (0, 2R) and radius r. By Pythagoras, r2 + (h/2)2 = R2 =⇒
+r2 = R2 - h2 4 . Thus V(h) = π ( R2h - h3 4 ) . Setting V′(h) = π ( R2 - 3h2 4 ) = 0 gives h = 2R√ 3
+(V′′ < 0, unique global max). Maximum volume: Vmax = 4πR3
+√
+.
+4. We need f ′(x) = 3x2 + 2ax + 3 ≥ 0 for all x ∈ R (with at most isolated zeros). Since leading
+coefficient 3 > 0, discriminant ∆ = 4a2 - 36 ≤ 0 =⇒ a ∈ [-3, 3].
+5. Set g(x) = tan x - x - x3 3 on [ 0, π 2 ) . Then g(0) = 0 and
+g′(x) = sec2 x - 1 - x2 = tan2 x - x2 = (tan x - x)(tan x + x) > 0 ∀x ∈ ( 0, π 2 )
+(since tan x > x > 0). Thus g is strictly increasing on
+[
+0, π 2 ) , giving g(x) > g(0) = 0 =⇒
+tan x > x + x3 3 .
+6. For f (x) = - ln x on (0, ∞), f ′′(x) = 1 x2 > 0, so f is strictly convex. By Jensen’s Inequality:
+- ln
+(
+n
+∑
+i=1
+wiai
+)
+≤
+n
+∑
+i=1
+wi(- ln ai) = - ln
+(
+n
+∏
+i=1
+awi i
+)
+.
+Multiplying by -1 and exponentiating (since ex is strictly increasing) yields ∑n i=1 wiai ≥ ∏n i=1 awi i ,
+with equality iff all ai are equal.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Monotonicity Proof Engine: Show D(x0) ≥ 0 and D′(x) > 0 to prove D(x) > 0 for all x > x0.
+• Core Inequalities: eπ > πe (via ln x x ); ex ≥ 1 + x; sin x > x - x3 6 (x > 0); 2 π < sin x x < 1 on (0, π 2 );
+Jensen’s Inequality for f ′′ ≥ 0.

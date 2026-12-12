@@ -1,0 +1,405 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 07 — Full Textbook Notes
+Chapter 7
+Factorization and Algebraic Fractions
+Priority: [ESSENTIAL] Difficulty: Intermediate Study Time: 10 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Factor expressions by common factor, grouping, splitting the middle term, and
+identities; simplify, add, multiply, and divide rational expressions.
+Mastery Requirement: Score ≥ 85% on Mastery Test with zero invalid cancellations.
+Higher Mathematics Connection: Solving equations, polynomial roots, partial fractions, and calculus
+limits.
+
+@@SECTION@@THEOREM@@7.1 Chapter Introduction
+Factorization is the exact reverse of expansion: rewriting a sum as a product, such as x2 - 5x + 6 =
+(x - 2)(x - 3). Why is this so valuable? Because a product equals zero if and only if at least one factor
+equals zero! Factorization is also the key to simplifying algebraic fractions (rational expressions)
+without falling into fatal cancellation traps.
+
+@@SECTION@@THEOREM@@7.2 Prerequisite Knowledge
+HCF and LCM (Chapter 2), numeric fraction arithmetic (Chapter 3), and algebraic identities (Chapter
+6).
+
+@@SECTION@@THEOREM@@7.3 Conceptual Explanation
+7.3.1 The Four-Step Factorization Checklist
+Always scan an expression in this exact order:
+1. Common Factor First: Pull out the greatest common factor of all terms (e.g., 6x3 - 24x =
+6x(x2 - 4)).
+2. Identities: Look for a2 - b2, a2 ± 2ab + b2, a3 ± b3.
+3. Quadratic Splitting (ax2 + bx + c): Split b = p + q with pq = ac, then group.
+4. Grouping / Completing the Square: For 4 terms, pair 2 + 2 (or 3 + 1 into a difference of squares);
+for x4 + kx2 + 1, add and subtract a square term!
+7.3.2 Algebraic Fractions (Rational Expressions)
+A rational expression P (x) Q(x) is defined only where Q(x) ̸= 0.
+• Simplification: Factor numerator and denominator completely, then cancel ONLY common
+multiplicative factors (NEVER terms separated by + or -!).
+• Addition/Subtraction: Factor denominators, form their LCM, adjust numerators, combine, and
+re-factor to check for cancellation.
+• Partial Fractions (Intro): Reversing addition, e.g., 1 x(x+1) = 1 x - 1 x+1 .
+
+@@SECTION@@THEOREM@@7.4 Visual Learning
+x2 3x
+2x 6
+x +3
+x
++2
+x2 + 5x + 6 = (x + 2)(x + 3)
+Factoring Reverses Expansion
+Sum of areas  Product of sides
+a2 b2 = (a b)(a + b)
+Figure 7.1: Factorization as finding the side lengths of a rectangle whose area equals x2 + 5x + 6 =
+(x + 2)(x + 3).
+
+@@SECTION@@THEOREM@@7.5 Formula and Rule Boxes
+Formula / Rule: Splitting the Middle Term
+ax2 + bx + c = (px + r)(qx + s) via m + n = b, mn = ac
+Symbols: a, b, c ∈ Z, a ̸= 0.
+Why It Works: Expanding (px + r)(qx + s) = pqx2 + (ps + qr)x + rs shows the two middle terms ps
+and qr sum to b and multiply to pqrs = ac.
+When to Use: Factoring any integer quadratic trinomial.
+Quick Example: 6x2 + 7x - 3: ac = -18, split 7 = 9 - 2 =⇒ 3x(2x + 3) - 1(2x + 3) = (3x - 1)(2x + 3).
+Formula / Rule: Cancellation Law for Rational Expressions
+A·C
+B·C = A B (B ̸= 0, C ̸= 0)
+Symbols: A, B, C are algebraic expressions.
+Why It Works: Multiplying numerator and denominator by the same nonzero factor C does not alter
+the ratio.
+When to Use: Reducing algebraic fractions and evaluating 0/0 limits in calculus.
+Quick Example: x2-9 x2-5x+6 = (x-3)(x+3) (x-3)(x-2) = x+3 x-2 (x ̸= 2, 3).
+
+@@SECTION@@EXAMPLE@@Example 7.1 (Easy — Common Factor + Identity)
+Problem: Factor 3x3 - 27x.
+Solution: Pull out 3x: 3x(x2 - 9) = 3x(x - 3)(x + 3).
+Method & Rule: Always extract GCF first. Watch Out / Alternative: Stopping at 3x(x2 - 9) leaves the
+factorization incomplete. Example 7.2 (Easy — Grouping)
+Problem: Factor x3 + 2x2 + 3x + 6.
+Solution: x2(x + 2) + 3(x + 2) = (x + 2)(x2 + 3).
+Method & Rule: 2+2 grouping. Watch Out / Alternative: x2 + 3 cannot be factored further over R. Example
+7.3 (Easy — Monic Quadratic)
+Problem: Factor x2 - 8x + 15.
+Solution: Two numbers summing to -8 and multiplying to +15 are -3 and -5: (x - 3)(x - 5).
+Method & Rule: Middle-term splitting. Watch Out / Alternative: Check signs: (-3)(-5) = +15. Example
+7.4 (Easy — Simplifying Rational Expression)
+Problem: Simplify x2-4x x2-16 (x ̸= ±4).
+Solution: x(x-4) (x-4)(x+4) = x x+4 .
+Method & Rule: Factor top and bottom, then cancel (x - 4). Watch Out / Alternative: Never cancel x2
+directly! Example 7.5 (Easy — Adding Algebraic Fractions)
+Problem: Simplify 2 x-1 + 3 x+2 .
+Solution: 2(x+2)+3(x-1) (x-1)(x+2) = 5x+1 (x-1)(x+2) .
+Method & Rule: Common denominator (x - 1)(x + 2). Watch Out / Alternative: Leave denominator factored
+so any common factor is visible.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 7.6 (Moderate — Non-Monic Quadratic)
+Problem: Factor 4x2 - 12x + 9 - y2.
+Solution: Recognize 3 + 1 grouping: (2x - 3)2 - y2 = (2x - 3 - y)(2x - 3 + y).
+Method & Rule: Perfect square minus a square. Watch Out / Alternative: Whenever 3 terms form a perfect
+square, group them together. Example 7.7 (Moderate — Biquadratic Trick)
+Problem: Factor x4 + x2 + 1.
+Solution: Add and subtract x2: (x4 + 2x2 + 1) - x2 = (x2 + 1)2 - x2 = (x2 + x + 1)(x2 - x + 1).
+Method & Rule: Completing the square to create a difference of squares. Watch Out / Alternative: A
+must-know trick for ISI algebra. Example 7.8 (Moderate — Substitution Factoring)
+Problem: Factor (x2 + 2x)2 - 11(x2 + 2x) + 24.
+Solution: Let u = x2 + 2x: u2 - 11u + 24 = (u - 3)(u - 8) = (x2 + 2x - 3)(x2 + 2x - 8) =
+(x + 3)(x - 1)(x + 4)(x - 2).
+Method & Rule: Temporary substitution reduces degree 4 to degree 2. Watch Out / Alternative: Always
+back-substitute and check if each quadratic factors further. Example 7.9 (Moderate — Complex Rational
+Expression)
+Problem: Simplify
+a + 1 b
+a2 - 1 b2 .
+Solution: Multiply top and bottom by a2b2: ab2+a2b b2-a2 = ab(b+a) (b-a)(b+a) = ab b-a .
+Method & Rule: Clearing inner denominators by LCM a2b2. Watch Out / Alternative: Watch the sign: b - a,
+not a - b! Example 7.10 (Moderate — Partial Fractions)
+Problem: Write 3x+1 (x-1)(x+2) as A x-1 + B x+2 .
+Solution: Clear denominators: 3x + 1 = A(x + 2) + B(x - 1). Setting x = 1 =⇒ 4 = 3A =⇒ A = 4 3 ;
+setting x = -2 =⇒ -5 = -3B =⇒ B = 5 3 .
+Method & Rule: Cover-up / substitution method. Watch Out / Alternative: Check by adding back.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 7.11 (Challenging — Cyclic Symmetry)
+Problem: Simplify 1 (a-b)(a-c) + 1 (b-c)(b-a) + 1 (c-a)(c-b) .
+Solution: Use common denominator (a - b)(b - c)(c - a): the signs flip each denominator once, giving
+-(b-c)-(c-a)-(a-b)
+(a-b)(b-c)(c-a) = 0 (a-b)(b-c)(c-a) = 0.
+Method & Rule: Cyclic sign normalization (a - c = -(c - a)). Watch Out / Alternative: Be meticulous about
+flipping a - c to -(c - a). Example 7.12 (Challenging — Factoring x5 + x + 1)
+Problem: Factor x5 + x + 1 over Z.
+Solution: Subtract and add x2: (x5 - x2) + (x2 + x + 1) = x2(x3 - 1) + (x2 + x + 1) = x2(x - 1)(x2 +
+x + 1) + (x2 + x + 1) = (x2 + x + 1)(x3 - x2 + 1).
+Method & Rule: Creating a hidden factor (x2 + x + 1) via x3 - 1. Watch Out / Alternative: One of the most
+famous Olympiad/ISI factoring problems! Example 7.13 (Challenging — Integer Divisibility via Division)
+Problem: Find all integers n such that n2+7 n-1 is an integer.
+Solution: Write n2 + 7 = (n2 - 1) + 8 = (n - 1)(n + 1) + 8, so n2+7 n-1 = n + 1 + 8 n-1 . Thus (n - 1) |
+8 =⇒ n - 1 ∈ {±1, ±2, ±4, ±8}, giving 8 integer values of n.
+Method & Rule: Polynomial division isolates a constant numerator over (n - 1). Watch Out / Alternative:
+Never forget negative divisors! Example 7.14 (Challenging — Telescoping Product)
+Problem: Evaluate ∏n k=2 ( 1 - 1 k2 ) .
+Solution: Factor 1 - 1 k2 = (k-1)(k+1) k2 . Writing out 1·3 2·2 · 2·4 3·3 · · · (n-1)(n+1) n·n cancels everything except 1
+2 · n+1 n = n+1 2n .
+Method & Rule: Difference of squares turns product into telescoping fractions. Watch Out / Alternative: Test
+at n = 2: 1 - 1 4 = 3 4 = 2+1 2(2) . Example 7.15 (Challenging — Factoring Symmetric Cubic)
+Problem: Factor (a + b + c)3 - a3 - b3 - c3.
+Solution: Viewing as a polynomial in a, setting a = -b yields c3 - (-b)3 - b3 - c3 = 0, so (a + b) is a
+factor. By symmetry (b + c) and (c + a) are also factors. Comparing degree (3) and coefficient of a2b
+(3) gives 3(a + b)(b + c)(c + a).
+Method & Rule: Factor Theorem + symmetry. Watch Out / Alternative: Saves pages of brute-force expansion.
+
+@@SECTION@@THEOREM@@7.7 Concept Connection
+Factorization & Rational Expressions -→ Quadratic & Polynomial Roots (Ch. 9–10) -→ Limits ( 0 0
+cancellation) & Partial Fraction Integration (Class 12 / ISI).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Illegal term cancellation: Writing x+5 x = 5. Fix: x+5 x = 1 + 5 x . Cancel ONLY common
+multiplicative factors.
+• Forgetting domain restrictions: Saying x2-1 x-1 = x + 1 for ALL x. Fix: Valid only for x ̸= 1.
+• Sign error in (a - b) = -(b - a): Cancelling x-3 3-x to +1 instead of -1.
+
+@@SECTION@@THEOREM@@7.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Factoring Order: (1) Common factor → (2) Identities → (3) Quadratic splitting → (4) Grouping /
+completing the square.
+Rational Expressions: Factor completely before cancelling; unify denominators via LCM; always
+track restricted values where denominator = 0.
+Chapter 7 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Factor out the common factor: 6x2 + 9x.
+2. Factor 12a3b - 18a2b2.
+3. Factor by grouping: ax + ay + bx + by.
+4. Factor x2 - 25.
+5. Factor 9y2 - 16.
+6. Factor x2 + 6x + 9.
+7. Factor x2 - 10x + 25.
+8. Factor x2 + 7x + 12.
+9. Factor x2 - 5x + 6.
+10. Factor x2 + 2x - 15.
+11. Factor x2 - 3x - 10.
+12. Factor 2x2 + 5x + 3.
+13. Factor x3 + 8.
+14. Factor x3 - 27.
+15. Simplify 6x2y 9xy2 .
+16. Simplify x2-9 x+3 (x ̸= -3).
+17. Add 2 x + 3 x .
+18. Add 1 a + 1 b .
+19. Multiply x+2 x-1 · x-1 x+5 .
+20. State the restricted value(s) of x for x+1 x2-4 .
+Level B — Concept Application (20 Questions)
+21. Factor 3x2 - 11x + 6.
+22. Factor 6x2 + 7x - 3.
+23. Factor x4 - 16 completely over R.
+24. Factor a2 - b2 + 2bc - c2.
+25. Factor x3 - 3x2 + x - 3 by grouping.
+26. Factor 8a3 - 125b3.
+27. Factor x6 - 1 completely over R.
+28. Simplify x2-5x+6 x2-9 .
+29. Add 3 x-2 + 2 x+2 .
+30. Subtract x x-1 - 1 x+1 .
+31. Divide x2-1 x+2 ÷ x-1 x2-4 .
+32. Simplify
+x - 1 y
+x2 - 1 y2 .
+33. Factor 4x2 + 12xy + 9y2 - 16z2.
+34. Factor x2 + 4x + 4 - y2.
+35. Factor (x2 - 3x)2 - 8(x2 - 3x) - 20.
+36. Simplify 1 x(x+1) + 1 (x+1)(x+2) .
+37. Factor 2x3 - 16.
+38. Factor x4 + x2 + 1.
+39. Simplify a3-b3 a2-b2 .
+40. Decompose 1 x2-1 into partial fractions.
+Level C — Moderate Problems (15 Questions)
+41. Factor x4 + 4 over Z.
+42. Factor a3 + b3 + c3 - 3abc.
+43. Factor a(b2 - c2) + b(c2 - a2) + c(a2 - b2).
+44. Simplify 1 (a-b)(a-c) + 1 (b-c)(b-a) + 1 (c-a)(c-b) .
+45. Factor x2 + 5xy + 6y2 + x + 3y.
+46. Simplify x3+3x2+3x+1 x2+2x+1 .
+47. Factor x4 - 7x2 + 1.
+48. Decompose 5x-1 (x-1)(x+2) into partial fractions.
+49. Factor (x + 1)(x + 2)(x + 3)(x + 4) - 24.
+50. Simplify
+(
+1 - 1 x ) ( 1 - 1 x+1 ) · · · ( 1 - 1 x+n ) .
+51. Factor a2(b - c) + b2(c - a) + c2(a - b).
+52. Simplify x4-1 x3-1 .
+53. Factor x3 + 6x2 + 11x + 6.
+54. If x y + y x = 3, find x2 y2 + y2 x2 .
+55. Factor 2x2 + 5xy + 2y2 - 5x - 4y + 2.
+Level D — Challenging Problems (10 Questions)
+56. Factor x5 + x + 1.
+57. Factor (a + b + c)3 - a3 - b3 - c3.
+58. Find all integers n such that n2+5 n+1 is an integer.
+59. Simplify a2 (a-b)(a-c) + b2 (b-c)(b-a) + c2 (c-a)(c-b) .
+60. Prove that for any integer n, n5 - n is divisible by 30.
+61. Factor x8 + x4 + 1 into four quadratic factors with integer coefficients.
+62. If ab + bc + ca = 1, show that 1+a2 (a-b)(a-c) sums cyclically to 1... instead simplify (a + b)(b + c)(c +
+a) + abc when ab + bc + ca is general.
+63. Solve for x: 1 x-1 + 1 x-2 = 2 x-3 .
+64. If a b+c + b c+a + c a+b = 1, find a2 b+c + b2 c+a + c2 a+b .
+65. Factor x4 + 64 completely over Z.
+Level E — Mathematical Reasoning (5 Questions)
+66. Why is cancelling x in x+3 x to get 3 invalid?
+67. Why must we note x ̸= 2 even after simplifying x2-4 x-2 to x + 2?
+68. Why is x2 + 1 irreducible over the real numbers R?
+69. How is factoring an algebraic expression analogous to prime factorization of integers?
+70. Why can partial fraction decomposition make telescoping sums easy?
+Chapter 7: Answer Key & Detailed Solutions
+1. Ans: 3x(2x + 3). GCF of terms is 3x.
+2. Ans: 6a2b(2a - 3b). GCF is 6a2b.
+3. Ans: (a + b)(x + y). a(x + y) + b(x + y) =
+(a + b)(x + y).
+4. Ans: (x - 5)(x + 5). Difference of squares.
+5. Ans: (3y - 4)(3y + 4). (3y)2 - 42.
+6. Ans: (x + 3)2. Perfect square trinomial.
+7. Ans: (x - 5)2. Perfect square trinomial.
+8. Ans: (x + 3)(x + 4). Numbers with sum 7 and
+product 12 are 3, 4.
+9. Ans: (x-2)(x-3). Sum -5, product +6: -2, -3.
+10. Ans: (x + 5)(x - 3). Sum +2, product -15:
++5, -3.
+11. Ans: (x - 5)(x + 2). Sum -3, product -10:
+-5, +2.
+12. Ans: (2x + 3)(x + 1). Split 5x = 2x + 3x and
+group.
+13. Ans: (x + 2)(x2 - 2x + 4). Sum of cubes a3 + b3.
+14. Ans: (x - 3)(x2 + 3x + 9). Difference of cubes
+a3 - b3.
+15. Ans: 2x 3y . Cancel 3xy.
+16. Ans: x - 3. Factor numerator (x - 3)(x + 3) and
+cancel x + 3.
+17. Ans: 5 x . Common denominator x.
+18. Ans: a+b ab . Common denominator ab.
+19. Ans: x+2 x+5 . Cancel (x - 1) (x ̸= 1).
+20. Ans: x ̸= 2, -2. Denominator x2 - 4 = (x -
+2)(x + 2) cannot be zero.
+21. Ans: (3x - 2)(x - 3). Split -11x = -9x - 2x:
+3x(x - 3) - 2(x - 3).
+22. Ans: (3x - 1)(2x + 3). Split 7x = 9x - 2x.
+23. Ans: (x - 2)(x + 2)(x2 + 4). (x2 - 4)(x2 + 4) =
+(x - 2)(x + 2)(x2 + 4).
+24. Ans: (a - b + c)(a + b - c). a2 - (b - c)2.
+25. Ans: (x - 3)(x2 + 1). x2(x - 3) + 1(x - 3).
+26. Ans: (2a - 5b)(4a2 + 10ab + 25b2). Difference of
+cubes.
+27. Ans: (x - 1)(x + 1)(x2 + x + 1)(x2 - x + 1). First
+(x3 - 1)(x3 + 1), then apply sum/diff of cubes.
+28. Ans: x-2 x+3 . (x-2)(x-3) (x-3)(x+3) = x-2 x+3 .
+29. Ans: 5x+2 x2 -4 . 3(x+2)+2(x-2) (x-2)(x+2) = 5x+2 x2 -4 .
+30. Ans: x2 +1 x2 -1 . x(x+1)-(x-1) x2 -1 = x2 +1 x2 -1 .
+31. Ans: (x + 1)(x - 2). Multiply by reciprocal and
+cancel (x - 1) and (x + 2).
+32. Ans: xy x+y . Denominator factors as ( 1 x - 1 y )( 1 x + 1 y );
+reciprocal of x+y xy .
+33. Ans: (2x + 3y - 4z)(2x + 3y + 4z). (2x + 3y)2 -
+(4z)2.
+34. Ans: (x + 2 - y)(x + 2 + y). (x + 2)2 - y2.
+35. Ans: (x-5)(x+ 2)(x-2)(x-1). Let u = x2 -3x:
+(u - 10)(u + 2) = (x2 - 3x - 10)(x2 - 3x + 2).
+36. Ans: 2 x(x+2) . (x+2)+x x(x+1)(x+2) = 2(x+1) x(x+1)(x+2) =
+x(x+2) .
+37. Ans: 2(x - 2)(x2 + 2x + 4). Factor out 2 first, then
+difference of cubes.
+38. Ans: (x2 + x + 1)(x2 - x + 1). Add and subtract
+x2: (x2 + 1)2 - x2.
+39. Ans: a2 +ab+b2 a+b . Cancel (a - b).
+40. Ans: 1 2(x-1) - 1 2(x+1) . Check: (x+1)-(x-1) 2(x2 -1) =
+x2 -1 .
+41. Ans: (x2 - 2x + 2)(x2 + 2x + 2). (x2 + 2)2 - (2x)2.
+42. Ans: (a + b + c)(a2 + b2 + c2 - ab - bc - ca).
+Standard cubic identity.
+43. Ans: (a - b)(b - c)(c - a). Setting a = b gives
+0, so (a - b) is a factor; cyclic symmetry gives
+(a - b)(b - c)(c - a) (check sign: a = 2, b =
+1, c = 0 =⇒ 2(1) + 1(-4) + 0 = -2, and
+(1)(1)(-2) = -2).
+44. Ans: 0. Over common denominator (a - b)(b -
+c)(c-a), numerator is -(b-c)-(c-a)-(a-b) =
+0.
+45. Ans: (x + 3y)(x + 2y + 1). Factor first three terms
+as (x + 3y)(x + 2y), then pull out (x + 3y).
+46. Ans: x + 1. (x+1)3 (x+1)2 = x + 1.
+47. Ans: (x2 - 3x + 1)(x2 + 3x + 1). (x2 + 1)2 - 9x2 =
+(x2 + 1 - 3x)(x2 + 1 + 3x).
+48. Ans: 4 3(x-1) + 11 3(x+2) . Set x = 1 =⇒ A = 4/3;
+set x = -2 =⇒ B = 11/3.
+49. Ans: x(x + 5)(x2 + 5x + 10). Let u = x2 + 5x:
+(u + 4)(u + 6) - 24 = u(u + 10).
+50. Ans: x-1 x+n . Write as x-1 x · x x+1 · · · x+n-1 x+n ; all mid-
+dle terms cancel.
+51. Ans: -(a - b)(b - c)(c - a). Check a = 2, b =
+1, c = 0: 4(1) + 1(-2) + 0 = 2; -(1)(1)(-2) = 2.
+52. Ans: (x+1)(x2 +1) x2 +x+1 . Cancel (x - 1) from numerator
+and denominator.
+53. Ans: (x + 1)(x + 2)(x + 3). Root x = -1 gives
+(x + 1)(x2 + 5x + 6) = (x + 1)(x + 2)(x + 3).
+54. Ans: 7. Square both sides and subtract 2:
+9 - 2 = 7.
+55. Ans: (2x + y - 1)(x + 2y - 2). Match quadratic
+part (2x + y)(x + 2y) then determine constants
+-1, -2.
+56. Ans: (x2 + x + 1)(x3 - x2 + 1). Write (x5 - x2) +
+(x2 + x + 1) = x2(x3 - 1) + (x2 + x + 1).
+57. Ans: 3(a + b)(b + c)(c + a). Setting a = -b gives
+0, so (a + b) divides it; symmetry and leading
+coeff give 3(a + b)(b + c)(c + a).
+58. Ans: n ∈ {-7, -4, -3, -2, 0, 1, 2, 5}. Divide:
+n-1+ 6 n+1 ; n+1 must divide 6 (±1, ±2, ±3, ±6).
+59. Ans: 1. Numerator is -[a2(b - c) + b2(c - a) +
+c2(a - b)] = (a - b)(b - c)(c - a), cancelling de-
+nominator.
+60. Ans: 30 | (n - 1)n(n + 1)(n2 + 1). Divisible by
+2, 3 via 3 consecutive integers; check n (mod 5):
+n5 ≡ n (mod 5).
+61. Ans: (x2 + x + 1)(x2 - x + 1)(x4 - x2 + 1)
+(3 factors over Z). Wait: over Z, x4 - x2 + 1
+is irreducible; (x4 + x2 + 1)(x4 - x2 + 1) =
+(x2 + x + 1)(x2 - x + 1)(x4 - x2 + 1).
+62. Ans: (a + b + c)(ab + bc + ca). Expand both
+sides to verify (a + b + c)(ab + bc + ca) - abc =
+(a + b)(b + c)(c + a).
+63. Ans: x = 5 3 . Combine LHS: 2x-3 (x-1)(x-2) =
+x-3 =⇒ 2x2 - 9x + 9 = 2x2 - 6x + 4 =⇒
+3x = 5 =⇒ x = 5 3 .
+64. Ans: 0. Multiply by (a + b + c): ∑ a2 b+c + (a + b +
+c) = a + b + c =⇒ sum = 0.
+65. Ans: (x2 - 4x + 8)(x2 + 4x + 8). (x2 + 8)2 - (4x)2.
+66. Ans: x is an addend, not a common factor. You
+may only cancel factors multiplying the ENTIRE
+numerator and denominator.
+67. Ans: Original expression is 0/0 at x = 2. The sim-
+plified function agrees everywhere except x = 2,
+where the original has a removable hole.
+68. Ans: Always strictly positive. For every x ∈ R,
+x2 + 1 ≥ 1 > 0, so it has no real zero and hence
+no real linear factor.
+69. Ans: Breaks objects into irreducible building
+blocks. Just as 12 = 22 · 3 reveals divisibility,
+x2 - 9 = (x - 3)(x + 3) reveals zeros and com-
+mon factors.
+70. Ans: Turns a product denominator into a differ-
+ence. 1 k(k+1) = 1 k - 1 k+1 causes consecutive terms
+to cancel.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Factor 6x2 - 13x + 6 completely.
+2. Factor x4 - 81 completely over R.
+3. Factor x4 + 4x2 + 16 over Z.
+4. Simplify x2-7x+12 x2-16 and state all restricted values of x.
+5. Compute 2 x-3 - 1 x+3 .
+6. Decompose 7x-1 (x-1)(x+2) into partial fractions.
+7. Simplify a3+b3 a2-b2 ÷ a2-ab+b2 a-b .
+8. (Mixed Review, Ch. 6) If x + 1 x = 4, find x3 + 1 x3 .
+9. Find all integers n such that n2+4 n+2 is an integer.
+10. Factor x5 + x4 + 1 (hint: add and subtract x3).
+Mastery Key: (1) (2x - 3)(3x - 2); (2) (x - 3)(x + 3)(x2 + 9); (3) (x2 - 2x + 4)(x2 + 2x + 4); (4) x-3 x+4 (x ̸= ±4);
+(5) x+9 x2 -9 ; (6) 2 x-1 + 5 x+2 ; (7) 1; (8) 52; (9) n ∈ {-10, -6, -4, -3, -1, 0, 2, 6}; (10) (x2 + x + 1)(x3 - x + 1).
+MATHEMATICAL THINKING LAB
+Zero-Divisor Magic: Why can we factor x2 - 5x + 6 = 0 into (x - 2)(x - 3) = 0 and conclude x = 2
+or x = 3? Because real numbers have no zero divisors: AB = 0 =⇒ A = 0 or B = 0. Fun fact: in
+clock arithmetic mod 6, 2 × 3 ≡ 0 (mod 6) even though neither 2 nor 3 is 0—so ordinary factoring
+fails modulo composite numbers!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Factoring x4 + x2 + 1, x5 + x + 1, cyclic rational expressions, and n2+k n-a ∈ Z
+are classic bridge skills that recur constantly in ISI UGA/UGB algebra, number theory, and calculus
+limits.

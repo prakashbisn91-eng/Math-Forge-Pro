@@ -1,0 +1,476 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 14 — Full Textbook Notes
+Chapter 14
+Quadrilaterals and Polygons
+Priority: [IMPORTANT] Difficulty: Beginner–Intermediate Study Time: 6 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Classify quadrilaterals logically; apply properties of parallelograms, rectangles,
+rhombuses, squares, and trapeziums; compute polygon interior/exterior angles and diagonals.
+Mastery Requirement: Score ≥ 80% on Mastery Test and prove quadrilateral properties via triangles.
+Higher Mathematics Connection: Mensuration (Ch. 21), coordinate geometry (Ch. 16), and
+combinatorial polygon counting (Ch. 24).
+
+@@SECTION@@THEOREM@@14.1 Chapter Introduction
+A polygon is a closed figure made of n ≥ 3 straight segments. Instead of memorizing separate facts for
+squares, rhombuses, and hexagons, we derive every single property by splitting polygons into triangles
+(Chapter 13) and tracing their logical hierarchy.
+
+@@SECTION@@THEOREM@@14.2 Prerequisite Knowledge
+Parallel lines (Chapter 12) and triangle congruence/Midpoint Theorem (Chapter 13).
+
+@@SECTION@@THEOREM@@14.3 Conceptual Explanation
+14.3.1 The Quadrilateral Family Tree
+• Trapezium: At least one pair of opposite sides parallel. Median joining midpoints of non-parallel
+sides has length a+b 2 .
+• Parallelogram: Both pairs of opposite sides parallel =⇒ opposite sides equal, opposite angles
+equal, diagonals bisect each other, and d2 1 + d2 2 = 2(a2 + b2).
+• Rectangle: Parallelogram with all angles 90◦ =⇒ diagonals are equal and bisect each other.
+• Rhombus: Parallelogram with all sides equal =⇒ diagonals bisect each other at 90◦ and bisect
+vertex angles.
+• Square: Both a rectangle AND a rhombus—inherits every single property above!
+14.3.2 Polygons: Angles and Diagonals
+Triangulating any convex n-gon from one vertex creates n - 2 triangles:
+• Sum of Interior Angles: (n - 2) × 180◦. Each angle of a regular n-gon is (n-2)180◦ n = 180◦ - 360◦ n .
+• Sum of Exterior Angles: Always 360◦ (for every convex n-gon!). Each exterior angle of a regular
+n-gon is 360◦ n .
+• Number of Diagonals: n(n-3) 2 (each of n vertices connects to n - 3 non-adjacent vertices, divided
+by 2).
+
+@@SECTION@@THEOREM@@14.4 Visual Learning
+Quadrilateral (4 sides)
+Trapezium Parallelogram
+Rectangle Rhombus
+Square
+Logical Classification Tree of Quadrilaterals
+Figure 14.1: The logical inclusion tree of quadrilaterals: every child inherits all properties of its parents.
+
+@@SECTION@@THEOREM@@14.5 Formula and Rule Boxes
+Formula / Rule: Polygon Angles and Diagonals
+Interior Sum = (n - 2)180◦, Exterior Sum = 360◦, Diagonals = n(n-3) 2
+Symbols: n ≥ 3 is the number of sides of a convex polygon.
+Why It Works: Triangulation uses n - 2 triangles; walking the perimeter turns 360◦; total pairs(n
+)
+- n = n(n-3) 2 .
+When to Use: Regular polygon problems, tiling, and combinatorial geometry.
+Quick Example: For a regular octagon (n = 8): exterior = 45◦, interior = 135◦, diagonals = 8·5 2 = 20.
+
+@@SECTION@@EXAMPLE@@Example 14.1 (Easy — Regular Polygon Sides)
+Problem: Each interior angle of a regular polygon is 144◦. Find n.
+Solution: Exterior angle = 180◦ - 144◦ = 36◦, so n = 360 36 = 10 (decagon).
+Method & Rule: Always pass through the exterior angle! Watch Out / Alternative: Much faster than solving
+(n-2)180
+n = 144. Example 14.2 (Easy — Rhombus Side)
+Problem: A rhombus has diagonals 10 cm and 24 cm. Find its perimeter.
+Solution: Half-diagonals are 5 and 12; side =
+√
+52 + 122 = 13 cm; perimeter = 52 cm.
+Method & Rule: Perpendicular bisecting diagonals. Watch Out / Alternative: Recognize the 5–12–13 triple.
+
+@@SECTION@@EXAMPLE@@Example 14.3 (Easy — Parallelogram Angles)
+Problem: Adjacent angles of a parallelogram are (3x - 15)◦ and (2x + 25)◦. Find all angles.
+Solution: 5x + 10 = 180 =⇒ x = 34; angles are 87◦, 93◦, 87◦, 93◦.
+Method & Rule: Adjacent angles are supplementary. Watch Out / Alternative: Opposite angles are equal.
+
+@@SECTION@@EXAMPLE@@Example 14.4 (Easy — Polygon Diagonals)
+Problem: A polygon has 20 diagonals. Find n.
+Solution: n(n-3) 2 = 20 =⇒ n(n - 3) = 40 =⇒ n = 8.
+Method & Rule: Diagonal formula. Watch Out / Alternative: Verify 8(5)/2 = 20. Example 14.5 (Easy —
+Trapezium Median)
+Problem: Parallel sides of a trapezium are 12 and 20. Find the length of the mid-segment.
+Solution: 12+20 2 = 16.
+Method & Rule: Average of parallel bases. Watch Out / Alternative: Proved by drawing one diagonal and
+applying the Triangle Midpoint Theorem twice.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 14.6 (Moderate — Varignon’s Theorem)
+Problem: Prove that joining the midpoints P, Q, R, S of the four sides of ANY quadrilateral ABCD
+forms a parallelogram.
+Solution: Draw diagonal AC. In △ABC, P Q ∥ AC and P Q = 1 2 AC. In △ADC, SR ∥ AC and
+SR = 1 2 AC. Thus P Q ∥ SR and P Q = SR, so P QRS is a parallelogram!
+Method & Rule: Triangle Midpoint Theorem. Watch Out / Alternative: Works even for non-convex quadrilat-
+erals! Example 14.7 (Moderate — Parallelogram Law)
+Problem: A parallelogram has sides 6, 8 and one diagonal 10. Find the other diagonal.
+Solution: d2 1 + d2 2 = 2(a2 + b2) =⇒ 100 + d2 2 = 2(36 + 64) = 200 =⇒ d2 = 10 (so it’s actually a
+rectangle!).
+Method & Rule: Parallelogram law. Watch Out / Alternative: Check: 62 + 82 = 102 confirms a 90◦ corner.
+
+@@SECTION@@EXAMPLE@@Example 14.8 (Moderate — Trapezium Diagonal Areas)
+Problem: In trapezium ABCD (AB ∥ CD), diagonals meet at O. If Area(△AOB) = 25 and
+Area(△COD) = 9, find Area(ABCD).
+Solution: △AOB ∼ △COD with side ratio 5 : 3. Since Area(△AOD) = Area(△BOC) = √25 × 9 =
+15, total area = 25 + 9 + 15 + 15 = 64.
+Method & Rule: Geometric mean of wing areas! Watch Out / Alternative: In general, Area(ABCD) =
+(√A1 + √A2)2. Example 14.9 (Moderate — Max Acute Angles)
+Problem: Prove a convex polygon can have at most 3 acute interior angles.
+Solution: Each acute interior angle (< 90◦) gives an obtuse exterior angle (> 90◦). Four such angles
+would sum to > 360◦, contradicting the 360◦ exterior angle sum!
+Method & Rule: Exterior angle bound. Watch Out / Alternative: Clean 2-line proof. Example 14.10
+(Moderate — Regular Hexagon Diagonals)
+Problem: Find the ratio of the short diagonal to the long diagonal of a regular hexagon of side a.
+Solution: Long diagonal = 2a; short diagonal forms a 30◦–30◦–120◦ triangle with side a √ 3. Ratio
+=
+√
+2 .
+Method & Rule: Decomposing a regular hexagon into 6 equilateral triangles. Watch Out / Alternative: A
+regular hexagon is essentially 6 glued equilateral triangles.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 14.11 (Challenging — Orthogonal Diagonals)
+Problem: If the diagonals of a quadrilateral ABCD are perpendicular, prove AB2 +CD2 = BC2 +DA2.
+Solution: Let diagonals meet at O. By Pythagoras on all four right triangles: AB2 + CD2 = (OA2 +
+OB2) + (OC2 + OD2) = (OB2 + OC2) + (OD2 + OA2) = BC2 + DA2.
+Method & Rule: Rearranging four squared half-diagonals. Watch Out / Alternative: True for kites, rhombuses,
+and ALL orthodiagonal quadrilaterals. Example 14.12 (Challenging — Diagonal Intersections)
+Problem: How many interior intersection points are formed by all diagonals of a convex 7-gon (no
+three concurrent)?
+Solution: Every choice of 4 vertices forms a unique convex quadrilateral whose two diagonals cross at
+exactly 1 interior point:
+(7
+)
+= 35.
+Method & Rule: Bijection with 4-subsets of vertices! Watch Out / Alternative: A famous ISI combinatorics
+classic. Example 14.13 (Challenging — Pentagram Star Sum)
+Problem: Find the sum of the five corner angles of a 5-pointed star.
+Solution: Each outer triangle shares two base angles that are exterior angles of the inner pentagon.
+Summing over all 5 triangles: 5(180◦) - 2(360◦) = 180◦.
+Method & Rule: Exterior angle sum applied twice. Watch Out / Alternative: Works even for irregular
+5-pointed stars! Example 14.14 (Challenging — Harmonic Segment in Trapezium)
+Problem: In trapezium ABCD (AB = a, CD = b, AB ∥ CD), a segment EF ∥ AB passes through the
+diagonal intersection O. Find EF .
+Solution: By similar triangles, EO a = CO CA and EO b = AO AC , so EO a + EO b = 1 =⇒ EO = ab a+b . Similarly
+OF = ab a+b , so EF = 2ab a+b .
+Method & Rule: Harmonic mean appears again! Watch Out / Alternative: Connects directly back to Example
+13.11 (crossed ladders). Example 14.15 (Challenging — Plane Tiling)
+Problem: Prove that only 3 regular polygons (triangle, square, hexagon) can tile the plane edge-to-
+edge.
+Solution: If k copies of a regular n-gon meet at a vertex, k
+(
+180◦ - 360◦ n ) = 360◦ =⇒ (n-2)(k -2) = 4.
+Positive integer solutions (n, k) are (3, 6), (4, 4), (6, 3).
+Method & Rule: Diophantine factoring (n-2)(k -2) = 4. Watch Out / Alternative: Explains why honeycombs
+use hexagons!
+
+@@SECTION@@THEOREM@@14.7 Concept Connection
+Quadrilaterals & Polygons -→ Circle Theorems (Ch. 15) -→ 2D Area (Ch. 21) -→ Combinatorial
+Geometry (Ch. 24).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Assuming parallelogram diagonals are equal: Equal diagonals belong to rectangles (and
+isosceles trapeziums), NOT general parallelograms.
+• Forgetting to divide by 2 in diagonals: Writing n(n - 3) counts every diagonal twice (from
+both endpoints).
+
+@@SECTION@@THEOREM@@14.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Formulas: Interior sum (n - 2)180◦; Exterior sum 360◦; Diagonals n(n-3) 2 ; Parallelogram law
+d2 1 + d2 2 = 2(a2 + b2); Varignon midpoint parallelogram.
+Chapter 14 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Find the sum of interior angles of a quadrilateral.
+2. Find the sum of interior angles of a pentagon.
+3. Find the sum of interior angles of an octagon.
+4. Find each interior angle of a regular hexagon.
+5. Find each exterior angle of a regular decagon (10 sides).
+6. What is the sum of exterior angles of ANY convex polygon?
+7. In a parallelogram, one angle is 68◦. Find the other three angles.
+8. Three angles of a quadrilateral are 75◦, 105◦, 85◦. Find the fourth.
+9. In a parallelogram ABCD, AB = 9 cm and BC = 6 cm. Find its perimeter.
+10. Do the diagonals of a rectangle bisect each other at 90◦?
+11. Do the diagonals of a rhombus bisect each other at 90◦?
+12. A rhombus has diagonals 12 cm and 16 cm. Find its side length.
+13. How many diagonals does a pentagon have?
+14. How many diagonals does a hexagon have?
+15. Is every square a rhombus? Is every rhombus a square?
+16. In a trapezium, how many pairs of opposite sides are parallel?
+17. Find the number of sides of a regular polygon whose exterior angle is 45◦.
+18. Find the number of sides of a polygon whose interior angle sum is 1,440◦.
+19. The diagonals of a rectangle have length 2x + 4 and 3x - 1. Find x.
+20. In an isosceles trapezium, one base angle is 70◦. Find the other three angles.
+Level B — Concept Application (20 Questions)
+21. Find the number of sides of a regular polygon whose interior angle is 150◦.
+22. Can a regular polygon have an interior angle of 115◦?
+23. How many diagonals does a 12-sided polygon have?
+24. A polygon has 35 diagonals. Find its number of sides.
+25. In a parallelogram, the ratio of two adjacent angles is 2 : 7. Find all angles.
+26. Prove that the diagonals of a parallelogram bisect each other.
+27. In a rhombus, one angle is 60◦ and each side is 8 cm. Find the lengths of both diagonals.
+28. The parallel sides of a trapezium are 10 cm and 18 cm. Find the length of the median joining the
+midpoints of the non-parallel sides.
+29. Four angles of a quadrilateral are in the ratio 1 : 2 : 3 : 4. Find the largest angle.
+30. Find the sum of the interior angles of a 15-gon.
+31. In a regular polygon, each interior angle is 3 times its exterior angle. Find n.
+32. The diagonals of a parallelogram are 10 cm and 14 cm, and one side is 8 cm. Find the adjacent
+side using the parallelogram law.
+33. Prove that joining the midpoints of the sides of ANY quadrilateral in order produces a parallelo-
+gram (Varignon’s Theorem).
+34. In a kite with sides 5, 5, 12, 12 and perpendicular angle between 5 and 12, find the lengths of the
+diagonals.
+35. Prove that the angle bisectors of a parallelogram form a rectangle.
+36. In rectangle ABCD, diagonals meet at O and ∠AOB = 64◦. Find ∠OCB.
+37. Find the angle between two adjacent sides of a regular pentagon and one of its diagonals from
+that vertex.
+38. A regular hexagon has side 6 cm. Find the lengths of its short and long diagonals.
+39. If the diagonals of a quadrilateral are equal and bisect each other at right angles, name the
+quadrilateral.
+40. How many sides does a regular polygon have if its interior angle exceeds its exterior angle by
+108◦?
+Level C — Moderate Problems (15 Questions)
+41. Prove the Parallelogram Law: d2 1 + d2 2 = 2(a2 + b2).
+42. In trapezium ABCD (AB ∥ CD), diagonals meet at O. Prove Area(△AOD) = Area(△BOC).
+43. In trapezium ABCD (AB ∥ CD), AB = 12, CD = 8, diagonals meet at O. If Area(△COD) = 16,
+find Area(△AOB) and total area.
+44. Find the sum of the five interior tip angles of a 5-pointed star (pentagram).
+45. What is the maximum number of acute interior angles a convex polygon can have?
+46. Prove that the Varignon parallelogram of a rectangle is a rhombus, and of a rhombus is a rectangle.
+47. In an isosceles trapezium with bases 10 and 22 and legs 10, find the height and diagonals.
+48. A regular n-gon has k times as many diagonals as sides. If k = 5, find n.
+49. In square ABCD, an equilateral triangle ABE is constructed inside the square. Find ∠DEC.
+50. Find the area of the Varignon parallelogram relative to the original convex quadrilateral ABCD.
+51. Two regular polygons have sides in the ratio 1 : 2 and interior angles in the ratio 3 : 4. Find the
+number of sides of each.
+52. In parallelogram ABCD, E is the midpoint of BC. Line AE meets DC extended at F . Prove
+DF = 2 DC.
+53. How many regular polygons can tile the plane by themselves (edge-to-edge)?
+54. Prove that in any convex quadrilateral, the sum of the diagonals is strictly between the semiperime-
+ter and the perimeter.
+55. In a regular octagon of side a, find the distance between two opposite parallel sides.
+Level D — Challenging Problems (10 Questions)
+56. Prove that a convex n-gon can be triangulated into n - 2 triangles using n - 3 non-intersecting
+diagonals.
+57. In a convex quadrilateral ABCD, AC ⊥ BD. Prove AB2 + CD2 = BC2 + DA2.
+58. A regular polygon has n sides. How many triangles can be formed using its vertices such that NO
+side of the triangle is a side of the polygon (for n = 8)?
+59. In trapezium ABCD (AB ∥ CD), a line parallel to the bases passes through the intersection O of
+the diagonals. Prove its length is the harmonic mean 2ab a+b .
+60. Prove that the sum of squares of the four sides of any quadrilateral equals the sum of squares
+of its diagonals plus 4 times the square of the segment joining the midpoints of the diagonals
+(Euler’s Quadrilateral Theorem).
+61. How many interior intersection points do the diagonals of a convex n-gon form (assuming no
+three are concurrent)?
+62. Find all integers n ≥ 3 such that the interior angle of a regular n-gon is an integer number of
+degrees.
+63. In square ABCD of side 1, M is midpoint of BC and N is midpoint of CD. Find ∠M AN ? Or
+find Area(△AM N ).
+64. Prove that if all four interior angles of a quadrilateral are equal, it must be a rectangle.
+65. Can a convex pentagon have three right angles and two acute angles?
+Level E — Mathematical Reasoning (5 Questions)
+66. Why is the exterior angle sum of every convex polygon 360◦ regardless of n?
+67. Explain why a square belongs to the intersection of rectangles and rhombuses.
+68. Why does the formula (n - 2)180◦ still work for non-convex (concave) simple polygons?
+69. Why is ’a quadrilateral with equal diagonals’ NOT necessarily a rectangle?
+70. What makes a polygon ’regular’ rather than merely equilateral or equiangular?
+Chapter 14: Answer Key & Detailed Solutions
+1. Ans: 360◦. (4 - 2) × 180◦ = 360◦.
+2. Ans: 540◦. (5 - 2) × 180◦ = 540◦.
+3. Ans: 1,080◦. (8 - 2) × 180◦ = 1080◦.
+4. Ans: 120◦. 720◦/6 = 120◦.
+5. Ans: 36◦. 360◦/10 = 36◦.
+6. Ans: 360◦. Independent of the number of sides
+n.
+7. Ans: 112◦, 68◦, 112◦. Opposite angles equal; ad-
+jacent angles supplementary.
+8. Ans: 95◦. 360 - 265 = 95◦.
+9. Ans: 30 cm. 2(9 + 6) = 30 cm.
+10. Ans: Only if it is a square. Rectangle diagonals
+are equal and bisect each other, but meet at 90◦
+only in a square.
+11. Ans: Yes, always. Characteristic property of a
+rhombus.
+12. Ans: 10 cm. Half-diagonals are 6, 8; side =√
+62 + 82 = 10 cm.
+13. Ans: 5. 5(5-3) 2 = 5.
+14. Ans: 9. 6(6-3) 2 = 9.
+15. Ans: Yes; No. Square has all sides equal (rhom-
+bus) PLUS 90◦ angles.
+16. Ans: At least one pair (exactly one in exclusive
+def). Standard school definition: one pair of
+parallel sides.
+17. Ans: 8 sides (octagon). n = 360/45 = 8.
+18. Ans: 10 sides. (n - 2)180 = 1440 =⇒ n = 10.
+19. Ans: x = 5. Diagonals are equal: 2x + 4 =
+3x - 1 =⇒ x = 5.
+20. Ans: 70◦, 110◦, 110◦. Base angles equal; upper
+angles supplementary.
+21. Ans: 12 sides. Exterior angle = 30◦ =⇒ n =
+360/30 = 12.
+22. Ans: No. Exterior angle = 65◦, and 360/65 is not
+an integer.
+23. Ans: 54. 12(12-3) 2 = 54.
+24. Ans: 10 sides. n(n - 3) = 70 =⇒ n = 10.
+25. Ans: 40◦, 140◦, 40◦, 140◦. 9k = 180 =⇒ k =
+20◦.
+26. Ans: ASA congruence of opposite triangles.
+△AOB ∼= △COD by ASA (alternate interior an-
+gles and AB = CD).
+27. Ans: 8 cm and 8
+√
+3 cm. Shorter diagonal splits
+rhombus into two equilateral triangles.
+28. Ans: 14 cm. Median = 10+18 2 = 14 cm.
+29. Ans: 144◦. 10k = 360 =⇒ k = 36◦; 4k = 144◦.
+30. Ans: 2,340◦. 13 × 180◦ = 2340◦.
+31. Ans: 8 sides. Exterior = 45◦ =⇒ n = 360/45 =
+8.
+32. Ans:
+√
+84 = 2
+√
+21 cm. 2(a2 + b2) = d2 1 + d2 2 =⇒
+2(64 + b2) = 100 + 196 = 296 =⇒ b2 = 84.
+33. Ans: Midpoint Theorem on both diagonals. Op-
+posite mid-segments are each parallel to a diago-
+nal and half its length.
+34. Ans: 13 and 120 13 . Long diagonal = √25 + 144 =
+13; half short diagonal = 5·12 13 = 60 13 .
+35. Ans: Adjacent bisectors meet at 90◦. Adjacent
+angles sum to 180◦, so their halves sum to 90◦.
+36. Ans: 32◦. △OCB is isosceles with exterior angle
+64◦, so ∠OCB = 32◦.
+37. Ans: 36◦. Isosceles triangle with apex 108◦ has
+base angles (180 - 108)/2 = 36◦.
+38. Ans: 6
+√
+3 cm and 12 cm. Long diagonal = 2a =
+12; short diagonal =
+√
+3a = 6
+√
+3.
+39. Ans: Square. Bisecting =⇒ parallelogram;
+equal =⇒ rectangle; perpendicular =⇒ rhom-
+bus; both =⇒ square.
+40. Ans: 10 sides. I + E = 180, I - E = 108 =⇒
+E = 36◦ =⇒ n = 10.
+41. Ans: Apply Apollonius’ Theorem to both diago-
+nals. Diagonals bisect each other, so a2 + b2 =
+2((d1/2)2 + (d2/2)2) = 1 2 (d2 1 + d2 2).
+42. Ans: Same base AB and same height.
+Area(△ABD) = Area(△ABC); subtract
+Area(△AOB) from both.
+43. Ans: 36 and 100. Similar triangles ratio 2 : 3;
+Area(△AOB) = 16(9/4) = 36; each wing =√
+16 · 36 = 24; total = 100.
+44. Ans: 180◦. Exterior angles of central pentagon
+sum to 360◦ twice; 5(180◦) - 2(360◦) = 180◦.
+45. Ans: 3. An acute interior angle has an obtuse
+exterior angle (> 90◦); four would exceed 360◦.
+46. Ans: Sides are half the diagonals. Equal diago-
+nals =⇒ equal sides (rhombus); perpendicular
+diagonals =⇒ 90◦ angles (rectangle).
+47. Ans: Height 8, diagonal
+√
+320 = 8
+√
+5. Base
+projection = 6, h =
+√
+102 - 62 = 8; diagonal
+=
+√
+162 + 82 = 8 √ 5.
+48. Ans: n = 13. n(n-3) 2 = 5n =⇒ n - 3 = 10 =⇒
+n = 13.
+49. Ans: 150◦. △ADE and △BCE are isosceles
+with apex 30◦ and base angles 75◦; ∠DEC =
+360 - 60 - 75 - 75 = 150◦.
+50. Ans: Exactly 1 2 of Area(ABCD). Each corner tri-
+angle has 1 4 of its half-quadrilateral; four corners
+sum to 1 2 .
+51. Ans: 5 and 10. 1-2/n 1-2/(2n) = 3 4 =⇒ n-2 n-1 = 3 4 =⇒
+n = 5.
+52. Ans: △ABE ∼= △F CE (ASA). Hence CF =
+AB = DC, so DF = DC + CF = 2 DC.
+53. Ans: 3: triangle, square, hexagon. Interior angle
+must divide 360◦: 60◦, 90◦, 120◦.
+54. Ans: P 2 < d1 + d2 < P . Apply triangle inequality
+to the 4 triangles formed by the diagonals (lower)
+and 4 half-quadrilaterals (upper).
+55. Ans: a(1 +
+√
+2). Corner 45◦–45◦–90◦ triangles
+each add a/
+√
+2; total = a + 2(a/
+√
+2) = a(1 +
+√
+2).
+56. Ans: Induction on n. Every convex n-gon has an
+ear triangle; slicing it off leaves an (n - 1)-gon.
+57. Ans: Pythagoras on the 4 right triangles. Let
+diagonals meet at O: both sides equal OA2 +
+OB2 + OC 2 + OD2.
+58. Ans: 16.
+(8
+)
+- 8(4) - 8 = 56 - 32 - 8 = 16.
+59. Ans: 2ab a+b . Each half equals ab a+b by similar trian-
+gles, so total length is 2ab a+b .
+60. Ans: a2 + b2 + c2 + d2 = d2 1 + d2 2 + 4M N 2. Apply
+Apollonius’ Theorem three times to triangles shar-
+ing the diagonals and midpoint segment M N .
+61. Ans:
+(n
+)
+. Every 4 vertices uniquely determine
+one convex quadrilateral and hence exactly 1 in-
+terior diagonal intersection.
+62. Ans: 22 values (divisors of 360 with n ≥ 3). 360
+has 24 positive divisors; excluding 1 and 2 leaves
+22 polygons.
+63. Ans: 3 8 . Square area 1 minus triangles 1 4 , 1 4 , 1 8
+leaves 3 8 .
+64. Ans: Each angle = 360/4 = 90◦. Co-interior an-
+gles sum to 180◦, forcing both pairs of opposite
+sides parallel.
+65. Ans: No. Sum would be 270◦ + (< 180◦) <
+450◦ ̸= 540◦.
+66. Ans: One full 360◦ turn walking the boundary.
+Walking around the perimeter turns through each
+exterior angle once and returns facing the origi-
+nal direction.
+67. Ans: Inherits both angle and side constraints.
+Rectangle fixes all angles at 90◦; rhombus fixes
+all sides equal; square satisfies both.
+68. Ans: Every simple polygon still triangulates into
+n - 2 triangles. Triangulation by interior diago-
+nals always produces n - 2 triangles summing to
+(n - 2)180◦.
+69. Ans: Counterexample: isosceles trapezium. Di-
+agonals must ALSO bisect each other to force a
+rectangle.
+70. Ans: Both equal sides AND equal angles. A rhom-
+bus is equilateral without being regular; a rectan-
+gle is equiangular without being regular.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the number of sides of a regular polygon whose interior angle is 156◦.
+2. How many diagonals does a 14-gon have?
+3. A rhombus has side 17 and one diagonal 16. Find the other diagonal.
+4. In a parallelogram with sides 7 and 9, one diagonal is 12. Find the other diagonal.
+5. In trapezium ABCD (AB ∥ CD), Area(△AOB) = 16 and Area(△COD) = 4. Find total area.
+6. How many interior diagonal intersections does a convex hexagon have (no three concurrent)?
+7. Prove that the bisectors of a parallelogram form a rectangle.
+8. (Mixed Review, Ch. 13) Find the range of the third side of a triangle with sides 9 and 14.
+9. Find the length of the parallel segment through the diagonal intersection of a trapezium with
+bases 6 and 12.
+10. Explain why a convex polygon cannot have 4 acute interior angles.
+Mastery Key: (1) 15; (2) 77; (3) 30; (4)
+√
+116 = 2
+√
+29; (5) 36; (6) 15; (7) Adjacent half-angles sum to 90◦; (8)
+5 < c < 23; (9) 8; (10) Four obtuse exterior angles exceed 360◦.
+MATHEMATICAL THINKING LAB
+Why Honeycombs Are Hexagonal: Among the three regular tilers (triangle, square, hexagon), the
+regular hexagon encloses the maximum area for the least wax perimeter—a 2D optimization
+
+@@SECTION@@THEOREM@@theorem proved rigorously by Thomas Hales in 1999!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Polygon angle/diagonal counting (
+(n
+)
+intersections), triangulation, and
+trapezium area ratios appear frequently in ISI UGA/UGB combinatorics and geometry.

@@ -1,0 +1,182 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 27 — Full Textbook Notes
+CHAPTER 27
+Hyperbola
+Conjugate Hyperbola, Asymptotes, Rectangular Hyperbola xy = c2 & Orthocentre Theorem
+Exact Vector Diagram · 9-Part Sequence · 3 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+The hyperbola (e > 1) flips the ellipse’s + sign to -, introducing asymptotes y = ± b a x and the famous
+rectangular hyperbola xy = c2 (e = √ 2), whose orthocentre theorem is a beloved ISI UGB classic.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: All standard ellipse formulas (Chapter 26),
+perpendicular slopes and altitudes (Chapter 23), and Vieta’s formulas (Chapter 6).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: You do not need to memorize hyperbola formulas separately: replace b2 ↦→ -b2
+in every ellipse formula! For the rectangular hyperbola xy = c2, immediately switch to the rational
+parameter (ct, c/t): chord slope is - 1 t1t2 , tangent is x t + yt = 2c, and four concyclic points satisfy
+t1t2t3t4 = 1.
+
+@@SECTION@@THEOREM@@Theorem 27.1 (Hyperbola & Rectangular Hyperbola). 1. Standard x2
+a2 - y2 b2 = 1: b2 = a2(e2 - 1)
+(e > 1); Foci (±ae, 0); |SP - S′ P| = 2a; Parametric (a sec θ, b tan θ); Slope tangent y = mx ±
+√
+a2m2 - b2 (|m| > b/a); Asymptotes y = ± b a x.
+2. Conjugate Hyperbola
+( x2
+a2 - y2 b2 = -1 ) : Eccentricities satisfy 1 e2 1 + 1 e2 2 = 1.
+3. Rectangular Hyperbola (xy = c2): e = √ 2; Parametric point (ct, c/t); Tangent at t: x t + yt = 2c;
+Normal at t: t3x - ty = c(t4 - 1).
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Every formula for the ellipse converts instantly into the hyperbola by replacing
+b2 ↦→ -b2! (Check: b2 = a2(1 - e2) → -b2 = a2(1 - e2) =⇒ b2 = a2(e2 - 1), and director circle
+x2 + y2 = a2 - b2!)
+Easy Warm-Up Example 27.1. Problem. Find the eccentricity and asymptotes of 9x2 - 16y2 = 144.
+Solution. Divide by 144: x2
+16 - y2 9 = 1 =⇒ a = 4, b = 3. Then e = √ 1 + 9 16 = 5 4; Asymptotes:
+y = ± 3 4 x.
+-4 -3 -2 -1 0 1 2 3 4
+x
+-3
+-2
+-1
+y
+F2(ae; 0)F1(¡ae; 0)
+Standard Hyperbola, Foci & Asymptotes
+x2
+a2 ¡ y2 b 2 = 1
+Asymptotes y = §b a x
+Figure 27.1: Hyperbola (|SP - S′ P| = 2a) & Pair of Asymptotes y = ± b a x.
+Standard Example (UGA Level) 27.1. Problem. Find the product of the perpendicular distances from
+any point P(x0, y0) on the hyperbola x2 a2 - y2 b2 = 1 to its two asymptotes bx - ay = 0 and bx + ay = 0.
+Solution. The distances are d1 = |bx0 - ay0|√ a2 + b2 and d2 = |bx0 + ay0|√ a2 + b2 . Multiplying:
+d1d2 = |b2x2 0 - a2y2 0| a2 + b2 = a2b2 a2 + b2
+(since b2x2 0 - a2y2 0 = a2b2 on the hyperbola), a constant independent of P!
+Challenging Example (UGB Bridge) 27.1. Problem. Prove that if a circle intersects the rectangular
+hyperbola xy = c2 at four points Pi(cti, c/ti) (i = 1, 2, 3, 4), then t1t2t3t4 = 1.
+Solution. Let the circle be x2 + y2 + 2gx + 2 f y + k = 0. Substitute x = ct, y = c/t and multiply by t2:
+c2t4 + 2gct3 + kt2 + 2 f ct + c2 = 0.
+The four parameters t1, t2, t3, t4 are the roots of this quartic. By Vieta’s product-of-roots formula:
+t1t2t3t4 = c2 c2 = 1.
+ISI Past-Year Pattern Master Problem 27.1 (ISI B.Stat/B.Math UGA Pattern — Confocal Ellipse & Hyperbola
+Are Orthogonal). Problem. Prove that the ellipse x2
+a2 + y2 b2 = 1 and the hyperbola x2 A2 - y2 B2 = 1 intersect
+orthogonally at every point of intersection whenever they are confocal (a2 - b2 = A2 + B2).
+Solution. Let (x0, y0) be a point of intersection. Subtracting the two equations:
+x2 0
+( 1
+a2 - 1 A2
+)
++ y2 0
+( 1
+b2 + 1 B2
+)
+= 0 =⇒ x2 0(A2 - a2) a2 A2 + y2 0(B2 + b2) b2B2 = 0.
+Since the conics are confocal, a2 - b2 = A2 + B2 =⇒ A2 - a2 = -(B2 + b2) ̸= 0. Canceling this
+non-zero factor gives
+x2 0
+a2 A2 = y2 0 b2B2 .
+Now the tangent slopes at (x0, y0) are m1 = - b2x0 a2y0 (ellipse) and m2 = B2x0 A2y0 (hyperbola). Their
+product is
+m1m2 = - b2B2x2 0 a2 A2y2 0 = -1,
+proving that confocal ellipses and hyperbolas always intersect at 90◦!
+ISI Past-Year Pattern Master Problem 27.2 (ISI B.Math UGB Pattern — Normal to xy = c2 Meeting the
+Curve Again). Problem. If the normal at P(ct1, c/t1) to the rectangular hyperbola xy = c2 meets the
+hyperbola again at Q(ct2, c/t2), prove that t3 1t2 = -1.
+Solution. The tangent at P(t1) has equation x t1 + yt1 = 2c, so its slope is - 1 t2 1 . Thus the normal at P has
+slope +t2 1. On the other hand, the chord PQ joining (ct1, c/t1) and (ct2, c/t2) has slope
+mPQ = c/t2 - c/t1 ct2 - ct1 = - 1 t1t2 .
+Equating the two slopes gives - 1 t1t2 = t2 1 =⇒ t3 1t2 = -1.
+UGB Proof 27.1 (Conjugate Eccentricities: 1 e2 1 + 1 e2 2 = 1). 1. For the standard hyperbola x2 a2 - y2 b2 = 1:
+e2 1 = 1 + b2 a2 = a2 + b2 a2 =⇒ 1 e2 1 = a2 a2 + b2 .
+2. For its conjugate y2
+b2 - x2 a2 = 1: e2 2 = 1 + a2 b2 = a2 + b2 b2 =⇒ 1 e2 2 = b2 a2 + b2 .
+3. Adding both reciprocals gives
+e2 1 + 1 e2 2 = a2 + b2 a2 + b2 = 1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 27.2 (Constant Triangle Area 2c2 on xy = c2). 1. The tangent to xy = c2 at P(ct, c/t) is
+x
+t + yt = 2c.
+2. Setting y = 0 gives the x-intercept A(2ct, 0); setting x = 0 gives the y-intercept B(0, 2c/t).
+3. Notice the midpoint of AB is
+( 2ct + 0
+2 , 0 + 2c/t 2 ) = (ct, c/t) = P!
+4. The area of right △OAB is 1 2 |(2ct)(2c/t)| = 2c2 (completely independent of t!).
+■
+UGB Proof 27.3 (Orthocentre of Inscribed Triangle on xy = c2 Lies on xy = c2 (ISI Classic)). 1. Let A(ct1, c/t1),
+B(ct2, c/t2), C(ct3, c/t3) be three distinct points on xy = c2.
+2. The slope of side BC is c/t3 - c/t2
+ct3 - ct2
+= - 1 t2t3 , so the altitude from A perpendicular to BC has
+slope +t2t3:
+y - c t1 = t2t3(x - ct1) =⇒ y - t2t3x = c t1 - ct1t2t3. (1)
+3. Symmetrically, the altitude from B perpendicular to CA is
+y - t1t3x = c t2 - ct1t2t3. (2)
+4. Subtracting (2) from (1) eliminates y and ct1t2t3:
+t3(t1 - t2)x = c
+( 1
+t1
+- 1 t2
+)
+= - c(t1 - t2) t1t2 =⇒ x = - c t1t2t3 (since t1 ̸= t2).
+5. Substituting x = - c t1t2t3 into (1) gives y = c t1 - ct1t2t3 - c t1 = -ct1t2t3.
+6. Multiplying x and y gives the coordinates of the orthocentre H:
+x · y =
+(
+- c t1t2t3
+)
+(-ct1t2t3) = c2.
+Thus the orthocentre H lies right on the hyperbola xy = c2 (with parameter tH = - 1 t1t2t3 )!
+■
+ISI Exam Trap 27.1 (Director Circle of a Hyperbola When a ≤ b). The director circle x2 + y2 = a2 - b2
+is real ONLY if a > b! If a < b, NO pair of perpendicular tangents exists! (If a = b, the rectangular
+hyperbola x2 - y2 = a2 has only the origin (0, 0) where the asymptotes meet at 90◦.)
+
+@@SECTION@@EXERCISE@@Quick Practice 27.1. 1. If e1 = 5 3 for a hyperbola, find the eccentricity e2 of its conjugate.
+(Answer: 1 e2 2 = 1 - 9 25 = 16 25 =⇒ e2 = 5 4 .)
+
+@@SECTION@@THEOREM@@27.2 Chapter 27 Graded Exercises & Complete Solutions
+Easy
+1. Find the foci, latus rectum, and director circle of x2
+25 - y2 9 = 1.
+2. Find the equation of the tangent to xy = 12 at the point (3, 4).
+Medium (ISI UGA Level)
+3. Find the angle between the asymptotes of the hyperbola x2
+a2 - y2 b2 = 1 in terms of its eccentricity e.
+4. Find the equation of the hyperbola passing through (3, 2) whose asymptotes are x + 2y = 0 and
+x - 2y = 0.
+Hard (ISI UGB Level)
+5. Prove that the portion of any tangent to x2
+a2 - y2 b2 = 1 intercepted between its two asymptotes is
+bisected at the point of contact, and bounds a triangle of constant area ab with the asymptotes.
+6. Four points P1, P2, P3, P4 on xy = c2 are concyclic. If P4 is the orthocentre of △P1P2P3, prove that
+t1t2t3t4 = 1 and t4 = - 1 t1t2t3 cannot simultaneously hold—wait: explain geometrically why this
+implies the circumcircle cannot pass through H unless △P1P2P3 is right-angled!
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 27 Exercises:
+1. a = 5, b = 3 =⇒ ae = √ 25 + 9 = √ 34, so Foci (± √ 34, 0); LR = 2b2 a = 18 5 ; Director circle
+x2 + y2 = 16.
+2. T = 0: 3y + 4x 2 = 12 =⇒ 4x + 3y = 24.
+3. Slopes of asymptotes are ± b a = ± √ e2 - 1, so θ = 2 arctan ( b a ) = 2 sec-1 e.
+4. A hyperbola differs from its pair of asymptotes only by a constant: (x + 2y)(x - 2y) = k =⇒
+x2 - 4y2 = k. Passing through (3, 2) gives k = 9 - 16 = -7, so 4y2 - x2 = 7.
+5. Tangent at P(a sec θ, b tan θ) is x a sec θ - y b tan θ = 1. Intersecting with y = b a x gives x1 =
+a
+sec θ-tan θ = a(sec θ + tan θ), y1 = b(sec θ + tan θ). Intersecting with y = - b a x gives x2 =
+a(sec θ - tan θ), y2 = -b(sec θ - tan θ). Midpoint is
+(
+x1+x2
+2 , y1+y2 2
+)
+= (a sec θ, b tan θ) = P, and
+Area = 1 2 |x1y2 - x2y1| = 1 2 · 2ab(sec2 θ - tan2 θ) = ab.
+6. If P4 = H is both the orthocentre of △P1P2P3 (t4 = - 1 t1t2t3 ) and a distinct fourth point on the
+circumcircle (t1t2t3t4 = 1), then multiplying gives 1 = t1t2t3t4 = -1, a contradiction! The only
+way H lies on the circumcircle is when H coincides with one of the vertices P1, P2, P3 (no fourth
+distinct point), which happens if and only if △P1P2P3 is right-angled!
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: b2 = a2(e2 - 1); |SP - S′ P| = 2a; Asymptotes y = ± b a x; Conjugate 1 e2 1 + 1 e2 2 = 1;
+Rectangular xy = c2: tangent x t + yt = 2c, triangle area = 2c2, orthocentre H lies on xy = c2.
+• UGB Habit: Director circle x2 + y2 = a2 - b2 exists only for a > b. On xy = c2, always use (ct, c/t) to
+turn geometry into pure rational algebra.

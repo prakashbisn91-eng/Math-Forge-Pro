@@ -1,0 +1,496 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 22 — Full Textbook Notes
+Chapter 22
+3D Mensuration: Surface Area, Volume,
+Frustum, and Composite Solids
+Priority: [SUPPLEMENTARY] Difficulty: Intermediate Study Time: 6 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Compute surface area and volume of cubes, cuboids, cylinders, cones, spheres,
+hemispheres, frustums, and composite solids; apply volume conservation and k2/k3 scaling.
+Mastery Requirement: Score ≥ 75% on Mastery Test and handle recast/composite problems cleanly.
+Higher Mathematics Connection: 3D optimization in Calculus (maximizing volume for fixed surface
+area) and solid geometry.
+
+@@SECTION@@THEOREM@@22.1 Chapter Introduction
+Stepping from 2D into 3D replaces perimeter with Surface Area (measured in square units, scaling
+as k2) and area with Volume (measured in cubic units, scaling as k3). Understanding how cylinders,
+cones, spheres, and frustums relate saves you from blind memorization and prepares you for calculus
+optimization problems.
+
+@@SECTION@@THEOREM@@22.2 Prerequisite Knowledge
+2D areas (Chapter 21), Pythagoras Theorem (Chapter 13), and cube roots (Chapter 4).
+
+@@SECTION@@THEOREM@@22.3 Conceptual Explanation
+22.3.1 Unified 3D Formulas
+Solid Curved / Lateral SA Total Surface Area Volume
+Cube (edge a) 4a2 6a2 a3
+Cuboid (l, b, h) 2(l + b)h 2(lb + bh + hl) lbh
+Cylinder (r, h) 2πrh 2πr(h + r) πr2h
+Cone (r, h, l =
+√
+r2 + h2) πrl πr(l + r) 1 3 πr2h
+Sphere (r) 4πr2 4πr2 4 3 πr3
+Hemisphere (r) 2πr2 3πr2 (solid) 2 3 πr3
+Frustum (R, r, h, l) π(R + r)l π(R + r)l + π(R2 + r2) 1 3 πh(R2 + Rr + r2)
+Table 22.1: Complete 3D Mensuration Reference Table (for Frustum, l =
+√
+h2 + (R - r)2).
+Key Principles: (1) Volume Conservation: When a metal solid is melted and recast, total volume
+stays constant. (2) Composite Surface Area: Add ONLY the exposed surfaces—never count hidden
+glued faces! (3) Units: 1 m3 = 1,000 L and 1 L = 1,000 cm3.
+
+@@SECTION@@THEOREM@@22.4 Visual Learning
+Cylinder: r2h
+Cone: 1 3 r2h
+Sphere: 4 3 r3
+Frustum of Cone
+Key 3D Solids: Cross-Sections and Volume Scaling
+Figure 22.1: Core 3D solids: Cylinder (πr2h), Cone ( 1 3 πr2h), Sphere ( 4 3 πr3), and Frustum of a Cone.
+
+@@SECTION@@THEOREM@@22.5 Formula and Rule Boxes
+Formula / Rule: Archimedes’ 1 : 2 : 3 Volume Ratio
+Vcone : Vhemisphere : Vcylinder = 1 3 πr3 : 2 3 πr3 : πr3 = 1 : 2 : 3
+Symbols: All three solids share radius r and height r.
+Why It Works: Follows directly from Cavalieri’s Principle comparing horizontal circular slices at every
+height y.
+When to Use: Instantly checks cone, sphere, and cylinder volume formulas against each other!
+Quick Example: A sphere of radius r fills exactly 2 3 of its bounding cylinder (h = 2r).
+
+@@SECTION@@EXAMPLE@@Example 22.1 (Easy — Cuboid Diagonal)
+Problem: Find the longest rod that fits inside a 6 m × 8 m × 24 m hall.
+Solution:
+√
+62 + 82 + 242 = √36 + 64 + 576 = √ 676 = 26 m.
+Method & Rule: 3D Pythagoras
+√
+l2 + b2 + h2. Watch Out / Alternative: Recognize 6-8-10, then 10-24-26!
+
+@@SECTION@@EXAMPLE@@Example 22.2 (Easy — Cone Slant Height & CSA)
+Problem: A cone has r = 5 cm, h = 12 cm. Find its CSA and volume.
+Solution: l =
+√
+52 + 122 = 13; CSA = π(5)(13) = 65π cm2; V = 1 3 π(25)(12) = 100π cm3.
+Method & Rule: Use l for surface area, h for volume! Watch Out / Alternative: Mixing up h and l is the most
+frequent cone error. Example 22.3 (Easy — Solid Hemisphere TSA)
+Problem: Find the total surface area of a solid hemisphere of radius 6 cm.
+Solution: 3πr2 = 3π(36) = 108π cm2.
+Method & Rule: Dome 2πr2 + flat circular base πr2. Watch Out / Alternative: Hollow open bowl would be
+2πr2 only. Example 22.4 (Easy — Recasting Spheres)
+Problem: How many lead balls of radius 1 cm can be made from a sphere of radius 4 cm?
+Solution: (4/1)3 = 64 balls.
+Method & Rule: Volume scales as r3. Watch Out / Alternative: No need to compute 4 3 π at all! Example
+22.5 (Easy — Frustum Volume)
+Problem: Find the volume of a frustum with R = 6, r = 3, h = 7.
+Solution: V = 1 3 π(7)(36 + 18 + 9) = 7π 3 (63) = 147π.
+Method & Rule: Frustum volume formula. Watch Out / Alternative: Notice R2 + Rr + r2 comes from R3 -r3 R-r !
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 22.6 (Moderate — Capsule Composite Solid)
+Problem: A cylinder (r = 3, h = 10) has hemispherical caps on BOTH ends. Find its total surface area
+and volume.
+Solution: Two hemispheres make one full sphere: T SA = 2π(3)(10) + 4π(9) = 96π; V = π(9)(10) +
+3 π(27) = 126π.
+Method & Rule: Add only exposed lateral cylinder + two domes. Watch Out / Alternative: Circular ends are
+glued inside, so omit 2πr2! Example 22.7 (Moderate — Cone Slice Ratio)
+Problem: A cone is sliced horizontally at 1 3 of its height from the apex. Find the ratio of the top cone’s
+volume to the bottom frustum’s volume.
+Solution: Top cone has scale 1 3 , so volume fraction ( 1 3 )3 = 1 27 . Frustum is 26 27 . Ratio = 1 : 26.
+Method & Rule: Cubic scaling of similar cones! Watch Out / Alternative: Instant 1-line solution. Example
+22.8 (Moderate — Adjacent Cuboid Faces)
+Problem: Three adjacent faces of a cuboid have areas 20, 24, 30 cm2. Find its volume.
+Solution: V =
+√
+(lb)(bh)(hl) = √20 × 24 × 30 = √14,400 = 120 cm3.
+Method & Rule: Multiply the three face areas and take √·. Watch Out / Alternative: Avoids solving for l, b, h
+individually. Example 22.9 (Moderate — Sector Rolled into Cone)
+Problem: A semicircular sheet of radius 10 cm is rolled into a cone. Find the cone’s base radius and
+height.
+Solution: Slant height l = 10. Base circumference = π(10) = 2πr =⇒ r = 5 cm. Height h =√
+102 - 52 = 5 √ 3 cm.
+Method & Rule: Sector radius becomes cone slant height l; arc becomes base circumference 2πr! Watch Out /
+Alternative: Classic visualization problem. Example 22.10 (Moderate — Water Displacement)
+Problem: A cylindrical beaker of radius 5 cm contains water. Dropping a solid sphere of radius 3 cm
+inside raises the water level by ∆h. Find ∆h.
+Solution: π(52)∆h = 4 3 π(33) =⇒ 25∆h = 36 =⇒ ∆h = 1.44 cm.
+Method & Rule: Displaced cylinder volume equals submerged sphere volume. Watch Out / Alternative: π
+cancels immediately.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 22.11 (Challenging — Painted Cube Slicing)
+Problem: A 5 × 5 × 5 painted cube is cut into 125 unit cubes. How many have 3, 2, 1, and 0 painted
+faces?
+Solution: 3 faces (corners): 8; 2 faces (edges): 12(3) = 36; 1 face (face centers): 6(9) = 54; 0 faces
+(interior): 33 = 27. Check: 8 + 36 + 54 + 27 = 125.
+Method & Rule: Decomposing a cube into corners, edges, faces, interior. Watch Out / Alternative: Classic ISI
+combinatorics/visualization puzzle! Example 22.12 (Challenging — Shortest Ant Path on Cuboid)
+Problem: Find the shortest surface path between opposite corners of a 2 × 3 × 6 cuboid.
+Solution: Unfold the 3 possible face pairs:
+√
+(2 + 3)2 + 62 = √ 61, √ (2 + 6)2 + 32 = √ 73, √ (3 + 6)2 + 22 =√
+85. Shortest is
+√
+61!
+Method & Rule: Unfolding 3D faces into a flat 2D net! Watch Out / Alternative: Always pair the TWO
+SMALLEST dimensions together (2 + 3) to minimize (a + b)2 + c2! Example 22.13 (Challenging — Sphere
+Inscribed in Cone)
+Problem: Find the radius of the largest sphere fitting inside a cone of radius 6 and height 8.
+Solution: The vertical axial cross-section is an isosceles triangle with sides 10, 10, 12 (area 48,
+semiperimeter 16). Inradius r = 48 16 = 3.
+Method & Rule: 2D axial cross-section reduces 3D to a triangle incircle! Watch Out / Alternative: Huge
+time-saver in 3D geometry. Example 22.14 (Challenging — Double Cone from Right Triangle)
+Problem: A 5–12–13 right triangle revolves around its hypotenuse 13. Find the volume of the resulting
+double cone.
+Solution: Common base radius is the altitude r = 5×12 13 = 60 13 . Total volume = 1 3 πr2(h1 + h2) =
+3 π
+( 60
+)2 (13) = 1200π 13 .
+Method & Rule: h1 + h2 = hypotenuse 13! Watch Out / Alternative: No need to compute h1 and h2
+separately! Example 22.15 (Challenging — Drilled Cube Surface Area)
+Problem: A cube of edge 8 has a cylindrical hole of radius 2 drilled straight through it. Find the new
+total surface area.
+Solution: Original 6(64) = 384; remove two circular holes -2π(4) = -8π; add inner cylindrical wall
++2π(2)(8) = +32π. Total = 384 + 24π.
+Method & Rule: Subtract removed faces, add newly exposed interior wall. Watch Out / Alternative: Drilling
+a hole actually INCREASES surface area!
+
+@@SECTION@@THEOREM@@22.7 Concept Connection
+3D Mensuration -→ Calculus Optimization (Class 12) -→ Volumes of Revolution
+∫
+πy2 dx (Class 12 /
+ISI).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Using height h in cone CSA πrl: Always compute slant height l =
+√
+r2 + h2 first.
+• Double-counting glued internal faces: When a cone sits on a cylinder, their shared circular
+base is INSIDE and excluded from surface area.
+
+@@SECTION@@THEOREM@@22.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: Cube/Cuboid/Cylinder/Cone/Sphere/Frustum formulas; 1 : 2 : 3 cone-hemisphere-
+cylinder ratio; volume conservation under recasting; k2 area vs. k3 volume scaling; 2D axial slicing.
+Chapter 22 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Find the surface area and volume of a cube of edge 5 cm.
+2. Find the space diagonal of a cube of edge 4 cm.
+3. Find the volume and total surface area of a cuboid 6 cm × 4 cm × 3 cm.
+4. Find the space diagonal of a cuboid 3 × 4 × 12.
+5. Find the curved surface area and volume of a cylinder of radius 4 cm and height 10 cm.
+6. Find the total surface area of the same cylinder (r = 4, h = 10).
+7. Find the slant height of a cone with radius 6 cm and height 8 cm.
+8. Find the curved surface area and volume of the cone (r = 6, h = 8, l = 10).
+9. Find the surface area and volume of a sphere of radius 3 cm.
+10. Find the curved and total surface area of a solid hemisphere of radius 5 cm.
+11. Find the volume of a hemisphere of radius 6 cm.
+12. Convert 2.5 m3 into litres.
+13. Convert 1 L into cm3.
+14. If a cube’s edge is tripled, by what factor does its volume increase?
+15. If a sphere’s radius is doubled, by what factor does its surface area increase?
+16. What is the ratio of the volume of a cone to a cylinder with the same base and height?
+17. Find the volume of a frustum of height 6 cm and radii 4 cm and 2 cm.
+18. Find the slant height of a frustum with height 4 cm and radii 5 cm and 2 cm.
+19. Find the edge of a cube whose volume is 343 cm3.
+20. Find the radius of a sphere whose surface area is 100π cm2.
+Level B — Concept Application (20 Questions)
+21. Three metal cubes of edges 3, 4, 5 cm are melted into a single cube. Find its edge.
+22. A solid metallic sphere of radius 6 cm is melted into small spheres of radius 2 cm. How many
+small spheres are formed?
+23. A cylinder of radius 5 cm and height 12 cm is topped by a hemisphere of the same radius. Find
+total volume and surface area.
+24. A cone of radius 3 cm and height 4 cm sits on a hemisphere of radius 3 cm. Find total surface
+area.
+25. A metallic cylinder of radius 4 cm and height 9 cm is recast into a cone of radius 6 cm. Find the
+cone’s height.
+26. A spherical shell has outer radius 5 cm and inner radius 3 cm. Find the volume of metal.
+27. Find the curved surface area of the frustum with h = 4, R = 5, r = 2 (l = 5).
+28. A rectangular tank 4 m × 3 m contains water to depth 1.5 m. A cube of edge 1 m is submerged.
+Find the rise in water level.
+29. Two cubes of volume 64 cm3 each are joined end to end. Find the surface area of the resulting
+cuboid.
+30. A sphere fits tightly inside a cylinder of height 2r and radius r. Find the ratio of their volumes.
+31. In the same cylinder-sphere pair, compare the curved surface area of the cylinder to the surface
+area of the sphere.
+32. A well of diameter 4 m is dug 14 m deep. The earth is spread over a 11 m × 8 m plot. Find the
+platform height (π ≈ 22 7 ).
+33. A paper rectangle 22 cm × 10 cm is rolled along its length to form a cylinder. Find its volume
+(π ≈ 22 7 ).
+34. A cone’s height is halved by a plane parallel to its base. Find the ratio of the small top cone’s
+volume to the bottom frustum’s volume.
+35. A cylindrical pipe has outer radius 5 cm, inner radius 4 cm, and length 20 cm. Find the volume of
+material.
+36. Find the longest rod that fits inside a room of size 10 m × 10 m × 5 m.
+37. The areas of three adjacent faces of a cuboid are 12, 15, 20 cm2. Find its volume.
+38. A bucket (frustum) has radii 15 cm, 5 cm and height 24 cm. Find its slant height and volume.
+39. A sphere and a cube have the same surface area. Which has the larger volume?
+40. Water flows through a pipe of radius 1 cm at 50 cm/s. How much volume flows in 1 minute?
+Level C — Moderate Problems (15 Questions)
+41. Derive the volume of a frustum V = 1 3 πh(R2 + Rr + r2) by subtracting the small top cone from
+the full cone.
+42. A right triangle with legs 3, 4 and hypotenuse 5 is revolved around its hypotenuse to form a
+double cone. Find its total volume and surface area.
+43. A sector of radius 10 cm and angle 216◦ is rolled into a cone. Find the cone’s base radius, height,
+and volume.
+44. A cube of side a is inscribed in a sphere. Find the ratio of the sphere’s volume to the cube’s
+volume.
+45. A cylinder is inscribed in a cube of side a, and a cone is inscribed in the cylinder. Find the ratio of
+volumes Cube : Cylinder : Cone.
+46. A solid cube of side 6 cm has a cylindrical hole of radius 2 cm drilled straight through from top to
+bottom. Find the new total surface area.
+47. A cone of height h is cut into 3 pieces of equal height by two horizontal planes. Find the ratio of
+their volumes from top to bottom.
+48. Find the surface area of a regular tetrahedron of edge a.
+49. Find the volume of a regular tetrahedron of edge a.
+50. A hemispherical bowl of internal radius 9 cm is full of liquid, which is poured into cylindrical
+bottles of radius 1.5 cm and height 4 cm. How many bottles are needed?
+51. An open-top box is made from a 12 × 12 square sheet by cutting x × x squares from each corner.
+Express its volume V (x) and find V (2).
+52. A sphere of radius R is cut by a plane at distance d from the center. Find the area of the circular
+cross-section.
+53. If the radius of a cylinder increases by 10% and its height decreases by 10%, find the percentage
+change in volume.
+54. Find the shortest path an ant can crawl on the surface of a 3 × 4 × 5 cuboid from one corner to
+the opposite corner.
+55. A solid metal cone of radius r and height h is melted into a sphere of radius r. Express h in terms
+of r.
+Level D — Challenging Problems (10 Questions)
+56. Prove using Cavalieri’s principle that a hemisphere of radius R has the same volume as a cylinder
+of radius R, height R with an inverted cone of radius R, height R removed.
+57. Find the radius of the largest sphere that can be inscribed inside a right circular cone of radius 3
+and height 4.
+58. A solid cube of side 10 cm is painted red on all faces and cut into 1,000 unit cubes. How many
+unit cubes have 3, 2, 1, and 0 painted faces?
+59. A conical vessel of radius 6 cm and height 8 cm is filled with water. A sphere is lowered until it is
+just submerged (tangent to cone sides and water surface). Find the sphere’s radius.
+60. Find the ratio of the volume of a regular octahedron of edge a to a regular tetrahedron of edge a.
+61. A cylinder of radius r and height h has fixed surface area S = 2πr2 + 2πrh. Show that for r and
+h maximizing volume, h = 2r (preview of AM–GM optimization).
+62. A sphere of radius R is inscribed in a regular tetrahedron of edge a. Find R in terms of a.
+63. A cylindrical glass of radius 3 cm is tilted by 45◦ until water just reaches the rim and exposes half
+the base? No: tilted until water reaches the rim and just touches the bottom edge. What fraction
+of water remains?
+64. Show that if a cone, hemisphere, and cylinder share the same radius r and height r, their volumes
+are in the exact ratio 1 : 2 : 3.
+65. Find the total length of all edges of a regular dodecahedron? No: Euler’s polyhedron formula
+V - E + F = 2 verified for a cube, tetrahedron, and square pyramid.
+Level E — Mathematical Reasoning (5 Questions)
+66. Why does volume scale as k3 while surface area scales as k2?
+67. Why does a solid hemisphere have total surface area 3πr2 rather than 2πr2?
+68. When a solid is melted and recast into a different shape, which quantity stays invariant and which
+changes?
+69. Why can you unfold a cylinder or cone flat onto a table without stretching, but NEVER a sphere?
+70. How does the formula V =
+∫
+A(x) dx in calculus unify every 3D volume formula in this chapter?
+Chapter 22: Answer Key & Detailed Solutions
+1. Ans: 150 cm2 and 125 cm3. 6a2 = 150, a3 = 125.
+2. Ans: 4
+√
+3 cm.
+√
+a2 + a2 + a2 = a √ 3.
+3. Ans: 72 cm3 and 108 cm2. V = 72; T SA =
+2(24 + 12 + 18) = 108.
+4. Ans: 13. √9 + 16 + 144 = 13.
+5. Ans: 80π cm2 and 160π cm3. 2πrh = 80π,
+πr2h = 160π.
+6. Ans: 112π cm2. 2πr(h + r) = 8π(14) = 112π.
+7. Ans: 10 cm. l =
+√
+62 + 82 = 10 cm.
+8. Ans: 60π cm2 and 96π cm3. πrl = 60π, 1 3 πr2h =
+96π.
+9. Ans: 36π cm2 and 36π cm3. 4πr2 = 36π, 4 3 πr3 =
+36π.
+10. Ans: 50π cm2 and 75π cm2. 2πr2 = 50π, 3πr2 =
+75π.
+11. Ans: 144π cm3. 2 3 π(216) = 144π.
+12. Ans: 2,500 L. 1 m3 = 1000 L.
+13. Ans: 1,000 cm3. Standard metric definition.
+14. Ans: 27 times. 33 = 27.
+15. Ans: 4 times. 22 = 4.
+16. Ans: 1 : 3. 1 3 πr2h : πr2h = 1 : 3.
+17. Ans: 56π cm3. 1 3 πh(R2 + Rr + r2) = 2π(16 + 8 +
+4) = 56π.
+18. Ans: 5 cm. l =
+√
+h2 + (R - r)2 = √16 + 9 =
+5 cm.
+19. Ans: 7 cm.
+3√ 343 = 7.
+20. Ans: 5 cm. 4πr2 = 100π =⇒ r = 5.
+21. Ans: 6 cm. 33 + 43 + 53 = 27 + 64 + 125 = 216 =
+63.
+22. Ans: 27. (6/2)3 = 27.
+23. Ans: V = 1150π 3 cm3, T SA = 195π cm2. V =
+300π + 250π 3 ; T SA = π(25) + 120π + 50π = 195π.
+24. Ans: 33π cm2. Cone CSA = π(3)(5) = 15π; hemi-
+sphere CSA = 18π; total = 33π.
+25. Ans: 12 cm. π(16)(9) = 1 3 π(36)h =⇒ h =
+12 cm.
+26. Ans: 392π 3 cm3. 4 3 π(125 - 27) = 392π 3 .
+27. Ans: 35π cm2. π(R + r)l = π(7)(5) = 35π.
+28. Ans: 1 12 m ≈ 8.33 cm. ∆h = 1 4×3 = 1 12 m.
+29. Ans: 160 cm2. Dimensions 8 × 4 × 4: 2(32 + 16 +
+32) = 160 cm2.
+30. Ans: 2 : 3. 4 3 πr3 : 2πr3 = 2 : 3 (Archimedes’
+
+@@SECTION@@THEOREM@@theorem!).
+31. Ans: Equal (1 : 1). Both equal 4πr2.
+32. Ans: 2 m. V = 22 7 (4)(14) = 176 m3; h =
+176/88 = 2 m.
+33. Ans: 385 cm3. 2πr = 22 =⇒ r = 3.5 cm;
+V = 22 7 (3.52)(10) = 385 cm3.
+34. Ans: 1 : 7. Top cone is (1/2)3 = 1/8 of total;
+frustum is 7/8.
+35. Ans: 180π cm3. π(25 - 16)(20) = 180π.
+36. Ans: 15 m. √100 + 100 + 25 = √ 225 = 15 m.
+37. Ans: 60 cm3. V = √ (lb)(bh)(hl) =√12 × 15 × 20 = 60.
+38. Ans: l = 26 cm, V = 2600π cm3. l =√
+242 + 102 = 26; V = 8π(225 + 75 + 25) =
+2600π.
+39. Ans: The sphere. For fixed surface area, the
+sphere maximizes enclosed volume (isoperimet-
+ric property).
+40. Ans: 3000π cm3 ≈ 9.42 L. π(12)(50)(60) =
+3000π cm3.
+41. Ans: Use similar triangles H H-h = R r . Factor
+R3 - r3 = (R - r)(R2 + Rr + r2) and substitute
+H = Rh R-r .
+42. Ans: V = 48π 5 , SA = 84π 5 . Common radius
+is altitude r = 12/5; V = 1 3 πr2(5) = 48π 5 ;
+SA = πr(3 + 4) = 84π 5 .
+43. Ans: r = 6, h = 8, V = 96π cm3. Arc =
+2π(10)(3/5) = 12π = 2πr =⇒ r = 6, slant
+10 =⇒ h = 8.
+44. Ans: π
+√
+2 . Diameter = a
+√
+3 =⇒ R = a
+√
+2 ;
+Vsphere/a3 = 4 3 π 3
+√
+8 = π
+√
+2 .
+45. Ans: 12 : 3π : π. a3 : π 4 a3 : π 12 a3 = 12 : 3π : π.
+46. Ans: 216 + 16π cm2. Original 216 minus 2 circu-
+lar holes (8π) plus inner cylindrical wall (24π)
+= 216 + 16π.
+47. Ans: 1 : 7 : 19. 13 : (23 - 13) : (33 - 23) = 1 : 7 :
+19.
+48. Ans:
+√
+3a2. 4 equilateral triangles of area
+√
+4 a2.
+49. Ans:
+√
+12 a3. Height h = a √ 2/3; V =
+( √
+4 a2
+)
+a
+√
+3 =
+√
+12 a3.
+50. Ans: 54 bottles.
+3 π(729)
+π(2.25)(4) = 486 9 = 54.
+51. Ans: x(12 - 2x)2; V (2) = 128. Base (12 - 2x) by
+(12 - 2x), height x; at x = 2, 2(82) = 128.
+52. Ans: π(R2 - d2). Cross-section radius is√
+R2 - d2.
+53. Ans: +8.9%. (1.1)2(0.9) = 1.089, an 8.9% in-
+crease.
+54. Ans:
+√
+74. Unfold faces:
+√
+(3 + 4)2 + 52 =√
+74 <
+√
+(3 + 5)2 + 42 = √ 80 <√
+(4 + 5)2 + 32 = √ 90.
+55. Ans: h = 4r. 1 3 πr2h = 4 3 πr3 =⇒ h = 4r.
+56. Ans: Equal cross-sectional areas π(R2 - y2). At
+height y, hemisphere slice has area π(R2 - y2),
+matching cylinder minus cone ring πR2 - πy2,
+giving πR3 - 1 3 πR3 = 2 3 πR3.
+57. Ans: 1.5. Vertical cross-section is a triangle of
+sides 5, 5, 6; inradius = ∆/s = 12/8 = 1.5.
+58. Ans: 8, 96, 384, 512. Corners 8; edges 12(8) = 96;
+faces 6(64) = 384; interior 83 = 512.
+59. Ans: 3 cm. Same cross-section as 10–10–12 trian-
+gle: r = ∆/s = 48/16 = 3 cm.
+60. Ans: 4 : 1. Octahedron is two square pyramids
+of height a/
+√
+2: V =
+√
+3 a3 = 4 ( √ 2 12 a3 ) .
+61. Ans: Apply 3-term AM–GM to πr2 + πrh + πrh.
+Product is proportional to r4h2 = (r2h)2, max-
+imized when πr2 = πrh =⇒ h = 2r? Wait:
+split 2πrh into πrh + πrh: equality at 2πr2 =
+πrh =⇒ h = 2r! Exact!
+62. Ans: R = a 2 √ 6 . V = 1 3 R · SA =⇒
+√
+12 a3 =
+3 R(
+√
+3a2) =⇒ R = a 2 √ 6 .
+63. Ans: 1 2 . By central symmetry of the cylinder,
+the diagonal plane bisects the cylinder’s volume
+exactly in half.
+64. Ans: 1 3 πr3 : 2 3 πr3 : πr3. Cancelling 1 3 πr3 yields
+1 : 2 : 3.
+65. Ans: Cube 8 - 12 + 6 = 2; Tet 4 - 6 + 4 = 2; Pyr
+5 - 8 + 5 = 2. Every convex polyhedron satisfies
+V - E + F = 2.
+66. Ans: Volume is 3D (L · W · H); surface area is 2D.
+This cube-square law explains why small droplets
+evaporate faster than large ones.
+67. Ans: Cutting a sphere exposes a flat circular base
+of area πr2. Curved dome (2πr2) + flat circular
+lid (πr2) = 3πr2.
+68. Ans: Volume is conserved; surface area changes.
+Matter is conserved (constant density), while
+shape redesign alters exposed surface.
+69. Ans: Zero vs positive Gaussian curvature. Cylin-
+ders and cones are ruled/developable surfaces;
+spheres curve in two directions simultaneously.
+70. Ans: Integrates cross-sectional area along the
+height. For a cone, A(x) = π(rx/h)2 integrates
+from 0 to h to give 1 3 πr2h.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the space diagonal, TSA, and volume of a 3 × 4 × 12 cuboid.
+2. A cone has radius 9 cm and height 12 cm. Find its CSA and volume.
+3. Three cubes of edges 6, 8, 10 cm are melted into one cube. Find its edge.
+4. Find the volume and CSA of a frustum with R = 8, r = 2, h = 8.
+5. A cone is cut horizontally at half its height. Find the volume ratio of top cone to bottom frustum.
+6. A 4 × 4 × 4 painted cube is cut into 64 unit cubes. How many have exactly 2 painted faces?
+7. Find the shortest surface path between opposite corners of a 1 × 2 × 3 cuboid.
+8. (Mixed Review, Ch. 21) Find the area of a triangle with sides 5, 12, 13.
+9. Find the radius of the largest sphere inscribed in a cone of radius 3 and height 4.
+10. Explain why a solid hemisphere’s TSA is 3πr2 rather than 2πr2.
+Mastery Key: (1) 13, 192, 144; (2) 135π, 324π; (3) 12 cm; (4) V = 224π, l = 10, CSA = 100π; (5) 1 : 7; (6) 24;
+(7)
+√
+18 = 3
+√
+2; (8) 30; (9) 1.5; (10) Adds the flat circular base πr2.
+MATHEMATICAL THINKING LAB
+Archimedes’ Tombstone: Archimedes was so proud of proving that a sphere fills exactly 2 3 of the
+volume AND 2 3 of the total surface area of its enclosing cylinder (4πr2 vs. 6πr2) that he requested a
+sphere-inside-a-cylinder be carved on his tombstone!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: This chapter is [SUPPLEMENTARY] for raw formula drills, but 2D axial
+slicing, unfolding nets, painted-cube counting, and AM–GM/calculus volume optimization appear
+directly in ISI UGA/UGB.

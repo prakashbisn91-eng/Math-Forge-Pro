@@ -1,0 +1,499 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 13 — Full Textbook Notes
+Chapter 13
+Triangles: Congruence, Similarity, and
+Pythagoras Theorem
+Priority: [ESSENTIAL] Difficulty: Intermediate Study Time: 10 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Apply triangle angle sum, exterior angle, triangle inequality, congruence
+(SSS/SAS/ASA/AAS/RHS), similarity (AA/SAS/SSS), Pythagoras Theorem, and special triangles.
+Mastery Requirement: Score ≥ 85% on Mastery Test and spot similar triangles rapidly.
+Higher Mathematics Connection: Direct engine of Trigonometry (Book 5), Coordinate Geometry
+(Book 4), and ISI Geometry.
+
+@@SECTION@@THEOREM@@13.1 Chapter Introduction
+The triangle is the fundamental rigid building block of geometry: every polygon decomposes into trian-
+gles, and trigonometry is born from similar right triangles. Master triangle similarity and Pythagoras
+here, and half of all higher geometry opens up immediately.
+
+@@SECTION@@THEOREM@@13.2 Prerequisite Knowledge
+Parallel line angle theorems (Chapter 12) and ratios/proportions (Chapter 3).
+
+@@SECTION@@THEOREM@@13.3 Conceptual Explanation
+13.3.1 Core Properties of Triangles
+• Angle Sum Property: ∠A + ∠B + ∠C = 180◦ (proved by drawing a line through A parallel to
+BC).
+• Exterior Angle Property: An exterior angle equals the sum of the two remote interior angles.
+• Triangle Inequality: For any sides a, b, c: a + b > c (equivalently |a - b| < c < a + b).
+• Side–Angle Order: Longer side lies opposite the larger angle; equal sides lie opposite equal
+angles (isosceles triangle).
+13.3.2 Congruence vs. Similarity
+• Congruent (∼=): Identical shape AND size. Valid tests: SSS, SAS, ASA, AAS, RHS (never SSA or
+AAA!).
+• Similar (∼): Identical shape, proportional sides ( AB DE = BC EF = CA F D = k). Valid tests: AA, SAS,
+SSS. Crucially, areas scale as k2: Area(△1) Area(△2) = k2.
+• Basic Proportionality (Thales) Theorem: A line DE ∥ BC divides AB and AC proportionally:
+AD
+DB = AE EC .
+13.3.3 Pythagoras Theorem and Special Right Triangles
+In any right triangle with legs a, b and hypotenuse c: a2 + b2 = c2 (and its converse!). Memorize these
+two special triangles:
+• 45◦–45◦–90◦: Side ratio 1 : 1 : √ 2.
+• 30◦–60◦–90◦: Side ratio 1 : √ 3 : 2.
+
+@@SECTION@@THEOREM@@13.4 Visual Learning
+a ka
+b
+kb
+Similar Triangles: Equal Angles, Scaled Sides
+b = 4
+a = 3
+c = 5
+a2 + b2 = c2 32 + 42 = 52
+Pythagoras Theorem in a Right Triangle
+Figure 13.1: Left: Similar triangles preserve angles while scaling every side by k. Right: The 3–4–5
+right triangle illustrating a2 + b2 = c2.
+
+@@SECTION@@THEOREM@@13.5 Formula and Rule Boxes
+Formula / Rule: Right-Triangle Altitude Geometric Mean
+BD2 = AD · DC, AB2 = AD · AC, BC 2 = DC · AC
+Symbols: In right △ABC (∠B = 90◦), BD ⊥ AC is the altitude to hypotenuse AC.
+Why It Works: △ADB ∼ △BDC ∼ △ABC by AA similarity.
+When to Use: Instantly proves Pythagoras (AB2 + BC2 = AC(AD + DC) = AC2) and solves altitude
+lengths!
+Quick Example: If AD = 4 and DC = 9, then BD = √4 × 9 = 6.
+Formula / Rule: Angle Bisector Theorem
+AB
+AC = BD DC
+Symbols: AD is the internal bisector of ∠A meeting BC at D.
+Why It Works: Draw a parallel to AD through C meeting BA extended at E, forming isosceles
+△ACE (AE = AC), then apply Thales’ theorem.
+When to Use: Finding segments cut by angle bisectors in ISI geometry.
+Quick Example: If AB = 6, AC = 9, BD = 4, then DC = 9×4 6 = 6.
+
+@@SECTION@@EXAMPLE@@Example 13.1 (Easy — Exterior Angle)
+Problem: In △ABC, ∠A = 47◦ and ∠B = 68◦. Find the exterior angle at C.
+Solution: Exterior angle = 47◦ + 68◦ = 115◦.
+Method & Rule: Exterior angle equals sum of remote interiors. Watch Out / Alternative: Faster than finding
+∠C = 65◦ then subtracting from 180◦. Example 13.2 (Easy — Pythagoras)
+Problem: Find the missing leg of a right triangle with hypotenuse 25 and one leg 7.
+Solution: b =
+√
+252 - 72 = √625 - 49 = √ 576 = 24.
+Method & Rule: Pythagoras (7–24–25 triple). Watch Out / Alternative: Learn triples (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25).
+
+@@SECTION@@EXAMPLE@@Example 13.3 (Easy — Special Triangle)
+Problem: In a 30◦–60◦–90◦ triangle, the side opposite 60◦ is 6 √ 3. Find the other two sides.
+Solution: Ratio 1 :
+√
+3 : 2 gives opposite 30◦ = 6, hypotenuse = 12.
+Method & Rule: Special triangle ratio. Watch Out / Alternative: Always match 1 to 30◦, √ 3 to 60◦, 2 to 90◦.
+
+@@SECTION@@EXAMPLE@@Example 13.4 (Easy — Triangle Inequality)
+Problem: Two sides are 8 and 13. Find the range for the third side c.
+Solution: 13 - 8 < c < 13 + 8 =⇒ 5 < c < 21.
+Method & Rule: Triangle inequality |a - b| < c < a + b. Watch Out / Alternative: Strict inequalities: c = 5 or
+c = 21 collapses into a flat line! Example 13.5 (Easy — Similar Area Ratio)
+Problem: Two similar triangles have sides in ratio 3 : 7. If the smaller has area 18 cm2, find the larger’s
+area.
+Solution: Area ratio = 9 : 49, so larger area = 18 × 49 9 = 98 cm2.
+Method & Rule: Area scales as k2. Watch Out / Alternative: Never scale area linearly by k!
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 13.6 (Moderate — Thales Theorem)
+Problem: In △ABC, DE ∥ BC with AD = 3, DB = 5, BC = 16. Find DE.
+Solution: △ADE ∼ △ABC with scale AD AB = 3 8 , so DE = 3 8 (16) = 6.
+Method & Rule: AA similarity. Watch Out / Alternative: Common trap: using 3 5 instead of 3 3+5 for the parallel
+bases! Example 13.7 (Moderate — Altitude to Hypotenuse)
+Problem: In right △ABC (∠B = 90◦), legs are 6 and 8. Find the altitude BD to hypotenuse AC.
+Solution: Hypotenuse AC = 10. Area = 1 2 (6)(8) = 1 2 (10)(BD) =⇒ BD = 4.8.
+Method & Rule: Double-counting area. Watch Out / Alternative: Cleanest way to find the altitude of any
+right triangle. Example 13.8 (Moderate — Incenter Angle)
+Problem: In △ABC, bisectors of ∠B and ∠C meet at I. Prove ∠BIC = 90◦ + ∠A 2 .
+Solution: ∠BIC = 180◦ - B+C 2 = 180◦ - 180◦-A 2 = 90◦ + A 2 .
+Method & Rule: Angle sum in △BIC and △ABC. Watch Out / Alternative: Always an obtuse angle!
+
+@@SECTION@@EXAMPLE@@Example 13.9 (Moderate — Equal Area Cut)
+Problem: In △ABC, DE ∥ BC splits the triangle into two equal areas. Find AD : DB.
+Solution: Area(△ADE) Area(△ABC) = 1 2 =⇒ AD AB = 1√ 2 =⇒ AD DB = 1√ 2-1 = √ 2 + 1.
+Method & Rule: Square root of area ratio. Watch Out / Alternative: Notice the question asks for AD : DB,
+not AD : AB! Example 13.10 (Moderate — Classifying Triangles)
+Problem: Classify the triangle with sides 9, 12, 16.
+Solution: 92 + 122 = 225 < 256 = 162, so the angle opposite 16 is obtuse (obtuse triangle).
+Method & Rule: Pythagorean inequality: a2 + b2 < c2 =⇒ obtuse. Watch Out / Alternative: Always
+compare the sum of squares of the two SHORTER sides against the longest side.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 13.11 (Challenging — Crossed Ladders)
+Problem: Two vertical poles of heights a and b have wires joining each top to the other’s base. Prove
+the crossing height h satisfies 1 h = 1 a + 1 b .
+Solution: Let the crossing divide the ground distance d into x and y (x + y = d). By similar triangles,
+h
+a = y d and h b = x d . Adding gives h a + h b = x+y d = 1 =⇒ 1 h = 1 a + 1 b .
+Method & Rule: Adding two similarity ratios! Watch Out / Alternative: Remarkably, h does NOT depend on
+how far apart the poles are! Example 13.12 (Challenging — Viviani’s Theorem)
+Problem: Prove that for any point P inside equilateral △ABC, the sum of perpendicular distances
+d1 + d2 + d3 to the three sides equals the altitude h.
+Solution: Connect P to A, B, C: Area(△ABC) = 1 2 a(d1 + d2 + d3) = 1 2 ah =⇒ d1 + d2 + d3 = h.
+Method & Rule: Area decomposition. Watch Out / Alternative: One of the prettiest proofs in Euclidean
+geometry. Example 13.13 (Challenging — Right Triangle Altitude Identity)
+Problem: In a right triangle with legs a, b and altitude h to the hypotenuse, prove 1 h2 = 1 a2 + 1 b2 .
+Solution: Since ch = ab, 1 h2 = c2 a2b2 = a2+b2 a2b2 = 1 a2 + 1 b2 .
+Method & Rule: Pythagoras + area identity ch = ab. Watch Out / Alternative: Classic ISI short-proof staple.
+
+@@SECTION@@EXAMPLE@@Example 13.14 (Challenging — Golden Triangle)
+Problem: In isosceles △ABC (AB = AC) with ∠A = 36◦, the bisector of ∠B meets AC at D. Find
+AB/BC.
+Solution: Base angles are 72◦, so ∠DBC = 36◦ and △BCD ∼ △ABC (AA). Also △ABD and △BCD
+are isosceles, so AD = BD = BC = 1. Let AB = x: x 1 = 1 x-1 =⇒ x2 - x - 1 = 0 =⇒ x = 1+
+√
+2 .
+Method & Rule: Similarity + quadratic equation. Watch Out / Alternative: Directly yields sin 18◦ =
+√
+5-1
+4 in
+Trigonometry! Example 13.15 (Challenging — Counting Integer Triangles)
+Problem: How many non-congruent integer-sided triangles have perimeter 15?
+Solution: Longest side c ≤ 7 (since a+b > c =⇒ 2c < 15) and c ≥ 5: c = 7 → (7, 7, 1), (7, 6, 2), (7, 5, 3), (7, 4, 4);
+c = 6 → (6, 6, 3), (6, 5, 4); c = 5 → (5, 5, 5). Total: 7 triangles.
+Method & Rule: Systematic casework on longest side c. Watch Out / Alternative: Triangle inequality cuts off
+c ≥ 8 immediately.
+
+@@SECTION@@THEOREM@@13.7 Concept Connection
+Triangles & Similarity -→ Trigonometry (Ch. 19) -→ Distance Formula (Ch. 16) -→ Olympiad & ISI
+Synthetic Geometry.
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Using SSA for congruence: Two different triangles can share two sides and a non-included
+angle.
+• Misaligning corresponding vertices: Writing △ABC ∼ △DEF when ∠A = ∠E ruins every
+side ratio! Always match vertices in equal-angle order.
+• Applying Pythagoras to non-right triangles: Always verify the 90◦ angle first.
+
+@@SECTION@@THEOREM@@13.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Theorems: Angle sum 180◦; Triangle Inequality |a - b| < c < a + b; Congruence
+(SSS/SAS/ASA/AAS/RHS); Similarity (AA/SAS/SSS, area ∝ k2); Thales’ BPT; Angle Bisector Theo-
+rem; Pythagoras a2 + b2 = c2; Special 30◦-60◦-90◦ and 45◦-45◦-90◦ triangles.
+Chapter 13 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Two angles of a triangle are 48◦ and 67◦. Find the third angle.
+2. Can a triangle have side lengths 4, 5, 10?
+3. Can a triangle have side lengths 6, 8, 10? What kind of triangle is it?
+4. Find the exterior angle of a triangle whose remote interior angles are 52◦ and 63◦.
+5. In an isosceles triangle, the vertex angle is 40◦. Find each base angle.
+6. Find each interior angle of an equilateral triangle.
+7. Find the hypotenuse of a right triangle with legs 5 cm and 12 cm.
+8. Find the missing leg of a right triangle with hypotenuse 17 cm and one leg 8 cm.
+9. In a 45◦–45◦–90◦ triangle with leg 6, find the hypotenuse.
+10. In a 30◦–60◦–90◦ triangle with hypotenuse 10, find the two legs.
+11. List the five triangle congruence criteria.
+12. List the three triangle similarity criteria.
+13. If △ABC ∼ △DEF with AB = 6, DE = 9, BC = 8, find EF .
+14. If two similar triangles have side ratio 2 : 5, find the ratio of their areas.
+15. Find the altitude of an equilateral triangle of side 8 cm.
+16. Which side is longest in △ABC with ∠A = 50◦, ∠B = 75◦?
+17. A ladder 10 m long reaches a window 8 m high. How far is its foot from the wall?
+18. Find the diagonal of a square of side 7 cm.
+19. If the angles of a triangle are in ratio 2 : 3 : 4, find them.
+20. Is SSA a valid congruence criterion?
+Level B — Concept Application (20 Questions)
+21. In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 4, DB = 6, AE = 6, find EC.
+22. In the same figure (DE ∥ BC), if AD = 4, DB = 6, BC = 15, find DE.
+23. A 1.8 m person casts a 2.4 m shadow. Simultaneously a tree casts a 16 m shadow. Find the tree’s
+height.
+24. In right △ABC (∠B = 90◦), altitude BD ⊥ AC divides AC into AD = 4, DC = 9. Find BD.
+25. Using the previous figure, find AB and BC.
+26. Two sides of a triangle are 7 and 11. What is the range of possible integer lengths for the third
+side?
+27. Prove that the line segment joining the midpoints of two sides of a triangle is parallel to the third
+side and half its length.
+28. In △ABC, AD bisects ∠A. If AB = 6, AC = 9, BD = 4, find DC.
+29. The areas of two similar triangles are 36 cm2 and 81 cm2. If a side of the first is 8 cm, find the
+corresponding side of the second.
+30. Classify the triangle with sides 7, 8, 11 as acute, right, or obtuse.
+31. Classify the triangle with sides 8, 9, 11.
+32. In △ABC, the interior angle bisectors of ∠B and ∠C meet at I. If ∠A = 70◦, find ∠BIC.
+33. In a right triangle, the median to the hypotenuse has length 6.5 cm. Find the hypotenuse.
+34. Find the perimeter of a right triangle whose legs are 9 cm and 40 cm.
+35. A rectangle has sides 6 cm and 8 cm. Find the distance from one vertex to the opposite diagonal.
+36. In isosceles △ABC (AB = AC = 13, BC = 10), find the altitude to BC.
+37. If the centroid G divides median AD = 18 cm, find AG and GD.
+38. In △ABC, ∠A = 90◦, AB = 6, AC = 8. Find the circumradius R.
+39. Find the inradius r of the 6–8–10 right triangle.
+40. If a, b, c are sides of a triangle, show that a + b > c implies |a - b| < c.
+Level C — Moderate Problems (15 Questions)
+41. Prove Pythagoras’ Theorem using similar right triangles formed by dropping the altitude to the
+hypotenuse.
+42. In △ABC, AB = 13, BC = 14, CA = 15. Find the altitude to BC.
+43. Using Apollonius’ Theorem, find the length of the median to side BC in △ABC with AB =
+6, AC = 8, BC = 10.
+44. A square is inscribed in a right triangle with legs 6 and 12 so that one vertex coincides with the
+right angle. Find the square’s side.
+45. Two poles of heights 6 m and 12 m stand 15 m apart. Wires join each top to the other’s base. Find
+the height of their intersection.
+46. Prove that the sum of the three altitudes of a triangle is strictly less than its perimeter.
+47. In △ABC, ∠B = 60◦, AB = 6, BC = 10. Find AC.
+48. Prove that the medians of a triangle divide it into 6 smaller triangles of equal area.
+49. How many non-congruent triangles with integer sides have perimeter 12?
+50. In △ABC, D is on BC with BD : DC = 2 : 3. If Area(△ABC) = 45, find Area(△ABD).
+51. Prove that in an equilateral triangle, the sum of perpendicular distances from any interior point
+P to the three sides equals the altitude h (Viviani’s Theorem).
+52. If the sides of a right triangle are in AP, prove they are in the ratio 3 : 4 : 5.
+53. In △ABC, DE ∥ BC cuts the triangle into two parts of equal area. Find the ratio AD : AB.
+54. Prove that the exterior angle bisectors of ∠B and ∠C meet at angle 90◦ - ∠A 2 .
+55. Find the length of the internal angle bisector AD of ∠A = 90◦ in a right triangle with legs
+b = 3, c = 4.
+Level D — Challenging Problems (10 Questions)
+56. Prove that in any triangle, the sum of the three medians lies between 3 4 P and P (where P is the
+perimeter).
+57. In △ABC, M is the midpoint of BC and N is the midpoint of AM . Line BN meets AC at P .
+Find AP : P C.
+58. Prove Ceva’s Theorem for a triangle using area ratios.
+59. Find all integer-sided right triangles whose perimeter equals their area.
+60. In an isosceles right triangle with legs 1, P is an interior point with P A = 1, P B =
+√
+2... Instead:
+P is inside equilateral △ABC with P A = 3, P B = 4, P C = 5. Find ∠AP B.
+61. Prove that the perpendicular bisectors of the three sides of any triangle are concurrent (at the
+circumcenter).
+62. Prove that the three altitudes of any triangle are concurrent (at the orthocenter).
+63. In △ABC, AB = AC and ∠A = 36◦. Bisector of ∠B meets AC at D. Prove AB BC = 1+
+√
+2 (the
+Golden Ratio).
+64. In right △ABC (∠C = 90◦), prove 1 h2 = 1 a2 + 1 b2 where h is the altitude to hypotenuse c.
+65. A point D lies on side BC of △ABC such that ∠BAD = ∠C. Prove AB2 = BD · BC.
+Level E — Mathematical Reasoning (5 Questions)
+66. Why does the proof of the angle sum property (180◦) of a triangle require the parallel postulate?
+67. Why is AAA a similarity criterion but NOT a congruence criterion?
+68. What is the difference between Pythagoras’ Theorem and its converse?
+69. Why does the centroid always lie strictly inside a triangle, whereas the circumcenter and ortho-
+center can lie outside?
+70. Why does every Pythagorean triple (a, b, c) remain a right triangle when scaled to (ka, kb, kc)?
+Chapter 13: Answer Key & Detailed Solutions
+1. Ans: 65◦. 180 - (48 + 67) = 65◦.
+2. Ans: No. Violates triangle inequality: 4 + 5 =
+9 < 10.
+3. Ans: Yes, right-angled. 62 + 82 = 100 = 102.
+4. Ans: 115◦. Exterior angle equals sum of remote
+interiors: 52 + 63 = 115◦.
+5. Ans: 70◦. (180 - 40)/2 = 70◦.
+6. Ans: 60◦. 180◦/3 = 60◦.
+7. Ans: 13 cm. √25 + 144 = 13.
+8. Ans: 15 cm. √289 - 64 = √ 225 = 15.
+9. Ans: 6
+√
+2. Side ratio 1 : 1 :
+√
+2.
+10. Ans: 5 and 5
+√
+3. Side ratio 1 :
+√
+3 : 2.
+11. Ans: SSS, SAS, ASA, AAS, RHS. Standard Eu-
+clidean congruence tests.
+12. Ans: AA (AAA), SAS, SSS. Similarity preserves
+angles and side ratios.
+13. Ans: 12. 6 9 = 8 EF =⇒ EF = 12.
+14. Ans: 4 : 25. Area scales as the square of side
+ratio.
+15. Ans: 4
+√
+3 cm. h =
+√
+2 a = 4
+√
+3.
+16. Ans: AC. ∠C = 55◦; largest angle is ∠B, oppo-
+site side AC.
+17. Ans: 6 m.
+√
+102 - 82 = 6 m.
+18. Ans: 7
+√
+2 cm.
+√
+72 + 72 = 7 √ 2.
+19. Ans: 40◦, 60◦, 80◦. 9k = 180 =⇒ k = 20◦.
+20. Ans: No (ambiguous case). Two non-congruent
+triangles can share two sides and a non-included
+angle.
+21. Ans: 9. Basic Proportionality Theorem (Thales):
+6 = 6 EC =⇒ EC = 9.
+22. Ans: 6. △ADE ∼ △ABC with scale 4 10 = 2 5 ;
+DE = 2 5 (15) = 6.
+23. Ans: 12 m. h 16 = 1.8 2.4 = 3 4 =⇒ h = 12 m.
+24. Ans: 6. △ABD ∼ △BCD =⇒ BD2 =
+AD · DC = 36 =⇒ BD = 6.
+25. Ans: AB = 2
+√
+13, BC = 3
+√
+13. AB =√
+4 · 13 = 2
+√
+13, BC =
+√
+9 · 13 = 3
+√
+13.
+26. Ans: 5 to 17 inclusive (13 values). 11 - 7 < c <
+11 + 7 =⇒ 4 < c < 18.
+27. Ans: SAS similarity with ratio 1 : 2. △ADE ∼
+△ABC with scale 1 2 .
+28. Ans: 6. Angle Bisector Theorem: AB AC = BD DC =⇒ 6
+9 = 4 DC =⇒ DC = 6.
+29. Ans: 12 cm. Side ratio =
+√
+36/81 = 2/3 =⇒
+8 × 3/2 = 12 cm.
+30. Ans: Obtuse. 72 + 82 = 113 < 121 = 112.
+31. Ans: Acute. 82 + 92 = 145 > 121 = 112.
+32. Ans: 125◦. ∠BIC = 90◦ + ∠A 2 = 90 + 35 = 125◦.
+33. Ans: 13 cm. The midpoint of the hypotenuse
+is the circumcenter, so hypotenuse = 2 × 6.5 =
+13 cm.
+34. Ans: 90 cm. Hypotenuse = √81 + 1600 = 41;
+perimeter = 9 + 40 + 41 = 90 cm.
+35. Ans: 4.8 cm. Area of half-rectangle = 24 =
+2 (10)h =⇒ h = 4.8 cm.
+36. Ans: 12. Altitude bisects BC into 5 and 5;
+h =
+√
+132 - 52 = 12.
+37. Ans: AG = 12 cm, GD = 6 cm. Centroid di-
+vides every median in ratio 2 : 1.
+38. Ans: 5. Hypotenuse BC = 10; R = BC/2 = 5.
+39. Ans: 2. r = a+b-c 2 = 6+8-10 2 = 2.
+40. Ans: Rearrange c + b > a and c + a > b. Both
+a - b < c and b - a < c hold, so |a - b| < c.
+41. Ans: a2 +b2 = c(p+q) = c2. a2 = cp and b2 = cq;
+add them to get a2 + b2 = c(p + q) = c2.
+42. Ans: 12. Let foot split BC into x and 14 - x:
+132 - x2 = 152 - (14 - x)2 =⇒ x = 5 =⇒ h =
+12.
+43. Ans: 5. AB2 + AC 2 = 2(m2 a + (BC/2)2) =⇒
+100 = 2(m2 a + 25) =⇒ ma = 5.
+44. Ans: 4. Similar triangles: 12-s s = 12 6 = 2 =⇒
+3s = 12 =⇒ s = 4.
+45. Ans: 4 m. Harmonic property: 1 h = 1 6 + 1 12 = 1
+4 =⇒ h = 4 m.
+46. Ans: ha < b, hb < c, hc < a. Each altitude is
+the shortest distance from vertex to opposite side,
+so strictly shorter than an adjacent side; add all
+three.
+47. Ans: 2
+√
+19. Drop altitude from A: foot is 3
+from B, height 3
+√
+3, remaining base 7; AC =√27 + 49 = √ 76 = 2 √ 19.
+48. Ans: Equal bases and shared altitudes. Each me-
+dian bisects area; using AG : GD = 2 : 1 shows
+all 6 regions have area ∆/6.
+49. Ans: 3 triangles. Longest side c < 6 and c ≥ 4:
+(5, 5, 2), (5, 4, 3), (4, 4, 4).
+50. Ans: 18. Same altitude from A, so area ratio
+equals base ratio: 2 5 (45) = 18.
+51. Ans: Sum of 3 sub-triangle areas = 1 2 ah. 1 2 a(d1 +
+d2 + d3) = 1 2 ah =⇒ d1 + d2 + d3 = h.
+52. Ans: (a - d)2 + a2 = (a + d)2 =⇒ a = 4d. Sides
+are 3d, 4d, 5d.
+53. Ans: 1 :
+√
+2. Area ratio = (AD/AB)2 = 1/2 =⇒
+AD/AB = 1/
+√
+2.
+54. Ans: Sum of half exterior angles is 90◦ + A 2 .
+180◦ - (180-B)+(180-C) 2 = B+C 2 = 90◦ - A 2 .
+55. Ans: 12
+√
+7 . Area sum: 1 2 (3)d sin 45◦ +
+2 (4)d sin 45◦ = 6 =⇒ d = 12
+√
+7 .
+56. Ans: 3 4 P < ma + mb + mc < P . Upper bound
+via parallelogram completion (2ma < b + c);
+lower bound via triangle inequality at centroid G
+( 2 3 ma + 2 3 mb > c).
+57. Ans: 1 : 2. Draw M Q ∥ BP (Q on AC): Q is
+midpoint of P C and P is midpoint of AQ, so
+AP = P Q = QC.
+58. Ans: BD DC · CE EA · AF F B = 1. Each ratio equals the
+ratio of areas of two triangles sharing a cevian;
+the three area ratios telescope to 1.
+59. Ans: (5, 12, 13) and (6, 8, 10). Substitute c =√
+a2 + b2 into a + b + c = 1 2 ab: (a - 4)(b - 4) =
+8 =⇒ (5, 12) and (6, 8).
+60. Ans: 150◦. Rotate △AP C by 60◦ around A
+to △AP ′B: △AP P ′ is equilateral (3, 3, 3) and
+△P ′P B is 3–4–5 right, so ∠AP B = 60◦ + 90◦ =
+150◦.
+61. Ans: Equidistance transitivity. Intersection O of
+two bisectors satisfies OA = OB and OB = OC,
+hence OA = OC, so O lies on the third bisector.
+62. Ans: Draw parallels through vertices. Parallels
+through A, B, C form a larger triangle △A′B′C ′
+whose perpendicular bisectors are the altitudes
+of △ABC.
+63. Ans: ϕ = 1+
+√
+2 . △BCD ∼ △ABC gives x
+1 = 1 x-1 =⇒ x2 - x - 1 = 0.
+64. Ans: Use ch = ab and c2 = a2 + b2. 1 h2 = c2 a2 b2 =
+a2 +b2
+a2 b2 = 1 a2 + 1 b2 .
+65. Ans: △ABD ∼ △CBA. By AA similarity (∠B
+shared, ∠BAD = ∠C), AB BC = BD AB .
+66. Ans: Uses alternate interior angles. Drawing a
+line through vertex A parallel to BC invokes Eu-
+clidean parallelism; on a sphere, triangle angle
+sums exceed 180◦.
+67. Ans: Angles fix shape, not scale. Equilateral tri-
+angles of side 2 and side 10 have identical 60◦
+angles but different sizes.
+68. Ans: Direction of implication. Theorem: right
+angle =⇒ a2 + b2 = c2; Converse: a2 + b2 =
+c2 =⇒ right angle.
+69. Ans: Centroid is the average of vertices. In an ob-
+tuse triangle, circumcenter and orthocenter fall
+outside; the center of mass (centroid) is always
+an interior convex combination.
+70. Ans: Similarity preserves right angles. (ka)2 +
+(kb)2 = k2(a2 + b2) = (kc)2.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. In △ABC, DE ∥ BC, AD = 5, DB = 10, BC = 18. Find DE.
+2. In right △ABC (∠B = 90◦), altitude BD ⊥ AC has AD = 3, DC = 12. Find BD and AB.
+3. Find the altitude and area of an equilateral triangle of side 10 cm.
+4. Two similar triangles have areas 25 and 64. Find the ratio of their perimeters.
+5. In △ABC, AD bisects ∠A with AB = 8, AC = 12, BC = 15. Find BD.
+6. Classify the triangle with sides 6, 9, 11.
+7. Two poles of heights 10 m and 15 m have crossed wires from each top to the other’s base. Find
+the crossing height.
+8. (Mixed Review, Ch. 12) Find the angle whose supplement is 3 times its complement.
+9. How many non-congruent integer-sided triangles have perimeter 11?
+10. Prove Pythagoras’ Theorem using similar triangles formed by the altitude to the hypotenuse.
+Mastery Key: (1) 6; (2) BD = 6, AB = 3
+√
+5; (3) 5
+√
+3, 25
+√
+3; (4) 5 : 8; (5) 6; (6) Acute (36 + 81 = 117 < 121?
+Wait: 117 < 121 =⇒ Obtuse!); (7) 6 m; (8) 45◦; (9) 4 triangles (5, 5, 1), (5, 4, 2), (5, 3, 3), (4, 4, 3); (10)
+a2 = cp, b2 = cq =⇒ a2 + b2 = c2.
+MATHEMATICAL THINKING LAB
+Triangle Rigidity: Push on a square made of 4 sticks pinned at the corners and it collapses into a flat
+rhombus. Push on a triangle made of 3 sticks and it refuses to move! Why? SSS Congruence: three
+side lengths lock every angle rigidly—which is why bridges, cranes, and Eiffel Tower trusses are built
+from triangles!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Similar triangles, angle bisector ratios, area-ratio tricks, and triangle-
+inequality counting are the absolute core of ISI geometry. Almost every Olympiad/ISI geometry proof
+reduces to finding one hidden pair of similar triangles.

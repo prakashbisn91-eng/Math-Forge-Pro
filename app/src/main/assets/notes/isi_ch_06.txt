@@ -1,0 +1,347 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 06 — Full Textbook Notes
+CHAPTER 6
+Quadratic Equations & Expressions
+Standard Form, Discriminant, Vieta’s Formulas, Common Roots, Sign Definiteness & Location of Roots
+3 Vector Diagrams • 9-Part Sequence • 6 Must-Do UGB Proofs • 2 ISI Master Problems
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Quadratic expressions f (x) = ax2 + bx + c (a ̸= 0) appear across every branch of ISI mathematics:
+function ranges, discriminant proofs of inequalities, coordinate geometry tangency, and parameter-
+based location-of-roots problems.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. From Phase 1: You will directly rely on the real number
+order axioms and wavy-curve inequalities (Chapter 02), proof by contradiction and parity analysis
+(Chapter 02), and domain/range techniques (Chapter 04).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: In UGA, location-of-roots and parameter-range problems are best solved by
+sketching the parabola and checking the three geometric conditions (∆, vertex - b 2a , and endpoint sign
+a · f (k)) rather than memorizing tables. In UGB, always test the boundary case a = 0 when the leading
+coefficient contains a parameter, and always verify a1b2 ̸= a2b1 when invoking the common-root
+determinant.
+
+@@SECTION@@THEOREM@@Theorem 6.1 (Quadratic Formula, Vieta & Common Roots). For ax2 + bx + c = 0 (a ̸= 0) with discrimi-
+nant ∆ = b2 - 4ac and roots α, β:
+1. Roots & Nature (a, b, c ∈ R):
+x = -b ±
+√
+∆
+2a .
+∆ > 0 (2 distinct real), ∆ = 0 (equal real), ∆ < 0 (complex conjugates p ± iq). For a, b, c ∈ Q: ∆ is
+a rational square ⇐⇒ rational roots; otherwise irrational conjugate surds p ± √q.
+2. Vieta’s Formulas:
+α + β = - b a, αβ = c a, |α - β| =
+√
+∆
+|a| .
+3. Transformations: Equation with roots -α, -β (x ↦→ -x); 1 α , 1 β (x ↦→ 1 x ); α + k, β + k (x ↦→ x - k);
+kα, kβ (x ↦→ x k ).
+4. Common Roots of a1x2 + b1x + c1 = 0 and a2x2 + b2x + c2 = 0 (a1, a2 ̸= 0):
+• Both roots common: a1
+a2
+= b1
+b2
+= c1
+c2
+(equivalently, a1b2 - a2b1 = b1c2 - b2c1 = c1a2 - c2a1 =
+0).
+• Unique (exactly one) common root: Necessary and sufficient conditions are
+a1b2 ̸= a2b1 AND (c1a2 - c2a1)2 = (b1c2 - b2c1)(a1b2 - a2b1),
+in which case the unique common root is α = c1a2 - c2a1
+a1b2 - a2b1
+(and equivalently α = b1c2 - b2c1
+c1a2 - c2a1
+whenever c1a2 ̸= c2a1, or α = 0 when c1 = c2 = 0).
+• At least one common root: Either both roots are common ( a1 a2 = b1 b2 = c1 c2 ), or the unique-
+common-root condition above holds. In both cases (c1a2 - c2a1)2 = (b1c2 - b2c1)(a1b2 -
+a2b1) is necessary and sufficient.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Vieta’s formulas let you compute symmetric expres-
+sions like α2 + β2 or α3 + β3 without ever solving for ugly square-root roots. And if two quadratics
+with real coefficients share one non-real root, its complex conjugate must also be shared—forcing both
+roots to be common!
+Easy Warm-Up Example 6.1. Problem. If α, β are roots of 2x2 - 5x + 1 = 0, find α2 + β2 and 1 α + 1 β .
+Solution. α + β = 5 2 and αβ = 1 2 .
+• α2 + β2 = (α + β)2 - 2αβ = 25 4 - 1 = 21 4 .
+• 1 α + 1 β = α+β αβ = 5/2 1/2 = 5.
+Standard Example (UGA Level) 6.1. Problem. If x2 + ax + b = 0 and x2 + bx + a = 0 (a ̸= b) have a
+common root, find a + b.
+Solution. Let α be the common root: α2 + aα + b = 0 and α2 + bα + a = 0. Subtracting gives
+(a - b)α + (b - a) = 0 =⇒ (a - b)(α - 1) = 0. Since a ̸= b, we get α = 1. Plugging α = 1 back gives
+1 + a + b = 0 =⇒ a + b = -1.
+Challenging Example (UGB Bridge) 6.1. Problem. If ax2 + bx + c = 0 and x2 + 2x + 3 = 0 (a, b, c ∈ R)
+have a common root, find the ratio a : b : c.
+Solution. Check the discriminant of x2 + 2x + 3 = 0: ∆ = 4 - 12 = -8 < 0 (two non-real conjugate
+roots!). Since a, b, c ∈ R, sharing one non-real root forces the other conjugate root to be shared as well.
+Hence both roots are common, giving a : b : c = 1 : 2 : 3.
+
+@@SECTION@@PROOF@@UGB Proof 6.1 (Identity Theorem for Quadratics). Statement: If ax2 + bx + c = 0 is satisfied by 3 distinct
+values x1, x2, x3, then a = b = c = 0.
+1. Suppose ax2 1 + bx1 + c = 0, ax2 2 + bx2 + c = 0, and ax2 3 + bx3 + c = 0.
+2. Subtracting equation 2 from equation 1: a(x2 1 - x2 2) + b(x1 - x2) = 0 =⇒ (x1 - x2)[a(x1 + x2) +
+b] = 0.
+3. Since x1 ̸= x2, we obtain a(x1 + x2) + b = 0. · · · (1)
+4. Similarly, subtracting equation 3 from equation 2 gives a(x2 + x3) + b = 0. · · · (2)
+5. Subtracting (2) from (1): a(x1 - x3) = 0. Since x1 ̸= x3, we conclude a = 0.
+6. Substituting a = 0 into (1) gives b = 0, and then into ax2 1 + bx1 + c = 0 gives c = 0.
+■
+
+@@SECTION@@PROOF@@UGB Proof 6.2 (Odd Integer Coefficients Theorem (ISI Classic)). Statement: If a, b, c are odd integers,
+then ax2 + bx + c = 0 has no rational roots.
+
+@@SECTION@@PROOF@@Proof (By Contradiction).
+1. Suppose x = p/q (gcd(p, q) = 1, q ̸= 0) is a rational root.
+2. Substituting and clearing q2 gives ap2 + bpq + cq2 = 0. · · · (1)
+3. Since gcd(p, q) = 1, p and q cannot both be even. Consider the three remaining parity cases:
+• Case 1 (p odd, q odd): ap2, bpq, cq2 are all odd =⇒ odd + odd + odd = odd ̸= 0.
+• Case 2 (p even, q odd): ap2 even, bpq even, cq2 odd =⇒ even + even + odd = odd ̸= 0.
+• Case 3 (p odd, q even): ap2 odd, bpq even, cq2 even =⇒ odd + even + even = odd ̸= 0.
+4. In every case, the LHS is odd and can never equal 0 (even). Contradiction! Hence no rational
+roots exist.
+■
+
+@@SECTION@@PROOF@@UGB Proof 6.3 (Conjugate Root Theorem (Irrational Surds)). Statement: If a, b, c ∈ Q and p + √q
+(p, q ∈ Q, √q /∈ Q) is a root of ax2 + bx + c = 0, then p - √q is also a root.
+1. Substitute x = p + √q: a(p2 + 2p√q + q) + b(p + √q) + c = 0.
+2. Group rational and irrational parts: [a(p2 + q) + bp + c] + (2ap + b)√q = 0.
+3. Since √q /∈ Q and both bracketed coefficients are rational, both must vanish: a(p2 + q) + bp + c =
+0 and 2ap + b = 0.
+4. Evaluating at x = p - √q gives [a(p2 + q) + bp + c] - (2ap + b)√q = 0 - 0 = 0. Hence p - √q
+is also a root.
+■
+
+@@SECTION@@PROOF@@UGB Proof 6.4 (Necessary & Sufficient Condition for a Unique Common Root). Statement: Two quadrat-
+ics a1x2 + b1x + c1 = 0 and a2x2 + b2x + c2 = 0 (a1, a2 ̸= 0) share exactly one common root if and only
+if a1b2 ̸= a2b1 and (c1a2 - c2a1)2 = (b1c2 - b2c1)(a1b2 - a2b1).
+1. (⇒) Necessity: Suppose α is a unique common root. If a1b2 = a2b1, then subtracting a2(a1α2 +
+b1α + c1) - a1(a2α2 + b2α + c2) = 0 yields a2c1 - a1c2 = 0, forcing a1 a2 = b1 b2 = c1 c2 so both roots
+would be common, a contradiction. Hence a1b2 ̸= a2b1.
+2. Solving the linear system a1α2 + b1α + c1 = 0 and a2α2 + b2α + c2 = 0 by cross-multiplication
+(eliminating α2 and 1) gives
+α = c1a2 - c2a1
+a1b2 - a2b1
+, α2 = b1c2 - b2c1
+a1b2 - a2b1
+.
+Squaring the first relation and equating to the second gives (c1a2 - c2a1)2 = (b1c2 - b2c1)(a1b2 -
+a2b1).
+3. (⇐) Sufficiency: Assume a1b2 ̸= a2b1 and (c1a2 - c2a1)2 = (b1c2 - b2c1)(a1b2 - a2b1). Define
+α = c1a2-c2a1 a1b2-a2b1 . Then α2 = b1c2-b2c1 a1b2-a2b1 , and direct substitution yields
+a1α2 + b1α + c1 = a1(b1c2 - b2c1) + b1(c1a2 - c2a1) + c1(a1b2 - a2b1) a1b2 - a2b1 = 0,
+and identically a2α2 + b2α + c2 = 0. Since a1b2 ̸= a2b1, the two equations cannot share both roots,
+so α is the unique common root.
+■
+ISI Exam Trap 6.1 (Common Root Formula & Uniqueness Condition). The determinant equation (c1a2 -
+c2a1)2 = (b1c2 - b2c1)(a1b2 - a2b1) holds both when there is a unique common root (a1b2 ̸= a2b1)
+and when both roots are common (a1b2 = a2b1 and c1a2 = c2a1, giving 0 = 0). Conversely, when
+a1b2 = a2b1 but c1a2 ̸= c2a1 (e.g., parallel quadratics x2 + x + 1 = 0 and x2 + x + 2 = 0), the
+denominator a1b2 - a2b1 vanishes and no common root exists. Always verify a1b2 ̸= a2b1 and plug
+the candidate root back to check!
+
+@@SECTION@@EXERCISE@@Quick Practice 6.1. 1. Form the quadratic equation whose roots are reciprocals of the roots of
+3x2 - 7x + 2 = 0.
+2. Can 5x2 + 13x + 9 = 0 have any rational root?
+(Answers: 1. 2x2 - 7x + 3 = 0; 2. No, by Odd Integer Coefficients Theorem.)
+
+@@SECTION@@THEOREM@@Theorem 6.2 (Sign Definiteness & Location of Roots). Write f (x) = ax2 + bx + c = a ( x + b 2a )2 - ∆ 4a ,
+with vertex V
+(
+- b 2a , - ∆ 4a
+)
+:
+• Always Positive: f (x) > 0, ∀x ∈ R ⇐⇒ a > 0 and ∆ < 0.
+• Always Negative: f (x) < 0, ∀x ∈ R ⇐⇒ a < 0 and ∆ < 0.
+• Location of Roots (α ≤ β real):
+– Both roots > k ⇐⇒ ∆ ≥ 0, a · f (k) > 0, - b 2a > k.
+– k strictly between roots (α < k < β) ⇐⇒ a · f (k) < 0.
+– Both roots in (k1, k2) ⇐⇒ ∆ ≥ 0, a · f (k1) > 0, a · f (k2) > 0, k1 < - b 2a < k2.
+– Exactly one root in (k1, k2) ⇐⇒ f (k1) f (k2) < 0 (check endpoints separately).
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). Never memorize Location of Roots formulas blindly—
+sketch a tiny U-shaped parabola (a > 0)! For k to sit strictly between the two x-intercepts, the curve
+MUST dip below the x-axis at k (so f (k) < 0), which automatically guarantees ∆ > 0!
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 6: Quadratic Equations & Expressions
+a > 0, > 0
+2 Real Roots
+a > 0, = 0
+Touches x-axis
+a > 0, < 0
+Always > 0
+a < 0, > 0
+2 Real Roots
+a < 0, = 0
+Touches x-axis
+a < 0, < 0
+Always < 0
+Sign Definiteness & Discriminant Geometry of f(x) = ax2 + bx + c
+Figure 6.1: Sign Definiteness & Discriminant Geometry of f (x) = ax2 + bx + c.
+k
+Both roots > k
+0, af(k) > 0, b 2a > k
+k
+< k <
+a f(k) < 0
+k1 k2
+Both in (k1, k2)
+0, af(ki) > 0, k1 < b 2a < k2
+k1 k2
+Exactly 1 in (k1, k2)
+f(k1) f(k2) < 0
+Figure 6.2: Location of Roots: Four High-Yield ISI Parameter Cases.
+Figure 6.1: Sign Definiteness & Discriminant Geometry of f (x) = ax2 + bx + c.
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 6: Quadratic Equations & Expressions
+a > 0, > 0
+2 Real Roots
+a > 0, = 0
+Touches x-axis
+a > 0, < 0
+Always > 0
+a < 0, > 0
+2 Real Roots
+a < 0, = 0
+Touches x-axis
+a < 0, < 0
+Always < 0
+Sign Definiteness & Discriminant Geometry of f(x) = ax2 + bx + c
+Figure 6.1: Sign Definiteness & Discriminant Geometry of f (x) = ax2 + bx + c.
+k
+Both roots > k
+0, af(k) > 0, b 2a > k
+k
+< k <
+a f(k) < 0
+k1 k2
+Both in (k1, k2)
+0, af(ki) > 0, k1 < b 2a < k2
+k1 k2
+Exactly 1 in (k1, k2)
+f(k1) f(k2) < 0
+Figure 6.2: Location of Roots: Four High-Yield ISI Parameter Cases.
+Figure 6.2: Location of Roots: Four High-Yield ISI Parameter Cases.
+Easy Warm-Up Example 6.2. Problem. Find all real values of m such that x2 + mx + 4 > 0 for all x ∈ R.
+Solution. Since a = 1 > 0, we only need ∆ < 0 =⇒ m2 - 16 < 0 =⇒ m ∈ (-4, 4).
+Standard Example (UGA Level) 6.2. Problem. Find all k ∈ R for which both roots of x2 - 2kx + (k2 +
+k - 5) = 0 are strictly less than 5.
+Solution. Here a = 1 > 0. Apply the three conditions for both roots < 5:
+1. ∆ ≥ 0: 4k2 - 4(k2 + k - 5) ≥ 0 =⇒ 5 - k ≥ 0 =⇒ k ≤ 5.
+2. Vertex - b 2a < 5: k < 5.
+-2 -1 0 1 2 3 4
+x
+-2
+-1
+5ySign Definiteness & Discriminant
+a > 0; D < 0 (f > 0 always)
+a > 0; D > 0 (2 real roots)
+-1 0 1 2 3 4 5
+x
+-2
+-1
+y
+k: af(k) > 0; ¡ b 2a > k; D ¸ 0
+® ¯
+Location of Roots: Both Roots > k
+Figure 6.3: Complementary Geometric View: Positive Definiteness (a > 0, ∆ < 0) and Both Roots Exceeding k.
+3. a · f (5) > 0: 25 - 10k + k2 + k - 5 > 0 =⇒ k2 - 9k + 20 > 0 =⇒ (k - 4)(k - 5) > 0 =⇒ k <
+4 or k > 5.
+Intersecting all three: k ∈ (-∞, 4).
+Challenging Example (UGB Bridge) 6.2. Problem. Find all a ∈ R such that (a - 1)x2 - (a + 1)x + (a +
+1) > 0 for all x ∈ R.
+Solution. Check boundary a = 1 first: gives -2x + 2 > 0, NOT true for all x ∈ R. For a ̸= 1, require
+a - 1 > 0 (a > 1) AND ∆ < 0:
+(a + 1)2 - 4(a - 1)(a + 1) < 0 =⇒ (a + 1) [ (a + 1) - 4(a - 1) ] < 0 =⇒ (a + 1)(5 - 3a) < 0 =⇒ a < -1 or a > 5 3.
+Intersecting with a > 1 gives a ∈
+( 5
+3 , ∞
+)
+.
+
+@@SECTION@@PROOF@@UGB Proof 6.5 (Sign Definiteness: ax2 + bx + c > 0 ∀x ⇐⇒ a > 0 and ∆ < 0). 1. Complete the square:
+f (x) = a
+[(
+x + b 2a
+)2
+- ∆ 4a2
+]
+.
+2. (⇐) If a > 0 and ∆ < 0, then - ∆ 4a2 > 0, so the bracket is strictly positive for all x, hence f (x) > 0.
+3. (⇒) Assume f (x) > 0 for all x ∈ R. As |x| → ∞, f (x) ∼ ax2, so f (x) > 0 forces a > 0.
+4. Evaluating at the vertex x = - b 2a gives f ( - b 2a ) = - ∆ 4a > 0. Since a > 0, this forces ∆ < 0.
+■
+
+@@SECTION@@PROOF@@UGB Proof 6.6 (Number Strictly Between Roots: α < k < β ⇐⇒ a · f (k) < 0). 1. Factor f (x) = a(x -
+α)(x - β). Then a · f (k) = a2(k - α)(k - β).
+2. Since a2 > 0, a · f (k) < 0 ⇐⇒ (k - α)(k - β) < 0 ⇐⇒ α < k < β.
+3. Conversely, if a · f (k) < 0, then f (x) cannot keep a constant sign (since a · f (x) > 0 for sufficiently
+large |x|), so ∆ cannot be ≤ 0 (meaning two distinct real roots α < β automatically exist) and
+α < k < β.
+■
+ISI Exam Trap 6.2 (Forgetting the Leading Coefficient a = 0 Case). When solving mx2 + 2mx + 3 > 0
+for all x, always test m = 0 separately! Here m = 0 gives 3 > 0 (TRUE for all x!), so m = 0 MUST be
+included in the answer [0, 3).
+
+@@SECTION@@EXERCISE@@Quick Practice 6.2. 1. Find the minimum value of f (x) = 2x2 - 8x + 11.
+2. For what k does 1 lie strictly between the roots of x2 - (k + 1)x + k2 - 2 = 0?
+(Answers: 1. 3 at x = 2; 2. f (1) = k2 - k - 2 < 0 =⇒ k ∈ (-1, 2).)
+ISI Past-Year Pattern Master Problem 6.1 (ISI UGB Pattern — Quadratic Bounds & Parameter Interval).
+Problem. Find all real values of a such that the equation x2 - 2ax + a2 - a - 3 = 0 has two distinct real
+roots, both lying strictly in the interval (-1, 3).
+Solution. Let f (x) = x2 - 2ax + (a2 - a - 3), which has leading coefficient 1 > 0. For two distinct real
+roots in (-1, 3), we need four conditions simultaneously:
+1. ∆ > 0: 4a2 - 4(a2 - a - 3) > 0 =⇒ 4(a + 3) > 0 =⇒ a > -3.
+2. Vertex in (-1, 3): - -2a 2 = a ∈ (-1, 3).
+3. f (-1) > 0: 1 + 2a + a2 - a - 3 > 0 =⇒ a2 + a - 2 > 0 =⇒ (a + 2)(a - 1) > 0 =⇒ a <
+-2 or a > 1.
+4. f (3) > 0: 9 - 6a + a2 - a - 3 > 0 =⇒ a2 - 7a + 6 > 0 =⇒ (a - 1)(a - 6) > 0 =⇒ a <
+1 or a > 6.
+Intersecting (3) and (4) yields a ∈ (-∞, -2) ∪ (6, ∞), which has empty intersection with a ∈ (-1, 3)!
+Hence there is no real value of a for which both roots lie strictly in (-1, 3). (Verification: f (x) = (x -
+a)2 - (a + 3), so the roots are a ± √ a + 3; requiring a - √ a + 3 > -1 gives a > 1 while a + √ a + 3 < 3
+gives a < 1, confirming the empty solution set!)
+ISI Past-Year Pattern Master Problem 6.2 (ISI UGB Pattern — Nested Quadratic Fixed-Point Proof). Problem.
+Let f (x) = ax2 + bx + c (a, b, c ∈ R, a ̸= 0) be a quadratic polynomial such that f (x) = x has no real
+roots. Prove that f ( f (x)) = x also has no real roots.
+Solution. Consider the quadratic g(x) = f (x) - x = ax2 + (b - 1)x + c.
+1. Since g(x) = 0 has no real roots, its discriminant satisfies ∆g = (b - 1)2 - 4ac < 0. By
+
+@@SECTION@@THEOREM@@Theorem 6.2 (Sign Definiteness), g(x) keeps a strict constant sign on all of R: either f (x) > x for
+all x ∈ R (when a > 0), or f (x) < x for all x ∈ R (when a < 0).
+2. Case 1 (a > 0): For every x ∈ R, we have f (x) > x. Replacing x by f (x) in this universal
+inequality yields f ( f (x)) > f (x) > x, so f ( f (x)) - x > 0 for all x ∈ R.
+3. Case 2 (a < 0): For every x ∈ R, we have f (x) < x. Replacing x by f (x) yields f ( f (x)) <
+f (x) < x, so f ( f (x)) - x < 0 for all x ∈ R.
+In both cases f ( f (x)) ̸= x for every x ∈ R, so f ( f (x)) = x has no real roots. ■
+
+@@SECTION@@THEOREM@@6.3 Chapter 06 Graded Exercises & Complete Solutions
+Easy
+1. Find the value of p for which x2 - px + 9 = 0 has equal real roots.
+2. If α, β are roots of x2 - 4x + 2 = 0, compute α3 + β3.
+Medium (ISI UGA Level)
+3. Find all real m such that (m - 2)x2 + 8x + (m + 4) > 0 for all x ∈ R.
+4. Find all a ∈ R for which both roots of x2 - 6ax + (2 - 2a + 9a2) = 0 exceed 3.
+Hard (ISI UGB Level)
+5. Prove that if a, b, c ∈ R, the roots of (x - a)(x - b) + (x - b)(x - c) + (x - c)(x - a) = 0 are
+always real, and are equal iff a = b = c.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 06 Exercises
+1. ∆ = p2 - 36 = 0 =⇒ p = ±6.
+2. α + β = 4, αβ = 2 =⇒ α3 + β3 = (α + β)3 - 3αβ(α + β) = 64 - 24 = 40.
+3. Check m = 2: gives 8x + 6 > 0, false for x < - 3 4 . Thus we need m - 2 > 0 (m > 2) and
+∆ = 64 - 4(m - 2)(m + 4) < 0 =⇒ m2 + 2m - 24 > 0 =⇒ (m + 6)(m - 4) > 0 =⇒ m > 4.
+Answer: (4, ∞).
+4. Conditions: ∆ ≥ 0 =⇒ 36a2 - 4(2 - 2a + 9a2) ≥ 0 =⇒ a ≥ 1; Vertex 3a > 3 =⇒ a > 1;
+f (3) = 9 - 18a + 2 - 2a + 9a2 = 9a2 - 20a + 11 = (9a - 11)(a - 1) > 0 =⇒ a > 11 9 . Answer:( 11
+9 , ∞
+)
+.
+5. Expand: 3x2 - 2(a + b + c)x + (ab + bc + ca) = 0. Discriminant ∆ = 4(a + b + c)2 - 12(ab + bc +
+ca) = 2
+[
+(a - b)2 + (b - c)2 + (c - a)2] ≥ 0, so roots are always real, and ∆ = 0 ⇐⇒ a = b = c.
+■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: ∆ = b2 - 4ac; α + β = - b a ; αβ = c a ; |α - β| =
+√
+∆
+|a| ; Always > 0 ⇐⇒ a > 0, ∆ < 0;
+α < k < β ⇐⇒ a f (k) < 0; Unique common root ⇐⇒ a1b2 ̸= a2b1 and (c1a2 - c2a1)2 =
+(b1c2 - b2c1)(a1b2 - a2b1).

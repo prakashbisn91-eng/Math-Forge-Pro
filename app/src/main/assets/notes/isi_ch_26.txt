@@ -1,0 +1,200 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 26 — Full Textbook Notes
+CHAPTER 26
+Ellipse
+Eccentricity, Constant Focal Sum SP + S′ P = 2a, Tangents, Director Circle & Auxiliary Circle
+Exact Vector Diagram · 9-Part Sequence · 3 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+The ellipse (0 < e < 1) is defined by the constant sum of focal distances SP + S′ P = 2a. Its
+symmetric algebraic structure yields elegant director-circle and focal-perpendicular theorems that
+appear regularly in ISI UGA and UGB.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Circle tangents and director circle (Chapter 24),
+quadratic discriminants (Chapter 6), and trigonometric auxiliary-angle bounds (Chapter 15).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Treat the ellipse x2 a2 + y2 b2 = 1 as a vertically compressed circle x2 + y2 = a2 (scaling
+y ↦→ b a y). This geometric lens immediately gives its area (πab), maximum inscribed triangle area
+( 3
+√
+4 ab), and parametric point (a cos θ, b sin θ)—where θ is the eccentric angle on the auxiliary circle,
+not the polar angle!
+
+@@SECTION@@THEOREM@@Theorem 26.1 (Master Formulas for x2 a2 + y2 b2 = 1, a > b > 0). • Elements: b2 = a2(1 - e2) (0 < e <
+1); Foci (±ae, 0); Directrices x = ± a e ; Latus Rectum = 2b2 a ; Parametric point (a cos θ, b sin θ);
+Auxiliary circle x2 + y2 = a2.
+• Focal Distances: SP = a - ex, S′ P = a + ex =⇒ SP + S′P = 2a.
+• Tangents & Director Circle: Point xx1
+a2 + yy1 b2 = 1; Parametric x cos θ a + y sin θ b = 1; Slope
+y = mx ±
+√
+a2m2 + b2; Director Circle: x2 + y2 = a2 + b2.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Stretch a circle x2 + y2 = a2 vertically by the factor b/a and you get the ellipse
+x2
+a2 + y2 b2 = 1! That is why (a cos θ, b sin θ) is just the vertical projection of the auxiliary circle point
+(a cos θ, a sin θ).
+Easy Warm-Up Example 26.1. Problem. For x2
+25 + y2 16 = 1, find the eccentricity e, foci, latus rectum, and
+director circle.
+Solution. Here a = 5, b = 4 =⇒ e =
+√
+1 - 16 25 = 3 5. Foci = (±3, 0); LR = 2(16) 5 = 32 5 ; Director circle:
+x2 + y2 = 41.
+-4 -3 -2 -1 0 1 2 3 4
+x
+-3
+-2
+-1
+y
+F1(¡ae; 0) F2(ae; 0)
+P(acos µ; bsin µ)
+Standard Ellipse: Focal Sum Property & Auxiliary Circle
+Ellipse x2
+a2 + y2 b 2 = 1
+Auxiliary Circle x2 + y2 = a2
+PF1 + PF2 = 2a
+Figure 26.1: Ellipse Focal Property (SP + S′ P = 2a) & Auxiliary Circle x2 + y2 = a2.
+Standard Example (UGA Level) 26.1. Problem. Find the maximum area of a rectangle inscribed in the
+ellipse x2
+a2 + y2 b2 = 1 with sides parallel to the axes.
+Solution. Let the first-quadrant vertex be (a cos θ, b sin θ) with θ ∈ (0, π/2). By symmetry, the rectangle
+has width 2a cos θ and height 2b sin θ, so
+Area = (2a cos θ)(2b sin θ) = 2ab sin 2θ ≤ 2ab,
+attained when sin 2θ = 1 =⇒ θ = π 4 .
+Challenging Example (UGB Bridge) 26.1. Problem. Prove that the foot of the perpendicular from either
+focus S(±ae, 0) onto any tangent to the ellipse x2
+a2 + y2 b2 = 1 lies on the auxiliary circle x2 + y2 = a2.
+Solution. Take any tangent of slope m: y - mx = ±
+√
+a2m2 + b2. The perpendicular line through
+S(ae, 0) has slope -1/m, so my + x = ae. Square and add the two equations to eliminate m:
+(y - mx)2 + (my + x)2 = (a2m2 + b2) + a2e2.
+The LHS expands to (1 + m2)(x2 + y2), while the RHS uses b2 + a2e2 = a2 to become a2m2 + a2 =
+a2(1 + m2). Dividing by 1 + m2 > 0 gives x2 + y2 = a2! (Vertical tangents x = ±a have feet (±a, 0),
+which also lie on x2 + y2 = a2.)
+ISI Past-Year Pattern Master Problem 26.1 (ISI B.Stat/B.Math UGA Pattern — Maximum Area of Inscribed
+Triangle via Affinity). Problem. Find the maximum possible area of a triangle inscribed in the ellipse
+x2
+a2 + y2 b2 = 1.
+Solution. Apply the linear area-scaling map (x, y) ↦→ (x, a b y), which transforms the ellipse into the
+circle x2 + Y2 = a2 and multiplies every planar area by a b . Among all triangles inscribed in a circle of
+radius a, the equilateral triangle has the maximum area 3
+√
+4 a2 (side a √ 3). Scaling back by b a yields the
+maximum triangle area in the ellipse:
+∆max = b a · 3
+√
+4 a2 = 3
+√
+4 ab.
+ISI Past-Year Pattern Master Problem 26.2 (ISI B.Math UGB Pattern — Optical Reflection Property of an
+Ellipse). Problem. Prove that at any point P(x1, y1) on the ellipse x2 a2 + y2 b2 = 1, the normal at P bisects
+the interior angle ∠SPS′ between the two focal radii.
+Solution. The normal at P(x1, y1) is a2x x1 - b2y y1 = a2 - b2 = a2e2 (for x1, y1 ̸= 0; axes cases are trivial by
+symmetry). It meets the x-axis (y = 0) at G(e2x1, 0). Compute the distances from G to the foci S(ae, 0)
+and S′(-ae, 0):
+SG = ae - e2x1 = e(a - ex1) = e · SP, S′ G = e2x1 + ae = e(a + ex1) = e · S′ P.
+Hence SG S′ G = SP S′ P. By the converse of the Angle Bisector Theorem (Chapter 20) in △SPS′, the normal
+PG bisects ∠SPS′! Consequently, any light ray emitted from one focus reflects off the ellipse directly
+through the other focus.
+
+@@SECTION@@PROOF@@UGB Proof 26.1 (Constant Sum of Focal Distances (SP + S′ P = 2a)). 1. For any point P(x, y) on x2
+a2 +
+y2
+b2 = 1, we have |x| ≤ a < a e (since 0 < e < 1).
+2. By the focus–directrix definition for focus S(ae, 0) and directrix x = a e :
+SP = e · PM = e
+( a
+e - x
+)
+= a - ex.
+3. Similarly, for the second focus S′(-ae, 0) and directrix x = - a e :
+S′ P = e ( x + a e ) = a + ex.
+4. Adding both focal distances cancels ex: SP + S′ P = (a - ex) + (a + ex) = 2a (constant!).
+■
+
+@@SECTION@@PROOF@@UGB Proof 26.2 (Tangency Condition (c2 = a2m2 + b2) & Director Circle (x2 + y2 = a2 + b2)). 1. Substitute
+y = mx + c into b2x2 + a2y2 = a2b2:
+(b2 + a2m2)x2 + 2a2mcx + a2(c2 - b2) = 0.
+2. Tangency requires ∆ = 0:
+4a4m2c2 = 4(b2 + a2m2)a2(c2 - b2) =⇒ a2m2c2 = b2c2 - b4 + a2m2c2 - a2b2m2 =⇒ c2 = a2m2 + b2.
+3. For tangents passing through P(h, k), set c = k - mh: (k - mh)2 = a2m2 + b2, which rearranges
+as a quadratic in m:
+(h2 - a2)m2 - 2hkm + (k2 - b2) = 0.
+4. The two tangents from P(h, k) are perpendicular if and only if m1m2 = -1:
+k2 - b2
+h2 - a2 = -1 =⇒ k2 - b2 = a2 - h2 =⇒ h2 + k2 = a2 + b2.
+5. Replacing (h, k) → (x, y) gives the director circle x2 + y2 = a2 + b2. (The four corner points
+(±a, ±b) where one tangent is vertical and one is horizontal also satisfy x2 + y2 = a2 + b2.)
+■
+
+@@SECTION@@PROOF@@UGB Proof 26.3 (Product of Focal Perpendiculars to Any Tangent Equals b2). 1. Take any non-vertical
+tangent to x2
+a2 + y2 b2 = 1: mx - y + √ a2m2 + b2 = 0 (the ‘-’ sign case is identical by symmetry).
+2. The perpendicular distances from the two foci S(ae, 0) and S′(-ae, 0) to this tangent are
+p1 =
+⏐⏐⏐mae + √ a2m2 + b2 ⏐⏐⏐
+√
+m2 + 1 , p2 =
+⏐⏐⏐-mae + √ a2m2 + b2 ⏐⏐⏐
+√
+m2 + 1 .
+3. Multiply p1 and p2 using the difference of squares and a2(1 - e2) = b2:
+p1 p2 =
+⏐⏐(a2m2 + b2) - a2m2e2⏐⏐
+m2 + 1 = a2m2(1 - e2) + b2 m2 + 1 = b2m2 + b2 m2 + 1 = b2.
+4. For the vertical tangents x = ±a, p1 p2 = (a - ae)(a + ae) = a2(1 - e2) = b2 as well!
+■
+ISI Exam Trap 26.1 (Assuming a > b When b > a (Vertical Ellipse)). In x2
+9 + y2 25 = 1, the major axis is
+vertical (b = 5 > a = 3), so e =
+√
+1 - 9 25 = 4 5 and the foci lie on the y-axis: (0, ±4)!
+
+@@SECTION@@EXERCISE@@Quick Practice 26.1. 1. Find the area of the ellipse x2
+a2 + y2 b2 = 1 (and for a = 5, b = 3).
+(Answer: πab = 15π.)
+
+@@SECTION@@THEOREM@@26.2 Chapter 26 Graded Exercises & Complete Solutions
+Easy
+1. Find the eccentricity and foci of the ellipse 9x2 + 4y2 = 36.
+2. Find the equation of the tangent to x2
+16 + y2 9 = 1 at the point ( 2, 3 √ 3 2 ) .
+Medium (ISI UGA Level)
+3. If the minor axis of an ellipse subtends a right angle at each focus, find its eccentricity e.
+4. Find the equation of the chord of x2
+36 + y2 9 = 1 bisected at (2, 1).
+Hard (ISI UGB Level)
+5. Find the locus of the midpoint of the portion of any tangent to x2
+a2 + y2 b2 = 1 intercepted between
+the coordinate axes.
+6. Prove that the sum of the reciprocals of the squared lengths of any two mutually perpendicular
+semi-diameters CP and CQ of the ellipse x2 a2 + y2 b2 = 1 is constant: 1 CP2 + 1 CQ2 = 1 a2 + 1 b2 .
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 26 Exercises:
+1. Divide by 36: x2 4 + y2 9 = 1 (vertical ellipse, b = 3 > a = 2). e = √ 1 - 4 9 = √ 5 3 ; foci (0, ± √ 5).
+2. T = 0: 2x 16 + 3
+√
+3 y
+18 = 1 =⇒ x 8 +
+√
+3 y
+6 = 1.
+3. Focus S(ae, 0) and minor axis ends B(0, b), B′(0, -b) satisfy ∠BSB′ = 90◦ =⇒ slopes ± b ae
+multiply to -1 =⇒ b = ae. Since b2 = a2(1 - e2), a2e2 = a2(1 - e2) =⇒ 2e2 = 1 =⇒ e = 1√ 2 .
+4. T = S1: 2x 36 + y 9 = 4 36 + 1 9 = 2 9 =⇒ x + 2y = 4.
+5. Tangent at θ: x cos θ a + y sin θ b = 1 meets axes at A ( a cos θ , 0 ) and B ( 0, b sin θ ) . Midpoint (h, k) =
+(
+a
+2 cos θ , b 2 sin θ
+)
+=⇒ cos θ = a 2h , sin θ = b 2k . Squaring and adding gives a2 4x2 + b2 4y2 = 1.
+6. Write P = (r1 cos α, r1 sin α) and Q = (-r2 sin α, r2 cos α) in polar form (since CP ⊥ CQ). Sub-
+stituting into the ellipse gives 1 r2 1 = cos2 α a2 + sin2 α b2 and 1 r2 2 = sin2 α a2 + cos2 α b2 . Adding yields 1
+CP2 + 1 CQ2 = 1 a2 + 1 b2 .
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: b2 = a2(1 - e2); SP + S′ P = 2a; Tangent y = mx ± √ a2m2 + b2; Director circle
+x2 + y2 = a2 + b2; Auxiliary circle x2 + y2 = a2; Focal perpendicular product p1 p2 = b2.
+• UGB Habit: Always check whether a > b or b > a first, and leverage the y ↦→ a b y affine stretch to
+convert ellipse area/chord problems into circle problems.

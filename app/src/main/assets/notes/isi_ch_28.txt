@@ -1,0 +1,179 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 28 — Full Textbook Notes
+CHAPTER 28
+Determinants
+Row/Col Properties, Vandermonde & Cyclic Factorizations, Skew-Symmetric & Cramer’s Rule
+Exact Vector Diagram · 9-Part Sequence · 3 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Determinants assign a single scalar |A| to every square matrix—measuring oriented area/volume
+scaling and testing whether a linear system AX = B has a unique solution. ISI tests row-operation
+factorizations (Vandermonde, Cyclic), determinant differentiation, and Cramer’s Rule.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Polynomial Factor Theorem (Chapter 7), sum-
+of-squares inequality a2 + b2 + c2 ≥ ab + bc + ca (Chapter 2), and concurrency of lines (Chapter 23).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Never brute-force expand a 3 × 3 or 4 × 4 determinant containing variables! Use
+two fast weapons: (1) row/column operations (Ri → Ri - Rj or R1 → R1 + R2 + R3) to create zeros
+and factor out common terms, and (2) the Factor Theorem (if setting a = b makes two rows/columns
+identical, then (a - b) divides ∆; compare degrees and leading coefficients to finish!).
+
+@@SECTION@@THEOREM@@Theorem 28.1 (Master Determinant Identities). For n × n matrices A, B:
+1. Row/Column Rules: |AT| = |A|; swapping two rows multiplies |A| by -1; |kA| = kn|A|;
+Ri → Ri + λRj (i ̸= j) leaves |A| unchanged; |AB| = |A||B|.
+2. Cofactor Expansion: ∑n j=1 aijCij = |A|, while ∑n j=1 aijCkj = 0 for i ̸= k (alien cofactors sum to
+zero).
+3. Standard Factorizations:
+• Vandermonde: ⏐⏐⏐⏐⏐⏐⏐ 1 1 1 a b c a2 b2 c2 ⏐⏐⏐⏐⏐⏐⏐ = (b - a)(c - a)(c - b).
+• Cyclic: ⏐⏐⏐⏐⏐⏐⏐ a b c b c a c a b ⏐⏐⏐⏐⏐⏐⏐ = -(a + b + c)(a2 + b2 + c2 - ab - bc - ca).
+4. Cramer’s Rule (AX = B): Unique solution iff ∆ = |A| ̸= 0 (given by xi = ∆i/∆). Homogeneous
+system AX = 0 has non-trivial solutions iff |A| = 0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Never brute-force expand a 3 × 3 determinant filled with variables! Use
+Ri → Ri - Rj to create zeros and pull out linear factors—or plug in a = b: if two columns become
+identical, (a - b) MUST be a factor by the Factor Theorem!
+0 1 2 3 4 5
+x
+y
+u = (a; c)
+v = (b; d)
+Area = jdet[u v]j
+= jad ¡ bcj
+Geometric Meaning of a 2 £ 2 Determinant
+Figure 28.1: Cramer’s Rule Consistency Flowchart for 3 × 3 Linear Systems.
+Easy Warm-Up Example 28.1. Problem. If A is a 3 × 3 matrix with |A| = 5, compute |2A| and |A3|.
+Solution. |2A| = 23|A| = 8(5) = 40; and |A3| = |A|3 = 53 = 125.
+Standard Example (UGA Level) 28.1. Problem. Factorize the determinant ∆ =
+⏐⏐⏐⏐⏐⏐⏐ 1 1 1 a b c a3 b3 c3 ⏐⏐⏐⏐⏐⏐⏐ .
+Solution. Apply C2 → C2 - C1 and C3 → C3 - C1:
+∆ =
+⏐⏐⏐⏐⏐⏐⏐ 1 0 0 a b - a c - a a3 b3 - a3 c3 - a3 ⏐⏐⏐⏐⏐⏐⏐ = (b - a)(c - a) ⏐⏐⏐⏐⏐ 1 1 b2 + ab + a2 c2 + ac + a2 ⏐⏐⏐⏐⏐ .
+Expanding the 2 × 2 determinant gives (c2 - b2) + a(c - b) = (c - b)(a + b + c). Hence
+∆ = (b - a)(c - a)(c - b)(a + b + c).
+Challenging Example (UGB Bridge) 28.1. Problem. Evaluate the n × n determinant ∆n whose diagonal
+entries are all x and all off-diagonal entries are a:
+∆n =
+⏐⏐⏐⏐⏐⏐⏐⏐⏐ x a a · · · a a x a · · · a ... ... ... ... ... a a a · · · x ⏐⏐⏐⏐⏐⏐⏐⏐⏐ n×n .
+Solution. Apply C1 → C1 + C2 + · · · + Cn. Every entry in Column 1 becomes x + (n - 1)a. Factor it
+out:
+∆n =
+(
+x + (n - 1)a
+)
+⏐⏐⏐⏐⏐⏐⏐⏐⏐ 1 a a · · · a 1 x a · · · a ... ... ... ... ... 1 a a · · · x ⏐⏐⏐⏐⏐⏐⏐⏐⏐ .
+Now subtract Row 1 from every other row (Ri → Ri - R1 for i = 2, . . . , n). The matrix becomes upper
+triangular with diagonal entries 1, x - a, x - a, . . . , x - a (n - 1 copies of x - a). Therefore
+∆n =
+(
+x + (n - 1)a
+)
+(x - a)n-1.
+ISI Past-Year Pattern Master Problem 28.1 (ISI B.Stat/B.Math UGA Pattern — Determinant Differentiation).
+Problem. Let f (x) =
+⏐⏐⏐⏐⏐⏐⏐ x x2 1 + x3 2x 4x2 1 + 8x3 3x 9x2 1 + 27x3 ⏐⏐⏐⏐⏐⏐⏐ . Find all real values of x such that f (x) = 10.
+Solution. Split Column 3 into two determinants using multilinearity:
+f (x) =
+⏐⏐⏐⏐⏐⏐⏐ x x2 1 2x 4x2 1 3x 9x2 1 ⏐⏐⏐⏐⏐⏐⏐ + ⏐⏐⏐⏐⏐⏐⏐ x x2 x3 2x 4x2 8x3 3x 9x2 27x3 ⏐⏐⏐⏐⏐⏐⏐ .
+Factor x from Col 1 and x2 from Col 2 in the first determinant, and also x3 from Col 3 (plus 1, 2, 3 from
+rows 1, 2, 3) in the second:
+f (x) = x3
+⏐⏐⏐⏐⏐⏐⏐ 1 1 1 2 4 1 3 9 1 ⏐⏐⏐⏐⏐⏐⏐ + 6x6 ⏐⏐⏐⏐⏐⏐⏐ 1 1 1 1 2 4 1 3 9 ⏐⏐⏐⏐⏐⏐⏐ .
+By Vandermonde on (1, 2, 3): the second determinant is (2 - 1)(3 - 1)(3 - 2) = 2, and swapping Col
+3 to Col 1 (two swaps = +1) in the first also gives +2. Hence
+f (x) = 2x3 + 12x6 = 10 =⇒ 6x6 + x3 - 5 = 0 =⇒ (6x3 - 5)(x3 + 1) = 0.
+Thus x = -1 or x =
+( 5
+)1/3
+(two real roots).
+ISI Past-Year Pattern Master Problem 28.2 (ISI B.Math UGB Pattern — Cramer’s Rule Consistency Classifi-
+cation). Problem. Determine all real values of λ for which the linear system
+x + y + z = 1, x + 2y + 3z = λ, x + 4y + 7z = λ2
+is consistent, and find the general solution in the consistent case(s).
+Solution. First compute ∆:
+∆ =
+⏐⏐⏐⏐⏐⏐⏐ 1 1 1 1 2 3 1 4 7 ⏐⏐⏐⏐⏐⏐⏐ = ⏐⏐⏐⏐⏐⏐⏐ 1 1 1 0 1 2 0 3 6 ⏐⏐⏐⏐⏐⏐⏐ = 0
+(since Row 3 = 3× Row 2 after subtracting Row 1!). Specifically, notice that 3R2 - 2R1 gives:
+3(x + 2y + 3z) - 2(x + y + z) = x + 4y + 7z.
+For the system to be consistent, the right-hand sides must satisfy the exact same linear dependence:
+3λ - 2(1) = λ2 =⇒ λ2 - 3λ + 2 = 0 =⇒ (λ - 1)(λ - 2) = 0 =⇒ ˘ ∈ {1, 2}.
+For λ = 1 or λ = 2, the third equation is redundant; setting z = t ∈ R and solving the first two
+equations gives y = λ - 1 - 2t and x = 2 - λ + t (infinitely many solutions along a line). For
+λ /∈ {1, 2}, the system is inconsistent (no solution).
+
+@@SECTION@@PROOF@@UGB Proof 28.1 (Vandermonde Determinant Factorization). Proof (Column Operations).
+1. Start with ∆ =
+⏐⏐⏐⏐⏐⏐⏐ 1 1 1 a b c a2 b2 c2 ⏐⏐⏐⏐⏐⏐⏐ . Apply C2 → C2 - C1 and C3 → C3 - C1:
+∆ =
+⏐⏐⏐⏐⏐⏐⏐ 1 0 0 a b - a c - a a2 b2 - a2 c2 - a2 ⏐⏐⏐⏐⏐⏐⏐ .
+2. Expand along Row 1 and pull out (b - a) from Column 2 and (c - a) from Column 3:
+∆ = (b - a)(c - a)
+⏐⏐⏐⏐⏐ 1 1 b + a c + a ⏐⏐⏐⏐⏐ = (b - a)(c - a) [ (c + a) - (b + a) ] = (b - a)(c - a)(c - b).
+■
+
+@@SECTION@@PROOF@@UGB Proof 28.2 (Determinant of Any Odd-Order Skew-Symmetric Matrix Is Zero). 1. Let A be a skew-
+symmetric matrix of odd order n, so AT = -A.
+2. Take determinants of both sides: |AT| = | - A|.
+3. Using |AT| = |A| and | - A| = (-1)n|A|: |A| = (-1)n|A|.
+4. Since n is odd, (-1)n = -1, so |A| = -|A| =⇒ 2|A| = 0 =⇒ |A| = 0.
+■
+
+@@SECTION@@PROOF@@UGB Proof 28.3 (Cyclic Determinant Factorization). 1. Start with ∆ =
+⏐⏐⏐⏐⏐⏐⏐ a b c b c a c a b ⏐⏐⏐⏐⏐⏐⏐ . Apply R1 → R1 +
+R2 + R3 and factor out (a + b + c) from Row 1:
+∆ = (a + b + c)
+⏐⏐⏐⏐⏐⏐⏐ 1 1 1 b c a c a b ⏐⏐⏐⏐⏐⏐⏐ .
+2. Apply C2 → C2 - C1 and C3 → C3 - C1, then expand along Row 1:
+∆ = (a + b + c)
+⏐⏐⏐⏐⏐ c - b a - b a - c b - c ⏐⏐⏐⏐⏐ = (a + b + c) [ (c - b)(b - c) - (a - b)(a - c) ] = -(a + b + c)(a2 + b2 + c2 - ab - bc - ca).
+3. Since a2 + b2 + c2 - ab - bc - ca = 1 2 [ (a - b)2 + (b - c)2 + (c - a)2] , for real a, b, c we have
+∆ = 0 ⇐⇒ a + b + c = 0 OR a = b = c!
+■
+ISI Exam Trap 28.1 (Writing |kA| = k|A| Instead of kn|A|). Multiplying an n × n matrix A by a scalar k
+multiplies ALL n rows by k, pulling out a factor of kn, NOT k!
+
+@@SECTION@@EXERCISE@@Quick Practice 28.1. 1. Find λ so the homogeneous system x + y + z = 0, 2x + λy + z = 0, 3x +
+4y + 2z = 0 has non-trivial solutions.
+(Answer: |A| = (2λ - 4) - (4 - 3) + (8 - 3λ) = 3 - λ = 0 =⇒ λ = 3.)
+
+@@SECTION@@THEOREM@@28.2 Chapter 28 Graded Exercises & Complete Solutions
+Easy
+1. Evaluate
+⏐⏐⏐⏐⏐⏐⏐ 101 102 103 104 105 106 107 108 109 ⏐⏐⏐⏐⏐⏐⏐ without expanding.
+2. If A is a 4 × 4 matrix with |A| = 3, find | - 2A|.
+Medium (ISI UGA Level)
+3. Evaluate ∆ =
+⏐⏐⏐⏐⏐⏐⏐ 1 + a 1 1 1 1 + b 1 1 1 1 + c ⏐⏐⏐⏐⏐⏐⏐ for a, b, c ̸= 0.
+4. Find the derivative f ′(0) where f (x) =
+⏐⏐⏐⏐⏐⏐⏐ 1 + x 2 3 1 2 + x 3 1 2 3 + x ⏐⏐⏐⏐⏐⏐⏐ .
+Hard (ISI UGB Level)
+5. Prove that if a, b, c are distinct real numbers and
+⏐⏐⏐⏐⏐⏐⏐ a a2 1 + a3 b b2 1 + b3 c c2 1 + c3 ⏐⏐⏐⏐⏐⏐⏐ = 0, then abc = -1.
+6. Prove that the determinant of a 3 × 3 matrix whose entries are all ±1 is always divisible by 4
+(and find its maximum possible value).
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 28 Exercises:
+1. Apply R2 → R2 - R1 and R3 → R3 - R2: both Rows 2 and 3 become (3, 3, 3), so ∆ = 0.
+2. | - 2A| = (-2)4|A| = 16(3) = 48.
+3. Pull a, b, c from Rows 1, 2, 3, then add R1 + R2 + R3 into R1: ∆ = abc
+(
+1 + 1 a + 1 b + 1 c ) .
+4. Apply C1 → C1 + C2 + C3 to pull out (6 + x), then R2 - R1, R3 - R1: f (x) = (6 + x)x2 =
+6x2 + x3 =⇒ f ′(x) = 12x + 3x2 =⇒ f′(0) = 0.
+5. Split Col 3: ∆ =
+⏐⏐⏐⏐⏐⏐⏐ a a2 1 b b2 1 c c2 1 ⏐⏐⏐⏐⏐⏐⏐ + abc ⏐⏐⏐⏐⏐⏐⏐ 1 a a2 1 b b2 1 c c2 ⏐⏐⏐⏐⏐⏐⏐ = (1 + abc)(b - a)(c - a)(c - b) = 0. Since a, b, c
+are distinct, (b - a)(c - a)(c - b) ̸= 0, forcing 1 + abc = 0 =⇒ abc = -1.
+6. Multiply rows/cols by -1 as needed (preserving |∆|) so Row 1 is (1, 1, 1). Subtract C1 from C2
+and C3: every entry in the resulting 2 × 2 minor is in {-2, 0, +2} (even!). Factoring 2 from each
+of the 2 columns gives ∆ = 4
+⏐⏐⏐⏐⏐ u v w z ⏐⏐⏐⏐⏐ with u, v, w, z ∈ {-1, 0, 1}, so 4 | ∆. Since |uz - vw| ≤ 1,
+the maximum value is 4 (attained by
+
+ 1 1 1 1 -1 1
+1 1 -1
+
+).
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: |kA| = kn|A|; |AB| = |A||B|; |AT| = |A|; Vandermonde = ∏i<j(xj - xi); Odd
+skew-symmetric |A| = 0; Cramer ∆ ̸= 0 =⇒ unique solution.
+• UGB Habit: When ∆ = 0 in Cramer’s Rule, check whether all ∆i = 0 AND verify linear dependence
+of rows directly (three parallel planes can have ∆ = ∆i = 0 yet NO solution!).

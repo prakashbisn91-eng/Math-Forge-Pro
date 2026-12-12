@@ -1,0 +1,394 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 06 — Full Textbook Notes
+Chapter 6
+Algebraic Expressions, Operations, and
+Core Identities
+Priority: [ESSENTIAL] Difficulty: Beginner Study Time: 8 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Work with variables, coefficients, and like terms; add, subtract, multiply, and
+divide algebraic expressions; derive and apply core algebraic identities.
+Mastery Requirement: Score ≥ 85% on Mastery Test and expand/simplify identities fluently.
+Higher Mathematics Connection: Universal symbolic grammar of all Class 11–12 and ISI mathemat-
+ics.
+
+@@SECTION@@THEOREM@@6.1 Chapter Introduction
+Arithmetic studies specific numbers (3 + 5 = 8); Algebra studies patterns that hold for every number
+simultaneously (a + b = b + a). Once you replace concrete numbers with variables, a single short
+algebraic identity can solve ten thousand arithmetic problems at once.
+
+@@SECTION@@THEOREM@@6.2 Prerequisite Knowledge
+Sign rules and the distributive law a(b + c) = ab + ac (Chapter 1), and exponent laws xmxn = xm+n
+(Chapter 4).
+
+@@SECTION@@THEOREM@@6.3 Conceptual Explanation
+6.3.1 Variables, Constants, Coefficients, Terms, and Like Terms
+In 5x2 - 3xy + 7: x, y are variables, 7 is a constant, 5 and -3 are coefficients, and 5x2, -3xy, 7 are
+the three terms. Like terms have the exact same variables raised to the exact same powers (e.g., 4x2y
+and -9x2y are like terms; 4x2y and 4xy2 are unlike). Only like terms can be added or subtracted.
+6.3.2 Operations on Algebraic Expressions
+• Addition/Subtraction: Remove brackets carefully (distributing any leading minus sign to every
+term inside) and combine like terms.
+• Multiplication: Apply distributivity repeatedly: (a + b)(c + d) = ac + ad + bc + bd.
+• Division: Divide monomial by monomial via exponent subtraction, or use polynomial long
+division (identical to integer long division: divide leading terms, multiply, subtract, repeat).
+6.3.3 Algebraic Identities
+An identity is an equation true for all values of its variables:
+(a ± b)2 = a2 ± 2ab + b2, a2 - b2 = (a - b)(a + b),
+(a ± b)3 = a3 ± 3a2b + 3ab2 ± b3, a3 ± b3 = (a ± b)(a2 ∓ ab + b2),
+(a + b + c)2 = a2 + b2 + c2 + 2(ab + bc + ca), a3 + b3 + c3 - 3abc = (a + b + c)(a2 + b2 + c2 - ab - bc - ca).
+
+@@SECTION@@THEOREM@@6.4 Visual Learning
+a2 ab
+ab b2
+a b
+a
+b
+Area Model: (a + b)2 = a2 + 2ab + b2
+Figure 6.1: Geometric area proof of (a + b)2 = a2 + 2ab + b2: the two ab rectangles explain why
+(a + b)2 ̸= a2 + b2.
+
+@@SECTION@@THEOREM@@6.5 Formula and Rule Boxes
+Formula / Rule: Sum and Difference of Cubes
+a3 + b3 = (a + b)(a2 - ab + b2), a3 - b3 = (a - b)(a2 + ab + b2)
+Symbols: a, b are any real (or complex) numbers.
+Why It Works: Expand the right side: every cross-term cancels cleanly (a2b - a2b = 0 and ab2 - ab2 =
+0).
+When to Use: Factoring cubics, simplifying algebraic fractions, and evaluating limits.
+Quick Example: x3 - 8 = (x - 2)(x2 + 2x + 4).
+Formula / Rule: Conditional Cubic Identity
+If a + b + c = 0, then a3 + b3 + c3 = 3abc
+Symbols: a, b, c ∈ R.
+Why It Works: Direct consequence of a3 + b3 + c3 - 3abc = (a + b + c)(a2 + b2 + c2 - ab - bc - ca) = 0.
+When to Use: Evaluating zero-sum cubic expressions instantly.
+Quick Example: (-10)3 + 63 + 43 = 3(-10)(6)(4) = -720.
+
+@@SECTION@@EXAMPLE@@Example 6.1 (Easy — Subtracting Expressions)
+Problem: Subtract 2x2 - 4x + 7 from 5x2 + x - 3.
+Solution: (5x2 + x - 3) - (2x2 - 4x + 7) = 5x2 + x - 3 - 2x2 + 4x - 7 = 3x2 + 5x - 10.
+Method & Rule: Distribute the minus sign to all three terms. Watch Out / Alternative: Forgetting to flip -4x
+to +4x is the most frequent error. Example 6.2 (Easy — Squaring a Binomial)
+Problem: Expand (3x - 5y)2.
+Solution: (3x)2 - 2(3x)(5y) + (5y)2 = 9x2 - 30xy + 25y2.
+Method & Rule: (a - b)2 identity. Watch Out / Alternative: Remember the last term +25y2 is positive.
+
+@@SECTION@@EXAMPLE@@Example 6.3 (Easy — Difference of Squares)
+Problem: Compute 104 × 96 mentally.
+Solution: (100 + 4)(100 - 4) = 1002 - 42 = 10,000 - 16 = 9,984.
+Method & Rule: (a + b)(a - b) = a2 - b2. Watch Out / Alternative: Works whenever two numbers are
+equidistant from a round number. Example 6.4 (Easy — Cubing a Binomial)
+Problem: Expand (2x + 1)3.
+Solution: (2x)3 + 3(2x)2(1) + 3(2x)(1)2 + 13 = 8x3 + 12x2 + 6x + 1.
+Method & Rule: (a + b)3 identity. Watch Out / Alternative: Don’t forget to cube the coefficient 23 = 8.
+
+@@SECTION@@EXAMPLE@@Example 6.5 (Easy — Polynomial Division)
+Problem: Divide x2 + 7x + 10 by x + 2.
+Solution: x2/x = x; x(x + 2) = x2 + 2x; remainder 5x + 10; 5x/x = 5; 5(x + 2) = 5x + 10, remainder
+0. Quotient: x + 5.
+Method & Rule: Polynomial long division. Watch Out / Alternative: Verify by multiplying (x + 2)(x + 5) =
+x2 + 7x + 10.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 6.6 (Moderate — Reciprocal Powers)
+Problem: If x + 1 x = 6, find x2 + 1 x2 and x3 + 1 x3 .
+Solution: Square: x2 + 2 + 1 x2 = 36 =⇒ x2 + 1 x2 = 34. Cube: x3 + 1 x3 + 3(6) = 216 =⇒ x3 + 1 x3 = 198.
+Method & Rule: Binomial square and cube on x + 1/x. Watch Out / Alternative: Notice x · (1/x) = 1 cancels
+the middle variables! Example 6.7 (Moderate — Trinomial Square)
+Problem: If a + b + c = 10 and a2 + b2 + c2 = 40, find ab + bc + ca.
+Solution: 102 = 40 + 2(ab + bc + ca) =⇒ 2(ab + bc + ca) = 60 =⇒ ab + bc + ca = 30.
+Method & Rule: (a + b + c)2 identity. Watch Out / Alternative: No need to find a, b, c individually! Example
+6.8 (Moderate — Zero-Sum Cubic)
+Problem: Simplify (x-y)3+(y-z)3+(z-x)3 (x-y)(y-z)(z-x) .
+Solution: Since (x - y) + (y - z) + (z - x) = 0, the numerator equals 3(x - y)(y - z)(z - x), so the
+ratio is 3.
+Method & Rule: Conditional cubic identity. Watch Out / Alternative: Instant simplification in 2 lines.
+
+@@SECTION@@EXAMPLE@@Example 6.9 (Moderate — Smart Pairing)
+Problem: Expand (x + 1)(x + 2)(x + 3)(x + 4).
+Solution: Pair (x + 1)(x + 4) = x2 + 5x + 4 and (x + 2)(x + 3) = x2 + 5x + 6. Let u = x2 + 5x:
+(u + 4)(u + 6) = u2 + 10u + 24 = x4 + 10x3 + 35x2 + 50x + 24.
+Method & Rule: Symmetric pairing to create a repeated quadratic block. Watch Out / Alternative: Cuts
+algebra work in half. Example 6.10 (Moderate — Recognizing Structure)
+Problem: Evaluate 6.83-3.23 6.82+6.8×3.2+3.22 .
+Solution: Recognize a3-b3 a2+ab+b2 = a - b = 6.8 - 3.2 = 3.6.
+Method & Rule: Difference of cubes identity. Watch Out / Alternative: Never compute cubes numerically
+before checking for algebraic structure!
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 6.11 (Challenging — Sum of Squares Trick)
+Problem: If real numbers a, b, c satisfy a2 + b2 + c2 = ab + bc + ca, prove a = b = c.
+Solution: Multiply by 2 and rearrange: (a2 - 2ab + b2) + (b2 - 2bc + c2) + (c2 - 2ca + a2) = 0 =⇒
+(a - b)2 + (b - c)2 + (c - a)2 = 0. Since real squares are non-negative, a - b = b - c = c - a = 0, so
+a = b = c.
+Method & Rule: Multiplying by 2 to complete three squares simultaneously. Watch Out / Alternative: One of
+the most frequently used tricks in ISI algebra! Example 6.12 (Challenging — Completing Two Squares)
+Problem: Find all real x, y such that x2 + 2y2 - 2xy - 4y + 4 = 0.
+Solution: Split 2y2 = y2 + y2: (x2 - 2xy + y2) + (y2 - 4y + 4) = (x - y)2 + (y - 2)2 = 0. Thus y = 2
+and x = y = 2.
+Method & Rule: Splitting a squared term to complete two independent squares. Watch Out / Alternative:
+Works whenever one equation hides two real unknowns. Example 6.13 (Challenging — Sophie Germain’s
+Identity)
+Problem: Prove a4 + 4b4 = (a2 + 2b2 + 2ab)(a2 + 2b2 - 2ab).
+Solution: Add and subtract 4a2b2: a4 + 4a2b2 + 4b4 - 4a2b2 = (a2 + 2b2)2 - (2ab)2 = (a2 + 2b2 +
+2ab)(a2 + 2b2 - 2ab).
+Method & Rule: Complete the square, then difference of squares. Watch Out / Alternative: Famous in
+ISI/Olympiad number theory for factoring 4n + n4. Example 6.14 (Challenging — Coefficient Sum Trick)
+Problem: Find the sum of all coefficients in (5x - 3y)4.
+Solution: Set x = 1, y = 1: (5 - 3)4 = 24 = 16.
+Method & Rule: Substituting 1 for every variable turns every monomial into its coefficient. Watch Out /
+Alternative: Avoids expanding completely. Example 6.15 (Challenging — Lower Bound via Squares)
+Problem: If a2 + b2 + c2 = 1, find the minimum possible value of ab + bc + ca.
+Solution: (a+b+c)2 = a2+b2+c2+2(ab+bc+ca) ≥ 0 =⇒ 1+2(ab+bc+ca) ≥ 0 =⇒ ab+bc+ca ≥ - 1 2
+(attained at a = 1√ 2 , b = - 1√ 2 , c = 0).
+Method & Rule: Non-negativity of a real square. Watch Out / Alternative: Always verify that the bound is
+actually attainable!
+
+@@SECTION@@THEOREM@@6.7 Concept Connection
+Algebraic Identities -→ Factorization (Ch. 7) -→ Completing the Square in Quadratics (Ch. 9) -→
+Binomial Theorem & Symmetric Polynomials (ISI Algebra).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Freshman’s Dream: Writing (a + b)2 = a2 + b2 or (a + b)3 = a3 + b3. Fix: Always include the
+cross-terms (2ab or 3a2b + 3ab2).
+• Sign drop on subtraction: Writing -(x - 5) = -x - 5. Fix: -(x - 5) = -x + 5.
+• Combining unlike powers: Writing 2x2 + 3x = 5x3. Fix: Leave 2x2 + 3x as is.
+
+@@SECTION@@THEOREM@@6.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Identities: (a ± b)2; a2 - b2; (a ± b)3; a3 ± b3; (a + b + c)2; a3 + b3 + c3 - 3abc; and a2 + b2 +
+c2 - ab - bc - ca = 1 2 [(a - b)2 + (b - c)2 + (c - a)2] ≥ 0.
+Concept Map: Variables & Terms → Operations → Core Identities → Sum-of-Squares Reasoning.
+Chapter 6 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Identify the variable, coefficient, and constant term in 7x - 12.
+2. Simplify 5x + 3y - 2x + 7y.
+3. Add (4x2 - 3x + 5) and (2x2 + 6x - 9).
+4. Subtract (3x2 - 5x + 2) from (7x2 + 2x - 4).
+5. Multiply 3x2y × (-4xy3).
+6. Expand 5x(2x - 3y + 4).
+7. Expand (x + 4)(x + 7).
+8. Expand (x - 5)(x + 3).
+9. Expand (2x + 3)2.
+10. Expand (3a - 4b)2.
+11. Expand (5x - 2)(5x + 2).
+12. Divide 18x4y3 by 6x2y.
+13. Divide (12x3 - 8x2 + 4x) by 4x.
+14. Evaluate 3x2 - 2x + 5 when x = -2.
+15. Write an algebraic expression for: five less than thrice a number n.
+16. Identify like terms in 3x2y, -5xy2, 7x2y, 2xy.
+17. Expand (x + 2)3.
+18. Expand (x - 1)3.
+19. Simplify 4(2x - 1) - 3(x - 5).
+20. Find the coefficient of x2 in (x + 3)(x2 - 2x + 1).
+Level B — Concept Application (20 Questions)
+21. Evaluate 1032 using an algebraic identity.
+22. Evaluate 98 × 102 using an identity.
+23. Expand (a + b + c)2 and apply it to (x + 2y - 3z)2.
+24. Simplify (x + y)2 + (x - y)2.
+25. Simplify (x + y)2 - (x - y)2.
+26. If x + 1 x = 5, find x2 + 1 x2 .
+27. If x - 1 x = 4, find x2 + 1 x2 .
+28. If x + 1 x = 3, find x3 + 1 x3 .
+29. If a + b = 7 and ab = 10, find a2 + b2 and a3 + b3.
+30. Divide x2 + 5x + 6 by x + 2.
+31. Divide 2x3 - 3x2 - 5x + 6 by x - 2.
+32. Expand (2x - 1)(x2 + 3x - 4).
+33. Simplify (a + b)(a2 - ab + b2) - (a - b)(a2 + ab + b2).
+34. Find the coefficient of x in (3x - 2)3.
+35. If a + b + c = 9 and ab + bc + ca = 26, find a2 + b2 + c2.
+36. Evaluate 993 using (100 - 1)3.
+37. Simplify x3-8 x-2 (x ̸= 2).
+38. Simplify (x + 1)(x - 1)(x2 + 1).
+39. Find the remainder when x2 + 4x + 7 is divided by x + 1.
+40. Expand
+(
+2x + 1 2x )2.
+Level C — Moderate Problems (15 Questions)
+41. If x + 1 x = 4, find x4 + 1 x4 .
+42. If x2 + 1 x2 = 27, find x - 1 x .
+43. If a + b + c = 0, prove a3 + b3 + c3 = 3abc, and use it to evaluate (-12)3 + 73 + 53.
+44. Simplify (a - b)3 + (b - c)3 + (c - a)3.
+45. Find the quotient and remainder when x4 - 3x2 + 2x - 5 is divided by x2 - x + 1.
+46. If a2 + b2 + c2 = ab + bc + ca for real a, b, c, prove a = b = c.
+47. Evaluate 7.33+2.73 7.32-7.3×2.7+2.72 .
+48. If x2 - 3x + 1 = 0, find x3 + 1 x3 .
+49. Expand (x + 1)(x + 2)(x + 3)(x + 4) by pairing terms smartly.
+50. Show that (a2 + b2)(c2 + d2) = (ac + bd)2 + (ad - bc)2.
+51. If 2x + 3y = 12 and xy = 6, find 8x3 + 27y3.
+52. Find the coefficient of x3 in (1 + x + x2)3.
+53. Simplify (a+b)2-c2 a+b+c .
+54. If x = 1 2- √ 3 , find x2 - 4x + 5.
+55. Prove that the product of four consecutive integers plus 1 is always a perfect square.
+Level D — Challenging Problems (10 Questions)
+56. If a + b + c = 1, a2 + b2 + c2 = 2, a3 + b3 + c3 = 3, find abc.
+57. Find all real x, y such that x2 + y2 - 4x + 6y + 13 = 0.
+58. If x + 1 x = 1 (complex x), find x3 and x2025 + 1 x2025 .
+59. Prove Sophie Germain’s identity: a4 + 4b4 = (a2 + 2b2 + 2ab)(a2 + 2b2 - 2ab).
+60. Use Sophie Germain’s identity to factor n4 + 4 and prove that n4 + 4 is composite for every integer
+n > 1.
+61. Find the minimum value of x2 - 6x + 14 for x ∈ R.
+62. If a, b, c are real and a2 + b2 + c2 = 1, find the minimum possible value of ab + bc + ca.
+63. Evaluate 20263 - 20253 - 3(2026)(2025).
+64. If x + y + z = 0, show that (x2 + y2 + z2)2 = 2(x4 + y4 + z4).
+65. Find the sum of all coefficients in the expansion of (3x - 2y)5.
+Level E — Mathematical Reasoning (5 Questions)
+66. What is the difference between an algebraic identity and an algebraic equation?
+67. Why can we NOT combine 3x2 and 5x into 8x3?
+68. Why does substituting x = 1 into any polynomial give the sum of its coefficients?
+69. How does the identity (a - b)2 ≥ 0 immediately prove a2 + b2 ≥ 2ab?
+70. Explain why a sum of squares of real numbers equals zero if and only if each term is zero.
+Chapter 6: Answer Key & Detailed Solutions
+1. Ans: Variable x, coeff 7, constant -12. Read
+directly from 7 · x + (-12).
+2. Ans: 3x + 10y. Combine like terms: (5 - 2)x +
+(3 + 7)y.
+3. Ans: 6x2 +3x-4. Add coefficients of like powers.
+4. Ans: 4x2 + 7x - 6. Distribute the minus sign:
+(7 - 3)x2 + (2 + 5)x + (-4 - 2).
+5. Ans: -12x3y4. Multiply coefficients and add
+exponents of like bases.
+6. Ans: 10x2 - 15xy + 20x. Apply distributive law
+to each term.
+7. Ans: x2 + 11x + 28. x2 + (4 + 7)x + 4 · 7.
+8. Ans: x2 - 2x - 15. x2 + (-5 + 3)x - 15.
+9. Ans: 4x2 + 12x + 9. Use (a + b)2 = a2 + 2ab + b2.
+10. Ans: 9a2 - 24ab + 16b2. Use (a - b)2 = a2 - 2ab +
+b2.
+11. Ans: 25x2 - 4. Difference of squares: (5x)2 - 22.
+12. Ans: 3x2y2. Divide constants (3) and subtract
+exponents.
+13. Ans: 3x2 - 2x + 1. Divide each term individually
+by 4x.
+14. Ans: 21. 3(4) - 2(-2) + 5 = 12 + 4 + 5 = 21.
+15. Ans: 3n - 5. Thrice n is 3n; five less subtracts 5.
+16. Ans: 3x2y and 7x2y. Like terms have identical
+variables with identical exponents.
+17. Ans: x3 + 6x2 + 12x+ 8. Use a3 + 3a2b+ 3ab2 +b3.
+18. Ans: x3 - 3x2 + 3x - 1. Use a3 - 3a2b + 3ab2 - b3.
+19. Ans: 5x + 11. 8x - 4 - 3x + 15 = 5x + 11.
+20. Ans: 1. x2 terms are x(-2x) + 3(x2) = x2, coef-
+ficient 1.
+21. Ans: 10,609. (100 + 3)2 = 10000 + 600 + 9 =
+10609.
+22. Ans: 9,996. (100 - 2)(100 + 2) = 10000 - 4 =
+9996.
+23. Ans: x2 + 4y2 + 9z2 + 4xy - 12yz - 6xz. Sum of
+squares plus twice all pairwise products.
+24. Ans: 2(x2 + y2). The +2xy and -2xy terms can-
+cel.
+25. Ans: 4xy. The x2 and y2 terms cancel, leaving
+2xy - (-2xy) = 4xy.
+26. Ans: 23. Square both sides: x2 +2+ 1 x2 = 25 =⇒
+23.
+27. Ans: 18. Square both sides: x2 -2+ 1 x2 = 16 =⇒
+18.
+28. Ans: 18. Cube both sides: x3 + 1 x3 + 3(3) =
+27 =⇒ 18.
+29. Ans: 29 and 133. a2 + b2 = 49 - 20 = 29;
+a3 + b3 = 7(29 - 10) = 133.
+30. Ans: x + 3. Polynomial long division (or factor-
+ing) gives quotient x + 3, remainder 0.
+31. Ans: 2x2 + x - 3. Long division yields 2x2 + x - 3
+with remainder 0.
+32. Ans: 2x3 + 5x2 - 11x + 4. Distribute 2x and -1
+then collect like terms.
+33. Ans: 2b3. (a3 + b3) - (a3 - b3) = 2b3.
+34. Ans: 36. 3(3x)(-2)2 = 36x, coefficient 36.
+35. Ans: 29. 92 - 2(26) = 81 - 52 = 29.
+36. Ans: 970,299. 106 -3(104)+3(102)-1 = 970299.
+37. Ans: x2 +2x+4. Use a3 -b3 = (a-b)(a2 +ab+b2).
+38. Ans: x4 - 1. Apply difference of squares twice:
+(x2 - 1)(x2 + 1) = x4 - 1.
+39. Ans: 4. x2 + 4x + 7 = (x + 1)(x + 3) + 4.
+40. Ans: 4x2 +2+ 1 4x2 . Middle term is 2(2x) ( 1 2x ) = 2.
+41. Ans: 194. x2 + x-2 = 14 =⇒ x4 + x-4 =
+142 - 2 = 194.
+42. Ans: ±5. (x - 1/x)2 = 27 - 2 = 25 =⇒ ±5.
+43. Ans: -1,260. Since -12 + 7 + 5 = 0, sum
+= 3(-12)(7)(5) = -1260.
+44. Ans: 3(a - b)(b - c)(c - a). The three bases sum
+to 0, so apply u3 + v3 + w3 = 3uvw.
+45. Ans: Q: x2 + x - 3, R: -2x - 2. Long division
+gives (x2 - x + 1)(x2 + x - 3) + (-2x - 2).
+46. Ans: a = b = c. Multiply by 2: (a - b)2 + (b -
+c)2 + (c - a)2 = 0, forcing each square to be 0.
+47. Ans: 10. Recognize a3 +b3 a2 -ab+b2 = a + b = 7.3 +
+2.7 = 10.
+48. Ans: 18. Divide by x: x + 1 x = 3 =⇒ x3 + 1 x3 =
+27 - 9 = 18.
+49. Ans: x4 + 10x3 + 35x2 + 50x + 24. Pair (x + 1)(x +
+4) = x2 + 5x + 4 and (x + 2)(x + 3) = x2 + 5x + 6,
+let u = x2 + 5x.
+50. Ans: Brahmagupta–Fibonacci identity. Expand
+both sides; the ±2abcd terms cancel identically.
+51. Ans: 432. (2x + 3y)3 = 8x3 + 27y3 + 18xy(2x +
+3y) =⇒ 1728 - 18(6)(12) = 432.
+52. Ans: 7. Ways to pick exponents summing to 3:
+(0, 1, 2) in 6 ways plus (1, 1, 1) in 1 way = 7.
+53. Ans: a + b - c. Numerator factors as (a + b -
+c)(a + b + c).
+54. Ans: 4. x = 2 +
+√
+3 =⇒ (x - 2)2 = 3 =⇒
+x2 - 4x + 4 = 3 =⇒ x2 - 4x + 5 = 4.
+55. Ans: (n2 + 3n + 1)2. n(n + 3)(n + 1)(n + 2) + 1 =
+(n2 + 3n)(n2 + 3n + 2) + 1 = (n2 + 3n + 1)2.
+56. Ans: 1 6 . ab+bc+ca = - 1 2 ; use a3+b3+c3-3abc =
+(a+b+c)(a2 +b2 +c2 -ab-bc-ca) = 1(2 + 1 2 ) = 5
+2 =⇒ 3abc = 1 2 .
+57. Ans: x = 2, y = -3. Complete squares:
+(x - 2)2 + (y + 3)2 = 0.
+58. Ans: x3 = -1, sum = -2. x2 - x + 1 = 0 =⇒
+(x + 1)(x2 - x + 1) = x3 + 1 = 0; 2025 = 3(675)
+odd, so (-1) + (-1) = -2.
+59. Ans: Add and subtract 4a2b2. (a2 +2b2)2 -(2ab)2
+factors via difference of squares.
+60. Ans: (n2 - 2n + 2)(n2 + 2n + 2). For n > 1,
+n2 - 2n + 2 = (n - 1)2 + 1 ≥ 2, so both factors
+exceed 1.
+61. Ans: 5. (x - 3)2 + 5 ≥ 5, attained at x = 3.
+62. Ans: - 1 2 . 0 ≤ (a+b+c)2 = 1+2(ab+bc+ca) =⇒
+ab + bc + ca ≥ - 1 2 .
+63. Ans: 1. Notice a3 - b3 - 3ab(a - b) = (a - b)3
+with a - b = 1, giving 13 = 1.
+64. Ans: Square x2 +y2 +z2 = -2(xy +yz +zx). Use
+(xy + yz + zx)2 = x2y2 + y2z2 + z2x2 + 2xyz(x +
+y + z) and x + y + z = 0.
+65. Ans: 1. Set x = 1, y = 1: (3 - 2)5 = 1.
+66. Ans: Identity holds for all values; equation only
+for specific solutions. For example, (x + 1)2 =
+x2 + 2x + 1 is an identity, while x + 1 = 5 is an
+equation.
+67. Ans: Unlike terms (different powers of x). At
+x = 2, 3(4) + 5(2) = 22, whereas 8(8) = 64.
+68. Ans: Because 1k = 1 for every power k. an(1)n +
+· · · + a1(1) + a0 = an + · · · + a1 + a0.
+69. Ans: Expand (a - b)2 ≥ 0. a2 - 2ab + b2 ≥ 0 ⇐⇒
+a2 + b2 ≥ 2ab, with equality iff a = b.
+70. Ans: Squares of reals are non-negative. If any
+xi ̸= 0, then x2 i > 0, making the total strictly
+positive.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Expand (2x - 3y)2 and (x + 2y - z)2.
+2. Evaluate 97 × 103 using an algebraic identity.
+3. If x - 1 x = 5, find x2 + 1 x2 and x3 - 1 x3 .
+4. If a + b + c = 8 and ab + bc + ca = 19, find a2 + b2 + c2.
+5. Evaluate (-15)3 + 93 + 63 without computing cubes.
+6. Divide x3 - 4x2 + 5x - 2 by x - 2.
+7. Find all real x, y such that x2 + y2 - 6x + 4y + 13 = 0.
+8. (Mixed Review, Ch. 5) Rationalize 5√ 7+ √ 2 .
+9. Find the sum of all coefficients of (4x - 3y)6.
+10. Prove (a2 + b2)(c2 + d2) = (ac + bd)2 + (ad - bc)2.
+Mastery Key: (1) 4x2 - 12xy + 9y2 and x2 + 4y2 + z2 + 4xy - 4yz - 2xz; (2) 9,991; (3) 27 and 140; (4) 26; (5)
+-2,430; (6) x2 - 2x + 1; (7) (3, -2); (8) √ 7 - √ 2; (9) 1; (10) Expand both sides.
+MATHEMATICAL THINKING LAB
+Why Four Consecutive Integers Plus One Is Always a Square: Test it: 1 · 2 · 3 · 4 + 1 = 25 = 52;
+2 · 3 · 4 · 5 + 1 = 121 = 112; 3 · 4 · 5 · 6 + 1 = 361 = 192. Algebra explains it in ONE line: pair the outer
+and inner terms n(n + 3) = n2 + 3n and (n + 1)(n + 2) = n2 + 3n + 2, so n(n + 1)(n + 2)(n + 3) + 1 =
+u(u + 2) + 1 = (u + 1)2 = (n2 + 3n + 1)2!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Every ISI UGA and UGB algebra problem assumes you can spot (a -
+b)2 + (b - c)2 + (c - a)2, Sophie Germain’s identity, and x + 1 x tricks instantly. These are not optional
+extras—they are the daily vocabulary of advanced algebra.

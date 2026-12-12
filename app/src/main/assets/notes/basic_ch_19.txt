@@ -1,0 +1,459 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 19 — Full Textbook Notes
+Chapter 19
+Angles, Radians, Right Triangles, and
+Trigonometric Ratios
+Priority: [ESSENTIAL] Difficulty: Beginner–Intermediate Study Time: 8 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Convert between degrees and radians; compute arc length and sector area;
+define all six trigonometric ratios geometrically; recall exact values for 0◦, 30◦, 45◦, 60◦, 90◦.
+Mastery Requirement: Score ≥ 85% on Mastery Test and recall all standard values instantly.
+Higher Mathematics Connection: Essential for Calculus, Complex Numbers, Coordinate Geometry,
+and Physics.
+
+@@SECTION@@THEOREM@@19.1 Chapter Introduction
+Trigonometry literally means “triangle measurement.” By AA similarity (Chapter 13), every right
+triangle with an acute angle θ has the exact same side ratios, no matter how huge or tiny the triangle
+is. Naming those six ratios—sine, cosine, tangent, cosecant, secant, and cotangent—lets us measure
+inaccessible heights, analyze waves, and differentiate periodic functions.
+
+@@SECTION@@THEOREM@@19.2 Prerequisite Knowledge
+Pythagoras Theorem, AA similarity, and 30◦–60◦–90◦ / 45◦–45◦–90◦ triangles (Chapter 13).
+
+@@SECTION@@THEOREM@@19.3 Conceptual Explanation
+19.3.1 Degrees and Radians
+A full circle is 360◦, an arbitrary Babylonian number. Mathematicians use radians: 1 radian is the
+central angle that cuts off an arc equal in length to the radius r. Since circumference is 2πr, a full turn
+is 2π radians:
+180◦ = π rad, Arc length s = rθ, Sector area A = 1 2 r2θ (θ in radians).
+19.3.2 The Six Trigonometric Ratios
+In a right triangle with acute angle θ, label the sides relative to θ as Opposite (O), Adjacent (A), and
+Hypotenuse (H):
+sin θ = O H , cos θ = A H , tan θ = O A = sin θ cos θ , csc θ = 1 sin θ , sec θ = 1 cos θ , cot θ = 1 tan θ .
+θ 0◦ (0) 30◦ (π/6) 45◦ (π/4) 60◦ (π/3) 90◦ (π/2)
+sin θ 0 1 2 1√ 2
+√
+2 1
+cos θ 1
+√
+1√
+2 0
+tan θ 0 1√ 3 1 √ 3 undefined
+Table 19.1: Exact Standard Trigonometric Values (derived from 1 : 1 :
+√
+2 and 1 :
+√
+3 : 2 triangles).
+
+@@SECTION@@THEOREM@@19.4 Visual Learning
+Adjacent
+Opposite
+Hypotenuse
+Right-Angled Triangle Side Labels
+r
+Arc = r
+1 rad
+
+@@SECTION@@THEOREM@@Definition of 1 Radian ( 57.3 )
+Figure 19.1: Left: Opposite, Adjacent, and Hypotenuse relative to θ. Right: Geometric definition of 1
+radian (arc = r).
+
+@@SECTION@@THEOREM@@19.5 Formula and Rule Boxes
+Formula / Rule: Degree–Radian Conversion & Arc Formulas
+θrad = θdeg × π 180 , s = rθ, Asector = 1 2 r2θ
+Symbols: θ in s = rθ and A = 1 2 r2θ MUST be in radians!
+Why It Works: Arc length is proportional to central angle, with full circle 2πr matching 2π rad.
+When to Use: All calculus limits (limx→0 sin x x = 1) and circular motion problems.
+Quick Example: r = 6 cm, θ = 60◦ = π 3 : s = 2π cm, A = 6π cm2.
+
+@@SECTION@@EXAMPLE@@Example 19.1 (Easy — Radians Conversion)
+Problem: Convert 150◦ to radians and 3π 4 rad to degrees.
+Solution: 150 × π 180 = 5π 6 ; 3π 4 × 180 π = 135◦.
+Method & Rule: Multiply by π 180 or 180 π . Watch Out / Alternative: Check: 150◦ is slightly less than π = 180◦.
+
+@@SECTION@@EXAMPLE@@Example 19.2 (Easy — Finding Ratios from One Ratio)
+Problem: If sin θ = 8 17 (θ acute), find cos θ and tan θ.
+Solution: Draw a right triangle with O = 8, H = 17 =⇒ A =
+√
+172 - 82 = 15. Thus cos θ =
+17 , tan θ = 8 15 .
+Method & Rule: Right triangle + Pythagoras. Watch Out / Alternative: Drawing the triangle avoids algebraic
+sign slips. Example 19.3 (Easy — Exact Evaluation)
+Problem: Evaluate sin 60◦ cos 30◦ - cos 60◦ sin 30◦.
+Solution:
+√
+2 ·
+√
+2 - 1 2 · 1 2 = 3 4 - 1 4 = 1 2 .
+Method & Rule: Direct standard table substitution. Watch Out / Alternative: Notice 1 2 = sin(60◦ - 30◦) =
+sin 30◦! Example 19.4 (Easy — Height & Distance)
+Problem: From 40 m away, the elevation to a tower top is 60◦. Find the height.
+Solution: h = 40 tan 60◦ = 40 √ 3 m.
+Method & Rule: tan θ = Opposite/Adjacent. Watch Out / Alternative: Draw the right triangle first. Example
+19.5 (Easy — Sector Area)
+Problem: Find the arc length and area of a sector with r = 10 cm and θ = 0.8 rad.
+Solution: s = 10(0.8) = 8 cm; A = 1 2 (100)(0.8) = 40 cm2.
+Method & Rule: Radian formulas s = rθ, A = 1 2 r2θ. Watch Out / Alternative: Notice A = 1 2 rs works like
+triangle area 1 2 base × height!
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 19.6 (Moderate — Homogeneous Trig Ratio)
+Problem: If tan θ = 3 4 , evaluate 5 sin θ-2 cos θ 3 sin θ+4 cos θ .
+Solution: Divide numerator and denominator by cos θ: 5 tan θ-2 3 tan θ+4 = 15/4-2 9/4+4 = 7/4 25/4 = 7 25 .
+Method & Rule: Dividing by cos θ converts sin, cos straight to tan! Watch Out / Alternative: Works whenever
+every term has the same degree in sin, cos. Example 19.7 (Moderate — Two Elevation Angles)
+Problem: A tower’s shadow lengthens by 30 m when sun elevation falls from 60◦ to 30◦. Find the tower
+height.
+Solution: h cot 30◦ - h cot 60◦ = 30 =⇒ h (√ 3 - 1√ 3 ) = 30 =⇒ h 2√ 3 = 30 =⇒ h = 15 √ 3 m.
+Method & Rule: Subtract adjacent bases via cot θ = A/O. Watch Out / Alternative: Using cot keeps h in the
+numerator cleanly. Example 19.8 (Moderate — Triangle Area Formula)
+Problem: Find the area of △ABC with a = 10, b = 12, and ∠C = 45◦.
+Solution: ∆ = 1 2 ab sin C = 1 2 (10)(12) 1√ 2 = 30 √ 2.
+Method & Rule: Altitude to side b is a sin C. Watch Out / Alternative: Generalizes 1 2 bh to any triangle.
+
+@@SECTION@@EXAMPLE@@Example 19.9 (Moderate — Comparing sin 1 and sin 1◦)
+Problem: Explain why sin 1 > sin 1◦.
+Solution: Without a degree symbol, 1 means 1 rad ≈ 57.3◦. Since sin θ increases on [0◦, 90◦], sin 57.3◦ ≈
+0.841 ≫ 0.0175 ≈ sin 1◦.
+Method & Rule: Radian default in higher math. Watch Out / Alternative: NEVER omit the degree symbol if
+you mean degrees! Example 19.10 (Moderate — sec + tan Reciprocal)
+Problem: If sec θ + tan θ = 3, find sin θ.
+Solution: Since sec2 θ - tan2 θ = 1, sec θ - tan θ = 1 3 . Adding gives 2 sec θ = 10 3 =⇒ cos θ = 3 5 , and
+subtracting gives tan θ = 4 3 , so sin θ = 4 5 .
+Method & Rule: Difference of squares on sec2 - tan2 = 1. Watch Out / Alternative: Super-fast ISI UGA
+shortcut!
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 19.11 (Challenging — Fundamental Calculus Inequality)
+Problem: Prove geometrically that sin θ < θ < tan θ for 0 < θ < π 2 (θ in radians).
+Solution: On a unit circle (r = 1), compare the inner right-height triangle (area 1 2 sin θ), the circular
+sector (area 1 2 θ), and the outer tangent triangle (area 1 2 tan θ). Strict nesting gives 1 2 sin θ < 1 2 θ < 1
+2 tan θ =⇒ sin θ < θ < tan θ.
+Method & Rule: Nested areas on the unit circle! Watch Out / Alternative: Dividing by sin θ proves
+limθ→0 sin θ θ = 1 via Squeeze Theorem in Class 11! Example 19.12 (Challenging — Geometric tan 15◦)
+Problem: Derive the exact value of tan 15◦ using only geometry.
+Solution: Take a 30◦–60◦–90◦ triangle with opposite 1, adjacent √ 3, hypotenuse 2. Extend the adjacent
+side outward by length 2 to form an isosceles triangle with exterior angle 30◦, hence base angles 15◦.
+In the big right triangle: tan 15◦ = 1 2+ √ 3 = 2 - √ 3.
+Method & Rule: Isosceles exterior angle construction + rationalizing. Watch Out / Alternative: Zero
+compound-angle formulas needed! Example 19.13 (Challenging — Maximum Sector Area)
+Problem: A 24 cm wire forms a circular sector of maximum area. Find r and θ.
+Solution: Perimeter 2r + rθ = 24 =⇒ rθ = 24 - 2r. Area A = 1 2 r(rθ) = r(12 - r) = 36 - (r - 6)2 ≤ 36,
+maximized at r = 6 cm, where θ = 24-12 6 = 2 rad!
+Method & Rule: Completing the square! Watch Out / Alternative: Remarkably, the optimal angle is ALWAYS
+2 radians regardless of wire length! Example 19.14 (Challenging — Telescoping Tangent Product)
+Problem: Evaluate tan 1◦ tan 2◦ tan 3◦ · · · tan 89◦.
+Solution: Pair tan k◦ tan(90◦ - k◦) = tan k◦ cot k◦ = 1 for k = 1, . . . , 44. The lone middle factor is
+tan 45◦ = 1, so the entire product equals 1.
+Method & Rule: Complementary pairing. Watch Out / Alternative: Same idea evaluates ∑89 k=1 sin2 k◦ = 44.5.
+
+@@SECTION@@EXAMPLE@@Example 19.15 (Challenging — AM–GM Trig Bound)
+Problem: Find the minimum value of 9 sec2 θ + 4 csc2 θ for 0 < θ < π 2 .
+Solution: Write 9(1 + tan2 θ) + 4(1 + cot2 θ) = 13 + 9 tan2 θ + 4 cot2 θ ≥ 13 + 2 √ 36 = 25 (attained
+when tan2 θ = 2 3 ).
+Method & Rule: Pythagorean substitution + AM–GM! Watch Out / Alternative: Notice why directly applying
+AM–GM to sec2, csc2 would give a weaker, non-tight bound.
+
+@@SECTION@@THEOREM@@19.7 Concept Connection
+Right-Triangle Trig -→ Unit Circle & Graphs (Ch. 20) -→ Compound Angles & Calculus (Class 11–12)
+-→ Complex Numbers & Fourier Analysis (ISI).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Plugging degrees into s = rθ: Writing s = 5 × 60 = 300 cm instead of 5 × π 3 = 5π 3 cm.
+• Writing sin(A + B) = sin A + sin B: Completely false (sin 30◦ + sin 30◦ = 1 ̸=
+√
+2 = sin 60◦).
+
+@@SECTION@@THEOREM@@19.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: π rad = 180◦; s = rθ; A = 1 2 r2θ; SOH-CAH-TOA ratios; exact values at
+0◦, 30◦, 45◦, 60◦, 90◦; ∆ = 1 2 ab sin C; sin θ < θ < tan θ.
+Chapter 19 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Convert 60◦ to radians.
+2. Convert 135◦ to radians.
+3. Convert 5π 6 radians to degrees.
+4. Convert π 4 radians to degrees.
+5. In a 3–4–5 right triangle, let θ be opposite side 3. Find sin θ, cos θ, tan θ.
+6. In the same triangle, find csc θ, sec θ, cot θ.
+7. Evaluate sin 30◦ + cos 60◦.
+8. Evaluate tan 45◦ + sec 60◦.
+9. Evaluate sin 60◦ cos 30◦ + cos 60◦ sin 30◦.
+10. Evaluate sin2 45◦ + cos2 45◦.
+11. If sin θ = 5 13 (θ acute), find cos θ and tan θ.
+12. If tan θ = 8 15 (θ acute), find sin θ.
+13. Find the arc length cut off by a central angle of π 3 rad in a circle of radius 9 cm.
+14. Find the central angle in radians subtended by an arc of length 10 cm in a circle of radius 4 cm.
+15. If cos θ =
+√
+2 and θ is acute, find θ in degrees and radians.
+16. If tan θ =
+√
+3 and θ is acute, find θ.
+17. Evaluate 2 tan2 45◦ + cos2 30◦ - sin2 60◦.
+18. A kite string 50 m long makes 30◦ with the ground. Find the kite’s height.
+19. Evaluate sin 30◦ cos 60◦ .
+20. What is the value of tan 90◦?
+Level B — Concept Application (20 Questions)
+21. If sin(A + B) = 1 and cos(A - B) =
+√
+2 with acute A, B, find A and B.
+22. If 3 cot θ = 4 (θ acute), evaluate 1-tan2 θ 1+tan2 θ .
+23. Evaluate 5 cos2 60◦+4 sec2 30◦-tan2 45◦ sin2 30◦+cos2 30◦ .
+24. From a point 30 m from the foot of a tower, the angle of elevation to the top is 60◦. Find the
+tower height.
+25. A wheel rotates at 120 rpm. Through how many radians does it turn in 1 second?
+26. Find the area of a sector of radius 6 cm and central angle π 3 rad.
+27. Convert 22◦30′ into radians.
+28. If sin θ = a b (0 < a < b), express tan θ in terms of a and b.
+29. Find the exact value of tan 60◦-tan 30◦ 1+tan 60◦ tan 30◦ .
+30. A shadow of a vertical pole shrinks by 20 m as the sun’s elevation rises from 30◦ to 60◦. Find the
+pole’s height.
+31. If sec θ = 13 5 (θ acute), evaluate 2 sin θ-3 cos θ 4 sin θ-9 cos θ .
+32. In △ABC, ∠C = 90◦, AB = 29, BC = 21. Find cos2 B - sin2 B.
+33. Find the degree measure of 1 radian approximately (to 1 decimal place).
+34. Express the angle between clock hands at 5:00 in radians.
+35. If tan(A + B) =
+√
+3 and tan(A - B) = 1√ 3 , find acute A, B.
+36. A pendulum of length 75 cm swings through an arc of 15 cm. Find the angle in radians.
+37. Compare sin 1◦ and sin 1 (where 1 is in radians). Which is much larger?
+38. If sin θ = cos θ for acute θ, find 2 tan2 θ + sin2 θ - 1.
+39. Find the perimeter of a sector of radius 10 cm and angle 1.2 rad.
+40. In a right triangle, show that sin θ < tan θ for every acute angle 0 < θ < 90◦.
+Level C — Moderate Problems (15 Questions)
+41. In an isosceles right triangle, prove geometrically that sin 45◦ = cos 45◦ = 1√ 2 .
+42. Using an equilateral triangle of side 2 split by an altitude, derive all six trig ratios of 30◦ and 60◦.
+43. From the top of a 60 m cliff, the angles of depression of the top and bottom of a tower are 30◦
+and 60◦. Find the tower’s height.
+44. If sin θ + cos θ =
+√
+2 cos θ, find tan θ.
+45. Prove geometrically that for any acute angle θ, sin θ < θ < tan θ (with θ in radians).
+46. Find the exact value of tan 15◦ geometrically using a 30◦–60◦–90◦ triangle extended by the
+hypotenuse.
+47. Two ships on opposite sides of a 100 m lighthouse observe its top at 30◦ and 45◦. Find the distance
+between the ships.
+48. If x = r cos θ and y = r sin θ, eliminate θ to relate x, y, r.
+49. Find the area of △ABC with sides a = 8, b = 10 and included angle C = 60◦.
+50. Find the radius of a circle in which a central angle of 60◦ intercepts a chord of length 8 cm and
+find the arc length.
+51. If sec θ + tan θ = 5, find sec θ - tan θ and sin θ.
+52. Evaluate tan 1◦ tan 2◦ tan 3◦ · · · tan 89◦.
+53. A regular polygon of 12 sides is inscribed in a circle of radius 1. Find its area.
+54. If sin α = 1 2 and cos β = 1 2 (both acute), evaluate sin(α + β).
+55. Find the angle of elevation of the sun when the shadow of a pole is
+√
+3 times its height.
+Level D — Challenging Problems (10 Questions)
+56. Prove that for any acute angle θ, sin θ + cos θ > 1 using the triangle inequality.
+57. Find the exact value of sin 18◦ using a 36◦–72◦–72◦ golden triangle.
+58. Prove that sin2 1◦ + sin2 2◦ + · · · + sin2 89◦ = 44.5.
+59. A wire of length 20 cm is bent into a circular sector of maximum possible area. Find its radius
+and angle in radians.
+60. In a triangle with angles A, B, C and circumradius R, prove Area = abc 4R .
+61. If sin θ + csc θ = 2, find sin2026 θ + csc2026 θ.
+62. Compute 1 cos2 10◦ ... Instead: show tan2 θ + cot2 θ ≥ 2 for all acute θ.
+63. Find the minimum value of 4 sec2 θ + 9 csc2 θ for acute θ.
+64. If sin x + sin2 x = 1, find cos2 x + cos4 x.
+65. Prove that in any right triangle, the maximum possible value of sin θ cos θ is 1 2 .
+Level E — Mathematical Reasoning (5 Questions)
+66. Why do trigonometric ratios depend ONLY on the angle θ and NOT on the size of the right
+triangle?
+67. Why does calculus strongly prefer radians over degrees?
+68. Explain why sin θ and cos θ can never exceed 1 in a right triangle.
+69. Why is sec θ always ≥ 1 for acute θ?
+70. What does tan θ represent geometrically on a line through the origin?
+Chapter 19: Answer Key & Detailed Solutions
+1. Ans: π 3 . 60 × π 180 = π 3 .
+2. Ans: 3π 4 . 135 × π 180 = 3π 4 .
+3. Ans: 150◦. 5 6 × 180◦ = 150◦.
+4. Ans: 45◦. 180◦/4 = 45◦.
+5. Ans: 3 5 , 4 5 , 3 4 . Opposite = 3, adjacent = 4, hy-
+potenuse = 5.
+6. Ans: 5 3 , 5 4 , 4 3 . Reciprocals of sin, cos, tan.
+7. Ans: 1. 1 2 + 1 2 = 1.
+8. Ans: 3. 1 + 2 = 3.
+9. Ans: 1.
+√
+2 ·
+√
+2 + 1 2 · 1 2 = 3 4 + 1 4 = 1.
+10. Ans: 1. 1 2 + 1 2 = 1.
+11. Ans: 12 13 and 5 12 . Adjacent = √ 132 - 52 = 12.
+12. Ans: 8 17 . Hypotenuse = √ 82 + 152 = 17.
+13. Ans: 3π cm. s = rθ = 9(π/3) = 3π.
+14. Ans: 2.5 rad. θ = s/r = 10/4 = 2.5.
+15. Ans: 30◦ = π 6 . Standard angle value.
+16. Ans: 60◦ = π 3 . Standard angle value.
+17. Ans: 2. 2(1) + 3 4 - 3 4 = 2.
+18. Ans: 25 m. h = 50 sin 30◦ = 25 m.
+19. Ans: 1. 1/2 1/2 = 1.
+20. Ans: Undefined. cos 90◦ = 0, so division by zero.
+21. Ans: A = 60◦, B = 30◦. A + B = 90◦ and
+A - B = 30◦ =⇒ A = 60◦, B = 30◦.
+22. Ans: 7 25 . tan θ = 3 4 =⇒ 1-9/16 1+9/16 = 7 25 .
+23. Ans: 67 12 . 5/4+16/3-1 1 = 15+64-12 12 = 67 12 .
+24. Ans: 30
+√
+3 m. h = 30 tan 60◦ = 30 √ 3 m.
+25. Ans: 4π rad. 2 revolutions per second = 2(2π) =
+4π rad.
+26. Ans: 6π cm2. A = 1 2 r2θ = 1 2 (36)(π/3) = 6π.
+27. Ans: π 8 . 22.5◦ = 45◦ 2 = π 8 .
+28. Ans: a√ b2 -a2 . Adjacent = √ b2 - a2.
+29. Ans: 1√ 3 .
+√
+3-1/
+√
+1+1 = 2/
+√
+2 = 1√ 3 (= tan 30◦).
+30. Ans: 10
+√
+3 m. h(cot 30◦ - cot 60◦) = 20 =⇒
+h 2√ 3 = 20 =⇒ h = 10 √ 3.
+31. Ans: 3. Divide by cos θ or use sin θ =
+12/13, cos θ = 5/13: 24-15 48-45 = 9 3 = 3.
+32. Ans: 41 841 . AC = 20; ( 21 29 )2 - ( 20 29 )2 = 441-400 841 = 41
+841 .
+33. Ans: 57.3◦. 180/π ≈ 57.2958◦ ≈ 57.3◦.
+34. Ans: 5π 6 . 5 × 30◦ = 150◦ = 5π 6 .
+35. Ans: A = 45◦, B = 15◦. A + B = 60◦, A - B =
+30◦.
+36. Ans: 1 5 rad. θ = 15/75 = 1/5.
+37. Ans: sin 1. 1 rad ≈ 57.3◦, so sin 1 ≈ 0.841 ≫
+0.0175 ≈ sin 1◦.
+38. Ans: 3 2 . θ = 45◦: 2(1) + 1 2 - 1 = 3 2 .
+39. Ans: 32 cm. 2r + rθ = 20 + 12 = 32 cm.
+40. Ans: tan θ = sin θ cos θ > sin θ. Since 0 < cos θ < 1,
+dividing sin θ > 0 by cos θ strictly increases it.
+41. Ans: Legs 1, 1, hypotenuse
+√
+2. Direct ratio of
+equal legs to hypotenuse.
+42. Ans: 1 :
+√
+3 : 2 triangle. Altitude
+√
+3 splits base
+into 1 and 1, yielding exact values directly.
+43. Ans: 40 m. Horizontal distance d = 60/
+√
+3 =
+√
+3; height difference = d tan 30◦ = 20; tower
+= 60 - 20 = 40 m.
+44. Ans:
+√
+2-1. Divide by cos θ: tan θ +1 =
+√
+2 =⇒
+tan θ =
+√
+2 - 1.
+45. Ans: Compare areas of triangle, sector, and outer
+triangle. 1 2 r2 sin θ < 1 2 r2θ < 1 2 r2 tan θ on a circle
+of radius r.
+46. Ans: 2 -
+√
+3. Extend adjacent side
+√
+3 by hy-
+potenuse 2 to form an isosceles triangle with 15◦
+base angle: tan 15◦ = 1 2+ √ 3 = 2 - √ 3.
+47. Ans: 100(1 +
+√
+3) m. d = 100 cot 30◦ +
+100 cot 45◦ = 100( √ 3 + 1).
+48. Ans: x2 + y2 = r2. Square and add: r2(cos2 θ +
+sin2 θ) = r2.
+49. Ans: 20
+√
+3. Area = 1 2 ab sin C = 1 2 (8)(10)
+√
+2 =
+√
+3.
+50. Ans: r = 8 cm, arc = 8π 3 cm. Equilateral triangle
+gives r = 8; arc = 8(π/3).
+51. Ans: 1 5 and 12 13 . sec2 θ - tan2 θ = 1 =⇒
+sec θ - tan θ = 1/5; add/subtract gives sec θ =
+13/5, tan θ = 12/5 =⇒ sin θ = 12/13.
+52. Ans: 1. Pair tan k◦ tan(90 - k)◦ = 1; middle term
+tan 45◦ = 1.
+53. Ans: 3. 12 triangles of 1 2 (1)(1) sin 30◦ = 1 4 ; total
+area = 12 × 1 4 = 3.
+54. Ans: 1. α = 30◦, β = 60◦ =⇒ sin 90◦ = 1.
+55. Ans: 30◦. tan θ = h√ 3h = 1√ 3 =⇒ θ = 30◦.
+56. Ans: a+b > c =⇒ a c + b c > 1. Divide the triangle
+inequality on a right triangle by its hypotenuse c.
+57. Ans:
+√
+5-1
+4 . From Ch. 13, base/leg =
+√
+5-1
+2 ;
+dropping altitude halves base, giving sin 18◦ =√
+5-1
+4 .
+58. Ans: 44 + 1 2 = 44.5. Pair sin2 k◦ + sin2(90 - k)◦ =
+sin2 k◦ + cos2 k◦ = 1 for 44 pairs plus sin2 45◦ =
+1/2.
+59. Ans: r = 5 cm, θ = 2 rad. 2r + rθ = 20 =⇒
+A = 1 2 r(20 - 2r) = r(10 - r), maximized at
+r = 5 =⇒ θ = 2.
+60. Ans: Substitute sin C = c 2R into 1 2 ab sin C. Di-
+rectly gives abc 4R .
+61. Ans: 2. AM–GM or (t - 1)2 = 0 forces sin θ = 1,
+so 1 + 1 = 2.
+62. Ans: (tan θ - cot θ)2 ≥ 0. Expanding gives
+tan2 θ - 2 + cot2 θ ≥ 0, with equality at θ = 45◦.
+63. Ans: 25. Write 4(1 + tan2 θ) + 9(1 + cot2 θ) =
+13 + 4 tan2 θ + 9 cot2 θ ≥ 13 + 2 √ 36 = 25.
+64. Ans: 1. sin x = 1 - sin2 x = cos2 x, so cos2 x +
+cos4 x = sin x + sin2 x = 1.
+65. Ans: sin θ cos θ ≤ sin2 θ+cos2 θ 2 = 1 2 . Attained at
+θ = 45◦.
+66. Ans: All right triangles with angle θ are simi-
+lar (AA). Corresponding side ratios are invariant
+under scaling.
+67. Ans: Natural arc length s = rθ and
+limx→0 sin x x = 1. In degrees, derivatives pick
+up awkward factors of π/180.
+68. Ans: Hypotenuse is strictly longer than either leg.
+Both ratios divide a leg by the hypotenuse.
+69. Ans: Reciprocal of cos θ ∈ (0, 1]. Dividing 1 by a
+number in (0, 1] yields a number ≥ 1.
+70. Ans: The slope m of the line. Opposite/Adjacent
+= ∆y/∆x = m.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Convert 210◦ to radians and 5π 12 rad to degrees.
+2. If cos θ = 7 25 (θ acute), find sin θ, tan θ, csc θ.
+3. Evaluate sin 30◦+tan 45◦-csc 60◦ sec 30◦+cos 60◦+cot 45◦ .
+4. Find the arc length and area of a sector of radius 8 cm and angle 45◦.
+5. If 5 tan θ = 4, evaluate 5 sin θ-3 cos θ 5 sin θ+2 cos θ .
+6. If sec θ + tan θ = 4, find cos θ.
+7. Evaluate sin2 1◦ + sin2 2◦ + · · · + sin2 89◦.
+8. (Mixed Review, Ch. 18) Find the center and radius of x2 + y2 + 6x - 10y + 18 = 0.
+9. Find the minimum value of 16 sec2 θ + 9 csc2 θ for acute θ.
+10. Prove geometrically that sin θ < θ < tan θ for 0 < θ < π 2 .
+Mastery Key: (1) 7π 6 and 75◦; (2) 24 25 , 24 7 , 25 24 ; (3) 3
+√
+3-4
+√
+3+4 = 43-24
+√
+11 ; (4) 2π cm, 8π cm2; (5) 1 6 ; (6) 8 17 ; (7) 44.5;
+(8) (-3, 5), r = 4; (9) 49; (10) Nested unit-circle triangle, sector, tangent-triangle areas.
+MATHEMATICAL THINKING LAB
+Measuring Mount Everest Without Climbing It: In 1852, Indian mathematician Radhanath Sikdar
+computed the height of Mount Everest from over 150 km away using nothing more than carefully
+measured angles of elevation and right-triangle trigonometry!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Radian fluency, the geometric proof of sin θ < θ < tan θ, exact special-angle
+values, and AM–GM trig bounds prepare you directly for Class 11–12 trigonometry and ISI calculus.

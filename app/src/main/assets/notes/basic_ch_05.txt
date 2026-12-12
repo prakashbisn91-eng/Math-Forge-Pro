@@ -1,0 +1,652 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 05 — Full Textbook Notes
+Chapter 5
+Real Numbers, Absolute Value, Surds, and
+Logarithms
+Priority: [ESSENTIAL] Difficulty: Intermediate Study Time: 10 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Distinguish rational/irrational numbers; apply |x| properties and Triangle
+Inequality; rationalize surds; master logarithm laws and simple log equations.
+Mastery Requirement: Score ≥ 85% on Mastery Test and simplify surds/logs without errors.
+Higher Mathematics Connection: Directly required for Class 11–12 functions, inequalities, limits,
+derivatives, and ISI real analysis.
+
+@@SECTION@@THEOREM@@5.1 Chapter Introduction
+Rational numbers (Q) leave microscopic “holes” on the number line—for example, the diagonal of
+a unit square is
+√
+2, which cannot be written as any fraction p q . Filling every hole creates the Real
+Numbers (R). In this capstone chapter of Book 1, we master three pillars of higher mathematics:
+Absolute Value (|x|), Surds (irrational roots), and Logarithms (the exact inverse of exponentiation).
+
+@@SECTION@@THEOREM@@5.3 Conceptual Explanation
+5.3.1 Rational, Irrational, and Real Numbers
+• Rational Numbers (Q): Numbers expressible as p q with p, q ∈ Z, q ̸= 0 (terminating or repeating
+decimals).
+• Irrational Numbers (R \ Q): Real numbers that CANNOT be written as p q (non-terminating,
+non-repeating decimals like
+√
+2,
+√
+3, π, e).
+• Real Numbers (R): The complete union of rational and irrational numbers—every single point
+on the continuous number line.
+5.3.2 Absolute Value and Its Properties
+The absolute value |x| is the distance of x from 0 on the number line:
+|x| =
+{
+x if x ≥ 0,
+-x if x < 0.
+Key properties for all a, b ∈ R and r > 0:
+1. |a| ≥ 0, and |a| = 0 ⇐⇒ a = 0; | - a| = |a|; |a|2 = a2.
+2. |ab| = |a||b| and
+⏐⏐ a
+b
+⏐⏐ = |a| |b| (b ̸= 0).
+3. |x - c| is the distance between x and c. Thus |x - c| ≤ r ⇐⇒ c - r ≤ x ≤ c + r.
+4. Triangle Inequality: |a + b| ≤ |a| + |b|, with equality iff ab ≥ 0.
+5.3.3 Surds and Rationalization
+A surd is an irrational root like
+√
+2,
+√
+5,
+3√ 7. Like surds combine just like algebraic terms: 3 √ 2 + 5 √ 2 =
+√
+2. To clear a surd from a denominator (rationalization):
+• For 1√a , multiply top and bottom by √a.
+• For 1√a± √ b , multiply top and bottom by its conjugate √a ∓ √ b, using (√a - √ b)(√a + √ b) = a - b.
+5.3.4 Logarithms — Basic Introduction
+A logarithm simply asks: “What exponent turns base a into N ?”
+loga N = x ⇐⇒ ax = N (a > 0, a ̸= 1, N > 0).
+For instance, log2 8 = 3 because 23 = 8; log10 0.01 = -2 because 10-2 = 0.01. Every logarithm law is
+simply an exponent law written backward!
+
+@@SECTION@@THEOREM@@5.4 Visual Learning
+0 2 4
+Absolute Value as Distance from Zero
+y = |x|
+y = |x 1.5|
+0 2 4
+Logarithm Reflects y = 2x Across y = x
+y = 2x
+y = log2 x
+y = x
+Figure 5.1: Left: Absolute value y = |x| and shifted y = |x - 1.5|. Right: y = log2 x as the mirror
+reflection of y = 2x across y = x.
+
+@@SECTION@@THEOREM@@5.5 Formula and Rule Boxes
+Formula / Rule: Fundamental Laws of Logarithms
+loga(M N ) = loga M + loga N, loga
+( M
+N
+)
+= loga M - loga N, loga(M k) = k loga M
+Symbols: a > 0, a ̸= 1; M, N > 0; k ∈ R.
+Why It Works: Let M = ax, N = ay: then M N = ax+y =⇒ loga(M N ) = x + y = loga M + loga N .
+When to Use: Simplifying products, powers, and exponential equations.
+Quick Example: log2 6 + log2 8 - log2 3 = log2 48 3 = log2 16 = 4.
+Formula / Rule: Change of Base Formula
+loga b = logc b logc a and loga b = 1 logb a
+Symbols: a, b, c > 0 and a, b, c ̸= 1.
+Why It Works: Set x = loga b =⇒ ax = b. Take logc of both sides: x logc a = logc b.
+When to Use: Converting unusual bases or chaining products like log2 3 · log3 4.
+Quick Example: log4 8 = log2 8 log2 4 = 3 2 .
+
+@@SECTION@@EXAMPLE@@Example 5.1 (Easy — Basic Absolute Value)
+Problem: Solve |x - 4| = 6.
+Solution: x - 4 = 6 =⇒ x = 10, or x - 4 = -6 =⇒ x = -2.
+Method & Rule: Distance 6 from 4 on the number line. Watch Out / Alternative: Always check both +6 and
+-6 branches. Example 5.2 (Easy — Simplifying Surds)
+Problem: Simplify
+√
+48 +
+√
+27 -
+√
+12.
+Solution: 4
+√
+3 + 3
+√
+3 - 2
+√
+3 = 5
+√
+3.
+Method & Rule: Pull out largest perfect square factors. Watch Out / Alternative: Only like surds (
+√
+3) can be
+combined. Example 5.3 (Easy — Rationalizing Conjugate)
+Problem: Rationalize 4√ 7- √ 3 .
+Solution: Multiply by
+√
+7+
+√
+3√
+7+
+√
+3 : 4(
+√
+7+
+√
+3)
+7-3 =
+√
+7 +
+√
+3.
+Method & Rule: Difference of squares eliminates both radicals. Watch Out / Alternative: Notice how the
+denominator 4 cancels cleanly! Example 5.4 (Easy — Evaluating Logs)
+Problem: Evaluate log3 81 + log5 1 25 + log7 1.
+Solution: 4 + (-2) + 0 = 2.
+Method & Rule: Convert each to ax = N . Watch Out / Alternative: Remember loga 1 = 0 for every valid
+base. Example 5.5 (Easy — Absolute Inequality)
+Problem: Solve |x + 3| < 5.
+Solution: -5 < x + 3 < 5 =⇒ -8 < x < 2, i.e., x ∈ (-8, 2).
+Method & Rule: |u| < r ⇐⇒ -r < u < r. Watch Out / Alternative: Strict inequality < gives open
+parentheses.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 5.6 (Moderate — Nested Square Root)
+Problem: Simplify
+√
+8 + 2
+√
+15.
+Solution: Seek a + b = 8 and ab = 15: a = 5, b = 3. Thus 8 + 2
+√
+15 = (
+√
+5 +
+√
+3)2, so the square root
+is
+√
+5 +
+√
+3.
+Method & Rule: (√a + √ b)2 = (a + b) + 2 √ ab. Watch Out / Alternative: For a minus sign, always write the
+larger root first so the result is positive! Example 5.7 (Moderate — Telescoping Surds)
+Problem: Evaluate 1√ 1+ √ 2 + 1√ 2+ √ 3 + · · · + 1√ 15+ √ 16 .
+Solution: Rationalize each term: (
+√
+2 -
+√
+1) + (
+√
+3 -
+√
+2) + · · · + (
+√
+16 -
+√
+15) =
+√
+16 -
+√
+1 = 3.
+Method & Rule: Conjugate rationalization creates telescoping cancellation. Watch Out / Alternative: Classic
+ISI/JEE foundation pattern. Example 5.8 (Moderate — Log Chain)
+Problem: Evaluate log2 3 · log3 4 · log4 5 · log5 16.
+Solution: Rewrite via change of base: log 3 log 2 · log 4 log 3 · log 5 log 4 · log 16 log 5 = log 16 log 2 = log2 16 = 4.
+Method & Rule: Change-of-base cancellation. Watch Out / Alternative: Always check that every base is
+> 0, ̸= 1. Example 5.9 (Moderate — Log Equation with Domain Check)
+Problem: Solve log2(x - 1) + log2(x + 1) = 3.
+Solution: Combine: log2(x2 - 1) = 3 =⇒ x2 - 1 = 8 =⇒ x = ±3. Domain requires x - 1 > 0 =⇒
+x > 1, so reject -3; unique solution x = 3.
+Method & Rule: Product law + mandatory domain verification. Watch Out / Alternative: NEVER skip
+checking arguments > 0 in log equations! Example 5.10 (Moderate — Change of Base Sum)
+Problem: Evaluate 1 log2 12 + 1 log6 12 .
+Solution: Use 1 loga b = logb a: log12 2 + log12 6 = log12(12) = 1.
+Method & Rule: Reciprocal base-swap rule. Watch Out / Alternative: Instantly collapses reciprocal log sums.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 5.11 (Challenging — Proof that
+√
+2 Is Irrational)
+Problem: Prove that
+√
+2 is irrational.
+Solution: Suppose
+√
+2 = p q in lowest terms (HCF(p, q) = 1). Squaring gives p2 = 2q2, so p2 is even,
+hence p is even (p = 2k). Substituting gives 4k2 = 2q2 =⇒ q2 = 2k2, so q is also even. This contradicts
+HCF(p, q) = 1. Hence
+√
+2 /∈ Q.
+Method & Rule: Proof by contradiction (infinite descent). Watch Out / Alternative: The most famous proof
+in mathematics—memorize the logic, not the words. Example 5.12 (Challenging — Sum of Absolute Values)
+Problem: Find the minimum value of |x - 1| + |x - 5| and all x where it occurs.
+Solution: Geometrically, this is the sum of distances from x to 1 and 5. By the Triangle Inequality,
+|x - 1| + |5 - x| ≥ |(x - 1) + (5 - x)| = 4, attained for every x ∈ [1, 5].
+Method & Rule: Geometric interpretation + Triangle Inequality. Watch Out / Alternative: Outside [1, 5], the
+sum is strictly greater than 4. Example 5.13 (Challenging — Power-Log Equation)
+Problem: Solve xlog2 x = 8x2 (x > 0).
+Solution: Take log2 of both sides: (log2 x)2 = 3 + 2 log2 x. Let t = log2 x: t2 - 2t - 3 = (t - 3)(t + 1) =
+0 =⇒ t = 3 or -1 =⇒ x = 8 or x = 1 2 .
+Method & Rule: Taking logs brings a variable exponent down to ground level. Watch Out / Alternative: Both
+x = 8 and x = 1/2 are positive and verify. Example 5.14 (Challenging — Irrationality of log2 5)
+Problem: Prove that log2 5 is irrational.
+Solution: Suppose log2 5 = p q with positive integers p, q. Then 2p/q = 5 =⇒ 2p = 5q. The left side is
+even while the right side is odd—impossible by unique prime factorization!
+Method & Rule: Exponentiation + Fundamental Theorem of Arithmetic. Watch Out / Alternative: An
+authentic ISI UGB style short proof. Example 5.15 (Challenging — Conjugate Trick)
+Problem: If x = 2 +
+√
+3, evaluate x3 + 1 x3 .
+Solution: First 1 x = 1 2+ √ 3 = 2 - √ 3, so x + 1 x = 4. Cube: x3 + 1 x3 = 43 - 3(4) = 64 - 12 = 52.
+Method & Rule: Rationalizing 1/x turns an ugly radical into a clean integer sum! Watch Out / Alternative:
+Never expand (2 +
+√
+3)3 directly when x + 1/x is an integer.
+
+@@SECTION@@THEOREM@@5.7 Concept Connection
+Real Numbers, |x|, Surds & Logarithms -→ Inequalities (Ch. 8) -→ Functions & Domains (Ch. 11)
+-→ Limits, Continuity & Real Analysis (Class 12 / ISI).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Writing log(a + b) = log a + log b: Completely false! log a + log b = log(ab).
+• Ignoring logarithm domains: Accepting x = -3 in log2(x - 1). Fix: Argument must be strictly
+positive; base must be positive and ̸= 1.
+• Dropping the negative case of |x|: Saying |x - 2| = x - 2 when x < 2. Fix: When x < 2,
+|x - 2| = -(x - 2) = 2 - x.
+
+@@SECTION@@THEOREM@@5.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Ideas: R = Q ∪ (R \ Q); |x - c| = distance from c; |a + b| ≤ |a| + |b|; rationalize via conjugate√a ∓ √ b; loga N = x ⇐⇒ ax = N (a > 0, a ̸= 1, N > 0).
+Concept Map: Rational/Irrational → Real Line → Distance |x| → Surds & Conjugates → Logarithms
+as Inverse of Exponents.
+Chapter 5 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Classify each as rational or irrational: 5 7 , √ 5, 0.3, π, √ 16.
+2. Evaluate | - 13| + |7| - | - 4|.
+3. Solve |x| = 9.
+4. Solve |x - 3| = 5.
+5. Simplify
+√
+50.
+6. Rationalize the denominator of 6√ 3 .
+7. Rationalize 1√ 5- √ 3 .
+8. Evaluate log2 32.
+9. Evaluate log10 1000.
+10. Evaluate log5 1.
+11. Evaluate log3 1 27 .
+12. Evaluate log7 7.
+13. Rewrite 43 = 64 in logarithmic form.
+14. Rewrite log2 1 8 = -3 in exponential form.
+15. Find the distance between -6 and 11 on the real number line.
+16. Simplify (2 +
+√
+3)(2 -
+√
+3).
+17. Simplify (3 +
+√
+2)2.
+18. Evaluate log10 0.01.
+19. Solve |x| < 4 and express as an interval.
+20. Simplify
+√
+12 +
+√
+27 -
+√
+48.
+Level B — Concept Application (20 Questions)
+21. Rationalize 3+
+√
+3-
+√
+2 .
+22. Simplify log2 6 + log2 8 - log2 3.
+23. Evaluate log9 27.
+24. Evaluate log4 8 + log8 4.
+25. Solve log3(2x - 1) = 2.
+26. Solve |2x - 5| = 7.
+27. Solve |x + 2| ≤ 6.
+28. Solve |x - 1| > 3.
+29. Simplify
+√
+7 + 4
+√
+3.
+30. Simplify
+√
+11 - 6
+√
+2.
+31. Evaluate 2log2 15.
+32. Evaluate log2 3 · log3 5 · log5 8.
+33. If log10 2 ≈ 0.3010, find log10 5.
+34. Find a, b ∈ Q such that 5+2
+√
+7+4
+√
+3 = a + b
+√
+3.
+35. Evaluate log1/2 16.
+36. Solve log10 x + log10(x - 3) = 1.
+37. Simplify |x - 2| + |x - 5| for 2 < x < 5.
+38. Find the domain of log2(5 - x).
+39. Verify the Triangle Inequality |a + b| ≤ |a| + |b| for a = -5, b = 3.
+40. Simplify 1√ 2+1 + 1√ 3+ √ 2 + 1√ 4+ √ 3 .
+Level C — Moderate Problems (15 Questions)
+41. Solve |x - 1| + |x - 4| = 5.
+42. Evaluate ∑99 k=1 1√ k+1+ √ k .
+43. Solve log2(log3 x) = 1.
+44. If log2 a = 3 and log4 b = 5, find log2(ab).
+45. Find the minimum value of |x - 2| + |x - 7|.
+46. Simplify 1 log2 30 + 1 log3 30 + 1 log5 30 .
+47. If x = 3 + 2
+√
+2, find x + 1 x and √x + 1√x .
+48. Solve |x - 3| = |2x + 1|.
+49. Find how many digits 2100 has (given log10 2 ≈ 0.30103).
+50. Solve logx 16 = 2.
+51. Prove that
+√
+3 is irrational.
+52. Compare
+√
+10 -
+√
+9 and
+√
+11 -
+√
+10.
+53. Evaluate 9log3 5.
+54. Solve log2(x2 - 3x) = 2.
+55. Find all real x satisfying |x| + x = 0.
+Level D — Challenging Problems (10 Questions)
+56. Solve |x - 1| + |x - 2| + |x - 3| = 2.
+57. Prove that log2 3 is irrational.
+58. Solve xlog10 x = 100x.
+59. If a, b > 0 and √a + √ b is rational, prove that √a and √ b are both rational (when a, b ∈ Q).
+60. Find all real solutions to ||x - 2| - 3| = 1.
+61. Evaluate log2 tan 1◦ + log2 tan 2◦ + · · · + log2 tan 89◦ (preview of log + trig).
+62. Rationalize 1 1+ √ 2+ √ 3 .
+63. If loga b + logb a = 2 with a, b > 0 and a, b ̸= 1, prove that a = b.
+64. Solve |x - 2| < |x + 4| geometrically on the number line.
+65. Prove that between any two distinct rational numbers there exists an irrational number.
+Level E — Mathematical Reasoning (5 Questions)
+66. Why must the base a of loga x satisfy a > 0 and a ̸= 1?
+67. Give an example of two irrational numbers whose sum is rational, and two whose product is
+rational.
+68. Why does |a + b| = |a| + |b| hold if and only if ab ≥ 0?
+69. Explain why log(a + b) is NOT equal to log a + log b.
+70. What is the geometric meaning of |x - c| ≤ r?
+Chapter 5: Answer Key & Detailed Solutions
+1. Ans: Rational: 5 7 , 0.3, √ 16; Irrational: √ 5, π.√
+16 = 4 is rational;
+√
+5 and π are non-repeating
+non-terminating decimals.
+2. Ans: 16. 13 + 7 - 4 = 16.
+3. Ans: x = 9 or x = -9. Numbers at distance 9
+from 0 are ±9.
+4. Ans: x = 8 or x = -2. x - 3 = 5 or x - 3 = -5.
+5. Ans: 5
+√
+2. √25 × 2 = 5 √ 2.
+6. Ans: 2
+√
+3. 6
+√
+3 = 2
+√
+3.
+7. Ans:
+√
+5+
+√
+2 . Multiply top and bottom by conju-
+gate
+√
+5 +
+√
+3.
+8. Ans: 5. 25 = 32.
+9. Ans: 3. 103 = 1000.
+10. Ans: 0. 50 = 1.
+11. Ans: -3. 3-3 = 1 27 .
+12. Ans: 1. 71 = 7.
+13. Ans: log4 64 = 3. Base 4, argument 64, exponent
+3.
+14. Ans: 2-3 = 1 8 . Base raised to log equals argu-
+ment.
+15. Ans: 17. |11 - (-6)| = 17.
+16. Ans: 1. 22 - ( √ 3)2 = 4 - 3 = 1.
+17. Ans: 11 + 6
+√
+2. 9 + 6
+√
+2 + 2 = 11 + 6
+√
+2.
+18. Ans: -2. 10-2 = 0.01.
+19. Ans: (-4, 4). Distance from 0 is strictly less than
+4: -4 < x < 4.
+20. Ans:
+√
+3. 2
+√
+3 + 3
+√
+3 - 4
+√
+3 =
+√
+3.
+21. Ans: 11+6
+√
+7 . Multiply by 3+
+√
+3+
+√
+2 : 9+6
+√
+2+2
+9-2 =
+11+6
+√
+7 .
+22. Ans: 4. log2 6×8 3 = log2 16 = 4.
+23. Ans: 3 2 . 9x = 27 =⇒ 32x = 33 =⇒ x = 3 2 .
+24. Ans: 13 6 . 3 2 + 2 3 = 13 6 .
+25. Ans: x = 5. 2x - 1 = 32 = 9 =⇒ x = 5.
+26. Ans: x = 6 or x = -1. 2x - 5 = 7 =⇒ x = 6;
+2x - 5 = -7 =⇒ x = -1.
+27. Ans: [-8, 4]. -6 ≤ x + 2 ≤ 6 =⇒ -8 ≤ x ≤ 4.
+28. Ans: (-∞, -2) ∪ (4, ∞). x - 1 > 3 or x - 1 < -3.
+29. Ans: 2 +
+√
+3. 7 + 4
+√
+3 = (2 +
+√
+3)2.
+30. Ans: 3 -
+√
+2. 11 - 6
+√
+2 = (3 -
+√
+2)2 and 3 > √ 2.
+31. Ans: 15. By inverse identity aloga N = N .
+32. Ans: 3. By change of base, product collapses to
+log2 8 = 3.
+33. Ans: ≈ 0.6990. log10(10/2) = 1 - log10 2 ≈
+0.6990.
+34. Ans: a = 11, b = -6. Multiply by 7 - 4
+√
+3:
+35-20
+√
+3+14
+√
+3-24
+49-48 = 11 - 6
+√
+3.
+35. Ans: -4. (1/2)-4 = 16.
+36. Ans: x = 5. x(x - 3) = 10 =⇒ x2 - 3x - 10 =
+0 =⇒ x = 5 (reject x = -2 as domain needs
+x > 3).
+37. Ans: 3. (x - 2) + (5 - x) = 3.
+38. Ans: x < 5. Logarithm argument must be strictly
+positive: 5 - x > 0.
+39. Ans: 2 ≤ 8. | - 5 + 3| = 2 ≤ 5 + 3 = 8.
+40. Ans: 1. Rationalizing gives (
+√
+2 - 1) + (
+√
+3 -√
+2) + (2 -
+√
+3) = 1.
+41. Ans: x = 0 or x = 5. Case x ≤ 1: 5 - 2x =
+5 =⇒ x = 0; 1 < x < 4: 3 = 5 (none); x ≥ 4:
+2x - 5 = 5 =⇒ x = 5.
+42. Ans: 9. Telescoping: ∑( √ k + 1 - √ k) = √ 100 -√
+1 = 9.
+43. Ans: x = 9. log3 x = 21 = 2 =⇒ x = 32 = 9.
+44. Ans: 13. a = 23, b = 45 = 210, so ab = 213.
+45. Ans: 5. By triangle inequality, |x - 2| + |7 - x| ≥
+|7 - 2| = 5, attained on [2, 7].
+46. Ans: 1. Using 1 loga b = logb a, sum = log30(2 · 3 ·
+5) = log30 30 = 1.
+47. Ans: 6 and 2
+√
+2. 1 x = 3 - 2 √ 2, so x + 1 x = 6;
+(√x + 1√x )2 = 6 + 2 = 8 =⇒ 2 √ 2.
+48. Ans: x = -4 or x = 2 3 . x - 3 = 2x + 1 =⇒ x =
+-4; x - 3 = -(2x + 1) =⇒ x = 2/3.
+49. Ans: 31 digits. ⌊100 × 0.30103⌋ + 1 = 30 + 1 = 31.
+50. Ans: x = 4. x2 = 16 with base x > 0, x ̸= 1 =⇒
+x = 4.
+51. Ans: Proof by contradiction. Assume
+√
+3 = p/q
+reduced; 3 | p2 =⇒ 3 | p =⇒ 9 | 3q2 =⇒ 3 |
+q, contradiction.
+52. Ans:
+√
+10 -
+√
+9 >
+√
+11 -
+√
+10. Rationalize nu-
+merators: 1√ 10+ √ 9 > 1√ 11+ √ 10 .
+53. Ans: 25. (32)log3 5 = (3log3 5)2 = 52 = 25.
+54. Ans: x = 4 or x = -1. x2 - 3x = 4 =⇒
+(x - 4)(x + 1) = 0; both satisfy x2 - 3x = 4 > 0.
+55. Ans: x ≤ 0. If x > 0, 2x = 0 impossible; if x ≤ 0,
+-x + x = 0 holds identically.
+56. Ans: x = 2. Minimum occurs at median x = 2,
+where value is 1 + 0 + 1 = 2; strictly larger else-
+where.
+57. Ans: Proof by contradiction. If log2 3 = p/q
+(p, q ∈ N), then 2p = 3q , impossible since LHS is
+even and RHS is odd.
+58. Ans: x = 100 or x = 1 10 . Take log10: (log x)2 =
+2 + log x =⇒ log x ∈ {2, -1}.
+59. Ans: Multiply by conjugate. If a = b, 2√a ∈ Q; if
+a ̸= b, √a- √ b = a-b√a+ √ b ∈ Q, then add/subtract.
+60. Ans: x ∈ {-2, 0, 4, 6}. |x - 2| = 4 gives -2, 6;
+|x - 2| = 2 gives 0, 4.
+61. Ans: 0. Product tan 1◦ · · · tan 89◦ = 1 since
+tan θ tan(90◦ - θ) = 1; log2 1 = 0.
+62. Ans: 2+
+√
+2-
+√
+4 . Multiply by (1 +
+√
+2) -
+√
+3 to get
+1+
+√
+2-
+√
+√
+2 , then multiply by
+√
+2√
+2 .
+63. Ans: a = b. Set t = loga b: t + 1/t = 2 =⇒
+(t - 1)2 = 0 =⇒ t = 1 =⇒ a = b.
+64. Ans: x > -1. Points closer to 2 than to -4 lie
+strictly right of their midpoint -1.
+65. Ans: Use r1 + r2 -r1√ 2 . Since 0 < 1/ √ 2 < 1, the
+number lies strictly between r1 and r2, and is
+irrational.
+66. Ans: Ensures well-defined unique inverse. If
+a = 1, 1y = 1 for all y (not invertible); if a < 0,
+ay is undefined in R for fractional y like 1/2.
+67. Ans:
+√
+2 and -
+√
+2;
+√
+2 and
+√
+2. Sum = 0 ∈ Q;
+product = 2 ∈ Q. Irrationals are not closed under
++ or ×.
+68. Ans: Same sign prevents cancellation. Squaring
+both sides gives a2+2ab+b2 = a2+2|ab|+b2 ⇐⇒
+ab = |ab| ⇐⇒ ab ≥ 0.
+69. Ans: Logs turn products into sums. log a+log b =
+log(ab), and ab ̸= a + b in general (e.g. a = b = 1:
+log 2 ̸= 0).
+70. Ans: Closed interval of radius r centered at c. It
+is the set [c - r, c + r] of all real numbers whose
+distance from c is at most r.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Rationalize 2+
+√
+2-
+√
+3 .
+2. Simplify
+√
+14 - 6
+√
+5.
+3. Solve |3x - 2| ≤ 7.
+4. Solve |x - 2| + |x - 6| = 4.
+5. Evaluate log2 24 + log2 4 - log2 3.
+6. Evaluate 4log2 7.
+7. Solve log3(x + 2) + log3(x - 4) = 3.
+8. (Mixed Review, Ch. 4) Solve 22x - 10 · 2x + 16 = 0.
+9. Simplify 1 log2 42 + 1 log3 42 + 1 log7 42 .
+10. Prove that
+√
+5 is irrational.
+Mastery Key: (1) 7 + 4
+√
+3; (2) 3 -
+√
+5; (3) [- 5 3 , 3]; (4) x ∈ [2, 6]; (5) 5; (6) 49; (7) x = 7 (reject -5); (8)
+x = 1, 3; (9) 1; (10) Standard contradiction assuming
+√
+5 = p/q reduced.
+MATHEMATICAL THINKING LAB
+Logarithms Tamed Astronomy: Before calculators existed, multiplying two 10-digit astronomical
+numbers took hours. John Napier’s logarithms turned multiplication into simple addition (log(M N ) =
+log M + log N ). Try this: given log10 2 ≈ 0.30103, how many digits does 21000 have? Since 1000 ×
+0.30103 = 301.03, 21000 ≈ 10301.03 has exactly 302 digits!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Absolute value inequalities, the Triangle Inequality, irrationality proofs,
+and logarithm laws are daily tools in Class 11–12 calculus and ISI UGA/UGB. In ISI, you will combine
+these with functions, inequalities, and sequences—so master every box in this chapter thoroughly.

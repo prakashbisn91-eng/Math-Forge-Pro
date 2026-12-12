@@ -1,0 +1,540 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 04 — Full Textbook Notes
+CHAPTER 4
+Functions
+Mappings, Domain/Range, Classification & Counting, Special Functions, Inverses & Functional Equations
+Phase 1 • Chapter 04 • 6 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Functions are the workhorses of mathematics. A function connects inputs from a domain to unique
+outputs in a co-domain. In ISI B.Stat and B.Math, functions dominate both papers: UGA tests
+domain/range, counting onto functions, periodicity, and floor/fractional-part equations, while UGB
+tests bijectivity proofs, composition theorems, inverse laws, and functional equations.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Cartesian products, binary relations, and PIE
+from Chapter 01; Wavy Curve and modulus from Chapter 02.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: On UGA, watch for domain traps (never cancel common factors before finding
+domain), PIE onto-function counts, involution counts, and floor/fractional-part equations (x = n + f ).
+On UGB, bijectivity proofs require explicitly verifying that the solved pre-image x belongs to the
+domain; functional equations solved by substitution must ALWAYS end with a back-substitution
+
+@@SECTION@@PROOF@@verification step!
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 4: Functions
+PHASE 1 • CHAPTER 04
+Functions
+Mappings, Domain/Range, Classification & Counting, Special Functions, In-
+verses & Functional Equations
+6 Vector Diagrams • 9-Part Pedagogical Sequence • Full UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Functionsaretheworkhorsesofmathematics.Afunctionconnectsinputsfroma domain
+touniqueoutputsina co-domain. InISIB.StatandB.Math,functionsdominatebothpa-
+pers: UGAtestsdomain/range,countingontofunctions,periodicity,andfloor/fractional-
+partequations,whileUGBtestsbijectivityproofs,compositiontheorems,inverselaws,
+andfunctionalequations.
+Conceptual Architecture of Chapter 04: Functions (ISI UGA + UGB Heavyweight)
+1. Formal Mapping
+Domain, Co-domain,
+Range, Vertical Test,
+Equal Functions
+2. Domain & Range
+Roots, Logs, 0,
+Quadratic ∆ ≥ 0,
+Bounds & Sketching
+3. Classification
+One-One, Onto,
+Bijective, Counting
+(nm, nPm, n! , PIE)
+4. Special Graphs
+|x|, sgn(x), ⌊x⌋,
+{
+x
+}
+,
+Shifts, Reflections
+& Mod Transforms
+5. Composition & Inverse
+(f ◦ g)(x), Bijectivity,
+(g ◦ f)-1 = f -1 ◦ g-1,
+Mirror y = x
+6. Symmetry & Func. Eq.
+Even/Odd Split, Periodicity,
+Substitutions & Cauchy's
+Standard Forms
+7. All 6 UGB Proofs
+Bijectivity, f ◦ g Inj/Surj,
+Inverse, Even-Odd, Hermite
+⌊x⌋ + ⌊x + 1 2 ⌋ = ⌊2x⌋
+Figure4.1: Chapter04ConceptualRoadmap: Functions.
+
+@@SECTION@@THEOREM@@4.1 Formal Definition, Line Tests, Domain & Range
+Figure 4.1: Chapter 04 Conceptual Roadmap: Functions.
+
+@@SECTION@@THEOREM@@Definition 4.1 (Function, Domain, Co-Domain, Range & Equality). Let A, B be non-empty sets. A relation
+f ⊆ A × B is a function ( f : A → B) if every x ∈ A is paired with exactly one y ∈ B, written y = f (x).
+• Domain: A (all valid inputs). Co-domain: B (allowed output space). Range: { f (x) | x ∈
+A} ⊆ B (actual outputs).
+• Equal Functions ( f = g): Same domain, same co-domain, and f (x) = g(x) for all x in the
+domain.
+• Vertical Line Test: A graph is a function iff every vertical line cuts it at most once.
+• Horizontal Line Test: A function is one-one iff every horizontal line cuts it at most once.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. A function is a reliable vending machine: every button in A must work (no
+unmapped inputs) and must drop one specific snack (no single input producing two outputs). Two
+buttons can drop the same snack, and some snacks in B may never be dropped.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 4: Functions
+
+@@SECTION@@THEOREM@@Formal Definition (Definition 4.1 — Function, Domain, Co-Domain, Range &
+Equality)
+Let A, B benon-emptysets. Arelation f ⊆ A × B isa function (f : A → B)ifevery
+x ∈ A ispairedwith exactly one y ∈ B,written y = f (x).
+• Domain: A (all valid inputs). Co-domain: B (allowed output space).
+Range: {f (x) | x ∈ A} ⊆ B (actualoutputs).
+• Equal Functions (f = g): Samedomain,sameco-domain,and f (x) = g(x)
+forall x inthedomain.
+• Vertical Line Test: A graph is a function iff every vertical line cuts it at
+mostonce.
+• Horizontal Line Test: Afunctionisone-oneiffeveryhorizontallinecutsit
+atmostonce.
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Afunctionisareliablevendingmachine: everybuttonin A mustwork(noun-
+mappedinputs)andmustdrop one specific snack (nosingleinputproducing
+twooutputs). Twobuttonscandropthesamesnack,andsomesnacksin B may
+neverbedropped.
+0 1
+1.0
+0.5
+0.0
+0.5
+1.0
+Vertical Line Test: Circle FAILS (2 hits)
+2.0
+1.5
+1.0
+0.5
+0.0 0.5 1.0 1.5 2.0
+Horizontal Line Test: y = x2 Is Many-One (2 hits)
+Figure4.2: VerticalLineTest(Function)vs. HorizontalLineTest(One-One).
+Easy Warm-Up Example (Example 4.1)
+Problem: Findthenaturaldomainof f (x) = 1√x - 3 .
+Solution: Weneed x - 3 ≥ 0 (insidesquareroot)AND x - 3 ⁄= 0 (denominator)
+=⇒ x - 3 > 0 =⇒ x ∈ (3, ∞).
+Figure 4.2: Vertical Line Test (Function) vs. Horizontal Line Test (One-One).
+Easy Warm-Up Example 4.1. Problem. Find the natural domain of f (x) = 1√ x - 3.
+Solution. We need x - 3 ≥ 0 (inside square root) AND x - 3 ̸= 0 (denominator) =⇒ x - 3 > 0 =⇒
+x ∈ (3, ∞).
+Standard Example (UGA Level) 4.1. Problem. Find the natural domain and range of f (x) = x2 + x + 1 x2 + 1 .
+Solution.
+• Domain: x2 + 1 ≥ 1 > 0 for all x ∈ R, so Domain = R.
+• Range: Rewrite f (x) = 1 + x x2+1 . For g(x) = x x2+1 , set y = x x2+1 =⇒ yx2 - x + y = 0. For y ̸= 0,
+real x requires ∆ = 1 - 4y2 ≥ 0 =⇒ y ∈ [ - 1 2 , 1 2 ] (and y = 0 is attained at x = 0).
+• Adding 1 shifts the range to
+[ 1
+2 , 3 2 ] .
+Challenging Example (UGB Bridge) 4.1. Problem. Find the domain of f (x) =
+√
+log1/2
+( x - 1
+x + 2
+)
+.
+Solution. We need two conditions simultaneously:
+1. Inside the log > 0: x-1 x+2 > 0 =⇒ x ∈ (-∞, -2) ∪ (1, ∞).
+2. Inside the square root ≥ 0: log1/2
+( x-1
+x+2
+)
+≥ 0. Since base 1 2 < 1, flip the inequality:
+x - 1
+x + 2 ≤ (1/2)0 = 1 =⇒ x - 1 x + 2 - 1 ≤ 0 =⇒ -3 x + 2 ≤ 0 =⇒ x + 2 > 0 =⇒ x > -2.
+Intersecting x > -2 with (-∞, -2) ∪ (1, ∞) gives Domain = (1, ∞).
+ISI Exam Trap 4.1 (Canceling Factors Before Finding Domain). f (x) = x2-4 x-2 has domain R \ {2}, NOT
+R! Always find the domain from the original expression before simplifying.
+
+@@SECTION@@EXERCISE@@Quick Practice 4.1. 1. Find the domain of f (x) =
+√
+9 - x2.
+2. Find the range of f (x) = 1 2+sin x .
+(Answers: 1. [-3, 3]; 2.
+[ 1
+3 , 1
+]
+.)
+
+@@SECTION@@THEOREM@@Theorem 4.1 (Classification & Counting of Functions). For f : A → B:
+• Injective (One-One): f (x1) = f (x2) =⇒ x1 = x2.
+• Surjective (Onto): Range( f ) = B (∀y ∈ B, ∃x ∈ A with f (x) = y).
+• Bijective: Both injective and surjective.
+If |A| = m and |B| = n:
+• Total functions: nm.
+• Injective functions: nPm = n! (n-m)! (if m ≤ n, else 0).
+• Bijective functions: n! (if m = n, else 0).
+• Surjective functions (PIE): ∑n r=0(-1)r(n r)(n - r)m (if m ≥ n, else 0).
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Injective means “no two arrows hit the same target.” Surjective means “no
+target is left empty.” Bijective means “every input pairs with a unique target and every target is
+hit”—a perfect one-to-one dance partnership!
+Easy Warm-Up Example 4.2. Problem. Let |A| = 3 and |B| = 3. Find the number of total, injective,
+surjective, and bijective functions from A to B.
+Solution. Total = 33 = 27. Since m = n = 3, injective = surjective = bijective = 3! = 6.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 4: Functions
+
+@@SECTION@@THEOREM@@Formal Definition & Theorem (Definition 4.2 & Theorem 4.1 — Classification &
+Counting)
+For f : A → B:
+• Injective (One-One): f (x1) = f (x2) =⇒ x1 = x2.
+• Surjective (Onto): Range(f ) = B (∀y ∈ B, ∃x ∈ A with f (x) = y).
+• Bijective: Bothinjectiveandsurjective.
+If |A| = m and |B| = n:
+• Totalfunctions: nm.
+• Injectivefunctions: nPm = n! (n-m)! (if m ≤ n,else 0).
+• Bijectivefunctions: n! (if m = n,else 0).
+• Surjectivefunctions(PIE): ∑n r=0(-1)r(n r ) (n - r)m (if m ≥ n,else 0).
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide)
+Injectivemeans”notwoarrowshitthesametarget.”Surjectivemeans”notarget
+isleftempty.”Bijectivemeans”everyinputpairswithauniquetargetandevery
+targetishit”—aperfectone-to-onedancepartnership!
+a
+b
+c
+One-One & Into
+(Injective only)
+a
+b
+Many-One & Onto
+(Surjective only)
+a
+b
+c
+One-One & Onto
+(BIJECTIVE!)
+a
+b
+c
+NOT a Function!
+(1 maps to a & b)
+Figure4.3: Arrow-DiagramClassification: Injective,Surjective,Bijective&Many-OneInto.
+Easy Warm-Up Example (Example 4.4)
+Problem: Let |A| = 3 and |B| = 3. Findthenumberoftotal,injective,surjective,
+andbijectivefunctionsfrom A to B.
+Solution: Total = 33 = 27. Since m = n = 3, injective = surjective = bijective
+= 3! = 6.
+Figure 4.3: Arrow-Diagram Classification: Injective, Surjective, Bijective & Non-Function.
+Standard Example (UGA Level) 4.2. Problem. Find the number of onto functions from A = {1, 2, 3, 4, 5}
+to B = {a, b, c}.
+Solution. Using PIE with m = 5, n = 3:
+35 -
+(3
+)
+25 +
+(3
+)
+15 -
+(3
+)
+05 = 243 - 3(32) + 3(1) = 243 - 96 + 3 = 150.
+Challenging Example (UGB Bridge) 4.2. Problem. Let A = {1, 2, 3, 4}. How many functions f : A → A
+satisfy f ( f (x)) = x for all x ∈ A (involutions)?
+Solution. Every involution decomposes A into disjoint fixed points ( f (x) = x) and 2-cycles (swapped
+pairs x ↔ y):
+• 0 swaps (all fixed): 1 function (the identity).
+• 1 swap (2 swapped, 2 fixed): Choose the pair in (4 2) = 6 ways.
+• 2 swaps (two disjoint pairs): 1 2 (4 2)(2 2) = 3 ways.
+Total involutions = 1 + 6 + 3 = 10.
+
+@@SECTION@@PROOF@@UGB Proof 4.1 (Bijectivity of f (x) = x-2 x-3 ). Statement: Prove f : R \ {3} → R \ {1} defined by
+f (x) = x-2 x-3 is bijective.
+
+@@SECTION@@PROOF@@Proof Method: Direct Algebraic Verification of Injectivity and Surjectivity (with Domain Check).
+1. Injectivity: Let x1, x2 ∈ R \ {3} satisfy f (x1) = f (x2).
+2. Then x1-2 x1-3 = x2-2 x2-3 =⇒ (x1 - 2)(x2 - 3) = (x2 - 2)(x1 - 3). (Cross-multiply; valid since x1, x2 ̸= 3)
+3. Expanding gives x1x2 - 3x1 - 2x2 + 6 = x1x2 - 3x2 - 2x1 + 6 =⇒ x1 = x2. Hence f is injective.
+4. Surjectivity: Let y ∈ R \ {1} be arbitrary. Solve x-2 x-3 = y for x:
+x - 2 = yx - 3y =⇒ x(y - 1) = 3y - 2 =⇒ x = 3y - 2 y - 1 (well-defined since y ̸= 1).
+5. Domain Check (x ̸= 3): If 3y-2 y-1 = 3, then 3y - 2 = 3y - 3 =⇒ -2 = -3, impossible! Thus
+x ∈ R \ {3}.
+6. Direct substitution confirms f
+(
+3y-2
+y-1
+)
+=
+3y-2
+y-1 -2
+3y-2
+y-1 -3 = y 1 = y. Hence f is surjective, and therefore
+bijective.
+■
+ISI Exam Trap 4.2 (Forgetting to Verify x ∈ Domain in Surjectivity Proofs). In UGB, solving f (x) = y for
+x only gets partial credit unless you explicitly verify that your formula for x actually lies inside the
+allowed domain (here, x ̸= 3)!
+
+@@SECTION@@EXERCISE@@Quick Practice 4.2. 1. How many onto functions exist from a 3-element set to a 4-element set?
+2. Is f : R → R, f (x) = x2 injective? Surjective?
+(Answers: 1. 0 (since m < n); 2. Neither ( f (-1) = f (1), and -1 has no real pre-image).)
+
+@@SECTION@@THEOREM@@Definition 4.2 (Floor, Fractional Part & Signum). • Floor (⌊x⌋): Largest integer ≤ x; satisfies ⌊x⌋ ≤
+x < ⌊x⌋ + 1.
+• Fractional Part ({x}): {x} = x - ⌊x⌋ ∈ [0, 1), periodic with fundamental period 1.
+• Signum (sgn(x)): +1 (x > 0), 0 (x = 0), -1 (x < 0).
+• Transformations of y = f (x) (c > 0): f (x) + c (up c), f (x - c) (right c), - f (x) (flip x-axis),
+f (-x) (flip y-axis), | f (x)| (fold negative part up), f (|x|) (mirror right half onto left).
+
+@@SECTION@@INTUITION@@Plain-English Intuition. On the number line, ⌊x⌋ always jumps to the nearest integer on the left (never
+toward zero!), and {x} measures the forward distance from that integer back to x.
+Easy Warm-Up Example 4.3. Problem. Evaluate ⌊-3.2⌋ + {-3.2} + ⌊4.8⌋.
+Solution. ⌊-3.2⌋ = -4, {-3.2} = -3.2 - (-4) = 0.8, ⌊4.8⌋ = 4. Sum = -4 + 0.8 + 4 = 0.8.
+Standard Example (UGA Level) 4.3. Problem. Solve 2 ⌊x⌋ = x + {x}.
+Solution. Write x = n + f with n = ⌊x⌋ ∈ Z and f = {x} ∈ [0, 1). The equation becomes 2n =
+(n + f ) + f =⇒ n = 2 f . Since 0 ≤ f < 1, we have 0 ≤ 2 f < 2, so the integer n can only be 0 or 1:
+• n = 0 =⇒ f = 0 =⇒ x = 0.
+• n = 1 =⇒ f = 0.5 =⇒ x = 1.5.
+-2 -1 0 1 2 3
+x
+-2
+-1
+y Floor bxc
+-2 -1 0 1 2 3
+x-0.25
+0.00
+0.25
+0.50
+0.75
+1.00
+1.25
+yFractional Part
+©
+x
+ª
+= x ¡ bxc
+-3 -2 -1 0 1 2 3
+x
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+ySignum sgn(x)
+Figure 4.4: Special Functions: Floor ⌊x⌋, Fractional Part {x}, and Signum sgn(x).
+Solution: x ∈ {0, 1.5}.
+Challenging Example (UGB Bridge) 4.3. Problem. Evaluate
+∑
+k=0
+⌊ 1
+2 + k 100 ⌋ .
+Solution. For 0 ≤ k ≤ 49, 1 2 + k 100 ∈ [0.5, 0.99] =⇒ floor is 0. For 50 ≤ k ≤ 99 (50 terms),
+2 + k 100 ∈ [1.0, 1.49] =⇒ floor is 1. Sum = 50(0) + 50(1) = 50.
+
+@@SECTION@@PROOF@@UGB Proof 4.2 (Hermite’s Identity: ⌊x⌋ +
+⌊
+x + 1 2 ⌋ = ⌊2x⌋). Statement: For all x ∈ R, ⌊x⌋ + ⌊ x + 1 2 ⌋ =
+⌊2x⌋.
+
+@@SECTION@@PROOF@@Proof Method: Exhaustive Case Split on the Fractional Part f = {x} ∈ [0, 1).
+1. Write x = n + f , where n = ⌊x⌋ ∈ Z and f = {x} ∈ [0, 1).
+2. Case 1 (0 ≤ f < 1 2 ): Then 1 2 ≤ f + 1 2 < 1 and 0 ≤ 2 f < 1.
+3. Therefore
+⌊
+x + 1 2 ⌋ = ⌊ n + ( f + 1 2 ) ⌋ = n, so LHS = n + n = 2n; and RHS = ⌊2n + 2 f ⌋ =
+2n + 0 = 2n. Matches!
+4. Case 2 ( 1 2 ≤ f < 1): Then 1 ≤ f + 1 2 < 3 2 and 1 ≤ 2 f < 2.
+5. Therefore
+⌊
+x + 1 2 ⌋ = ⌊ n + ( f + 1 2 ) ⌋ = n + 1, so LHS = n + (n + 1) = 2n + 1; and RHS =
+⌊2n + 2 f ⌋ = 2n + 1. Matches!
+6. Since the two cases exhaust [0, 1), ⌊x⌋ +
+⌊
+x + 1 2 ⌋ = ⌊2x⌋ for all x ∈ R.
+■
+ISI Exam Trap 4.3 (Writing ⌊-2.3⌋ = -2). Remember -2 > -2.3, so -2 is NOT ≤ -2.3! The greatest
+integer ≤ -2.3 is -3, and {-2.3} = +0.7 (never negative!).
+
+@@SECTION@@EXERCISE@@Quick Practice 4.3. 1. Simplify ⌊x⌋ + ⌊-x⌋ for (a) x ∈ Z, (b) x /∈ Z.
+2. Solve {x} = 1 3 on [0, 3].
+(Answers: 1. (a) 0, (b) -1; 2. x ∈
+{ 1
+3 , 4 3 , 7 3 } .)
+
+@@SECTION@@THEOREM@@Theorem 4.2 (Composition, Inverses, Symmetry, Periodicity & Cauchy’s Equations). • Composition:
+(g ◦ f )(x) = g( f (x)). Associative, generally not commutative.
+• Inverse: f : A → B is invertible ⇐⇒ f is bijective; graph of f -1 reflects f across y = x.
+• Even / Odd: Even: f (-x) = f (x); Odd: f (-x) = - f (x) (on a symmetric domain).
+• Periodicity: f (x + T) = f (x) for smallest T > 0. Scaling: period of f (ax + b) is T/|a| (a ̸= 0).
+• Cauchy’s 3 Continuous Equations: f (x + y) = f (x) + f (y) =⇒ cx; f (x + y) = f (x) f (y) =⇒
+ax (or 0); f (xy) = f (x) + f (y) =⇒ c ln x (for x > 0).
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Reversing (g ◦ f )-1 = f -1 ◦ g-1 is the Shoes-and-Socks Law: in the morning
+you put on socks ( f ) then shoes (g); at night you must take off shoes (g-1) before taking off socks ( f -1)!
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 4: Functions
+0 2 4
+(0, 1)
+(1, 0)
+Geometry of Inverse: y = f -1(x) Is the Reflection of y = f(x) Across y = x
+y = f(x) = ex
+y = f -1(x) = lnx
+Mirror Line y = x
+Figure4.5: MirrorSymmetryoff(x)and f -1(x) AcrosstheLiney=x.
+0 1 2
+(a) Even: f(-x) = f(x) (Mirror y-axis)
+0 1 2
+(b) Odd: f(-x) = -f(x) (Origin Symmetry)
+Figure4.6: EvenSymmetry(y-axis)vs. OddSymmetry(Origin).
+Figure 4.5: Mirror Symmetry of f (x) and f -1(x) Across the Line y = x.
+Easy Warm-Up Example 4.4. Problem. If f (x) = 3x - 2, find f -1(x) and verify f ( f -1(x)) = x.
+Solution. Set y = 3x - 2 =⇒ x = y+2 3 =⇒ f -1(x) = x+2 3 . Check: f ( x+2 3 ) = 3 ( x+2 3 ) - 2 = x.
+Standard Example (UGA Level) 4.4. Problem. Find the fundamental period of f (x) = sin(2x) + cos(3x).
+Solution. Period of sin(2x) is T1 = 2π 2 = π; period of cos(3x) is T2 = 2π 3 . lcm ( π, 2π 3 ) = lcm(π,2π) gcd(1,3) = 2π.
+ISI B.Stat & B.Math — Phase 1 Official Textbook Chapter 4: Functions
+0 2 4
+(0, 1)
+(1, 0)
+Geometry of Inverse: y = f -1(x) Is the Reflection of y = f(x) Across y = x
+y = f(x) = ex
+y = f -1(x) = lnx
+Mirror Line y = x
+Figure4.5: MirrorSymmetryoff(x)and f -1(x) AcrosstheLiney=x.
+0 1 2
+(a) Even: f(-x) = f(x) (Mirror y-axis)
+0 1 2
+(b) Odd: f(-x) = -f(x) (Origin Symmetry)
+Figure4.6: EvenSymmetry(y-axis)vs. OddSymmetry(Origin).
+Figure 4.6: Even Symmetry (y-axis) vs. Odd Symmetry (Origin).
+Challenging Example (UGB Bridge) 4.4. Problem. Find all functions f : R \ {0, 1} → R satisfying
+f (x) + f
+( 1
+1-x
+)
+= x.
+Solution. (3-Cycle Substitution): Let g(x) = 1 1-x . Notice g(g(x)) = x-1 x and g(g(g(x))) = x!
+1. f (x) + f
+( 1
+1-x
+)
+= x. (1)
+2. Replace x ↦→ 1 1-x : f ( 1 1-x ) + f ( x-1 x ) = 1 1-x . (2)
+3. Replace x ↦→ x-1 x : f ( x-1 x ) + f (x) = x-1 x . (3)
+Compute (1) - (2) + (3): 2 f (x) = x - 1 1-x + x-1 x =⇒ f (x) = 1 2 ( x - 1 1-x + x-1 x ) . Direct substitution
+back into (1) verifies that this unique function satisfies the equation for all x ∈ R \ {0, 1}.
+
+@@SECTION@@PROOF@@UGB Proof 4.3 (Composition of Injective & Surjective Functions). Statement: Let f : A → B and
+g : B → C. Prove: (1) if g ◦ f is injective, then f is injective; (2) if g ◦ f is surjective, then g is surjective.
+
+@@SECTION@@PROOF@@Proof Method: Direct Element-Chasing from Definitions.
+1. (g ◦ f injective =⇒ f injective): Let x1, x2 ∈ A satisfy f (x1) = f (x2). Apply g to both sides:
+(g ◦ f )(x1) = g( f (x1)) = g( f (x2)) = (g ◦ f )(x2). Since g ◦ f is injective, x1 = x2. Thus f is
+injective.
+2. (g ◦ f surjective =⇒ g surjective): Let z ∈ C be arbitrary. Since g ◦ f : A → C is surjective,
+there exists x ∈ A with (g ◦ f )(x) = g( f (x)) = z. Set y = f (x) ∈ B; then g(y) = z. Thus g is
+surjective.
+■
+
+@@SECTION@@PROOF@@UGB Proof 4.4 (Shoes-and-Socks Law: (g ◦ f )-1 = f -1 ◦ g-1). Statement: If f : A → B and g : B → C
+are bijections, then g ◦ f : A → C is bijective and (g ◦ f )-1 = f -1 ◦ g-1.
+
+@@SECTION@@PROOF@@Proof Method: Identity Composition Verification.
+1. For all x ∈ A:
+(
+( f -1 ◦ g-1) ◦ (g ◦ f ) ) (x) = f -1( g-1(g( f (x))) ) = f -1( f (x)) = x = IA(x).
+2. For all z ∈ C:
+(
+(g ◦ f ) ◦ ( f -1 ◦ g-1) ) (z) = g ( f ( f -1(g-1(z))) ) = g(g-1(z)) = z = IC(z).
+3. Since f -1 ◦ g-1 is a two-sided inverse of g ◦ f , by uniqueness of the inverse we have (g ◦ f )-1 =
+f -1 ◦ g-1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 4.5 (Unique Even–Odd Decomposition). Statement: Every function f : R → R can be
+expressed uniquely as f (x) = E(x) + O(x), where E is even and O is odd.
+
+@@SECTION@@PROOF@@Proof Method: Constructive Existence + Linear-System Uniqueness.
+1. Existence: Set E(x) = f (x)+ f (-x) 2 and O(x) = f (x)- f (-x) 2 . Clearly E(-x) = f (-x)+ f (x) 2 = E(x)
+(even), O(-x) = f (-x)- f (x) 2 = -O(x) (odd), and E(x) + O(x) = f (x) for all x ∈ R.
+2. Uniqueness: Suppose f (x) = E1(x) + O1(x) (1) for some even E1 and odd O1. Replacing
+x ↦→ -x gives f (-x) = E1(x) - O1(x). (2)
+3. Adding (1) + (2) gives 2E1(x) = f (x) + f (-x) =⇒ E1(x) = E(x); subtracting (1) - (2) gives
+2O1(x) = f (x) - f (-x) =⇒ O1(x) = O(x).
+■
+
+@@SECTION@@PROOF@@UGB Proof 4.6 (Solving f (x) + 2 f (1 - x) = x2). Statement: Find all functions f : R → R satisfying
+f (x) + 2 f (1 - x) = x2 for all x ∈ R.
+
+@@SECTION@@PROOF@@Proof Method: Involution Substitution (x ↦→ 1 - x) + Back-Substitution Verification.
+1. Given f (x) + 2 f (1 - x) = x2. (1)
+2. Substitute x ↦→ 1 - x (valid for all x ∈ R): f (1 - x) + 2 f (x) = (1 - x)2. (2)
+3. Compute 2 × (2) - (1) to eliminate f (1 - x):
+3 f (x) = 2(1 - x)2 - x2 = x2 - 4x + 2 =⇒ f (x) = x2 - 4x + 2 3 .
+4. Verification: Note f (1 - x) = (1-x)2-4(1-x)+2 3 = x2+2x-1 3 . Substituting into (1) gives
+f (x) + 2 f (1 - x) = (x2 - 4x + 2) + 2(x2 + 2x - 1) 3 = 3x2 3 = x2.
+Verified!
+■
+ISI Exam Trap 4.4 (Assuming Sum of Two Periodic Functions Is Always Periodic). f (x) = sin(x) (period
+2π, irrational) + {x} (period 1, rational) is NON-PERIODIC because the ratio of periods 2π/1 is
+irrational!
+
+@@SECTION@@EXERCISE@@Quick Practice 4.4. 1. Is f (x) = 0 even, odd, or both?
+2. Find the fundamental period of f (x) = | sin x|.
+(Answers: 1. Both even and odd (the unique such function!); 2. π.)
+
+@@SECTION@@THEOREM@@4.5 ISI Past-Year Pattern Master Problems (Chapter 04)
+ISI Past-Year Pattern Master Problem 4.1 (Counting Strictly Increasing vs. Non-Decreasing Functions
+(UGA Pattern)). Problem. Let A = {1, 2, 3, 4} and B = {1, 2, 3, 4, 5, 6}. Find: (a) the number of strictly
+increasing functions f : A → B, and (b) the number of non-decreasing functions f : A → B.
+Solution.
+• (a) Strictly increasing ( f (1) < f (2) < f (3) < f (4)): Any choice of 4 distinct elements from B
+can be ordered in exactly one strictly increasing way. Hence the count is (6 4) = 15.
+• (b) Non-decreasing (1 ≤ f (1) ≤ f (2) ≤ f (3) ≤ f (4) ≤ 6): Define g(i) = f (i) + (i - 1) for
+i ∈ {1, 2, 3, 4}. Then 1 ≤ g(1) < g(2) < g(3) < g(4) ≤ 6 + 3 = 9, establishing a bijection with
+strictly increasing functions from A to {1, 2, . . . , 9}. Hence the count is (9 4) = 126.
+ISI Past-Year Pattern Master Problem 4.2 (Cauchy’s Additive Functional Equation Over Q (UGB Pattern)).
+Problem. Let f : R → R satisfy f (x + y) = f (x) + f (y) for all x, y ∈ R. Prove that f (qx) = q f (x) for
+all q ∈ Q and all x ∈ R (in particular, f (q) = cq for all q ∈ Q, where c = f (1)).
+Solution.
+1. Zero (q = 0): Setting x = y = 0 gives f (0) = f (0) + f (0) =⇒ f (0) = 0.
+2. Positive integers (n ∈ N): By induction on n: for n = 1, f (1 · x) = 1 · f (x); assuming f (kx) =
+k f (x), we get f ((k + 1)x) = f (kx + x) = f (kx) + f (x) = k f (x) + f (x) = (k + 1) f (x).
+3. Negative integers (-n, n ∈ N): 0 = f (0) = f (nx + (-n)x) = f (nx) + f ((-n)x) =⇒
+f ((-n)x) = - f (nx) = -n f (x). Thus f (mx) = m f (x) for all m ∈ Z.
+4. Rationals (q = m/n with m ∈ Z, n ∈ N): Using Step 3 for integer n applied to m n x:
+n f
+( m
+n x
+)
+= f
+(
+n · m n x ) = f (mx) = m f (x) =⇒ f ( m n x ) = m n f (x).
+Setting x = 1 gives f (q) = q f (1) = cq for all q ∈ Q. ■
+
+@@SECTION@@THEOREM@@4.6 Chapter 04 Graded Exercises & Complete Solutions
+Easy
+1. Find the domain of f (x) =
+√
+x + 2
+x - 5 .
+2. Let f (x) = x2 and g(x) = x + 3. Compute ( f ◦ g)(2) and (g ◦ f )(2).
+Medium (ISI UGA Level)
+1. Count the number of onto functions from a 4-element set to a 2-element set.
+2. Decompose f (x) = 2x + x3 + 5 into its unique even and odd parts.
+Hard (ISI UGB Level)
+1. Give a concrete counterexample showing that g ◦ f can be bijective while f is NOT surjective
+and g is NOT injective.
+2. Solve 3 f (x) + 2 f (-x) = 5x2 + x + 10 for all x ∈ R.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 04 Exercises
+1. x + 2 ≥ 0 and x ̸= 5 =⇒ [-2, 5) ∪ (5, ∞).
+2. ( f ◦ g)(2) = f (5) = 25; (g ◦ f )(2) = g(4) = 7.
+3. 24 - (2 1)14 = 16 - 2 = 14.
+4. E(x) = 2x+2-x 2 + 5; O(x) = 2x-2-x 2 + x3.
+5. Take A = {1}, B = {1, 2}, C = {a}, f (1) = 1, g(1) = g(2) = a. Then g ◦ f maps 1 ↦→ a
+(bijective), yet f misses 2 (not surjective) and g(1) = g(2) (not injective). ■
+6. 3 f (x) + 2 f (-x) = 5x2 + x + 10 (1) and 3 f (-x) + 2 f (x) = 5x2 - x + 10 (2). Compute 3 ×
+(1) - 2 × (2): 5 f (x) = 5x2 + 5x + 10 =⇒ f (x) = x2 + x + 2. Back-substitution confirms
+3(x2 + x + 2) + 2(x2 - x + 2) = 5x2 + x + 10. ■
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Key Takeaway: Always check domain before simplifying; verify x ∈ Domain in onto proofs; substi-
+tute back after solving functional equations.
+• Core Formulas: Total nm; One-one nPm; Bijections n!; Onto ∑(-1)r(n r)(n - r)m; (g ◦ f )-1 =
+f -1 ◦ g-1; ⌊x⌋ + ⌊ x + 1 2 ⌋ = ⌊2x⌋; Period of f (ax + b) is T/|a|.

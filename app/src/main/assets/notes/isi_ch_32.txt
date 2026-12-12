@@ -1,0 +1,240 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 32 — Full Textbook Notes
+CHAPTER 32
+Differentiation & Mean Value Theorems
+First Principles, Leibniz Rule, Rolle’s Theorem, Lagrange’s MVT & Cauchy’s MVT
+Vector Diagram • 9-Part Sequence • 4 Must-Do UGB Proofs • 2 ISI Master Problems • 6 Graded Exercises
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Differentiability measures local linearity (smooth tangent lines). The Mean Value Theorems (Rolle,
+Lagrange, Cauchy) are the single most frequently tested proof engine in ISI UGB calculus—powering
+root-existence proofs, tight transcendental inequalities, and uniqueness theorems.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Limits & Continuity, IVT & EVT (Chapter 31),
+Polynomials & Repeated Roots (Chapter 07), and Binomial Theorem for Leibniz’s Rule (Chapter 10).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy:
+• UGA Speed: Use logarithmic differentiation for variable powers f (x)g(x), remember the inverse-
+derivative rule ( f -1)′(y) = 1 f ′ (x) without ever inverting f explicitly, and check left/right deriva-
+tives at corners (|x - a|) and piecewise junctions.
+• UGB Rigor: To prove an equation of the form f ′(c) + α f (c) = 0 or a0 + a1 2 + · · · + an n+1 = 0
+has a root in (a, b), construct an auxiliary function h(x) (such as eαx f (x) or an antiderivative
+F(x)) satisfying h(a) = h(b), verify continuity on [a, b] and differentiability on (a, b), and invoke
+Rolle’s Theorem cleanly.
+
+@@SECTION@@THEOREM@@Theorem 32.1 (Theorem 32.1 — First Principles, Leibniz Rule, Rolle, LMVT & Cauchy MVT). 1. First Prin-
+ciples, Inverse Derivative & Leibniz Rule:
+f ′(a) = lim
+h→0
+f (a + h) - f (a)
+h , ( f -1)′(y) = 1 f ′(x) (y = f (x), f ′(x) ̸= 0),
+(uv)(n) =
+n
+∑
+r=0
+(n
+r
+)
+u(n-r)v(r).
+2. Rolle’s Theorem: If f is continuous on [a, b], differentiable on (a, b), and f (a) = f (b), then
+∃c ∈ (a, b) such that f ′(c) = 0.
+3. Lagrange’s Mean Value Theorem (LMVT): If f is continuous on [a, b] and differentiable on
+(a, b), then ∃c ∈ (a, b) such that
+f ′(c) = f (b) - f (a) b - a .
+4. Cauchy’s Mean Value Theorem (CMVT): If f , g are continuous on [a, b], differentiable on (a, b),
+and g′(x) ̸= 0 on (a, b), then ∃c ∈ (a, b) such that
+f ′(c)
+g′(c) = f (b) - f (a) g(b) - g(a) .
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). LMVT simply says: if your average speed on a
+highway trip is 80 km/h, then at some exact instant c during the trip, your speedometer MUST have
+read exactly 80 km/h!
+0 1 2 3 4
+x
+y
+a
+b
+c
+Lagrange's Mean Value Theorem: f 0(c) = f(b) ¡ f(a) b ¡ a
+y = f(x)
+Secant line
+Parallel tangent at x = c
+Figure 32.1: Rolle’s Theorem ( f ′(c) = 0) & Lagrange’s Mean Value Theorem (Parallel Tangent).
+Easy Warm-Up Example 32.1 (Example 32.1 — Logarithmic Differentiation). Problem. Differentiate y = xx
+(x > 0) using logarithmic differentiation.
+Solution. Take natural logs on both sides: ln y = x ln x. Differentiating with respect to x:
+y
+dy
+dx = ln x + 1 =⇒ dy dx = xx(1 + ln x).
+Standard Example (UGA Level) 32.1 (Example 32.2 — UGA Level: Inverse Derivative Without Inverting).
+Problem. Let f (x) = x3 + 2x + 1. Show that f is invertible on R and compute ( f -1)′(4).
+Solution. Since f ′(x) = 3x2 + 2 ≥ 2 > 0 for all x ∈ R, f is strictly increasing and continuous with
+limx→±∞ f (x) = ±∞, so f : R → R is a bijection. By inspection, f (1) = 1 + 2 + 1 = 4, so f -1(4) = 1.
+Therefore:
+( f -1)′(4) = 1 f ′(1) = 1 3(1)2 + 2 = 1 5.
+Challenging Example (UGB Bridge) 32.1 (Example 32.3 — UGB Bridge: Differentiability of xp sin(1/x)).
+Problem. Determine all real values of p for which f (x) = xp sin(1/x) (x ̸= 0), f (0) = 0, is (a)
+continuous at 0, and (b) differentiable at 0.
+Solution.
+• Continuity at 0: | f (x)| ≤ |x|p → 0 ⇐⇒ p > 0 (for p ≤ 0, picking xn = 1 2nπ+π/2 → 0 gives
+f (xn) = xp n ̸→ 0).
+• Differentiability at 0: The difference quotient is f (h)- f (0) h = hp-1 sin(1/h). Its limit as h → 0
+exists (and equals 0) iff p - 1 > 0 ⇐⇒ p > 1.
+
+@@SECTION@@PROOF@@UGB Proof 32.1 (UGB Proof 32.1 — Differentiability Implies Continuity). Prove that if f is differentiable
+at a, then f is continuous at a.
+1. Assume f ′(a) = limx→a f (x)- f (a) x-a exists and is finite.
+2. For x ̸= a, write f (x) - f (a) = f (x)- f (a) x-a · (x - a).
+3. Taking limits as x → a by the Product Rule for limits:
+lim
+x→a
+[ f (x) - f (a)] =
+(
+lim
+x→a
+f (x) - f (a)
+x - a
+) (
+lim
+x→a
+(x - a)
+)
+= f ′(a) · 0 = 0.
+4. Hence limx→a f (x) = f (a), proving that f is continuous at a.
+■
+
+@@SECTION@@PROOF@@UGB Proof 32.2 (UGB Proof 32.2 — Deriving LMVT From Rolle’s Theorem). Assuming Rolle’s Theorem,
+prove Lagrange’s Mean Value Theorem for any function f continuous on [a, b] and differentiable on
+(a, b).
+1. Define the auxiliary function h(x) = f (x) - f (b) - f (a) b - a (x - a) on [a, b].
+2. Since f and linear functions are continuous on [a, b] and differentiable on (a, b), h satisfies both
+hypotheses.
+3. Check the endpoints: h(a) = f (a) - 0 = f (a) and h(b) = f (b) - [ f (b) - f (a)] = f (a), so
+h(a) = h(b).
+4. By Rolle’s Theorem, ∃c ∈ (a, b) with h′(c) = 0, giving f ′(c) - f (b) - f (a) b - a = 0, i.e., f′(c) = f(b) - f(a) b - a .
+■
+
+@@SECTION@@PROOF@@UGB Proof 32.3 (UGB Proof 32.3 — LMVT Inequalities: x 1+x < ln(1 + x) < x & x 1+x2 < tan-1 x < x
+(x > 0)). Prove using Lagrange’s Mean Value Theorem that for every x > 0,
+x
+1 + x < ln(1 + x) < x and x 1 + x2 < tan-1 x < x.
+1. Logarithm Inequality: Apply LMVT to f (t) = ln(1 + t) on [0, x]. Since f is continuous on [0, x]
+and differentiable on (0, x) with f ′(t) = 1 1+t , there exists c ∈ (0, x) such that
+ln(1 + x) - ln 1
+x - 0 = f ′(c) = 1 1 + c.
+2. Since 0 < c < x, taking reciprocals gives 1 1+x < 1 1+c < 1. Multiplying through by x > 0 yields
+x
+1+x < ln(1 + x) < x.
+3. Arctangent Inequality: Identically, apply LMVT to g(t) = tan-1 t on [0, x]: there exists c ∈ (0, x)
+with
+tan-1 x - 0
+x - 0 = g′(c) = 1 1 + c2 .
+4. Since 0 < c < x, we have 1 1+x2 < 1 1+c2 < 1. Multiplying by x > 0 yields x 1+x2 < tan-1 x < x.
+■
+
+@@SECTION@@PROOF@@UGB Proof 32.4 (UGB Proof 32.4 — Root Existence via Rolle’s Theorem (Restored Complete Proof)).
+Statement: If real coefficients a0, a1, . . . , an satisfy a0 + a1 2 + a2 3 + · · · + an n + 1 = 0, prove that the
+polynomial P(x) = a0 + a1x + a2x2 + · · · + anxn has at least one real root in (0, 1).
+1. Construct the antiderivative polynomial
+F(x) = a0x + a1 2 x2 + a2 3 x3 + · · · + an n + 1 xn+1.
+2. Since F(x) is a polynomial, it is continuous on [0, 1] and differentiable on (0, 1), with F′(x) =
+P(x).
+3. Evaluate at both endpoints: F(0) = 0 and F(1) = a0 + a1 2 + · · · + an n+1 = 0 (by hypothesis).
+4. Since F(0) = F(1) = 0, Rolle’s Theorem on [0, 1] guarantees the existence of c ∈ (0, 1) such that
+F′(c) = 0, i.e., P(c) = 0.
+■
+ISI Past-Year Pattern Master Problem 32.1 (ISI Past-Year Pattern Master Problem 32.1 — Exponential
+Auxiliary Function for Rolle’s Theorem). Problem. Let f : [a, b] → R be continuous on [a, b] and
+differentiable on (a, b) with f (a) = f (b) = 0. Prove that for every real constant λ ∈ R, there exists
+c ∈ (a, b) such that f ′(c) + λ f (c) = 0.
+Solution. Define h(x) = eλx f (x) on [a, b].
+1. Since eλx and f (x) are continuous on [a, b] and differentiable on (a, b), h satisfies all hypotheses
+of Rolle’s Theorem on [a, b].
+2. At the endpoints, h(a) = eλa f (a) = 0 and h(b) = eλb f (b) = 0, so h(a) = h(b).
+3. By Rolle’s Theorem, ∃c ∈ (a, b) such that h′(c) = 0. Computing h′(c) = eλc[ f ′(c) + λ f (c)] = 0
+and dividing by eλc > 0 yields f′(c) + ˘f(c) = 0.
+ISI Past-Year Pattern Master Problem 32.2 (ISI Past-Year Pattern Master Problem 32.2 — Cauchy MVT with
+Reciprocals). Problem. Let f be continuous on [a, b] and differentiable on (a, b) with 0 < a < b. Prove
+via Cauchy’s Mean Value Theorem that there exists c ∈ (a, b) such that
+f (b) - f (a)
+b - a = c2 ab f ′(c).
+Solution. Apply Cauchy’s Mean Value Theorem to f (x) and g(x) = - 1 x on [a, b] (valid since 0 < a <
+b =⇒ g′(x) = 1 x2 > 0 on (a, b)):
+f ′(c)
+g′(c) = f (b) - f (a) g(b) - g(a) =⇒ f ′(c) 1/c2 = f (b) - f (a) - 1 b + 1 a = f (b) - f (a) b-a ab = ab · f (b) - f (a) b - a .
+Dividing both sides by ab > 0 gives f(b) - f(a) b - a = c2 ab f′(c) for some c ∈ (a, b).
+ISI Exam Trap 32.1 (Trap 32.1 — Parametric 2nd Derivative Error). For a parametric curve x = x(t), y =
+y(t), NEVER write d2y dx2 = d2y/ dt2 d2x/ dt2 ! Always apply the Chain Rule:
+d2y
+dx2 = d dt ( dy dx ) · dt dx = d dt ( ˙y ˙x ) · 1 ˙x .
+
+@@SECTION@@EXERCISE@@Quick Practice 32.1 (Quick Practice 32.1). 1. Show that x3 + 3x + 1 = 0 has at most 1 real root using
+Rolle’s Theorem.
+(Answer: If it had 2 distinct real roots r1 < r2, Rolle’s Theorem would force f ′(c) = 3c2 + 3 = 0 for some
+c ∈ (r1, r2), which is impossible since 3c2 + 3 ≥ 3 > 0.)
+
+@@SECTION@@THEOREM@@32.2 Chapter 32 Graded Exercises & Complete Solutions
+Easy
+1. Find d2y dx2 at t = π 4 for the parametric curve x = a cos t, y = a sin t (a > 0).
+2. Differentiate y = (sin x)cos x for x ∈ (0, π).
+Medium (ISI UGA Level)
+3. Let f (x) = x5 + x3 + 2x - 1. Find ( f -1)′(3).
+4. Use Leibniz’s Rule to find the n-th derivative of y = x2e3x.
+Hard (ISI UGB Level)
+5. Prove using LMVT that |sin x - sin y| ≤ |x - y| for all x, y ∈ R.
+6. Let f : [0, 1] → R be twice differentiable on (0, 1), continuous on [0, 1], with f (0) = f (1) = 0
+and f
+( 1
+)
+= 1. Prove that there exists c ∈ (0, 1) such that f ′′(c) ≤ -8.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 32 Exercises
+1. dy dx = a cos t -a sin t = - cot t. By the Chain Rule:
+d2y
+dx2 = d dt (- cot t) · 1 -a sin t = csc2 t · -1 a sin t = - csc3 t a .
+At t = π 4 , csc(π/4) = √ 2, giving - 2 √ 2 a .
+2. ln y = cos x ln(sin x) =⇒ y′ y = - sin x ln(sin x) + cos x cot x =⇒ y′ = (sin x)cos x[ cos x cot x -
+sin x ln(sin x)
+]
+.
+3. f ′(x) = 5x4 + 3x2 + 2 ≥ 2 > 0, so f is strictly increasing and invertible. Since f (1) = 1 + 1 +
+2 - 1 = 3, ( f -1)′(3) = 1 f ′ (1) = 1 10 .
+4. With u = e3x (u(k) = 3ke3x) and v = x2 (v′ = 2x, v′′ = 2, v(k) = 0 for k ≥ 3):
+y(n) =
+(n
+)
+3ne3x x2 +
+(n
+)
+3n-1e3x(2x) +
+(n
+)
+3n-2e3x(2) = 3n-2e3x( 9x2 + 6nx + n(n - 1) ) .
+5. If x = y, both sides are 0. For x ̸= y, apply LMVT to f (t) = sin t between x and y: ∃c strictly
+between x and y with sin x-sin y x-y = cos c. Taking absolute values and using |cos c| ≤ 1 gives
+|sin x - sin y| = |cos c| |x - y| ≤ |x - y|.
+6. Apply LMVT to f on
+[
+0, 1 2 ] and [ 1 2 , 1 ] :
+• ∃c1 ∈
+(
+0, 1 2 ) with f ′(c1) = f (1/2) - f (0) 1/2 - 0 = 2.
+• ∃c2 ∈
+( 1
+2 , 1
+)
+with f ′(c2) = f (1) - f (1/2) 1 - 1/2 = -2.
+Now apply LMVT to f ′ on [c1, c2]: ∃c ∈ (c1, c2) ⊂ (0, 1) with
+f ′′(c) = f ′(c2) - f ′(c1) c2 - c1 = -2 - 2 c2 - c1 = - 4 c2 - c1 .
+Since 0 < c1 < c2 < 1, we have 0 < c2 - c1 < 1, wait—that gives f ′′(c) < -4! Let us
+sharpen to -8 using the quadratic comparison g(x) = f (x) - 4x(1 - x): notice g(0) = 0,
+g(1/2) = 1 - 1 = 0, and g(1) = 0. Applying Rolle’s Theorem to g on [0, 1/2] and [1/2, 1]
+gives d1 ∈ (0, 1/2) and d2 ∈ (1/2, 1) with g′(d1) = g′(d2) = 0. Applying Rolle’s Theorem to
+g′ on [d1, d2] gives c ∈ (d1, d2) ⊂ (0, 1) with g′′(c) = 0. Since g′′(x) = f ′′(x) + 8, we obtain
+f ′′(c) = -8 ≤ -8! (A classic ISI UGB quadratic-matching trick!)
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Chain: Differentiability =⇒ Continuity (converse false, e.g., |x| at 0).
+• MVT Arsenal: Rolle ( f (a) = f (b) =⇒ f ′(c) = 0), LMVT ( f ′(c) = f (b)- f (a) b-a ), Cauchy MVT ( f ′ (c) g′ (c) =
+f (b)- f (a)
+g(b)-g(a) ). Always match auxiliary functions (eλx f (x), antiderivatives, or quadratic interpolants) to
+force Rolle’s Theorem!

@@ -1,0 +1,655 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 24 — Full Textbook Notes
+Chapter 24
+Counting Principles, Permutations, and
+Combinations
+Priority: [ESSENTIAL] Difficulty: Intermediate–Advanced Study Time: 10 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Apply Addition and Multiplication Principles; distinguish permutations from
+combinations; handle identical objects, circular seating, complementary counting, stars-and-bars, and
+Pigeonhole Principle.
+Mastery Requirement: Score ≥ 85% on Mastery Test with zero order/double-counting errors.
+Higher Mathematics Connection: Combinatorics is one of the highest-weight, most decisive subjects
+in ISI UGA & UGB!
+
+@@SECTION@@THEOREM@@24.1 Chapter Introduction
+Counting sounds like kindergarten—until you try to count how many 5-card poker hands contain a
+full house, or how many paths avoid a blocked intersection. Combinatorics is the art of counting
+without listing. Every ISI aspirant must build crystal-clear habits here, because combinatorics powers
+both discrete probability (Chapter 25) and standalone ISI UGA/UGB proof problems.
+
+@@SECTION@@THEOREM@@24.2 Prerequisite Knowledge
+Basic integer arithmetic and factorial notation n! = n(n - 1) · · · 2 · 1 with 0! = 1.
+
+@@SECTION@@THEOREM@@24.3 Conceptual Explanation
+24.3.1 Fundamental Principles of Counting
+• Addition Principle (OR — disjoint cases): If task A can happen in m ways OR task B in n ways
+(with no overlap), there are m + n ways.
+• Multiplication Principle (AND — sequential stages): If Stage 1 has m choices AND for each of
+those Stage 2 has n choices, there are m × n total outcomes.
+• Complementary Counting: Good = Total - Bad (lifesaver for “at least one” problems!).
+24.3.2 Permutations (Order Matters) vs. Combinations (Order Does Not Matter)
+• Permutations: Number of ordered arrangements of r objects from n distinct objects is P (n, r) =
+n!
+(n-r)! . With identical repetitions (n1, n2, . . . copies): n! n1!n2!··· . Circular permutations of n distinct
+objects: (n - 1)!.
+• Combinations: Number of unordered subsets of size r from n distinct objects is
+(n
+r
+)
+= n! r!(n-r)! .
+Key identities:
+(n
+r
+)
+=
+( n
+n-r
+)
+,
+(n
+r
+)
+=
+(n-1
+r-1
+)
++
+(n-1
+r
+)
+(Pascal), and ∑n r=0 (n r ) = 2n.
+• Stars and Bars: Non-negative integer solutions to x1 + x2 + · · · + xk = n equals
+(n+k-1
+k-1
+)
+.
+
+@@SECTION@@THEOREM@@24.4 Visual Learning
+Start
+Shirt 1
+Shirt 2
+Pant A   Outcome 1
+Pant B   Outcome 2
+Pant C   Outcome 3
+Pant A   Outcome 4
+Pant B   Outcome 5
+Pant C   Outcome 6
+Multiplication Principle Tree: 2 × 3 = 6 Total Outfits
+Figure 24.1: Branching tree diagram illustrating why sequential choices multiply (2 × 3 = 6 total
+outcomes).
+
+@@SECTION@@THEOREM@@24.5 Formula and Rule Boxes
+Formula / Rule: Permutations, Combinations & Stars-and-Bars
+P (n, r) = n! (n-r)! , (n r ) = n! r!(n-r)! , #{x1 + · · · + xk = n, xi ≥ 0} = (n+k-1 k-1 )
+Symbols: 0 ≤ r ≤ n are integers; n ≥ 0, k ≥ 1.
+Why It Works: Each unordered r-subset can be ordered in r! ways, so P (n, r) = r!
+(n
+r
+)
+.
+When to Use: Every finite counting and probability calculation.
+Quick Example: Choosing a 3-person committee from 8:
+(8
+)
+= 56; distributing 7 identical coins to 3
+kids:
+(9
+)
+= 36.
+
+@@SECTION@@EXAMPLE@@Example 24.1 (Easy — Committee vs. Officers)
+Problem: From 8 students, count (a) 3-person committees, and (b) President, Secretary, Treasurer.
+Solution: (a) Order irrelevant:
+(8
+)
+= 56. (b) Order matters: 8 × 7 × 6 = 336.
+Method & Rule: Combination vs. Permutation test. Watch Out / Alternative: Notice 336 = 6 × 56 = 3!
+(8
+)
+.
+
+@@SECTION@@EXAMPLE@@Example 24.2 (Easy — Repeated Letters)
+Problem: How many distinct permutations of the letters of BANANA exist?
+Solution: 6 letters with 3 A’s and 2 N’s: 6! 3!2! = 720 12 = 60.
+Method & Rule: Multinomial permutation formula. Watch Out / Alternative: Divide by the factorial of each
+repeated count. Example 24.3 (Easy — Distinct-Digit Numbers)
+Problem: How many 3-digit odd numbers have all distinct digits?
+Solution: Fill the MOST RESTRICTED slot first! Units digit ∈ {1, 3, 5, 7, 9} (5 ways); hundreds digit
+̸= 0 and ̸= units (8 ways); tens digit (8 ways): 5 × 8 × 8 = 320.
+Method & Rule: Always assign restricted positions first! Watch Out / Alternative: Filling hundreds first forces
+splitting into odd/even cases. Example 24.4 (Easy — Subsets)
+Problem: How many non-empty subsets does a 6-element set have?
+Solution: 26 - 1 = 63.
+Method & Rule: Each element is either IN or OUT (2 choices); subtract the empty set. Watch Out / Alternative:
+Check n = 2: 22 - 1 = 3. Example 24.5 (Easy — Circular Table)
+Problem: In how many ways can 6 people sit around a round table?
+Solution: (6 - 1)! = 5! = 120.
+Method & Rule: Fix one person to break rotational symmetry. Watch Out / Alternative: For a necklace (flips
+allowed), divide by 2 to get 60.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 24.6 (Moderate — Gap Method (No Two Together))
+Problem: In how many ways can 5 boys and 3 girls sit in a row if no two girls sit next to each other?
+Solution: Seat 5 boys first (5! = 120), creating 6 gaps (_B_B_B_B_B_). Place 3 girls into 3 gaps in
+P (6, 3) = 120 ways. Total = 120 × 120 = 14,400.
+Method & Rule: Gap method beats messy subtraction! Watch Out / Alternative: For “all girls together,” use
+the Block Method: 6! × 3! = 4,320. Example 24.7 (Moderate — Complementary Counting)
+Problem: How many 4-digit numbers contain AT LEAST one digit 7?
+Solution: Total 4-digit numbers = 9 × 103 = 9,000. Numbers with NO 7: 8 × 93 = 5,832. Answer
+= 9,000 - 5,832 = 3,168.
+Method & Rule: Total minus Bad. Watch Out / Alternative: Direct casework (one 7, two 7s, three 7s, four
+7s) is 4x slower and error-prone. Example 24.8 (Moderate — Grid Paths)
+Problem: How many shortest paths go from (0, 0) to (5, 3) moving only Right (R) or Up (U )?
+Solution: Every path is a sequence of 5 R’s and 3 U’s:
+(8
+)
+= 56.
+Method & Rule: Bijection with binary strings! Watch Out / Alternative: To pass through (2, 1), multiply(3
+)(5
+)
+= 30. Example 24.9 (Moderate — Stars and Bars (Positive))
+Problem: How many positive integer solutions does x + y + z = 10 have?
+Solution: Give 1 to each variable first (x′ = x - 1 ≥ 0), leaving x′ + y′ + z′ = 7: (7+3-1 3-1 ) = (9 2 ) = 36.
+Method & Rule: Stars and bars with lower bound 1. Watch Out / Alternative: Formula for x1 + · · · + xk = n
+(xi ≥ 1) is
+(n-1
+k-1
+)
+. Example 24.10 (Moderate — Inclusion-Exclusion)
+Problem: How many integers from 1 to 120 are divisible by 2 or 3 or 5?
+Solution: (60 + 40 + 24) - (20 + 12 + 8) + 4 = 124 - 40 + 4 = 88.
+Method & Rule: 3-set Inclusion-Exclusion Principle. Watch Out / Alternative: Thus 120 - 88 = 32 integers
+are coprime to 30!
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 24.11 (Challenging — Pigeonhole Principle (Divisibility))
+Problem: Prove that among any n + 1 integers picked from {1, 2, . . . , 2n}, one must divide another.
+Solution: Write every integer as 2am where m is an odd integer in {1, 3, . . . , 2n - 1}. There are only n
+possible odd parts m, so by the Pigeonhole Principle two of our n + 1 numbers share the same m: 2am
+and 2bm. Whichever has the smaller power of 2 divides the other!
+Method & Rule: Pigeonhole Principle on odd parts! Watch Out / Alternative: One of the most celebrated ISI
+
+@@SECTION@@PROOF@@UGB proofs of all time. Example 24.12 (Challenging — Unlabeled Grouping)
+Problem: In how many ways can 6 distinct students be split into 3 unlabeled pairs?
+Solution: (6 2)(4 2)(2 2) 3! = 15×6×1 6 = 15.
+Method & Rule: Divide by 3! because the 3 pairs are identical in size and unlabeled! Watch Out / Alternative:
+Alternative: student 1 picks a partner (5 ways); next unpaired picks (3 ways); last (1 way): 5 × 3 × 1 = 15.
+
+@@SECTION@@EXAMPLE@@Example 24.13 (Challenging — Strictly Increasing Numbers)
+Problem: How many 4-digit numbers have digits strictly increasing from left to right (e.g., 1369)?
+Solution: Zero cannot appear (it would have to be first). Pick ANY 4 distinct digits from {1, 2, . . . , 9}:
+there is exactly one way to arrange them in increasing order! Answer:
+(9
+)
+= 126.
+Method & Rule: Order-fixing bijection! Watch Out / Alternative: Turns a tricky inequality count into a
+1-second combination. Example 24.14 (Challenging — Even-Sum Subsets)
+Problem: How many subsets of {1, 2, . . . , 12} have an EVEN sum of elements?
+Solution: Pick ANY subset S of {2, 3, . . . , 12} (211 choices). If ∑ S is even, leave 1 out; if ∑ S is odd,
+put 1 in. Exactly 211 = 2,048 subsets have an even sum!
+Method & Rule: Parity-toggling bijection using element 1! Watch Out / Alternative: Works for any set
+containing at least one odd number: always half of 2n. Example 24.15 (Challenging — Derangements (D4))
+Problem: In how many ways can 4 letters be placed into 4 addressed envelopes with NO letter in its
+own envelope?
+Solution: By Inclusion-Exclusion: 4! -
+(4
+)
+3! +
+(4
+)
+2! -
+(4
+)
+1! +
+(4
+)
+0! = 24 - 24 + 12 - 4 + 1 = 9.
+Method & Rule: Derangement formula Dn = n! ∑n k=0 (-1)k k! . Watch Out / Alternative: Memorize D1 =
+0, D2 = 1, D3 = 2, D4 = 9, D5 = 44.
+
+@@SECTION@@THEOREM@@24.7 Concept Connection
+Counting Principles -→ Discrete Probability (Ch. 25) -→ Binomial Theorem (Class 11) -→ Olympiad
+& ISI Combinatorics.
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Overcounting by mixing order into combinations: Picking 2 kings from 4 and then 1 more
+card from the remaining 50 via
+(4
+)(50
+)
+counts a 3-king hand THREE times! Use disjoint casework
+(exactly 2 kings + exactly 3 kings).
+• Forgetting to divide by k! for unlabeled equal-sized teams.
+
+@@SECTION@@THEOREM@@24.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: Addition (OR) vs. Multiplication (AND); Complementary Counting; P (n, r) vs.
+(n
+r
+)
+;
+Gap & Block methods; Stars-and-Bars
+(n+k-1
+k-1
+)
+; Inclusion-Exclusion; Pigeonhole Principle.
+Chapter 24 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Evaluate 6!.
+2. Evaluate 8! 6! .
+3. What is 0! by definition?
+4. A menu has 4 starters and 5 main courses. How many starter+main meals are possible?
+5. A student can choose either 1 of 4 math books OR 1 of 5 physics books. How many choices?
+6. Evaluate P (5, 3) = 5! 2! .
+7. Evaluate
+(6
+)
+.
+8. Evaluate
+(8
+)
+.
+9. Evaluate
+(10
+)
+using symmetry.
+10. In how many ways can 5 distinct books be arranged on a shelf?
+11. How many 3-digit PIN codes can be formed using digits 0–9 with repetition allowed?
+12. How many 3-digit PIN codes have all distinct digits?
+13. How many 3-digit numbers (no leading zero) can be formed with distinct digits?
+14. In how many ways can a committee of 3 be chosen from 7 people?
+15. In how many ways can President, Vice-President, and Secretary be chosen from 7 people?
+16. How many subsets does a set of 5 elements have?
+17. How many handshakes occur if 8 people each shake hands once with every other person?
+18. In how many distinct ways can the letters of APPLE be arranged?
+19. In how many ways can 4 people sit around a circular table (rotations identical)?
+20. Evaluate
+(5
+)
++
+(5
+)
++
+(5
+)
++
+(5
+)
++
+(5
+)
++
+(5
+)
+.
+Level B — Concept Application (20 Questions)
+21. How many distinct permutations of the letters of MISSISSIPPI exist?
+22. In how many ways can 4 boys and 3 girls sit in a row if all 3 girls must sit together?
+23. In how many ways can 4 boys and 3 girls sit in a row if NO two girls sit together?
+24. How many 4-digit even numbers can be formed from digits {1, 2, 3, 4, 5} without repetition?
+25. From 6 men and 4 women, how many committees of 5 include at least 3 women?
+26. Solve
+(n
+)
+= 45 for n.
+27. How many ways can 5 distinct prizes be distributed among 3 students (any student may receive
+any number)?
+28. How many paths from (0, 0) to (4, 3) moving only Right (R) or Up (U )?
+29. How many ways can a 10-question True/False test be answered?
+30. In how many ways can 6 distinct beads be strung on a necklace (rotations and flips identical)?
+31. How many triangles can be formed using 8 points on a circle?
+32. How many 5-letter words (with or without meaning) can be formed from TRIANGLE starting
+with T and ending with E?
+33. Find the number of positive divisors of 24 · 32 · 53 using the multiplication principle.
+34. How many integers from 1 to 100 are divisible by 3 or 5?
+35. If
+(15
+r
+)
+=
+( 15
+2r+3
+)
+and r ̸= 2r + 3, find r.
+36. In how many ways can 8 identical apples be distributed among 3 children if each gets at least 0?
+37. In the previous problem, how many ways if each child gets at least 1 apple?
+38. Find the dictionary rank of the word CAT among all permutations of its letters.
+39. How many rectangles (including squares) lie on a standard 8 × 8 chessboard?
+40. How many squares of all sizes lie on a standard 8 × 8 chessboard?
+Level C — Moderate Problems (15 Questions)
+41. How many 4-digit numbers have AT LEAST one repeated digit?
+42. Find the dictionary rank of the word SMALL (with repeated L).
+43. In how many ways can 10 people be split into two unordered teams of 5?
+44. How many non-negative integer solutions does x + y + z ≤ 6 have?
+45. How many ways to seat 5 men and 5 women around a circular table alternating by gender?
+46. Prove Pascal’s Identity
+(n
+r
+)
+=
+(n-1
+r-1
+)
++
+(n-1
+r
+)
+by a combinatorial story.
+47. How many 6-letter permutations of BANANA have no two A’s adjacent?
+48. How many integers from 1 to 1000 are NOT divisible by 2, 3, or 5?
+49. How many paths from (0, 0) to (5, 5) pass through (2, 3)?
+50. How many 4-letter words can be formed from the letters of COMMITTEE? Wait: simpler classic —
+from the letters of LETTER (2 E’s, 2 T’s, 1 L, 1 R).
+51. Prove the Hockey-Stick Identity
+(2
+)
++
+(3
+)
++ · · · +
+(n
+)
+=
+(n+1
+)
+.
+52. In how many ways can 4 letters be placed into 4 addressed envelopes so that NO letter goes into
+its correct envelope (derangement D4)?
+53. How many functions f : A → B exist if |A| = 4 and |B| = 3? How many are onto (surjective)?
+54. How many 3-digit numbers have strictly increasing digits (e.g., 147)?
+55. Find the sum of all 4-digit numbers formed using digits 1, 2, 3, 4 without repetition.
+Level D — Challenging Problems (10 Questions)
+56. State and apply the Pigeonhole Principle: prove that among any 13 people, at least two share a
+birth month.
+57. Prove that among any 5 points chosen inside a unit square of side 1, two points are at distance
+≤
+√
+2 .
+58. Prove Vandermonde’s Identity ∑r k=0 (m k )( n r-k ) = (m+n r ) combinatorially.
+59. How many subsets of {1, 2, . . . , 10} have an EVEN sum of elements?
+60. In how many ways can 6 distinct objects be partitioned into 3 non-empty unlabeled boxes?
+(Stirling number S(6, 3)).
+61. How many positive integer solutions does x + y + z = 12 have with x ≤ 5?
+62. Prove that ∑n k=0 (n k )2 = (2n n ) .
+63. How many ways can n identical balls be placed in k distinct boxes? Explain the stars-and-bars
+bijection.
+64. Prove that among any n + 1 integers from {1, 2, . . . , 2n}, one divides another.
+65. How many binary strings of length 8 contain NO two consecutive 1s?
+Level E — Mathematical Reasoning (5 Questions)
+66. How do you decide immediately whether a problem calls for a permutation or a combination?
+67. Why is complementary counting (Total - Bad) often dramatically safer than direct casework?
+68. Why must we divide by 2! when splitting 10 people into two UNLABELED teams of 5?
+69. Explain why
+(n
+r
+)
+=
+( n
+n-r
+)
+without using any factorials.
+70. Why is Combinatorics one of the highest-yield topics on ISI UGA and UGB?
+Chapter 24: Answer Key & Detailed Solutions
+1. Ans: 720. 6 × 5 × 4 × 3 × 2 × 1 = 720.
+2. Ans: 56. 8 × 7 = 56.
+3. Ans: 1. Empty product; keeps
+(n
+)
+= 1 consistent.
+4. Ans: 20. Multiplication principle: 4 × 5 = 20.
+5. Ans: 9. Addition principle: 4 + 5 = 9.
+6. Ans: 60. 5 × 4 × 3 = 60.
+7. Ans: 15. 6×5 2 = 15.
+8. Ans: 56. 8×7×6 6 = 56.
+9. Ans: 45.
+(10
+)
+=
+(10
+)
+= 45.
+10. Ans: 120. 5! = 120.
+11. Ans: 1,000. 103 = 1000.
+12. Ans: 720. 10 × 9 × 8 = 720.
+13. Ans: 648. 9 × 9 × 8 = 648.
+14. Ans: 35.
+(7
+)
+= 35.
+15. Ans: 210. P (7, 3) = 7 × 6 × 5 = 210.
+16. Ans: 32. 25 = 32.
+17. Ans: 28.
+(8
+)
+= 28.
+18. Ans: 60. 5! 2! = 60.
+19. Ans: 6. (4 - 1)! = 6.
+20. Ans: 32. 25 = 32.
+21. Ans: 34,650. 11! 4! 4! 2! = 34,650.
+22. Ans: 720. Treat 3 girls as 1 block: 5! × 3! =
+120 × 6 = 720.
+23. Ans: 1,440. Place 4 boys (4!), leaving 5 gaps for
+3 girls (P (5, 3)): 24 × 60 = 1440.
+24. Ans: 48. Units digit in {2, 4} (2 ways); remaining
+3 digits in P (4, 3) = 24 ways; 2 × 24 = 48.
+25. Ans: 66.
+(4
+)(6
+)
++
+(4
+)(6
+)
+= 4(15) + 1(6) = 66.
+26. Ans: n = 10. n(n - 1) = 90 =⇒ n = 10.
+27. Ans: 243. 35 = 243.
+28. Ans: 35. Arrange 4 R’s and 3 U’s:
+(7
+)
+= 35.
+29. Ans: 1,024. 210 = 1024.
+30. Ans: 60. (6-1)! 2 = 60.
+31. Ans: 56. No 3 collinear on a circle:
+(8
+)
+= 56.
+32. Ans: 120. Fix T and E; arrange remaining 6 let-
+ters? Wait: 5-letter words! Choose & arrange 3
+from remaining 6: P (6, 3) = 120.
+33. Ans: 60. (4 + 1)(2 + 1)(3 + 1) = 60.
+34. Ans: 47. ⌊100/3⌋ + ⌊100/5⌋ - ⌊100/15⌋ = 33 +
+20 - 6 = 47.
+35. Ans: r = 4. r + (2r + 3) = 15 =⇒ 3r = 12 =⇒
+r = 4.
+36. Ans: 45. Stars and bars:
+(8+3-1
+3-1
+)
+=
+(10
+)
+= 45.
+37. Ans: 21. Give 1 to each first; distribute 5:(5+3-1
+)
+=
+(7
+)
+= 21.
+38. Ans: 3rd. Alphabetical order: ACT (1), ATC (2),
+CAT (3), CTA (4), TAC (5), TCA (6).
+39. Ans: 1,296. Choose 2 of 9 vertical lines and 2 of
+9 horizontal lines:
+(9
+)2
+= 362 = 1296.
+40. Ans: 204. 12 + 22 + · · · + 82 = 8·9·17 6 = 204.
+41. Ans: 4,464. Total 9000 minus all-distinct 9 × 9 ×
+8 × 7 = 4536: 9000 - 4536 = 4464.
+42. Ans: 58th. Count words before S: starting with
+A (4!/2! = 12), L (4! = 24), M (12); then SA
+(3!/2! = 3), SL (6), SMA (1); wait: 12 + 24 + 12 =
+48; SA: 3, SL: 6 (= 57); next is SMALL (58th)!
+Exact!
+43. Ans: 126. 1 2 (10 5 ) = 252 2 = 126.
+44. Ans: 84. Add slack variable w ≥ 0: x+y+z+w =
+6 =⇒
+(6+3
+)
+=
+(9
+)
+= 84.
+45. Ans: 2,880. Seat 5 men around table in 4! = 24
+ways, then 5 women in the 5 gaps in 5! = 120
+ways: 24 × 120 = 2880.
+46. Ans: Fix one special element x. Subsets of size r
+either include x (
+(n-1
+r-1
+)
+) or exclude x (
+(n-1
+r
+)
+).
+47. Ans: 12. Arrange B, N, N in 3!/2! = 3 ways;
+choose 3 of 4 gaps for the three A’s in
+(4
+)
+= 4
+ways: 3 × 4 = 12.
+48. Ans: 266. 1000 - (500 + 333 + 200) + (166 + 100 +
+66) - 33 = 266.
+49. Ans: 100.
+(5
+)
+×
+(5
+)
+= 10 × 10 = 100.
+50. Ans: 102. Casework: 4 distinct (4! = 24); 1 pair
++ 2 distinct (2 ·
+(3
+)
+· 4! 2! = 72); 2 pairs ( 4! 2!2! = 6);
+total 102.
+51. Ans: Choose 3 elements from {1, . . . , n + 1} by
+largest element k + 1. For largest element k + 1,
+pick the other 2 from {1, . . . , k} in
+(k
+)
+ways.
+52. Ans: 9. 4!(1 - 1 + 1 2! - 1 3! + 1 4! ) = 12 - 4 + 1 = 9.
+53. Ans: 81 total; 36 onto. Total 34 = 81; onto
+= 34 - 3(24) + 3(14) = 81 - 48 + 3 = 36.
+54. Ans: 84. Any subset of 3 digits from {1, . . . , 9}
+arranges in 1 increasing order:
+(9
+)
+= 84.
+55. Ans: 66,660. Each digit appears 3! = 6 times in
+each place: 6(1 + 2 + 3 + 4)(1111) = 66,660.
+56. Ans: 13 pigeons, 12 months. ⌈13/12⌉ = 2.
+57. Ans: Divide into four 1 2 × 1 2 sub-squares. By Pi-
+geonhole Principle, some sub-square contains 2
+points; max distance in it is its diagonal
+√
+2 .
+58. Ans: Choose r people from m men and n women.
+Split by number k of men chosen; summing over
+k counts all
+(m+n
+r
+)
+committees.
+59. Ans: 512. For every subset of {2, . . . , 10}, ele-
+ment 1 uniquely toggles parity to make the sum
+even: 29 = 512.
+60. Ans: 90. 1 3! (36 - 3 · 26 + 3 · 16) = 729-192+3 6 = 90.
+61. Ans: 45. Total
+(11
+)
+= 55 minus solutions with
+x ≥ 6 (
+(6
+)
+? Wait: x′ = x - 6 ≥ 0 gives
+x′ + y + z = 6, y, z ≥ 1 =⇒ (5 2 ) = 10);
+55 - 10 = 45.
+62. Ans: Special case of Vandermonde with m =
+n = r. Use
+(n
+k
+)
+=
+( n
+n-k
+)
+inside Vandermonde’s
+Identity.
+63. Ans:
+(n+k-1
+k-1
+)
+. Each distribution corresponds
+uniquely to placing k - 1 dividers among n stars.
+64. Ans: Write each as 2am (m odd). Only n odd
+numbers exist in {1, . . . , 2n}; by Pigeonhole Prin-
+ciple two share the same odd part m, so the
+smaller divides the larger.
+65. Ans: 55. Fibonacci count F10 = 55 (for n = 1 →
+2, n = 2 → 3, 5, 8, 13, 21, 34, 55).
+66. Ans: Ask whether swapping two chosen items
+creates a NEW outcome. If order matters (rank-
+ings, codes, seating) → permutation; if only
+membership matters (committees, subsets) →
+combination.
+67. Ans: Avoids double-counting overlaps in ’at least
+one’ problems. Counting ’none’ is usually a single
+product.
+68. Ans: Each unordered partition {A, B} is counted
+twice as (A, B) and (B, A). Choosing 5 for Team
+1 automatically forces the remaining 5 into Team
+2.
+69. Ans: Choosing r items to KEEP is identical to
+choosing n - r items to LEAVE OUT. A direct
+one-to-one correspondence (bijection).
+70. Ans: Requires pure logical structuring rather
+than rote formulas. ISI tests bijections, Pigeon-
+hole Principle, inclusion-exclusion, and careful
+casework.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. How many distinct permutations of the letters of SUCCESS exist?
+2. How many 4-digit even numbers with distinct digits can be formed from {1, 2, 3, 4, 5, 6}?
+3. In how many ways can 4 boys and 4 girls sit in a row if no two girls sit together?
+4. How many shortest grid paths run from (0, 0) to (6, 4) passing through (2, 2)?
+5. How many non-negative integer solutions does x + y + z = 9 have?
+6. How many committees of 4 from 5 men and 5 women contain at least 2 women?
+7. How many 3-digit numbers have strictly decreasing digits (e.g., 841 or 520)?
+8. (Mixed Review, Ch. 23) Find the variance of 1, 2, 3, 4, 5, 6, 7.
+9. How many integers from 1 to 100 are NOT divisible by 2, 3, or 5?
+10. Prove using the Pigeonhole Principle that among any 7 integers, two must have a difference
+divisible by 6.
+Mastery Key: (1) 7! 3!2! = 420; (2) 3 × 5 × 4 × 3 = 180; (3) 4! × P (5, 4) = 2,880; (4) (4 2 )(6 2 ) = 90; (5) (11 2 ) = 55;
+(6) 100 + 50 + 5 = 155; (7)
+(10
+)
+= 120 (zero allowed at the end!); (8) 4; (9) 26; (10) Only 6 remainders mod 6
+(0–5), so two of 7 share a remainder.
+MATHEMATICAL THINKING LAB
+The Double-Counting Proof Technique: One of the sharpest tools in ISI combinatorics is counting
+the exact same set in two different ways. For instance, counting handshakes in a room of n people
+directly gives
+(n
+)
+, while summing each person’s (n - 1) handshakes and halving gives n(n-1) 2 —proving(n
+)
+= n(n-1) 2 without a single factorial!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Combinatorics is a cornerstone of BOTH ISI UGA and UGB. Mastering
+bijections, complementary counting, stars-and-bars, inclusion-exclusion, and the Pigeonhole Principle
+now prepares you directly for advanced ISI combinatorics.

@@ -1,0 +1,463 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 18 — Full Textbook Notes
+Chapter 18
+Circles in Coordinate Geometry and
+Graphs of Linear & Quadratic Functions
+Priority: [ESSENTIAL] Difficulty: Intermediate Study Time: 8 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Write and interpret standard/general circle equations; test tangency via center-
+to-line distance; graph linear and quadratic functions; interpret algebraic equations and inequalities
+geometrically.
+Mastery Requirement: Score ≥ 85% on Mastery Test and read circle/parabola features on sight.
+Higher Mathematics Connection: Gateway to Conic Sections (parabola, ellipse, hyperbola) and
+curve sketching in Calculus.
+
+@@SECTION@@THEOREM@@18.1 Chapter Introduction
+When you translate a circle or a quadratic equation onto the Cartesian plane, algebra suddenly becomes
+visible. Solving x2 - 4x + 3 = k stops being dry symbol pushing—it becomes sliding a horizontal ruler
+y = k up and down across a parabola and counting intersections!
+
+@@SECTION@@THEOREM@@18.2 Prerequisite Knowledge
+Completing the square (Chapter 9), circle geometry (Chapter 15), and point-to-line distance (Chapter
+17).
+
+@@SECTION@@THEOREM@@18.3 Conceptual Explanation
+18.3.1 Circles in Coordinate Geometry
+A circle with center (h, k) and radius r > 0 is the set of points (x, y) at distance r from (h, k):
+(x - h)2 + (y - k)2 = r2.
+Expanding yields the general form x2 + y2 + 2gx + 2f y + c = 0, with center (-g, -f ) and radius
+r =
+√
+g2 + f 2 - c (real circle iff g2 + f 2 - c > 0). Notice two signatures of a circle equation: equal
+x2, y2 coefficients and NO xy term!
+• Tangency Test: A line ax + by + c = 0 is tangent to circle (h, k), r iff the perpendicular distance
+from (h, k) to the line equals r.
+• Tangent at (x1, y1) on x2 + y2 = r2: xx1 + yy1 = r2.
+18.3.2 Graphs of Linear and Quadratic Functions & Geometrical Interpretation
+• Linear Graph y = mx + c: Straight line with slope m and y-intercept c.
+• Quadratic Graph y = ax2 + bx + c = a(x - h)2 + k: Parabola opening upward (a > 0) or
+downward (a < 0), with vertex (h, k) =
+(
+- b 2a , - D 4a ) and axis of symmetry x = h.
+• Geometrical Interpretation of Algebra: Real solutions of f (x) = g(x) are the x-coordinates
+where y = f (x) and y = g(x) intersect; f (x) > g(x) holds where the graph of f lies strictly above
+the graph of g.
+
+@@SECTION@@THEOREM@@18.4 Visual Learning
+0 2 4
+C(2, 1)
+r = 2
+(x 2)2 + (y 1)2 = 4
+0 2 4
+Vertex (2, 1)
+Parabola Vertex & Axis of Symmetry
+y = (x 2)2 1
+Axis x = 2
+Figure 18.1: Left: Circle (x - 2)2 + (y - 1)2 = 4 with center (2, 1) and r = 2. Right: Parabola
+y = (x - 2)2 - 1 with vertex (2, -1) and axis x = 2.
+
+@@SECTION@@THEOREM@@18.5 Formula and Rule Boxes
+Formula / Rule: Circle Equation, Tangency & Diameter Form
+(x - h)2 + (y - k)2 = r2, (x - x1)(x - x2) + (y - y1)(y - y2) = 0
+Symbols: Center (h, k), radius r; or diameter endpoints (x1, y1), (x2, y2).
+Why It Works: Distance formula gives the standard form; Thales’ 90◦ dot-product (x - x1)(x - x2) +
+(y - y1)(y - y2) = 0 gives the diameter form!
+When to Use: Writing circle equations quickly and checking line tangency (d = r).
+Quick Example: Circle on diameter (0, 0) to (4, 6) is x(x-4) +y(y -6) = 0 =⇒ x2 +y2 -4x-6y = 0.
+
+@@SECTION@@EXAMPLE@@Example 18.1 (Easy — Center and Radius)
+Problem: Find the center and radius of x2 + y2 - 8x + 6y - 11 = 0.
+Solution: Complete squares: (x - 4)2 + (y + 3)2 = 11 + 16 + 9 = 36. Center (4, -3), radius r = 6.
+Method & Rule: Completing the square. Watch Out / Alternative: Never forget to add 16 and 9 to the right
+side! Example 18.2 (Easy — Tangent Test)
+Problem: Check whether 3x + 4y = 25 is tangent to x2 + y2 = 25.
+Solution: Distance from (0, 0) to line is |-25|√ 32+42 = 25 5 = 5 = r. Yes, tangent!
+Method & Rule: d = r tangency test. Watch Out / Alternative: Faster than substituting y and checking D = 0.
+
+@@SECTION@@EXAMPLE@@Example 18.3 (Easy — Vertex of Parabola)
+Problem: Find the vertex, axis, and range of y = -2x2 + 8x - 3.
+Solution: y = -2(x - 2)2 + 5. Vertex (2, 5), axis x = 2, opens down =⇒ range (-∞, 5].
+Method & Rule: Vertex form. Watch Out / Alternative: Watch the negative sign when factoring -2 out!
+
+@@SECTION@@EXAMPLE@@Example 18.4 (Easy — Tangent at Point)
+Problem: Find the tangent to x2 + y2 = 13 at (2, -3).
+Solution: 2x - 3y = 13.
+Method & Rule: xx1 + yy1 = r2 (valid only when (x1, y1) lies ON the circle!). Watch Out / Alternative:
+Check 22 + (-3)2 = 13. Example 18.5 (Easy — Line–Parabola Crossing)
+Problem: Find where y = x2 - 2x meets y = x + 4.
+Solution: x2 - 2x = x + 4 =⇒ x2 - 3x - 4 = (x - 4)(x + 1) = 0 =⇒ (-1, 3) and (4, 8).
+Method & Rule: Equate y-expressions. Watch Out / Alternative: Always report BOTH x and y coordinates.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 18.6 (Moderate — Chord Length)
+Problem: Find the length of the chord cut by x + y = 5 on x2 + y2 = 17.
+Solution: Distance from (0, 0) to line: d = 5√ 2 . Half-chord = √ 17 - 25 2 = √ 9 2 = 3√ 2 , so chord length
+= 3
+√
+2.
+Method & Rule: L = 2
+√
+r2 - d2. Watch Out / Alternative: No need to compute the two intersection points!
+
+@@SECTION@@EXAMPLE@@Example 18.7 (Moderate — Shortest/Longest Distance to Circle)
+Problem: Find the shortest and longest distances from P (5, 12) to x2 + y2 = 16.
+Solution: Distance from P to center (0, 0) is 13; radius is 4. Shortest = 13-4 = 9; longest = 13+4 = 17.
+Method & Rule: Line through P and center O gives both extrema. Watch Out / Alternative: Works for ANY
+point outside a circle. Example 18.8 (Moderate — Circle Touching Both Axes)
+Problem: Find the circle in QI of radius 5 tangent to both axes.
+Solution: Center must be (5, 5): (x - 5)2 + (y - 5)2 = 25.
+Method & Rule: Distance to both axes equals r. Watch Out / Alternative: In QII it would be (-5, 5).
+
+@@SECTION@@EXAMPLE@@Example 18.9 (Moderate — Tangent from External Point)
+Problem: Find the length of the tangent from (6, 5) to x2 + y2 - 4x - 2y + 1 = 0.
+Solution: Plug (6, 5) into S(x, y): √36 + 25 - 24 - 10 + 1 = √ 28 = 2 √ 7.
+Method & Rule:
+√
+S(x1, y1) (requires x2, y2 coefficients to be 1!). Watch Out / Alternative: Always divide
+through by a first if the equation starts with ax2 + ay2. Example 18.10 (Moderate — Graphical Parameter
+Count)
+Problem: For what values of k does |x2 - 4x + 3| = k have exactly 4 real solutions?
+Solution: Parabola y = x2 - 4x + 3 = (x - 2)2 - 1 dips to -1; taking | · | flips the bottom hump up to
++1. Horizontal line y = k cuts the W-shaped graph 4 times iff 0 < k < 1!
+Method & Rule: Graphical reflection across x-axis! Watch Out / Alternative: A favorite ISI UGA graphical
+question!
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 18.11 (Challenging — Linear Optimization on a Circle)
+Problem: Find the maximum and minimum values of 4x + 3y subject to (x - 1)2 + (y + 2)2 = 25.
+Solution: Line 4x + 3y = k meets the circle iff distance from center (1, -2) is ≤ 5: |4(1)+3(-2)-k| 5 ≤
+5 =⇒ | - 2 - k| ≤ 25 =⇒ -27 ≤ k ≤ 23.
+Method & Rule: Geometric tangency condition (d ≤ r). Watch Out / Alternative: Beats Lagrange multipliers
+in 2 lines! Example 18.12 (Challenging — Orthogonal Circles)
+Problem: Find k so that x2 + y2 = 9 and (x - 5)2 + y2 = k intersect orthogonally.
+Solution: Centers (0, 0) and (5, 0) have d2 = 25. Orthogonality requires r2 1 + r2 2 = d2 =⇒ 9 + k =
+25 =⇒ k = 16.
+Method & Rule: Pythagoras on the radii at the intersection point. Watch Out / Alternative: General formula:
+2g1g2 + 2f1f2 = c1 + c2. Example 18.13 (Challenging — Parabola as Focus-Directrix Locus)
+Problem: Find the locus of points equidistant from the point F (0, 2) and the line y = -2.
+Solution:
+√
+x2 + (y - 2)2 = |y + 2| =⇒ x2 + y2 - 4y + 4 = y2 + 4y + 4 =⇒ x2 = 8y (a parabola!).
+Method & Rule: Geometric definition of a parabola! Watch Out / Alternative: Previews Class 11 Conic
+Sections directly. Example 18.14 (Challenging — Common Chord)
+Problem: Find the length of the common chord of x2 + y2 = 16 and (x - 4)2 + y2 = 16.
+Solution: Subtract equations: 8x = 16 =⇒ x = 2. Plug into first: y2 = 12 =⇒ y = ±2 √ 3, so chord
+length = 4
+√
+3.
+Method & Rule: Subtracting two circle equations cancels x2 + y2 to give the radical axis! Watch Out /
+Alternative: Notice the two centers and intersections form two equilateral triangles of side 4. Example 18.15
+(Challenging — Lattice Points in Disk)
+Problem: How many integer points (x, y) satisfy x2 + y2 ≤ 9?
+Solution: Count by y: y = 0 (x ∈ [-3, 3]: 7); y = ±1 (x2 ≤ 8, x ∈ [-2, 2]: 2 × 5 = 10); y = ±2 (x2 ≤ 5,
+x ∈ [-2, 2]: 2 × 5 = 10); y = ±3 (x = 0: 2). Total = 7 + 10 + 10 + 2 = 29.
+Method & Rule: Slice-by-slice symmetry counting. Watch Out / Alternative: Classic Gauss circle problem
+preview!
+
+@@SECTION@@THEOREM@@18.7 Concept Connection
+Circles & Parabola Graphs -→ Unit Circle Trigonometry (Ch. 20) -→ Conic Sections (Class 11) -→
+Curve Sketching & Optimization (ISI Calculus).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Forgetting to divide by a in ax2 + ay2 + · · · = 0: Always make x2 and y2 coefficients 1 before
+reading (-g, -f ) or using r =
+√
+g2 + f 2 - c.
+• Forgetting negative radius check: x2 + y2 + 4 = 0 is EMPTY, not a circle of radius 2!
+
+@@SECTION@@THEOREM@@18.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: Circle (x - h)2 + (y - k)2 = r2; Tangency d = r; Tangent xx1 + yy1 = r2; Parabola
+y = a(x - h)2 + k with vertex (h, k); Solutions of f (x) = g(x) are graph intersections.
+Chapter 18 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Write the equation of the circle centered at (0, 0) with radius 5.
+2. Write the equation of the circle centered at (3, -2) with radius 4.
+3. Find the center and radius of (x + 4)2 + (y - 1)2 = 49.
+4. Find the center and radius of x2 + y2 - 6x + 4y - 12 = 0.
+5. Does (3, 4) lie inside, on, or outside x2 + y2 = 25?
+6. Does (2, 5) lie inside, on, or outside x2 + y2 = 25?
+7. Find the vertex of the parabola y = x2 - 4x + 7.
+8. Find the axis of symmetry of y = 2x2 - 12x + 5.
+9. Find the y-intercept of y = 3x2 - 5x + 8.
+10. Find the x-intercepts of y = x2 - 5x + 6.
+11. Sketch/describe the shift from y = x2 to y = (x - 3)2 + 2.
+12. Does y = -3x2 + 6x - 1 have a maximum or minimum? Find it.
+13. Find the equation of the circle with diameter endpoints (0, 0) and (6, 8).
+14. Where does y = 2x + 3 intersect y = x2?
+15. Find the radius of 2x2 + 2y2 - 8x + 12y - 6 = 0.
+16. Write the equation of the circle centered at (2, 3) tangent to the x-axis.
+17. Write the equation of the circle centered at (-5, 2) tangent to the y-axis.
+18. How many x-intercepts does y = x2 + 2x + 5 have?
+19. For x2 + y2 = 10, what is the slope of the radius to (1, 3)?
+20. What is the slope of the tangent to x2 + y2 = 10 at (1, 3)?
+Level B — Concept Application (20 Questions)
+21. Find the equation of the tangent to x2 + y2 = 25 at (3, 4).
+22. Check whether 3x + 4y = 25 is tangent to x2 + y2 = 25.
+23. Find the x-intercepts of the circle x2 + y2 - 6x - 8y + 5 = 0.
+24. Find the length of the chord cut off by x2 + y2 = 25 on the line x + y = 7.
+25. Find the quadratic function whose graph has vertex (1, -4) and passes through (3, 4).
+26. Find the intersection points of x2 + y2 = 25 and x + y = 7.
+27. Find the equation of the circle passing through (0, 0), (4, 0), (0, 6).
+28. For what values of c is y = x + c tangent to x2 + y2 = 8?
+29. For what value of k is y = 2x + k tangent to the parabola y = x2?
+30. Describe the graph of x2 + y2 - 4x + 6y + 13 = 0.
+31. Describe the graph of x2 + y2 - 4x + 6y + 20 = 0.
+32. Find the length of the tangent from (5, 6) to x2 + y2 - 4x - 2y + 1 = 0.
+33. Find the shortest and longest distances from (6, 8) to the circle x2 + y2 = 9.
+34. Find the equation of the circle concentric with x2 + y2 - 4x + 6y - 3 = 0 and passing through
+(5, 1).
+35. How many intersections do y = x2 - 2x + 3 and y = 2x - 1 have?
+36. Solve x2 - 3x - 4 < 0 graphically by sketching y = x2 - 3x - 4.
+37. Find the equation of the circle touching both coordinate axes in Quadrant I with radius 3.
+38. If y = ax2 + bx + c has vertex (2, 5) and y-intercept 1, find a, b, c.
+39. Determine the relative position of x2 + y2 = 4 and x2 + y2 - 6x - 8y + 21 = 0.
+40. Find the equation of the diameter of x2 + y2 - 4x - 6y + 9 = 0 passing through the origin.
+Level C — Moderate Problems (15 Questions)
+41. Find the common chord of x2 + y2 = 25 and (x - 5)2 + y2 = 25 and its length.
+42. Find the maximum and minimum values of 3x + 4y subject to x2 + y2 = 25.
+43. Find the equation of the circle passing through (1, 0), (0, 1), and (2, 3).
+44. Find the equations of the two tangents from (0, 5) to x2 + y2 = 9.
+45. Interpret the number of real solutions of x2 - 4x + 5 = k geometrically using the graph of
+y = x2 - 4x + 5.
+46. If (x, y) lies on x2 + y2 - 4x - 6y + 9 = 0, find the maximum value of x2 + y2.
+47. Find the area of the region inside x2 + y2 = 16 and above y = 0.
+48. Find the equation of the circle with center on y = x passing through (1, 3) and (5, 1).
+49. For what values of a does y = x2 + ax + 4 lie strictly above y = 2x for all x ∈ R?
+50. Find the chord of contact from (5, 0) to x2 + y2 = 9.
+51. Show that the circles x2 + y2 = 9 and (x - 5)2 + y2 = 16 intersect orthogonally.
+52. Find the range of k for which x2 + y2 - 2kx + 4y + 5 = 0 represents a real circle of positive radius.
+53. How many solutions does the system x2 + y2 = 4 and y = x2 - 2 have? Find them.
+54. Find the area enclosed between y = |x| and y = 4.
+55. Find the midpoint of the chord cut by y = 2x + 1 on x2 + y2 = 25.
+Level D — Challenging Problems (10 Questions)
+56. Find the locus of the midpoint of chords of x2 + y2 = r2 that pass through a fixed point (a, b).
+57. Solve |x - 2| = x2 - 4x + 3 by writing the right-hand side in terms of (x - 2).
+58. Find the minimum distance between the circle x2 + y2 = 1 and the line 3x + 4y = 15.
+59. Find the minimum distance between x2 + y2 = 4 and (x - 6)2 + (y - 8)2 = 9.
+60. Prove that every circle passing through the intersection points of x2 + y2 = 4 and x + y = 2 has
+equation x2 + y2 - 4 + λ(x + y - 2) = 0.
+61. Find the maximum value of x + y on (x - 1)2 + (y - 2)2 = 8.
+62. Find the area of the triangle formed by the tangents from (0, 0) to (x - 5)2 + y2 = 9 and their
+chord of contact.
+63. If y = ax2 + bx + c satisfies a > 0, c < 0, what can you conclude about its x-intercepts?
+64. Find the locus of centers of circles tangent to both the x-axis and the point (0, 2).
+65. For how many integer points (x, y) is x2 + y2 ≤ 4?
+Level E — Mathematical Reasoning (5 Questions)
+66. Why does the general circle equation x2 + y2 + 2gx + 2f y + c = 0 have NO xy term and equal
+coefficients on x2 and y2?
+67. How does graphing y = f (x) and y = g(x) visualize solving the equation f (x) = g(x)?
+68. Why is completing the square essential for understanding BOTH circles and parabolas?
+69. Why can a parabola y = ax2 + bx + c NEVER be symmetric about a horizontal line, whereas a
+circle is?
+70. Explain why a line can intersect a circle in at most 2 points algebraically.
+Chapter 18: Answer Key & Detailed Solutions
+1. Ans: x2 + y2 = 25. x2 + y2 = r2.
+2. Ans: (x-3)2 +(y+2)2 = 16. (x-h)2 +(y-k)2 =
+r2.
+3. Ans: Center (-4, 1), r = 7. Read (h, k) and
+√
+49.
+4. Ans: Center (3, -2), r = 5. (x - 3)2 + (y + 2)2 =
+12 + 9 + 4 = 25.
+5. Ans: On the circle. 32 + 42 = 25.
+6. Ans: Outside. 4 + 25 = 29 > 25.
+7. Ans: (2, 3). y = (x - 2)2 + 3.
+8. Ans: x = 3. x = -b/(2a) = 12/4 = 3.
+9. Ans: (0, 8). Set x = 0.
+10. Ans: (2, 0) and (3, 0). Factor (x - 2)(x - 3) = 0.
+11. Ans: Right 3, up 2. Vertex shifts from (0, 0) to
+(3, 2).
+12. Ans: Maximum = 2 at x = 1. -3(x - 1)2 + 2 ≤ 2.
+13. Ans: (x-3)2 +(y-4)2 = 25. Center (3, 4), radius
+5.
+14. Ans: (-1, 1) and (3, 9). x2 - 2x - 3 = (x - 3)(x +
+1) = 0.
+15. Ans: 4. Divide by 2: (x - 2)2 + (y + 3)2 =
+3 + 4 + 9 = 16 =⇒ r = 4.
+16. Ans: (x - 2)2 + (y - 3)2 = 9. Tangent to x-axis
+means r = |k| = 3.
+17. Ans: (x + 5)2 + (y - 2)2 = 25. Tangent to y-axis
+means r = |h| = 5.
+18. Ans: 0. Discriminant 4 - 20 = -16 < 0.
+19. Ans: 3. Slope from (0, 0) to (1, 3) is 3.
+20. Ans: - 1 3 . Perpendicular to radius slope 3.
+21. Ans: 3x + 4y = 25. Tangent at (x1, y1) is
+xx1 + yy1 = r2.
+22. Ans: Yes. Distance from (0, 0) is 25/5 = 5 = r.
+23. Ans: (1, 0) and (5, 0). Set y = 0: x2 - 6x + 5 =
+(x - 1)(x - 5) = 0.
+24. Ans:
+√
+2. Distance from center d = 7/
+√
+2; chord
+= 2
+√
+25 - 49/2 = 2
+√
+1/2 =
+√
+2.
+25. Ans: y = 2(x - 1)2 - 4. 4 = a(2)2 - 4 =⇒ 4a =
+8 =⇒ a = 2.
+26. Ans: (3, 4) and (4, 3). x2 + (7 - x)2 = 25 =⇒
+x2 - 7x + 12 = 0.
+27. Ans: x2 + y2 - 4x - 6y = 0. Right triangle hy-
+potenuse (4, 0)–(0, 6) is diameter; center (2, 3),
+r2 = 13.
+28. Ans: c = ±4. Distance |c|/
+√
+2 =
+√
+8 =⇒ |c| =
+4.
+29. Ans: k = -1. x2 - 2x - k = 0 has D = 4 + 4k =
+0 =⇒ k = -1.
+30. Ans: Single point (2, -3). (x - 2)2 + (y + 3)2 = 0
+is a point-circle of radius 0.
+31. Ans: Empty set (no real points). (x - 2)2 + (y +
+3)2 = -7 < 0.
+32. Ans:
+√
+30.
+√
+52 + 62 - 4(5) - 2(6) + 1 =√25 + 36 - 20 - 12 + 1 = √ 30.
+33. Ans: Shortest 7, longest 13. Center distance
+= 10; d - r = 7, d + r = 13.
+34. Ans: (x - 2)2 + (y + 3)2 = 25. Center (2, -3);
+r2 = 32 + 42 = 25.
+35. Ans: 1 (tangent at (2, 3)). x2 -4x+4 = (x-2)2 =
+0.
+36. Ans: (-1, 4). Parabola dips below x-axis strictly
+between roots -1 and 4.
+37. Ans: (x - 3)2 + (y - 3)2 = 9. Center is (3, 3).
+38. Ans: a = -1, b = 4, c = 1. 1 = a(0 - 2)2 + 5 =⇒
+a = -1; expand -(x - 2)2 + 5 = -x2 + 4x + 1.
+39. Ans: Disjoint (exterior). Centers (0, 0) and (3, 4)
+are distance d = 5 apart; radii are r1 = 2, r2 = 2;
+since d = 5 > 2 + 2, circles do not meet.
+40. Ans: 3x - 2y = 0. Line through (0, 0) and center
+(2, 3) has slope 3/2.
+41. Ans: Line x = 5 2 , length 5 √ 3. Subtract equations:
+10x = 25 =⇒ x = 2.5; y = ±√25 - 6.25 =
+± 5
+√
+2 .
+42. Ans: Max 25, min -25. Line 3x + 4y = k meets
+circle iff |k|/5 ≤ 5 =⇒ -25 ≤ k ≤ 25.
+43. Ans:
+(
+x - 3 2 )2 + ( y - 3 2 )2 = 5 2 . Perpendicular
+bisector of (1, 0) and (0, 1) is y = x, so center
+is (h, h). Equating distances to (1, 0) and (2, 3)
+gives 8h = 12 =⇒ h = 3 2 , r2 = 5 2 .
+44. Ans: y = ± 4 3 x + 5. Line y = mx + 5 at distance 3
+from (0, 0) gives 25 = 9(1 + m2) =⇒ m = ±4/3.
+45. Ans: 0 for k < 1; 1 for k = 1; 2 for k > 1.
+Horizontal line y = k vs. parabola with vertex
+(2, 1).
+46. Ans: (
+√
+13 + 2)2 = 17 + 4 √ 13. Center (2, 3) is at
+distance
+√
+13 from origin, r = 2; max distance
+from origin is
+√
+13 + 2.
+47. Ans: 8π. Upper semicircle of radius 4: 1 2 π(42) =
+8π.
+48. Ans: (x - 4)2 + (y - 4)2 = 10. Center (h, h) gives
+(h-3)2 = (h-5)2 =⇒ h = 4; r2 = 32 +12 = 10.
+49. Ans: (-2, 6). x2 + (a - 2)x + 4 > 0 requires
+D = (a - 2)2 - 16 < 0 =⇒ -2 < a < 6.
+50. Ans: 5x = 9 (i.e., x = 9 5 ). Formula xx1 + yy1 =
+r2 gives 5x = 9.
+51. Ans: r2 1 + r2 2 = 9 + 16 = 25 = d2. Radii at the
+intersection points form a 3–4–5 right triangle
+with the line of centers.
+52. Ans: |k| > 1. r2 = k2 + 4 - 5 = k2 - 1 > 0 =⇒
+|k| > 1.
+53. Ans: 3 solutions: (0, -2), (±
+√
+3, 1). Substitute
+x2 = y + 2: y2 + y - 2 = (y + 2)(y - 1) = 0.
+54. Ans: 16. Triangle with base 8 (from -4 to 4) and
+height 4: 1 2 (8)(4) = 16.
+55. Ans:
+(
+- 2 5 , 1 5 ) . Foot of perpendicular from (0, 0)
+to 2x - y + 1 = 0.
+56. Ans: x2 + y2 - ax - by = 0. Midpoint M (x, y)
+satisfies OM ⊥ P M , so M lies on the circle with
+diameter OP .
+57. Ans: x = 2 ± 1+
+√
+2 . Let u = |x - 2| ≥ 0: equation
+becomes u = u2 - 1 =⇒ u2 - u - 1 = 0 =⇒
+u = 1+
+√
+2 .
+58. Ans: 2. Distance from center (0, 0) to line is
+15/5 = 3; subtract radius 1 to get 2.
+59. Ans: 5. Center distance = 10; subtract r1 + r2 =
+2 + 3 = 5.
+60. Ans: Zero at both intersections. Any (x, y) sat-
+isfying both equations makes 0 + λ(0) = 0, and
+the x2, y2 coefficients stay equal.
+61. Ans: 7. Center gives 1 + 2 = 3; radius 2
+√
+2 adds
+r
+√
+2 = 4; maximum = 3 + 4 = 7.
+62. Ans: 192 25 . Tangent length L = 4, radius r = 3,
+distance d = 5; area = rL3 d2 = 3·64 25 = 192 25 .
+63. Ans: Two distinct roots of opposite signs. f (0) =
+c < 0 while f (±∞) = +∞, so it crosses once on
+x < 0 and once on x > 0.
+64. Ans: x2 = 4y - 4 (a parabola!). Equate distance
+to (0, 2) and distance |y| to x-axis: x2 +(y -2)2 =
+y2 =⇒ x2 = 4(y - 1).
+65. Ans: 13 lattice points. y = 0 (5 pts), y = ±1 (6
+pts), y = ±2 (2 pts); total 13.
+66. Ans: Follows from (x - h)2 + (y - k)2 = r2. Un-
+equal x2, y2 coefficients stretch it into an ellipse;
+an xy term rotates conic axes.
+67. Ans: Solutions are x-coordinates of intersections.
+At every crossing point, both curves output the
+exact same y-value.
+68. Ans: Reveals center/radius and vertex directly.
+Algebraic shifts (x - h)2 translate the curve geo-
+metrically without changing its shape.
+69. Ans: Parabola is a function passing the vertical
+line test. Symmetry about a horizontal line would
+assign two y-values to the same x.
+70. Ans: Substituting linear y into circle yields a
+quadratic. A quadratic equation has at most 2
+real roots.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the center and radius of 2x2 + 2y2 - 12x + 8y - 6 = 0.
+2. Find the equation of the circle on diameter endpoints (-1, 2) and (5, 10).
+3. Find c so that y = 2x + c is tangent to x2 + y2 = 20.
+4. Find the chord length cut by 3x + 4y = 15 on x2 + y2 = 25.
+5. Find the vertex, axis, and x-intercepts of y = x2 - 6x + 5.
+6. Find the maximum and minimum values of 3x - 4y on x2 + y2 = 9.
+7. For what values of k does |x2 - 2x - 3| = k have exactly 4 real roots?
+8. (Mixed Review, Ch. 17) Find the distance between 5x - 12y = 10 and 5x - 12y = -16.
+9. Find the shortest distance from (6, 8) to x2 + y2 = 4.
+10. Explain why x2 + y2 - 2x + 4y + 9 = 0 has no real points on the plane.
+Mastery Key: (1) (3, -2), r = 4; (2) (x - 2)2 + (y - 6)2 = 25; (3) c = ±10; (4) 8; (5) (3, -4), x = 3, (1, 0), (5, 0);
+(6) ±15; (7) 0 < k < 4; (8) 2; (9) 8; (10) (x - 1)2 + (y + 2)2 = -4 < 0.
+MATHEMATICAL THINKING LAB
+Seeing Algebra With Your Eyes: Whenever an ISI problem asks “How many real solutions does
+f (x) = g(x) have?”, STOP trying to solve for x algebraically! Sketch y = f (x) and y = g(x) on the
+same axes and simply count the crossings.
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Translating algebraic bounds into circles/lines, counting intersections via
+|f (x)| = k graphs, and orthogonal circle geometry directly bridge you into Class 11 Conics and ISI
+UGA/UGB.

@@ -1,0 +1,510 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 21 — Full Textbook Notes
+Chapter 21
+2D Mensuration: Perimeter, Area,
+Composite Shapes, and Unit Conversion
+Priority: [IMPORTANT] Difficulty: Beginner–Intermediate Study Time: 6 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Derive and apply perimeter and area formulas for triangles, quadrilaterals,
+circles, sectors, segments, and composite figures; convert square units accurately.
+Mastery Requirement: Score ≥ 80% on Mastery Test with zero unit-conversion errors.
+Higher Mathematics Connection: Definite integration (areas under curves), geometric probability
+(Ch. 25), and optimization.
+
+@@SECTION@@THEOREM@@21.1 Chapter Introduction
+Mensuration turns geometric shapes into exact measurements. Rather than memorizing ten separate
+area formulas, notice that almost every 2D formula flows directly from one single idea: the area of a
+rectangle is base × height. Slicing a rectangle in half gives a triangle; shearing it gives a parallelogram;
+unrolling a circle’s wedges gives πr2.
+
+@@SECTION@@THEOREM@@21.2 Prerequisite Knowledge
+Triangles, quadrilaterals, and circles (Chapters 13–15) and square roots (Chapter 4).
+
+@@SECTION@@THEOREM@@21.3 Conceptual Explanation
+21.3.1 Unified 2D Area Formulas and Unit Conversions
+• Triangle: 1 2 bh, equilateral
+√
+4 a2, Heron’s √ s(s - a)(s - b)(s - c) (s = a+b+c 2 ), and ∆ = rs (r =
+inradius).
+• Quadrilaterals: Parallelogram bh; Rhombus 1 2 d1d2; Trapezium 1 2 (a + b)h.
+• Circles: Circumference 2πr; Area πr2; Sector θ 360◦ πr2; Minor Segment = Sector - Triangle.
+• Scaling Law: Multiplying all linear dimensions by k multiplies perimeter by k and area by k2.
+Hence 1 m2 = (100 cm)2 = 10,000 cm2, and 1 hectare = 10,000 m2.
+
+@@SECTION@@THEOREM@@21.4 Visual Learning
+Triangle: 1 2 bh
+h
+a
+Trapezium: 1 2 (a + b)h
+r
+Circle: r2
+Core 2D Area Formulas Derived from Base × Height
+Figure 21.1: Core 2D area formulas: Triangle ( 1 2 bh), Trapezium ( 1 2 (a + b)h), and Circle (πr2).
+
+@@SECTION@@THEOREM@@21.5 Formula and Rule Boxes
+Formula / Rule: Heron’s Formula & Inradius Area
+∆ =
+√
+s(s - a)(s - b)(s - c) = r · s, s = a+b+c 2
+Symbols: a, b, c are triangle sides, s is semiperimeter, r is inradius.
+Why It Works: Decomposing a triangle from the incenter into 3 sub-triangles of height r gives
+2 r(a + b + c) = rs; Heron follows from Pythagoras on an altitude.
+When to Use: Finding triangle area from 3 sides alone, or finding inradius r = ∆/s.
+Quick Example: Sides 13, 14, 15: s = 21, ∆ =
+√
+21 · 8 · 7 · 6 = 84, r = 84/21 = 4.
+
+@@SECTION@@EXAMPLE@@Example 21.1 (Easy — Semicircle Perimeter)
+Problem: Find the perimeter and area of a semicircle of radius 14 cm (π ≈ 22 7 ).
+Solution: Area = 1 2 · 22 7 · 196 = 308 cm2. Perimeter = πr + 2r = 44 + 28 = 72 cm.
+Method & Rule: Include the straight diameter 2r in perimeter! Watch Out / Alternative: Forgetting +2r is
+the #1 semicircle mistake. Example 21.2 (Easy — Rhombus Area)
+Problem: A rhombus has side 10 cm and one diagonal 12 cm. Find its area.
+Solution: Half-diagonals: 6 and
+√
+102 - 62 = 8 =⇒ d2 = 16. Area = 1 2 (12)(16) = 96 cm2.
+Method & Rule: Perpendicular diagonals + 1 2 d1d2. Watch Out / Alternative: Always double the half-diagonal!
+
+@@SECTION@@EXAMPLE@@Example 21.3 (Easy — Circular Ring)
+Problem: Find the area between concentric circles of radii 9 cm and 5 cm.
+Solution: π(92 - 52) = π(9 - 5)(9 + 5) = 56π cm2.
+Method & Rule: Difference of squares speeds up arithmetic. Watch Out / Alternative: Exact π form is
+preferred in higher math. Example 21.4 (Easy — Unit Conversion)
+Problem: Convert 4.5 m2 into cm2.
+Solution: 4.5 × 10,000 = 45,000 cm2.
+Method & Rule: 1 m2 = 104 cm2. Watch Out / Alternative: Never multiply by 100 for area! Example 21.5
+(Easy — Trapezium Area)
+Problem: Parallel sides are 10 cm, 16 cm and height is 7 cm. Find the area.
+Solution: 1 2 (10 + 16)(7) = 91 cm2.
+Method & Rule: Average base × height. Watch Out / Alternative: Check units: cm2.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 21.6 (Moderate — Minor Segment)
+Problem: Find the area of the minor segment of a circle of radius 6 cm with central angle 60◦.
+Solution: Sector = 1 6 π(36) = 6π. Triangle is equilateral of side 6, area =
+√
+4 (36) = 9
+√
+3. Segment
+= (6π - 9
+√
+3) cm2.
+Method & Rule: Sector minus central triangle. Watch Out / Alternative: Leave in exact form 6π - 9
+√
+3.
+
+@@SECTION@@EXAMPLE@@Example 21.7 (Moderate — Inscribed vs. Circumscribed Square)
+Problem: Find the ratio of the area of a square inscribed in a circle to a square circumscribed about the
+same circle.
+Solution: Inscribed square has diagonal 2r (area 2r2); circumscribed square has side 2r (area 4r2).
+Ratio = 1 : 2.
+Method & Rule: Express both in terms of r. Watch Out / Alternative: Beautifully clean 1 : 2 ratio! Example
+21.8 (Moderate — Path Around Garden)
+Problem: A 30 m × 20 m garden has a 3 m path built INSIDE its boundary. Find the path’s area.
+Solution: Inner rectangle is (30 - 6) × (20 - 6) = 24 × 14 = 336. Path area = 600 - 336 = 264 m2.
+Method & Rule: Subtract 2w (both sides!) from length and width. Watch Out / Alternative: Subtracting w
+only once is a classic trap. Example 21.9 (Moderate — Regular Hexagon)
+Problem: Find the area of a regular hexagon of perimeter 48 cm.
+Solution: Side = 8 cm; 6 equilateral triangles give 6 ×
+√
+4 (64) = 96
+√
+3 cm2.
+Method & Rule: Hexagon = 6 equilateral triangles. Watch Out / Alternative: Fastest hexagon area method.
+
+@@SECTION@@EXAMPLE@@Example 21.10 (Moderate — Heron + Inradius)
+Problem: Find the inradius of a triangle with sides 7, 24, 25.
+Solution: Right triangle (72 + 242 = 252): ∆ = 1 2 (7)(24) = 84, s = 28 =⇒ r = 84 28 = 3.
+Method & Rule: Spotting Pythagoras skips Heron’s square root! Watch Out / Alternative: Also r = 7+24-25 2 =
+3.
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 21.11 (Challenging — Curvilinear Triangle)
+Problem: Three circles of radius r touch mutually externally. Find the area trapped between them.
+Solution: Centers form an equilateral triangle of side 2r (area
+√
+3r2). Subtract three 60◦ sectors (total
+180◦ = 1 2 πr2): (√ 3 - π 2 ) r2.
+Method & Rule: Polygon minus sectors. Watch Out / Alternative: Classic ISI/JEE geometric probability
+setup! Example 21.12 (Challenging — Four-Petal Square)
+Problem: Four semicircles are drawn inward on the four sides of a square of side a. Find the total area
+of the 4 overlapping petals.
+Solution: Sum of 4 semicircles = 2 × π(a/2)2 = π 2 a2. This covers the entire square once plus the 4
+petals a second time, so Petals =
+( π
+2 - 1
+)
+a2.
+Method & Rule: Inclusion-exclusion overlap counting! Watch Out / Alternative: Zero integration required.
+
+@@SECTION@@EXAMPLE@@Example 21.13 (Challenging — Hippocrates’ Lunes)
+Problem: Semicircles are drawn outward on legs a, b of a right triangle and inward on hypotenuse c.
+Show the two crescent lunes have total area equal to Area(△ABC).
+Solution: Lunes = πa2 8 + πb2 8 + ∆ - πc2 8 = ∆ + π 8 (a2 + b2 - c2) = ∆!
+Method & Rule: Pythagoras cancels π completely! Watch Out / Alternative: The first curved region ever
+squared exactly (c. 440 BCE)! Example 21.14 (Challenging — Tethered Goat Around Corner)
+Problem: A goat is tied to a corner of a 5 m × 4 m shed with a 6 m rope. Find the grazing area outside
+the shed.
+Solution: 3 4 circle of radius 6 (27π) plus 1 4 circle of radius 6 - 5 = 1 ( π 4 ) plus 1 4 circle of radius 6 - 4 = 2
+(π): total = 113π 4 m2.
+Method & Rule: Rope wraps around adjacent corners creating smaller quarter-circles. Watch Out / Alterna-
+tive: Draw the arcs carefully to avoid overlap. Example 21.15 (Challenging — Isoperimetric Ranking)
+Problem: Compare the areas of an equilateral triangle, square, and circle each of perimeter 12.
+Solution: Triangle side 4: 4
+√
+3 ≈ 6.93; Square side 3: 9; Circle r = 6/π: 36/π ≈ 11.46. Circle wins!
+Method & Rule: For fixed perimeter, more symmetry encloses more area. Watch Out / Alternative: Preview
+of the Isoperimetric Inequality.
+
+@@SECTION@@THEOREM@@21.7 Concept Connection
+2D Areas -→ 3D Surface Area & Volume (Ch. 22) -→ Geometric Probability (Ch. 25) -→ Definite
+Integrals (Class 12 / ISI).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Linear unit conversion on areas: Writing 1 m2 = 100 cm2 instead of 10,000 cm2.
+• Omitting diameter in semicircle perimeter: Always add 2r to πr.
+
+@@SECTION@@THEOREM@@21.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Formulas: Triangle 1 2 bh, √ s(s - a)(s - b)(s - c), rs; Trapezium 1 2 (a + b)h; Circle πr2; Sector
+θ
+360◦ πr2; Scaling: lengths ×k =⇒ areas ×k2.
+Chapter 21 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Find the perimeter and area of a rectangle of length 12 cm and width 5 cm.
+2. Find the area of a square whose perimeter is 36 cm.
+3. Find the area of a triangle with base 14 cm and height 9 cm.
+4. Find the area of an equilateral triangle of side 6 cm.
+5. Find the area of a parallelogram with base 11 cm and height 7 cm.
+6. Find the area of a rhombus with diagonals 10 cm and 14 cm.
+7. Find the area of a trapezium with parallel sides 8 cm, 14 cm and height 6 cm.
+8. Find the circumference and area of a circle of radius 7 cm (in terms of π).
+9. Find the area of a semicircle of radius 10 cm.
+10. Find the perimeter of a semicircle of radius 10 cm.
+11. Convert 3.5 m2 into cm2.
+12. Convert 2 hectares into m2.
+13. Using Heron’s formula, find the area of a triangle with sides 5, 12, 13.
+14. Find the area of a circular ring with outer radius 10 cm and inner radius 6 cm.
+15. Find the area of a quadrant of a circle of radius 8 cm.
+16. If the radius of a circle is doubled, by what factor does its area increase?
+17. Find the diagonal of a rectangle of area 48 cm2 and width 6 cm.
+18. Find the side of an equilateral triangle whose area is 16
+√
+3 cm2.
+19. Convert 54 km/h to m/s.
+20. Find the area of a sector of radius 12 cm and central angle 60◦.
+Level B — Concept Application (20 Questions)
+21. Using Heron’s formula, find the area of a triangle with sides 13 cm, 14 cm, 15 cm.
+22. A rectangular park 40 m × 30 m has a uniform 2 m wide path running around its outside. Find
+the path’s area.
+23. Find the area of a regular hexagon of side 6 cm.
+24. A circle is inscribed in a square of side 10 cm. Find the area of the shaded corners outside the
+circle.
+25. A square is inscribed in a circle of radius 10 cm. Find the area between the circle and the square.
+26. Find the area of the minor segment cut off by a 90◦ central angle in a circle of radius 10 cm.
+27. A wire bent into a square of area 121 cm2 is rebent into a circle. Find the circle’s radius.
+28. Find the area of a rhombus of side 13 cm and one diagonal 10 cm.
+29. Two adjacent sides of a parallelogram are 10 cm and 15 cm. If the altitude to the 15 cm side is
+6 cm, find the altitude to the 10 cm side.
+30. Find the area of a quadrilateral with diagonal 20 cm and perpendicular offsets 7 cm and 9 cm
+from opposite vertices.
+31. A bicycle wheel of diameter 70 cm makes 500 revolutions. How far does it travel (take π ≈ 22 7 )?
+32. If the length of a rectangle increases by 20% and its width decreases by 20%, find the net
+percentage change in area.
+33. Find the area of a circle whose circumference is 16π cm.
+34. A goat is tied to a corner of a 10 m × 10 m square field with a 7 m rope. Find the grazing area
+inside the field.
+35. Find the area of a triangle with perimeter 32 cm and inradius 3 cm.
+36. Find the inradius of a triangle with sides 13, 14, 15.
+37. Convert 1 km2 into m2 and hectares.
+38. A stadium track consists of a 100 m × 60 m rectangle with two semicircles on the 60 m ends. Find
+its total perimeter and area.
+39. Find the ratio of the area of the circumcircle to the incircle of an equilateral triangle.
+40. A trapezium has parallel sides 15 cm, 25 cm and non-parallel sides 13 cm, 13 cm. Find its area.
+Level C — Moderate Problems (15 Questions)
+41. Three circles of radius 1 touch each other externally. Find the area of the curvilinear triangle
+trapped between them.
+42. In a square of side a, two quarter-circles of radius a are drawn from opposite corners. Find the
+area of the lens-shaped overlap.
+43. Four identical circles of radius r are packed in a 2 × 2 square of side 4r. What fraction of the
+square is covered?
+44. A circle is inscribed in a right triangle of legs a, b and hypotenuse c. Prove Area = r(r + c)? Check:
+r = (a + b - c)/2, r(r + c) = (a+b-c)(a+b+c) 4 = (a+b)2-c2 4 = 2ab 4 = 1 2 ab! Exact!
+45. Two circles of radius r each pass through the other’s center. Find the area of their overlap.
+46. Prove Hippocrates’ Lune theorem: semicircles drawn on the legs of a right triangle minus the
+semicircle on the hypotenuse have total lune area equal to the triangle’s area.
+47. A rope of fixed perimeter P encloses either an equilateral triangle, a square, or a circle. Rank
+their areas from smallest to largest.
+48. Find the area of a cyclic quadrilateral with sides a = 2, b = 3, c = 4, d = 5 using Brahmagupta’s
+formula
+√
+(s - a)(s - b)(s - c)(s - d).
+49. A cow is tethered to a corner of a 6 m × 4 m barn (exterior) with a 8 m rope. Find the grazing
+area outside the barn.
+50. Find the ratio of the area of a regular hexagon to a square having the same perimeter.
+51. A circular park of radius 20 m has an equilateral triangle inscribed in it. Find the area of the park
+outside the triangle.
+52. Find the area of the minor segment of a circle of radius 12 cm with central angle 120◦.
+53. If the sides of a triangle are doubled, by what factor does Heron’s area scale?
+54. A rectangle of perimeter 24 cm has maximum possible area. Find its dimensions and area.
+55. Find the area of a regular octagon of side 2 cm.
+Level D — Challenging Problems (10 Questions)
+56. Prove that among all triangles with two fixed side lengths a and b, the one with maximum area is
+the right triangle.
+57. A circle of radius R is divided into two equal-area regions by a concentric circle of radius r. Find
+r/R.
+58. In a square of side a, four semicircles are drawn inward on all four sides, forming a 4-petal flower.
+Find the area of the 4 petals.
+59. Find the area of the largest equilateral triangle that can be inscribed in a square of side 1.
+60. Prove that for any triangle, ∆ =
+√
+s(s - a)(s - b)(s - c) reduces to 1 2 ab when c2 = a2 + b2.
+61. A rectangular sheet 20 cm × 14 cm has the largest possible circle cut out of it. What percentage
+of the sheet is wasted?
+62. If the area of a circle equals its circumference numerically, find its radius.
+63. A regular star-of-David (hexagram) is formed by extending the sides of a regular hexagon of area
+6. Find the total area of the hexagram.
+64. Three concentric circles have radii 1, 2, 3. Find the ratio of the areas of the inner circle, middle
+ring, and outer ring.
+65. Prove that if a circle is inscribed in a polygon of perimeter P and inradius r, then the polygon’s
+area is 1 2 rP .
+Level E — Mathematical Reasoning (5 Questions)
+66. Why does area scale as k2 when all linear dimensions are multiplied by k?
+67. Why is 1 m2 = 10,000 cm2 rather than 100 cm2?
+68. Explain how the area of a circle πr2 can be intuited by slicing it into thin wedges.
+69. Why must you add the diameter 2r to πr when computing the perimeter of a semicircle?
+70. How does 2D area connect to definite integration in Class 12 and ISI calculus?
+Chapter 21: Answer Key & Detailed Solutions
+1. Ans: P = 34 cm, A = 60 cm2. 2(12 + 5) = 34,
+12 × 5 = 60.
+2. Ans: 81 cm2. Side = 9 cm; area = 92 = 81.
+3. Ans: 63 cm2. 1 2 (14)(9) = 63.
+4. Ans: 9
+√
+3 cm2.
+√
+4 (36) = 9
+√
+3.
+5. Ans: 77 cm2. bh = 11 × 7 = 77.
+6. Ans: 70 cm2. 1 2 d1d2 = 1 2 (10)(14) = 70.
+7. Ans: 66 cm2. 1 2 (8 + 14)(6) = 66.
+8. Ans: 14π cm and 49π cm2. 2πr and πr2.
+9. Ans: 50π cm2. 1 2 π(100) = 50π.
+10. Ans: (10π + 20) cm. Curved arc πr PLUS diame-
+ter 2r.
+11. Ans: 35,000 cm2. 1 m2 = 10,000 cm2.
+12. Ans: 20,000 m2. 1 hectare = 10,000 m2.
+13. Ans: 30. s = 15;
+√
+15(10)(3)(2) =
+√
+900 = 30.
+14. Ans: 64π cm2. π(102 - 62) = 64π.
+15. Ans: 16π cm2. 1 4 π(64) = 16π.
+16. Ans: 4 times. π(2r)2 = 4πr2.
+17. Ans: 10 cm. Length = 8 cm; diagonal =√
+62 + 82 = 10 cm.
+18. Ans: 8 cm.
+√
+4 a2 = 16 √ 3 =⇒ a = 8.
+19. Ans: 15 m/s. 54 × 5 18 = 15 m/s.
+20. Ans: 24π cm2. 60 360 π(144) = 24π.
+21. Ans: 84 cm2. s = 21; √ 21(8)(7)(6) = √ 7056 =
+84.
+22. Ans: 296 m2. 44 × 34 - 40 × 30 = 1496 - 1200 =
+296 m2.
+23. Ans: 54
+√
+3 cm2. 6 equilateral triangles: 6 ×√
+4 (36) = 54
+√
+3.
+24. Ans: 100 - 25π cm2. Square 100 minus circle
+π(52) = 25π.
+25. Ans: 100π-200 cm2. Square diagonal = 20 =⇒
+area = 1 2 (202) = 200.
+26. Ans: 25π - 50 cm2. Sector 25π minus right trian-
+gle 1 2 (10)(10) = 50.
+27. Ans: 22 π cm. Perimeter = 44 cm = 2πr =⇒ r =
+22/π.
+28. Ans: 120 cm2. Half other diagonal =√
+132 - 52 = 12 =⇒ d2 = 24; area =
+2 (10)(24) = 120.
+29. Ans: 9 cm. Area = 15 × 6 = 90 = 10 × h =⇒
+h = 9 cm.
+30. Ans: 160 cm2. 1 2 d(h1 + h2) = 1 2 (20)(16) = 160.
+31. Ans: 1.1 km (1100 m). Circumference =
+220 cm = 2.2 m; 500 × 2.2 = 1100 m.
+32. Ans: -4% (4% decrease). 1.20 × 0.80 = 0.96.
+33. Ans: 64π cm2. r = 8 cm =⇒ πr2 = 64π.
+34. Ans: 49π 4 m2. Quarter-circle of radius 7.
+35. Ans: 48 cm2. Area = rs = 3 × 16 = 48 cm2.
+36. Ans: 4. ∆ = 84, s = 21 =⇒ r = 84/21 = 4.
+37. Ans: 106 m2 = 100 hectares. (1000 m)2 =
+106 m2.
+38. Ans: P = (200 + 60π) m, A = (6000 + 900π) m2.
+Two semicircles form one full circle of radius
+30 m.
+39. Ans: 4 : 1. R = 2r, so πR2/(πr2) = 4.
+40. Ans: 240 cm2. Base projection = 5, h =√
+132 - 52 = 12; area = 1 2 (40)(12) = 240.
+41. Ans:
+√
+3 - π 2 . Equilateral triangle of side 2 (area√
+3) minus three 60◦ sectors ( 1 2 π).
+42. Ans:
+( π
+2 - 1
+)
+a2. Sum of two quarter-circles mi-
+nus square: π 2 a2 - a2.
+43. Ans: π 4 ≈ 78.5%. 4πr2 16r2 = π 4 .
+44. Ans: ∆ = r(r + c). Use a2 + b2 = c2 inside
+(a+b)2 -c2
+4 = ab 2 .
+45. Ans:
+(
+2π
+3 -
+√
+)
+r2. Two 120◦ segments:
+(
+π
+3 r2 -
+√
+4 r2
+)
+.
+46. Ans: Lunes = Area(△ABC). π 8 (a2 + b2) -( π
+8 c2 - ∆ ) = ∆ since a2 + b2 = c2.
+47. Ans: Triangle < Square < Circle. Areas are
+P 2
+√
+3 ≈ 0.048P 2 < P 2 16 = 0.0625P 2 < P 2 4π ≈
+0.0796P 2.
+48. Ans: 2
+√
+30. s = 7;
+√
+5 · 4 · 3 · 2 =
+√
+120 = 2
+√
+30.
+49. Ans: 53π m2. 3 4 π(82) + 1 4 π(42) + 1 4 π(22) =
+48π + 4π + π = 53π.
+50. Ans: 2
+√
+3 ≈ 1.155. Let P = 12: square side 3
+(area 9); hexagon side 2 (area 6
+√
+3); ratio = 2
+√
+3 .
+51. Ans: 400π - 300
+√
+3 m2. Side = 20 √ 3; triangle
+area =
+√
+4 (1200) = 300
+√
+3.
+52. Ans: 48π - 36
+√
+3 cm2. Sector 1 3 π(144) = 48π;
+triangle 1 2 (144) sin 120◦ = 36 √ 3.
+53. Ans: 4 times. All four factors (s), (s - a), (s -
+b), (s - c) double, so
+√
+24 = 4.
+54. Ans: 6 cm × 6 cm, area 36 cm2. By AM–GM,
+lw ≤
+( l+w
+)2
+= 36.
+55. Ans: 8(1 +
+√
+2) cm2. Enclosing square has side
+2 + 2
+√
+2; subtract four right triangles of legs
+√
+(total area 4).
+56. Ans: 1 2 ab sin θ ≤ 1 2 ab. Maximum occurs at
+sin θ = 1, i.e., θ = 90◦.
+57. Ans: 1√ 2 . πr2 = 1 2 πR2 =⇒ r = R/ √ 2.
+58. Ans:
+( π
+2 - 1
+)
+a2. Sum of 4 semicircles is π 2 a2;
+this covers the square once plus the 4 petals a
+second time.
+59. Ans: 2
+√
+3 - 3. Place one vertex at a corner
+and the other two at 15◦ from the sides: side
+s = sec 15◦; area =
+√
+4 sec2 15◦ = 2 √ 3 - 3.
+60. Ans: Algebraic simplification. 16∆2 = [(a + b)2 -
+c2][c2 - (a - b)2] = (2ab)(2ab) = 4a2b2 =⇒ ∆ =
+2 ab.
+61. Ans: ≈ 45.0% (1 - 49π 280 ). Max radius = 7 cm,
+circle area = 49π ≈ 153.94, remaining ≈
+126.06/280 ≈ 45.0%.
+62. Ans: r = 2. πr2 = 2πr =⇒ r = 2.
+63. Ans: 12. Hexagon = 6 unit equilateral triangles;
+6 outer tips add 6 more identical triangles, total
+12.
+64. Ans: 1 : 3 : 5. 12 : (22 - 12) : (32 - 22) = 1 : 3 : 5.
+65. Ans: Decompose into triangles from incenter.
+Each side si gives triangle area 1 2 rsi; summing
+yields 1 2 rP .
+66. Ans: Area is a product of two perpendicular
+lengths. Length × width becomes (kL)(kW ) =
+k2LW .
+67. Ans: Squaring 100 cm gives 1002 = 10,000. Both
+dimensions of the square convert by a factor of
+100.
+68. Ans: Wedges rearrange into a rectangle of length
+πr and height r. Half the circumference (πr)
+forms the top edge, the other half forms the bot-
+tom edge.
+69. Ans: Perimeter is the complete closed boundary.
+πr is only the curved arc; the straight cut edge
+adds 2r.
+70. Ans: Integral sums infinitely many thin rectangu-
+lar strips.
+∫ b
+a f (x) dx generalizes base × height
+to curved boundaries.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the area and inradius of a triangle with sides 13, 14, 15.
+2. Find the perimeter and area of a semicircle of radius 10 cm.
+3. A 20 m × 15 m lawn has a 2 m wide path around its outside. Find the path’s area.
+4. Find the area of a minor segment of radius 10 cm and angle 90◦.
+5. Find the area of the lens formed by two quarter-circles of radius 6 drawn from opposite corners
+of a 6 × 6 square.
+6. Convert 2.4 m2 into cm2.
+7. If a rectangle’s length rises 25% and width drops 20%, find the net percentage change in area.
+8. (Mixed Review, Ch. 20) Solve 2 sin x =
+√
+3 on [0, 2π).
+9. Find the area of a regular hexagon of side 4 cm.
+10. Explain why 1 km2 = 106 m2.
+Mastery Key: (1) 84, r = 4; (2) 10π + 20, 50π; (3) 156 m2; (4) 25π - 50; (5) 18π - 36; (6) 24,000 cm2; (7) 0%
+(unchanged); (8) π 3 , 2π 3 ; (9) 24 √ 3 cm2; (10) (1000 m)2 = 106 m2.
+MATHEMATICAL THINKING LAB
+Estimating π by Throwing Darts: Draw a circle of radius 1 inside a 2 × 2 square. The ratio of areas
+is π 4 . Throwing thousands of random darts at the square lets you estimate π ≈ 4 × hits inside circle total darts —this
+is Monte Carlo simulation, a cornerstone of ISI statistics!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: While pure school mensuration is secondary, composite areas, inclusion-
+exclusion petal regions, and area ratios appear directly in ISI Geometric Probability and Definite
+Integration.

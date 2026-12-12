@@ -1,0 +1,225 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 22 — Full Textbook Notes
+CHAPTER 22
+Coordinate Basics, Locus & Polar Coordinates
+Shoelace Area, Triangle Centres, Locus, Axis Rotation Invariance & Polar Coordinates
+Exact Vector Diagram · 9-Part Sequence · 3 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+Coordinate geometry translates points into pairs (x, y) and geometric conditions into algebraic equa-
+tions. ISI UGB especially loves lattice-point impossibility proofs, axis rotation invariance, and polar
+area/distance formulas.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Irrationality of
+√
+3 (Chapter 2), Angle Bisector
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Whenever an ISI UGB problem places a polygon on the integer lattice Z2, immedi-
+ately compare its Shoelace area (always a half-integer ∈ 1 2 Z) against its trigonometric/radical area (such
+as
+√
+4 a2 or n 4 a2 cot π n ). In locus problems, assign coordinates (h, k) to the moving point, eliminate every
+parameter cleanly, and only then replace (h, k) → (x, y).
+
+@@SECTION@@THEOREM@@Theorem 22.1 (Coordinates, Transformations & Polar Form). 1. Triangle Area & Centres: For ver-
+tices A(x1, y1), B(x2, y2), C(x3, y3) with opposite side lengths a, b, c:
+∆ = 1 2 |x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)| ,
+Centroid G =
+( x1 + x2 + x3
+3 , y1 + y2 + y3 3 ) , Incentre I = ( ax1 + bx2 + cx3 a + b + c , ay1 + by2 + cy3 a + b + c ) .
+2. Rotation of Axes (by θ counter-clockwise):
+x = X cos θ - Y sin θ, y = X sin θ + Y cos θ.
+3. Polar Form: x = r cos θ, y = r sin θ; distance between P1(r1, θ1) and P2(r2, θ2) is
+d =
+√
+r2 1 + r2 2 - 2r1r2 cos(θ1 - θ2); Area of △OP1P2 = 1 2 |r1r2 sin(θ2 - θ1)| .
+
+@@SECTION@@INTUITION@@Plain-English Intuition. The Shoelace area formula uses ONLY additions and multiplications of coordi-
+nates divided by 2—so ANY polygon whose vertices are integer lattice points MUST have a rational
+area (in fact, a half-integer)!
+ISI B.Stat & B.Math — Phase 5 Official TextbookChapter 22: Coordinate Basics, Locus & Polar Coordinates
+x
+y
+X
+Y
+Rotation of Axes: x2 + y2 = X2 + Y2
+P(r, ) = (rcos , rsin )
+r
+Polar Coordinates (r, )
+Figure 22.1: Rotation of Coordinate Axes (x2 + y2 = X 2 + Y 2) & Polar Coordinates (r, θ).
+Standard Example & Line-by-Line Proofs (UGB Proofs 22.1–22.2)
+
+@@SECTION@@PROOF@@UGB Proof 22.1 — Lattice-Point Equilateral Triangle Impossibility (ISI
+Classic)
+Statement: Prove no equilateral triangle in R2 can have all three vertices at
+integer coordinates (xi, yi) ∈ Z2.
+
+@@SECTION@@PROOF@@Proof (By Contradiction):
+1. Suppose equilateral ∆ABC has all vertices in Z2 with side length a.
+2. Then a2 = (x1 - x2)2 + (y1 - y2)2 is a positive integer.
+3. The equilateral area formula gives ∆ =
+√
+4 a2, which is irrational (since
+a2 ∈ N and √ 3 /∈ Q).
+4. Yet the coordinate area formula gives ∆ = 1 2 |x1(y2 -y3)+x2(y3 -y1)+x3(y1 -y2)| ∈
+Q (rational!).
+5. A number cannot be both rational and irrational. Contradiction! ■
+
+@@SECTION@@PROOF@@Proof:
+1. Substitute x = X cos θ - Y sin θ and y = X sin θ + Y cos θ:
+2. x2 + y2 = (X 2 cos2 θ - 2XY sin θ cos θ + Y 2 sin2 θ) + (X 2 sin2 θ + 2XY sin θ cos θ +
+Y 2 cos2 θ) = X 2(cos2 θ + sin2 θ) + Y 2(sin2 θ + cos2 θ) = X 2 + Y 2. ■
+Figure 22.1: Rotation of Coordinate Axes (x2 + y2 = X2 + Y2) & Polar Coordinates (r, θ).
+Easy Warm-Up Example 22.1. Problem. Find the polar distance between P1(3, 15◦) and P2(4, 75◦).
+Solution. Here θ2 - θ1 = 60◦, so
+d =
+√
+32 + 42 - 2(3)(4) cos 60◦ = √ 25 - 12 = √ 13.
+Standard Example (UGA Level) 22.1. Problem. Find the locus of a moving point P(h, k) whose distance
+from A(2, 0) is twice its distance from B(-1, 0) (Apollonius Circle).
+Solution. Given PA = 2PB =⇒ PA2 = 4PB2:
+(h - 2)2 + k2 = 4 [ (h + 1)2 + k2] =⇒ h2 - 4h + 4 + k2 = 4h2 + 8h + 4 + 4k2.
+Collecting terms gives 3h2 + 3k2 + 12h = 0 =⇒ h2 + k2 + 4h = 0. Replacing (h, k) → (x, y), the locus
+is the circle (x + 2)2 + y2 = 4 (centre (-2, 0), radius 2).
+Challenging Example (UGB Bridge) 22.1. Problem. A rod AB of fixed length 2ℓ slides with its ends A
+and B always on the x-axis and y-axis respectively. Find the locus of the point P dividing AB internally
+in the ratio m : n (m, n > 0).
+Solution. Let A = (a, 0) and B = (0, b), where a2 + b2 = 4ℓ2. By the section formula, the point P(h, k)
+dividing AB in ratio m : n has
+h = na m + n =⇒ a = (m + n)h n , k = mb m + n =⇒ b = (m + n)k m .
+Substituting into the constraint a2 + b2 = 4ℓ2 eliminates the parameters a, b:
+(m + n)2h2
+n2 + (m + n)2k2 m2 = 4ℓ2 =⇒ x2 ( 2ℓn
+m+n
+)2 + y2 ( 2ℓm
+m+n
+)2 = 1,
+which is an ellipse (reducing to a circle when m = n, i.e., the midpoint of the rod).
+ISI Past-Year Pattern Master Problem 22.1 (ISI B.Stat/B.Math UGB Pattern — Regular n-gons on the Integer
+Lattice). Problem. Prove that no regular hexagon in R2 can have all six vertices at integer lattice points
+Z2.
+Solution. Suppose a regular hexagon A1 A2 A3 A4 A5 A6 has all vertices in Z2. Consider the triangle
+△A1 A3 A5 formed by alternating vertices. By symmetry of a regular hexagon, A1 A3 = A3 A5 = A5 A1,
+so △A1 A3 A5 is an equilateral triangle whose three vertices all lie in Z2. By UGB Proof 22.1 (Lattice-
+Point Equilateral Triangle Impossibility), no such equilateral triangle exists! Hence no regular hexagon
+can have all vertices in Z2.
+ISI Past-Year Pattern Master Problem 22.2 (ISI B.Math UGA/UGB Pattern — Elimination of xy-Term by
+Rotation). Problem. Find the acute angle θ through which the coordinate axes must be rotated counter-
+clockwise to eliminate the xy-term from the general second-degree expression ax2 + 2hxy + by2 (h ̸= 0),
+and prove that a + b and ab - h2 remain invariant.
+Solution. Substitute x = X cos θ - Y sin θ and y = X sin θ + Y cos θ. Expanding gives AX2 + 2HXY +
+BY2, where:
+A = a cos2 θ + 2h sin θ cos θ + b sin2 θ,
+B = a sin2 θ - 2h sin θ cos θ + b cos2 θ,
+2H = 2(b - a) sin θ cos θ + 2h(cos2 θ - sin2 θ) = (b - a) sin 2θ + 2h cos 2θ.
+Setting H = 0 yields tan 2` = 2h a - b (or θ = 45◦ if a = b). Directly adding A + B gives A + B =
+a(cos2 θ + sin2 θ) + b(sin2 θ + cos2 θ) = a + b. Moreover, noting that A - B = (a - b) cos 2θ + 2h sin 2θ
+and 2H = -(a - b) sin 2θ + 2h cos 2θ, squaring and adding gives (A - B)2 + 4H2 = (a - b)2 + 4h2.
+Subtracting from (A + B)2 = (a + b)2 yields 4(AB - H2) = 4(ab - h2), proving AB - H2 = ab - h2.
+
+@@SECTION@@PROOF@@UGB Proof 22.1 (Lattice-Point Equilateral Triangle Impossibility (ISI Classic)). Statement: Prove that no
+equilateral triangle in R2 can have all three vertices at integer coordinates (xi, yi) ∈ Z2.
+
+@@SECTION@@PROOF@@Proof (By Contradiction).
+1. Suppose equilateral △ABC has all vertices in Z2 with side length a > 0.
+2. Then a2 = (x1 - x2)2 + (y1 - y2)2 is a positive integer.
+3. The equilateral area formula gives ∆ =
+√
+4 a2, which is irrational (since a2 ∈ N and √ 3 /∈ Q).
+4. Yet the Shoelace coordinate area formula gives ∆ = 1 2 |x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)| ∈
+Q (rational!).
+5. A real number cannot be both rational and irrational. Contradiction! Hence no such lattice
+equilateral triangle exists.
+■
+
+@@SECTION@@PROOF@@UGB Proof 22.2 (Incentre Coordinates Formula). Statement: Prove that the incentre I of △ABC with
+vertices A(x1, y1), B(x2, y2), C(x3, y3) and opposite side lengths a = BC, b = CA, c = AB is I =( ax1 + bx2 + cx3
+a + b + c , ay1 + by2 + cy3 a + b + c ) .
+1. Let the internal bisector of ∠A meet BC at D. By the Angle Bisector Theorem (UGB Proof 20.1),
+BD
+DC = AB AC = c b.
+2. By the internal section formula, D =
+( bx2 + cx3
+b + c , by2 + cy3 b + c ) and BD = ac b + c.
+3. Since I lies on the internal bisector of ∠B in △ABD, applying the Angle Bisector Theorem to
+△ABD gives
+AI
+ID = AB BD = c ac b+c = b + c a .
+4. Applying the internal section formula to segment AD in the ratio (b + c) : a:
+xI =
+ax1 + (b + c)
+(
+bx2+cx3
+b+c
+)
+a + (b + c) = ax1 + bx2 + cx3 a + b + c ,
+and identically yI = ay1 + by2 + cy3 a + b + c .
+■
+
+@@SECTION@@PROOF@@UGB Proof 22.3 (Rotation Invariance of x2 + y2). 1. Substitute x = X cos θ - Y sin θ and y = X sin θ +
+Y cos θ into x2 + y2:
+2. Expanding both squares:
+x2 + y2 = (X2 cos2 θ - 2XY sin θ cos θ + Y2 sin2 θ) + (X2 sin2 θ + 2XY sin θ cos θ + Y2 cos2 θ)
+= X2(cos2 θ + sin2 θ) + Y2(sin2 θ + cos2 θ) = X2 + Y2.
+3. Hence Euclidean distance from the origin is preserved under every rotation of axes.
+■
+ISI Exam Trap 22.1 (Leaving Parameters Inside a Locus Equation). A locus must be a relation ONLY
+between x and y—every auxiliary parameter (t, θ, m) must be eliminated! Always verify whether
+excluded points (e.g., division by zero) need to be noted.
+
+@@SECTION@@EXERCISE@@Quick Practice 22.1. 1. Find the area of the triangle with vertices (0, 0), (4, 1), (2, 5).
+(Answer: 1 2 |4(5) - 1(2)| = 9.)
+
+@@SECTION@@THEOREM@@22.2 Chapter 22 Graded Exercises & Complete Solutions
+Easy
+1. Convert the polar equation r = 4 cos θ into Cartesian form and identify the curve.
+2. Find the incentre of the triangle with vertices O(0, 0), A(3, 0), and B(0, 4).
+Medium (ISI UGA Level)
+3. Find the area of the quadrilateral with vertices (1, 1), (5, 2), (4, 6), and (0, 4) in counter-clockwise
+order.
+4. Find the locus of the centroid of △OAB if A lies on the x-axis, B lies on the y-axis, and the line
+segment AB always passes through the fixed point (p, q).
+Hard (ISI UGB Level)
+5. Show that rotating the coordinate axes by 45◦ counter-clockwise eliminates the xy-term from
+xy = c2 (c > 0), transforming it into X2
+2c2 - Y2 2c2 = 1.
+6. Prove that if a triangle has vertices (x1, y1), (x2, y2), (x3, y3) ∈ Z2, then twice its area is an integer,
+and deduce that no triangle with integer vertices can have an area of
+√
+2.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 22 Exercises:
+1. Multiply by r: r2 = 4r cos θ =⇒ x2 + y2 = 4x =⇒ (x - 2)2 + y2 = 4 (circle of centre (2, 0)
+and radius 2).
+2. Opposite side lengths: a = AB = 5, b = OB = 4, c = OA = 3. Incentre I =
+(
+5(0)+4(3)+3(0)
+12 , 5(0)+4(0)+3(4) 12
+)
+=
+(1, 1).
+3. Split into two triangles or apply the Shoelace formula directly:
+∆ = 1 2 |(1 · 2 - 1 · 5) + (5 · 6 - 2 · 4) + (4 · 4 - 6 · 0) + (0 · 1 - 4 · 1)| = 1 2 |-3 + 22 + 16 - 4| = 31 2 .
+4. Let A = (a, 0) and B = (0, b). The line AB is x a + y b = 1; since it passes through (p, q), p a + q b = 1.
+The centroid is (h, k) =
+(
+a
+3 , b 3
+)
+=⇒ a = 3h, b = 3k. Substituting gives p 3h + q 3k = 1 =⇒
+py + qx = 3xy.
+5. With θ = 45◦, x = X-Y√ 2 and y = X+Y√ 2 . Thus xy = X2-Y2 2 = c2 =⇒ X2 2c2 - Y2 2c2 = 1.
+6. By the Shoelace formula, 2∆ = |x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|. Since xi, yi ∈ Z, the
+expression inside the absolute value is an integer, so 2∆ ∈ Z. If ∆ =
+√
+2, then 2∆ = 2
+√
+2 /∈ Z, a
+contradiction.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: Shoelace ∆ = 1 2 | ∑ xi(yi+1 - yi-1)|; Incentre I = aA+bB+cC a+b+c ; Rotation x = X cos θ -
+Y sin θ, y = X sin θ + Y cos θ; Polar d =
+√
+r2 1 + r2 2 - 2r1r2 cos ∆θ.
+• UGB Habit: Lattice-point geometry impossibilities almost always reduce to rational vs. irrational
+area (Shoelace) or parity of squared lengths.

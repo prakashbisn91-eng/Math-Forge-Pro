@@ -1,0 +1,432 @@
+@@SECTION@@OVERVIEW@@Basic Math Ch. 23 — Full Textbook Notes
+Chapter 23
+Data, Frequency Distributions, Averages,
+and Measures of Dispersion
+Priority: [IMPORTANT] Difficulty: Beginner–Intermediate Study Time: 8 Hours
+
+@@SECTION@@OVERVIEW@@Learning Objectives: Classify data types; construct frequency tables, bar graphs, and histograms;
+compute mean, median, mode, range, mean deviation, variance, and standard deviation.
+Mastery Requirement: Score ≥ 80% on Mastery Test and apply shift/scale laws for mean and
+variance effortlessly.
+Higher Mathematics Connection: Direct conceptual foundation of the Indian Statistical Institute’s
+flagship B.Stat programme.
+
+@@SECTION@@THEOREM@@23.1 Chapter Introduction
+Statistics is the science of extracting truth from noisy data. Before studying random variables,
+distributions, and hypothesis testing at ISI, you must build rock-solid intuition for how data is organized,
+visualized (bar graphs vs. histograms), summarized by a center (mean, median, mode), and measured
+for spread (range, variance, standard deviation).
+
+@@SECTION@@THEOREM@@23.2 Prerequisite Knowledge
+Arithmetic mean and weighted averages (Chapter 3) and squaring/square roots (Chapter 4).
+
+@@SECTION@@THEOREM@@23.3 Conceptual Explanation
+23.3.1 Data Types, Organization, and Visualization
+• Qualitative (Categorical): Labels such as blood group or city → visualized with Bar Graphs
+(separated bars).
+• Quantitative (Numerical): Either discrete (counts: 0, 1, 2, . . . ) or continuous (measurements
+on intervals) → grouped into class intervals (10–20, 20–30, class mark = midpoint) and visualized
+with Histograms (touching bars whose area represents frequency).
+23.3.2 Measures of Central Tendency and Dispersion
+For observations x1, x2, . . . , xn:
+• Mean: ¯x = 1 n ∑n i=1 xi (center of mass; sensitive to outliers; ∑(xi - ¯x) = 0).
+• Median: Middle value after sorting (robust against extreme outliers!).
+• Mode: Most frequent observation.
+• Range: Max - Min.
+• Variance & Standard Deviation:
+σ2 = 1 n n∑ i=1 (xi - ¯x)2 = 1 n n∑ i=1 x2 i - ¯x2, σ = √ σ2.
+• Shift & Scale Transformation (yi = axi + b): ¯y = a¯x + b, σ2 y = a2σ2 x, σy = |a|σx. Shifting by b
+moves the center without changing spread!
+
+@@SECTION@@THEOREM@@23.4 Visual Learning
+0 10 20 30 40 50 60
+Score Interval
+0.0
+2.5
+5.0
+7.5
+10.0
+12.5
+15.0Frequency
+Grouped Frequency Histogram with Mean and Median
+Mean 27.0
+Median 26.3
+Figure 23.1: Grouped frequency histogram showing touching continuous class intervals alongside the
+mean and median.
+
+@@SECTION@@THEOREM@@23.5 Formula and Rule Boxes
+Formula / Rule: Shortcut Variance & Linear Scaling Laws
+σ2 = 1 n ∑n i=1 x2 i - ¯x2, Var(aX + b) = a2 Var(X), SD(aX + b) = |a| SD(X)
+Symbols: x1, . . . , xn are real data points; a, b ∈ R.
+Why It Works: Expanding 1 n ∑(xi - ¯x)2 = 1 n ∑ x2 i - 2¯x · ¯x + ¯x2 = 1 n ∑ x2 i - ¯x2.
+When to Use: Rapid variance calculation and rescaling data without recomputing from scratch.
+Quick Example: For 1, 2, 3, 4, 5: σ2 = 55 5 - 32 = 2; for 10, 20, 30, 40, 50: σ2 = 102(2) = 200.
+
+@@SECTION@@EXAMPLE@@Example 23.1 (Easy — Mean, Median, Mode, Range)
+Problem: For 3, 7, 5, 7, 8, 12, find mean, median, mode, and range.
+Solution: Sorted: 3, 5, 7, 7, 8, 12. Mean = 42 6 = 7; Median = 7+7 2 = 7; Mode = 7; Range = 12 - 3 = 9.
+Method & Rule: Sort first before computing median or range! Watch Out / Alternative: All three centers
+coincide at 7 here. Example 23.2 (Easy — Variance via Shortcut)
+Problem: Find the variance and SD of 2, 4, 6, 8.
+Solution: ¯x = 5; 1 4 (4 + 16 + 36 + 64) - 52 = 30 - 25 = 5, so σ2 = 5, σ = √ 5.
+Method & Rule: Shortcut formula 1 n ∑ x2 i - ¯x2. Watch Out / Alternative: Check directly: 9+1+1+9 4 = 5.
+
+@@SECTION@@EXAMPLE@@Example 23.3 (Easy — Shift & Scale)
+Problem: A dataset has mean 20 and SD 4. Every value is replaced by y = 3x - 5. Find the new mean
+and SD.
+Solution: New mean = 3(20) - 5 = 55; new SD = |3|(4) = 12 (new variance = 144).
+Method & Rule: Linear transformation rules. Watch Out / Alternative: Adding or subtracting 5 does NOT
+change SD! Example 23.4 (Easy — Grouped Mean)
+Problem: Intervals 0–10, 10–20, 20–30 have frequencies 3, 5, 2. Find the mean.
+Solution: Class marks 5, 15, 25: ¯x = 3(5)+5(15)+2(25) 10 = 140 10 = 14.
+Method & Rule: Weighted average of class midpoints. Watch Out / Alternative: Check total frequency
+3 + 5 + 2 = 10. Example 23.5 (Easy — Outlier Impact)
+Problem: Compare mean and median of 10, 12, 13, 15, 100.
+Solution: Mean = 30; Median = 13. Median accurately reflects the bulk of the data.
+Method & Rule: Sensitivity of mean vs. robustness of median. Watch Out / Alternative: Always inspect for
+outliers before trusting a mean.
+Moderate Examples
+
+@@SECTION@@EXAMPLE@@Example 23.6 (Moderate — Correcting Misread Data)
+Problem: The mean of 12 scores is 45. One score was misread as 32 instead of 56. Find the corrected
+mean.
+Solution: Original sum = 540; add (56 - 32) = 24 =⇒ 564; corrected mean = 564/12 = 47.
+Method & Rule: Adjust total sum directly. Watch Out / Alternative: Faster than re-summing individual
+values. Example 23.7 (Moderate — Variance of First n Naturals)
+Problem: Compute the variance of 1, 2, . . . , n.
+Solution: ¯x = n+1 2 and 1 n ∑ k2 = (n+1)(2n+1) 6 . Thus σ2 = (n+1)(2n+1) 6 - (n+1)2 4 = n2-1 12 .
+Method & Rule: Power sum formula (Ch. 11) + shortcut variance. Watch Out / Alternative: Memorize
+n2 -1
+12 —appears constantly in ISI probability! Example 23.8 (Moderate — Combined Variance)
+Problem: Group 1 (n1 = 10, ¯x1 = 15, σ2 1 = 4) and Group 2 (n2 = 10, ¯x2 = 25, σ2 2 = 6) merge. Find
+combined mean and variance.
+Solution: Combined mean ¯x = 20; shifts d1 = -5, d2 = +5. Combined variance = 10(4+25)+10(6+25) 20 = 600
+20 = 30.
+Method & Rule: Parallel-axis (combined variance) theorem. Watch Out / Alternative: Notice 30 ≫ 4+6 2 = 5
+because the two group means are far apart! Example 23.9 (Moderate — Missing Observations)
+Problem: Five numbers have mean 5 and variance 2. Three of them are 4, 5, 6. Find the other two.
+Solution: Remaining two sum to 10 (5 - d, 5 + d). Total squared deviations = 5(2) = 10; 4, 5, 6
+contribute 1 + 0 + 1 = 2, so 2d2 = 8 =⇒ d = 2, giving 3 and 7.
+Method & Rule: Symmetric deviations around the mean! Watch Out / Alternative: Cleanly avoids messy
+quadratics. Example 23.10 (Moderate — Grouped Median)
+Problem: Intervals 0–10, 10–20, 20–30 have frequencies 6, 10, 4 (N = 20). Estimate the median.
+Solution: N/2 = 10 lies in 10–20 (cumulative freq before = 6, f = 10, width h = 10): Median =
+10 + 10-6 10 (10) = 14.
+Method & Rule: Linear interpolation inside the median class. Watch Out / Alternative: Verify 14 lies inside
+[10, 20].
+Challenging Examples
+
+@@SECTION@@EXAMPLE@@Example 23.11 (Challenging — Mean Minimizes Squared Error)
+Problem: Prove ∑n i=1(xi - c)2 is uniquely minimized at c = ¯x.
+Solution: Write xi - c = (xi - ¯x) + (¯x - c) and square: ∑(xi - c)2 = ∑(xi - ¯x)2 + 2(¯x -
+c)
+∑
+(xi - ¯x)
+| {z }
+=0
++n(¯x - c)2 ≥ ∑(xi - ¯x)2, with equality iff c = ¯x.
+Method & Rule: Orthogonal decomposition around ¯x. Watch Out / Alternative: Explains WHY the mean is
+paired with variance! Example 23.12 (Challenging — Bernoulli Variance)
+Problem: A dataset has k ones and n - k zeros (proportion p = k/n). Find its mean and variance.
+Solution: ¯x = k n = p. Since x2 i = xi for xi ∈ {0, 1}, 1 n ∑ x2 i = p, so σ2 = p - p2 = p(1 - p).
+Method & Rule: 02 = 0 and 12 = 1! Watch Out / Alternative: Maximized at p = 1 2 (σ2 ≤ 1 4 ). Example
+23.13 (Challenging — MAD ≤ Standard Deviation)
+Problem: Prove that 1 n ∑ |xi - ¯x| ≤ σ for any dataset.
+Solution: Apply Var(|X - ¯x|) ≥ 0: 1 n ∑ |xi - ¯x|2 - ( 1 n ∑ |xi - ¯x| )2 ≥ 0 =⇒ σ2 ≥ MAD2 =⇒ σ ≥
+MAD.
+Method & Rule: Non-negativity of variance! Watch Out / Alternative: A 2-line proof of a classic inequality.
+
+@@SECTION@@EXAMPLE@@Example 23.14 (Challenging — Popoviciu’s Bound)
+Problem: If every observation satisfies a ≤ xi ≤ b, prove σ ≤ b-a 2 .
+Solution: Let m = a+b 2 be the midpoint. Every |xi - m| ≤ b-a 2 . Since ¯x minimizes squared deviations:
+σ2 ≤ 1 n ∑(xi - m)2 ≤ ( b-a 2 )2 .
+Method & Rule: Using Example 23.11 with c = m! Watch Out / Alternative: Achieved when half the data
+sits at a and half at b. Example 23.15 (Challenging — Pairwise Squared Differences)
+Problem: Show that 1 n2 ∑n i=1 ∑n j=1(xi - xj )2 = 2σ2.
+Solution: Expand x2 i -2xixj +x2 j and average over all n2 pairs: 1 n ∑ x2 i -2¯x2+ 1 n ∑ x2 j = 2 ( 1 n ∑ x2 i - ¯x2) =
+2σ2.
+Method & Rule: Double-sum expansion. Watch Out / Alternative: Reveals variance as half the average
+squared distance between two random points!
+
+@@SECTION@@THEOREM@@23.7 Concept Connection
+Descriptive Statistics -→ Probability & Random Variables (Ch. 25) -→ Expectation E[X], Var(X) &
+Statistical Inference (ISI B.Stat).
+
+@@SECTION@@TRAP@@Common Mistakes & How to Avoid Them
+• Changing variance when adding a constant: Adding 10 to every score leaves variance
+UNCHANGED.
+• Multiplying variance by a instead of a2: Doubling every score multiplies variance by 4, and
+SD by 2.
+
+@@SECTION@@THEOREM@@23.9 Chapter Summary
+One-Page Revision Summary & Concept Map
+Core Toolkit: Mean ¯x (minimizes ∑(xi - c)2); Median (minimizes ∑ |xi - c|); Mode; Range;
+σ2 = 1 n ∑ x2 i - ¯x2; Var(aX + b) = a2 Var(X); Var(1, . . . , n) = n2-1 12 .
+Chapter 23 Exercise
+Attempt every question independently before consulting the Answer Key and Detailed Solutions below.
+Level A — Basic Understanding (20 Questions)
+1. Classify as qualitative or quantitative data: blood group, height in cm, exam score, eye color.
+2. Classify as discrete or continuous: number of siblings, weight of a parcel.
+3. Find the mean of 4, 8, 10, 14, 19.
+4. Find the median of 12, 5, 9, 18, 7.
+5. Find the median of 4, 9, 11, 15, 20, 25.
+6. Find the mode of 3, 5, 7, 5, 9, 5, 3, 8.
+7. Find the range of 14, 29, 8, 41, 19, 23.
+8. What is the class mark (midpoint) of the interval 20–30?
+9. What is the class width of 20–30?
+10. What is the key visual difference between a bar graph and a histogram?
+11. Find the mean of the first 7 natural numbers.
+12. If the data is 2, 2, 2, 2, 2, find the mean, median, mode, and range.
+13. For values x = 1, 2, 3 with frequencies f = 4, 5, 1, find the mean.
+14. Compute the sum of deviations ∑(xi - ¯x) for 2, 5, 8.
+15. Find the variance of 2, 4, 6 (population formula 1 n ∑(xi - ¯x)2).
+16. Find the standard deviation of 2, 4, 6.
+17. If every observation is increased by 5, what happens to the mean and range?
+18. If every observation is multiplied by 3, what happens to the mean and standard deviation?
+19. Find the mean absolute deviation (MAD) from the mean for 2, 4, 6.
+20. In a symmetric unimodal distribution, how do mean, median, and mode compare?
+Level B — Concept Application (20 Questions)
+21. The mean of 10 numbers is 18. If one number 28 is removed, find the new mean.
+22. The mean of 8 numbers is 15. One number was misread as 12 instead of 28. Find the correct
+mean.
+23. Find the mean of the grouped data: intervals 0–10, 10–20, 20–30 with frequencies 4, 10, 6.
+24. For the same grouped data (f = 4, 10, 6), find the median using interpolation.
+25. For the same grouped data (f = 4, 10, 6), find the mode using the grouped mode formula.
+26. Compute the variance of 1, 2, 3, 4, 5 using 1 n ∑ x2 i - ¯x2.
+27. Find the median of x, x + 2, x + 4, x + 6, x + 8 if the median is 19; then find x.
+28. Group A (n1 = 20, mean 70) and Group B (n2 = 30, mean 80) are combined. Find the combined
+mean.
+29. If the variance of a dataset is 16, and every value is transformed by yi = 2xi - 7, find the new
+variance and standard deviation.
+30. Find the quartiles Q1, Q2, Q3 and interquartile range (IQR) of 2, 4, 6, 8, 10, 12, 14.
+31. A dataset is 5, 7, 8, 9, 100. Compare mean and median and explain which better represents the
+typical value.
+32. Using the empirical relation Mode ≈ 3Median - 2Mean, estimate the mode when Mean = 24 and
+Median = 26.
+33. Find the coefficient of variation (CV = σ µ × 100%) when µ = 50 and σ = 8.
+34. Find the missing frequency p if the mean of x = 10, 20, 30 with f = 5, p, 3 is 18.
+35. Compute the variance of the first n natural numbers for n = 6.
+36. Find the mean deviation about the median for 3, 5, 7, 11, 14.
+37. Two datasets have the same mean 50, with standard deviations 4 and 12. Which is more
+consistent?
+38. If ∑10 i=1 xi = 120 and ∑10 i=1 x2 i = 1600, find the variance.
+39. In a positively (right) skewed distribution, what is the typical order of mean, median, and mode?
+40. If x1, . . . , xn has mean ¯x, find the mean of x1 - ¯x, . . . , xn - ¯x.
+Level C — Moderate Problems (15 Questions)
+41. Prove the shortcut variance identity 1 n ∑(xi - ¯x)2 = 1 n ∑ x2 i - ¯x2.
+42. Prove that ∑n i=1(xi - c)2 is uniquely minimized when c = ¯x.
+43. Derive the variance of the first n natural numbers 1, 2, . . . , n.
+44. Find the variance of the first n positive odd numbers 1, 3, 5, . . . , 2n - 1.
+45. Two samples of sizes n1 = 10, n2 = 10 have means ¯x1 = 20, ¯x2 = 30 and variances σ2 1 = 4, σ2 2 = 9.
+Find the combined variance.
+46. Show that for any numbers x1, . . . , xn, the RMS
+√
+n
+∑ x2 i is always ≥ |¯x|.
+47. Find the mean and variance of n observations consisting of k ones and (n - k) zeros (let p = k/n).
+48. Five observations have mean 6 and variance 4. Three of them are 5, 6, 7. Find the other two.
+49. If the standard deviation of x1, . . . , xn is σ, find the standard deviation of -3x1 +10, . . . , -3xn +10.
+50. For n observations xi ∈ [a, b], prove that σ ≤ b-a 2 (Popoviciu’s bound).
+51. A dataset has ∑9 i=1(xi - 5) = 18 and ∑9 i=1(xi - 5)2 = 90. Find the mean and variance.
+52. Explain why ∑ |xi - c| is minimized when c is the median.
+53. If the arithmetic mean of a, b is 10 and their standard deviation is 4, find a and b.
+54. Find the median of the set {1, 2, 4, 8, 16, 32, 64} and compare it with the geometric mean.
+55. If n numbers have variance 0, what can you conclude about the numbers?
+Level D — Challenging Problems (10 Questions)
+56. Prove that for any n real numbers, MAD ≤ σ (mean absolute deviation never exceeds standard
+deviation).
+57. Show that the combined variance of two groups is ALWAYS at least the weighted average of their
+individual variances.
+58. An AP has 2n + 1 terms with first term a and common difference d. Find its mean deviation from
+the mean.
+59. If x1, . . . , xn are positive and we add a new value xn+1 > ¯x, prove the new mean strictly increases.
+60. Find the variance of the 10 numbers 1, 1, 1, 1, 1, 5, 5, 5, 5, 5.
+61. Explain Simpson’s Paradox with a concrete 2-group numerical example where Group A beats
+Group B in every subgroup, yet Group B has a higher overall percentage.
+62. If the variance of x1, . . . , xn is σ2, find 1 n2 ∑n i=1 ∑n j=1(xi - xj )2.
+63. What is the maximum possible standard deviation of 10 numbers all lying in [0, 10]?
+64. In a histogram with UNEQUAL class widths, what must be plotted on the vertical axis so bar areas
+remain proportional to frequencies?
+65. If x1, . . . , xn has mean 0 and variance 1, what are the mean and variance of yi = µ + σxi?
+Level E — Mathematical Reasoning (5 Questions)
+66. Why do statisticians square deviations in variance instead of simply averaging (xi - ¯x)?
+67. Why does the sample variance formula often divide by n - 1 instead of n?
+68. Why is the median preferred over the mean for reporting household income?
+69. Why can two completely different datasets share the exact same mean AND variance?
+70. Why is Descriptive Statistics a core pillar of the ISI B.Stat programme?
+Chapter 23: Answer Key & Detailed Solutions
+1. Ans: Qualitative: blood group, eye color; Quan-
+titative: height, score. Numerical measurements
+are quantitative; categories are qualitative.
+2. Ans: Discrete: siblings; Continuous: weight.
+Countable integers vs. measurable real intervals.
+3. Ans: 11. Sum = 55; 55/5 = 11.
+4. Ans: 9. Sort: 5, 7, 9, 12, 18; middle value is 9.
+5. Ans: 13. Average of 3rd and 4th values: (11 +
+15)/2 = 13.
+6. Ans: 5. Occurs 3 times, more than any other
+value.
+7. Ans: 33. Max - Min = 41 - 8 = 33.
+8. Ans: 25. (20 + 30)/2 = 25.
+9. Ans: 10. 30 - 20 = 10.
+10. Ans: Bar graph has gaps (categorical); histogram
+has touching bars (continuous intervals). His-
+togram bar area is proportional to frequency.
+11. Ans: 4. 28/7 = 4.
+12. Ans: Mean 2, Median 2, Mode 2, Range 0. Zero
+spread.
+13. Ans: 1.7. 4+10+3 10 = 1.7.
+14. Ans: 0. (-3) + 0 + 3 = 0 (always 0 for any
+dataset).
+15. Ans: 8 3 . Mean = 4; 4+0+4 3 = 8 3 .
+16. Ans:
+√
+3 ≈ 1.633. Square root of variance.
+17. Ans: Mean +5; Range unchanged. Shifting
+moves center without changing spread.
+18. Ans: Both multiply by 3. Scaling stretches both
+center and spread by |3|.
+19. Ans: 4 3 . |2-4|+|4-4|+|6-4| 3 = 4 3 .
+20. Ans: All three are equal. Symmetry aligns the
+center of mass, midpoint, and peak.
+21. Ans: 152 9 ≈ 16.89. New sum = 180 - 28 = 152;
+divide by 9.
+22. Ans: 17. Add 16 to sum: 120 + 16 = 136;
+136/8 = 17.
+23. Ans: 16. Midpoints 5, 15, 25: 20+150+150 20 = 320 20 =
+16.
+24. Ans: 16. N/2 = 10 falls in 10–20: 10 +
+10-4
+10 (10) = 16.
+25. Ans: 16. 10 + 10-4 2(10)-4-6 (10) = 10 + 6 10 (10) = 16.
+26. Ans: 2. 55 5 - 32 = 11 - 9 = 2.
+27. Ans: x = 15. Middle term x + 4 = 19 =⇒ x =
+15.
+28. Ans: 76. 20(70)+30(80) 50 = 3800 50 = 76.
+29. Ans: Variance 64, SD 8. Shift -7 has no effect;
+scale 2 multiplies variance by 22 = 4.
+30. Ans: Q1 = 4, Q2 = 8, Q3 = 12; IQR = 8. Median
+is 8; lower half median 4, upper half median 12.
+31. Ans: Mean 25.8, Median 8; Median is better. The
+outlier 100 heavily distorts the mean but barely
+affects the median.
+32. Ans: 30. 3(26) - 2(24) = 78 - 48 = 30.
+33. Ans: 16%. 8 50 × 100% = 16%.
+34. Ans: p = 2. 50+20p+90 8+p = 18 =⇒ 140 + 20p =
+144 + 18p =⇒ p = 2.
+35. Ans: 35 12 . Formula n2 -1 12 = 35 12 .
+36. Ans: 3.4. Median = 7; |3 - 7| + |5 - 7| + 0 + |11 -
+7| + |14 - 7| = 4 + 2 + 0 + 4 + 7 = 17; 17/5 = 3.4.
+37. Ans: The one with σ = 4. Smaller standard devi-
+ation means values cluster more tightly around
+the mean.
+38. Ans: 16. 1600 10 - 122 = 160 - 144 = 16.
+39. Ans: Mode < Median < Mean. Right tail pulls
+the mean above the median.
+40. Ans: 0. 1 n ∑(xi - ¯x) = ¯x - ¯x = 0.
+41. Ans: Expand (xi - ¯x)2 and sum. 1 n ∑ x2 i -
+2¯x( 1 n ∑ xi) + ¯x2 = 1 n ∑ x2 i - ¯x2.
+42. Ans: Rewrite (xi - c)2 = [(xi - ¯x) + (¯x - c)]2.
+Cross term vanishes since ∑(xi - ¯x) = 0, leaving∑(xi - ¯x)2 + n(¯x - c)2 ≥ ∑(xi - ¯x)2.
+43. Ans: n2 -1 12 . (n+1)(2n+1) 6 - ( n+1 2 )2 = (n+1)(n-1) 12 =
+n2 -1
+12 .
+44. Ans: n2 -1 3 . Linear transform yk = 2k - 1 scales
+variance by 22 = 4: 4 · n2 -1 12 = n2 -1 3 .
+45. Ans: 31.5. Combined mean = 25, d1 = -5, d2 =
+5; σ2 = 10(4+25)+10(9+25) 20 = 630 20 = 31.5.
+46. Ans: Follows from Var(X) ≥ 0. 1 n ∑ x2 i - ¯x2 =
+σ2 ≥ 0.
+47. Ans: Mean p, Variance p(1 - p). 1 n ∑ xi = p; 1
+n
+∑ x2 i = p =⇒ σ2 = p - p2 = p(1 - p).
+48. Ans: 3 and 9. Remaining two sum to 12 (6 - d
+and 6 + d). Total squared deviations = 5(4) = 20;
+5, 6, 7 contribute 1 + 0 + 1 = 2, so 2d2 = 18 =⇒
+d = 3, giving 3 and 9.
+49. Ans: 3σ. Standard deviation is non-negative, so
+multiply by | - 3| = 3.
+50. Ans: Use midpoint m = (a + b)/2. σ2 ≤
+n
+∑(xi - m)2 ≤ ( b-a 2 )2 .
+51. Ans: Mean 7, Variance 6. Let ui = xi - 5: ¯u =
+2 =⇒ ¯x = 7; Var(x) = Var(u) = 90/9 - 22 = 6.
+52. Ans: Balancing counts left and right of c. Moving
+c right by δ decreases distance to points above
+c and increases distance to points below c; net
+change is 0 at the median.
+53. Ans: 6 and 14. For two numbers, σ = |a-b| 2 =
+4 =⇒ |a - b| = 8; with a + b = 20, numbers are
+6 and 14.
+54. Ans: Both equal 8. Middle term is 8;
+(20+1+···+6)1/7 = 23 = 8.
+55. Ans: All n numbers are identical. ∑(xi - ¯x)2 =
+0 =⇒ xi = ¯x for every i.
+56. Ans: Apply Var(|X - ¯x|) ≥ 0. 1 n ∑ |xi - ¯x|2 ≥( 1
+n
+∑ |xi - ¯x| )2 =⇒ σ ≥ MAD.
+57. Ans: σ2 = n1 σ2 1 +n2 σ2 2 n1 +n2 + n1 n2 (n1 +n2 )2 (¯x1 - ¯x2)2. The
+between-group term is non-negative and van-
+ishes iff ¯x1 = ¯x2.
+58. Ans: n(n+1) 2n+1 |d|. Deviations from middle term are
+0, ±d, ±2d, . . . , ±nd; sum = 2|d| n(n+1) 2 .
+59. Ans: ¯xn+1 - ¯xn = xn+1 -¯xn n+1 > 0. Direct algebraic
+identity.
+60. Ans: 4. Mean = 3; every value is at distance 2
+from 3, so σ2 = 22 = 4.
+61. Ans: Weighted averages reverse due to unequal
+group sizes. e.g., A scores 1/1 (100%) on easy
+and 1/9 (11%) on hard (total 2/10 = 20%); B
+scores 8/9 (89%) on easy and 0/1 (0%) on hard
+(total 8/10 = 80%).
+62. Ans: 2σ2. Expand x2 i - 2xixj + x2 j and average:
+2( 1 n ∑ x2 i - ¯x2) = 2σ2.
+63. Ans: 5. Put five 0s and five 10s; every point is 5
+units from mean 5.
+64. Ans: Frequency density ( Frequency Class Width ). Area =
+width × density = frequency.
+65. Ans: Mean µ, Variance σ2. Reverse of z-score
+standardization.
+66. Ans: Unsquared deviations always sum to zero.
+Positive and negative deviations cancel out com-
+pletely; squaring makes every term non-negative
+and differentiable.
+67. Ans: Bessel’s correction removes bias. Using the
+sample mean ¯x instead of the true mean µ un-
+derestimates spread slightly; dividing by n - 1
+makes it unbiased.
+68. Ans: Income distributions are heavily right-
+skewed. A few billionaires pull the mean far
+above what a typical family earns.
+69. Ans: Two numbers cannot capture full distribu-
+tion shape. Skewness, bimodality, and outliers
+can differ dramatically while keeping µ and σ
+identical.
+70. Ans: Bridges raw data to probability and sta-
+tistical inference. Understanding center, spread,
+and visualization prepares students for estima-
+tion theory and data science.
+CHAPTER MASTERY TEST (Closed Book — 45 Minutes)
+Mastery Standards: Below 50% = Relearn concepts · 50–69% = Basic understanding, more practice needed ·
+70–84% = Good understanding, revise mistakes · 85–94% = Strong understanding · 95–100% = Excellent
+mastery.
+1. Find the mean, median, mode, and range of 4, 6, 8, 6, 10, 14.
+2. Compute the variance and SD of 3, 5, 7, 9, 11.
+3. If SD(X) = 5, find the variance of Y = -2X + 15.
+4. Find the variance of the first 11 natural numbers 1, 2, . . . , 11.
+5. Group 1 (n = 20, ¯x = 60) and Group 2 (n = 30, ¯x = 70) combine. Find the combined mean.
+6. Five numbers have mean 8 and variance 4. Three of them are 7, 8, 9. Find the other two.
+7. Find the mean of grouped data: 0–10 (f = 2), 10–20 (f = 5), 20–30 (f = 3).
+8. (Mixed Review, Ch. 22) Find the volume of a sphere of radius 6 cm.
+9. Find the maximum possible SD of 20 numbers lying in [10, 30].
+10. Why is the median preferred over the mean for skewed income data?
+Mastery Key: (1) 8, 7, 6, 10; (2) σ2 = 8, σ = 2 √ 2; (3) 100; (4) 10; (5) 66; (6) 5 and 11; (7) 16; (8) 288π cm3;
+(9) 10; (10) Extreme high outliers pull the mean upward while median stays stable.
+MATHEMATICAL THINKING LAB
+Simpson’s Paradox: Can Drug A beat Drug B among men AND beat Drug B among women, yet
+LOSE to Drug B overall? YES—when unequal group sizes weight the averages differently! Never trust
+aggregated percentages without checking subgroup sizes—a foundational lesson of ISI statistics!
+HOW THIS TOPIC HELPS IN ISI ENTRANCE (B.Stat & B.Math)
+Foundation vs. ISI Level: Variance identities, linear scaling Var(aX + b) = a2 Var(X), combined
+variance, and Var(1, . . . , n) = n2-1 12 carry over word-for-word to Random Variables in ISI Probability
+and Statistics.

@@ -1,0 +1,180 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 12 — Full Textbook Notes
+CHAPTER 12
+Recurrence Relations
+Combinatorial Modeling, First-Order Shifting, Second-Order Characteristic Roots & Binet’s Formula
+2 Vector Diagrams • 9-Part Sequence • 4 Must-Do UGB Proofs • 2 ISI Master Problems
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+When a counting problem is too intricate to solve directly with a single formula, we break it into
+smaller copies of itself by writing a recurrence relation (an in terms of an-1, an-2, . . . ). In ISI B.Stat
+and B.Math, you must both set up recurrences from combinatorial stories and solve first-order and
+second-order linear recurrences cleanly.
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. From Phase 1 & Ch. 06–11: Strong Induction (Chapter 03)
+verifies closed-form recurrence solutions, Quadratic Equations (Chapter 06) solve characteristic
+polynomials, Geometric Progressions (Chapter 08) solve first-order constant-shift recurrences, and
+Combinatorics (Chapter 11) provides the case-splitting stories.
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: When modeling a sequence an combinatorially, always condition on the first or last
+element (or tile/step) so the cases are strictly disjoint and exhaustive. Always compute a1, a2, a3 by
+hand to verify your recurrence before solving its characteristic equation!
+
+@@SECTION@@THEOREM@@Theorem 12.1 (Solving Linear Recurrences). 1. First-Order Constant-Shift (an = can-1 + d, c ̸= 1):
+Find fixed point α = d 1-c , write (an - α) = c(an-1 - α), and solve as a GP: an = α + cn(a0 - α).
+2. Second-Order Homogeneous (an = pan-1 + qan-2): Form the characteristic equation r2 - pr -
+q = 0 with roots r1, r2:
+• Distinct roots (r1 ̸= r2): an = Arn 1 + Brn 2 .
+• Repeated root (r1 = r2 = r): an = (A + Bn)rn.
+Determine A, B from initial conditions (a0, a1).
+
+@@SECTION@@INTUITION@@Plain-English Intuition (First-Time Learner Guide). To model any sequence an, look at the first (or last)
+step and split all valid configurations into mutually exclusive cases! For tiling a 2 × n board with 1 × 2
+dominoes, the left edge is covered either by 1 vertical domino (leaving an-1) or 2 horizontal dominoes
+(leaving an-2), instantly yielding an = an-1 + an-2!
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 12: Recurrence Relations
+1×2 Remaining 2 × (n 1)
+(an 1 ways)
+Case 1: Start With 1 Vertical Domino
+2×1
+2×1
+Remaining 2 × (n 2)
+(an 2 ways)
+Case 2: Start With 2 Horizontal Dominoes
+Combinatorial Recurrence Modeling: an = an 1 + an 2
+Figure 12.1: 2 × n Domino Tiling Recurrence an = an-1 + an-2.
+Plane Division Recurrence: Rn = Rn 1 + n Rn = n(n + 1) 2 + 1
+New 4-th line cuts 3 old lines + 4 regions
+Figure 12.2: Plane Division Recurrence by n Lines in General Position: Rn = Rn-1 + n.
+Figure 12.1: 2 × n Domino Tiling Recurrence an = an-1 + an-2.
+ISI B.Stat & B.Math — Phase 2 Official Textbook Chapter 12: Recurrence Relations
+1×2 Remaining 2 × (n 1)
+(an 1 ways)
+Case 1: Start With 1 Vertical Domino
+2×1
+2×1
+Remaining 2 × (n 2)
+(an 2 ways)
+Case 2: Start With 2 Horizontal Dominoes
+Combinatorial Recurrence Modeling: an = an 1 + an 2
+Figure 12.1: 2 × n Domino Tiling Recurrence an = an-1 + an-2.
+Plane Division Recurrence: Rn = Rn 1 + n Rn = n(n + 1) 2 + 1
+New 4-th line cuts 3 old lines + 4 regions
+Figure 12.2: Plane Division Recurrence by n Lines in General Position: Rn = Rn-1 + n.
+Figure 12.2: Plane Division Recurrence by n Lines in General Position: Rn = Rn-1 + n.
+Easy Warm-Up Example 12.1 (Tower of Hanoi). Problem. Solve an = 2an-1 + 1 with a1 = 1.
+Solution. Add 1 to both sides: (an + 1) = 2(an-1 + 1). This is a GP with first term a1 + 1 = 2 and ratio
+2: an + 1 = 2 · 2n-1 = 2n =⇒ an = 2n - 1.
+Standard Example (UGA Level) 12.1 (Second-Order Repeated Root). Problem. Solve an = 4an-1 - 4an-2
+with a0 = 1, a1 = 4.
+Solution. Characteristic equation: r2 - 4r + 4 = (r - 2)2 = 0 =⇒ repeated root r = 2. General
+form: an = (A + Bn)2n. a0 = 1 =⇒ A = 1; a1 = 4 =⇒ (1 + B) · 2 = 4 =⇒ B = 1. Hence
+an = (1 + n)2n.
+Challenging Example (UGB Bridge) 12.1 (Ternary Strings With No Consecutive 0s). Problem. Find the
+recurrence for an, the number of n-digit ternary strings (using 0, 1, 2) with no two consecutive 0s
+(a1 = 3, a2 = 8).
+Solution. Condition on the first digit of a valid length-n string (n ≥ 3):
+• Starts with 1 or 2 (2 choices): Remaining n - 1 digits can be ANY valid string =⇒ 2an-1
+strings.
+• Starts with 0: The second digit MUST be 1 or 2 (2 choices), and the remaining n - 2 digits can be
+any valid string =⇒ 2an-2 strings.
+Thus an = 2an-1 + 2an-2 (a1 = 3, a2 = 8). Characteristic roots: r = 1 ±
+√
+3.
+
+@@SECTION@@PROOF@@UGB Proof 12.1 (Binet’s Formula for Fibonacci Numbers). Statement: Derive Fn = 1√ 5
+[(
+1+
+√
+)n
+-
+(
+1-
+√
+)n]
+from Fn = Fn-1 + Fn-2, F0 = 0, F1 = 1.
+1. Characteristic equation: r2 - r - 1 = 0, giving distinct roots ϕ = 1+
+√
+2 and ψ = 1-
+√
+2 .
+2. General solution: Fn = Aϕn + Bψn.
+3. F0 = 0 =⇒ A + B = 0 =⇒ B = -A.
+4. F1 = 1 =⇒ A(ϕ - ψ) = 1. Since ϕ - ψ =
+√
+5, we get A = 1√ 5 and B = - 1√ 5 .
+5. Therefore Fn = 1√ 5 (ϕn - ψn).
+■
+
+@@SECTION@@PROOF@@UGB Proof 12.2 (Combinatorial Proof of Derangement Recurrence: Dn = (n - 1)(Dn-1 + Dn-2)). 1.
+Place object 1 into some position k ̸= 1: there are n - 1 choices for k.
+2. Split into two disjoint cases based on where object k goes:
+• Case 1 (Object k goes into position 1): Objects 1 and k swap; the remaining n - 2 objects
+must be deranged in Dn-2 ways.
+• Case 2 (Object k does NOT go into position 1): Treat position 1 as the “forbidden” home
+for object k; then the remaining n - 1 objects (including k) must be deranged in Dn-1 ways.
+3. By the Sum and Product Rules, Dn = (n - 1)(Dn-1 + Dn-2) for all n ≥ 3.
+■
+
+@@SECTION@@PROOF@@UGB Proof 12.3 (Plane Division Recurrence: Rn = n(n + 1) 2 + 1). 1. R0 = 1 (empty plane). When
+the n-th line is added in general position, it cuts the n - 1 existing lines in n - 1 distinct
+points, splitting itself into n segments; each segment divides an existing region into two, so
+Rn = Rn-1 + n.
+2. Unrolling (telescoping): Rn = R0 + ∑n k=1 k = 1 + n(n + 1) 2 .
+■
+ISI Exam Trap 12.1 (Guessing Wrong General Form for Repeated Roots). If r2 - 6r + 9 = 0 (r = 3, 3),
+writing A · 3n + B · 3n = (A + B)3n loses a constant! Always use (A + Bn)3n.
+
+@@SECTION@@EXERCISE@@Quick Practice 12.1. 1. Solve an = 5an-1 - 6an-2 with a0 = 2, a1 = 5.
+(Answer: r = 2, 3 =⇒ an = 2n + 3n.)
+ISI Past-Year Pattern Master Problem 12.1 (ISI UGA/UGB Pattern — Non-Homogeneous Second-Order
+Recurrence). Problem. Solve the non-homogeneous recurrence an = 3an-1 - 2an-2 + 4 for n ≥ 2, given
+a0 = 1 and a1 = 3.
+Solution. First solve the homogeneous equation r2 - 3r + 2 = (r - 1)(r - 2) = 0, giving roots r1 = 1
+and r2 = 2. Since r = 1 is already a root of the characteristic equation, a constant particular solution
+a(p) n = C fails; we try a(p) n = Cn:
+Cn = 3C(n - 1) - 2C(n - 2) + 4 = Cn + C + 4 =⇒ C = -4.
+Thus the general solution is an = A(1)n + B(2)n - 4n = A + B · 2n - 4n. Applying the initial
+conditions:
+• n = 0: A + B = 1.
+• n = 1: A + 2B - 4 = 3 =⇒ A + 2B = 7.
+Subtracting gives B = 6 and A = -5. Hence an = 6 · 2n - 4n - 5. (Check: a0 = 1, a1 = 3, a2 =
+24 - 8 - 5 = 11 = 3(3) - 2(1) + 4.)
+ISI Past-Year Pattern Master Problem 12.2 (ISI UGB Pattern — Coloring a Circular Ring of n Sectors).
+Problem. A circular wheel is divided into n ≥ 2 numbered sectors, and each sector is painted with
+one of k ≥ 2 colors so that no two adjacent sectors share the same color. Let cn be the number of valid
+colorings. Derive a recurrence for cn and find its closed form.
+Solution. Fix sector 1 (k choices) and color sectors 2, 3, . . . , n in order so that each differs from the
+previous sector, temporarily ignoring whether sector n differs from sector 1: there are k(k - 1)n-1 such
+linear colorings. Now split these k(k - 1)n-1 colorings into two disjoint sets:
+• Sector n ̸= Sector 1: Exactly cn valid circular colorings of n sectors.
+• Sector n = Sector 1: Merging sectors n and 1 into a single sector (since sector n - 1 differs
+from sector n = sector 1) gives a bijection with valid circular colorings of n - 1 sectors, i.e., cn-1
+colorings!
+Hence cn + cn-1 = k(k - 1)n-1 for n ≥ 3, with c2 = k(k - 1). Rewriting:
+cn - (k - 1)n = - [ cn-1 - (k - 1)n-1] .
+Let dn = cn - (k - 1)n. Then dn = -dn-1 with d2 = k(k - 1) - (k - 1)2 = k - 1, so dn = (-1)n-2(k -
+1) = (-1)n(k - 1). Therefore:
+cn = (k - 1)n + (-1)n(k - 1) (n ≥ 2).■
+
+@@SECTION@@THEOREM@@12.2 Chapter 12 Graded Exercises & Complete Solutions
+Easy
+1. Compute D5 using D5 = 4(D4 + D3) given D3 = 2, D4 = 9.
+2. Solve an = 3an-1 - 2 with a0 = 3.
+Medium (ISI UGA Level)
+3. How many binary strings of length 6 contain no two consecutive 1s?
+4. Solve an = 6an-1 - 9an-2 with a0 = 1, a1 = 6.
+Hard (ISI UGB Level)
+5. Find the recurrence for the number of ways an to climb n stairs taking 1, 2, or 3 steps at a time,
+and compute a5.
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 12 Exercises
+1. D5 = 4(9 + 2) = 44.
+2. Fixed point α = 1 =⇒ an - 1 = 3n(a0 - 1) = 2 · 3n =⇒ an = 2 · 3n + 1.
+3. a1 = 2, a2 = 3, an = an-1 + an-2 =⇒ a3 = 5, a4 = 8, a5 = 13, a6 = 21.
+4. (r - 3)2 = 0 =⇒ an = (A + Bn)3n. A = 1, (1 + B)3 = 6 =⇒ B = 1 =⇒ an = (1 + n)3n.
+5. Condition on last step (1, 2, or 3): an = an-1 + an-2 + an-3 with a1 = 1, a2 = 2, a3 = 4 =⇒ a4 =
+7, a5 = 13.
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas: an = can-1 + d =⇒ an = α + cn(a0 - α); Distinct roots Arn 1 + Brn 2 ; Repeated root
+(A + Bn)rn; Dn = (n - 1)(Dn-1 + Dn-2).

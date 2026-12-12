@@ -1,0 +1,188 @@
+@@SECTION@@OVERVIEW@@ISI Math Ch. 25 — Full Textbook Notes
+CHAPTER 25
+Parabola
+Focus–Directrix, Parametric (at2, 2at), Focal Chords, Tangents, Normals & Reflection
+Exact Vector Diagram · 9-Part Sequence · 4 Must-Do UGB Proofs
+
+@@SECTION@@OVERVIEW@@Chapter Overview
+The parabola (e = 1) is the cleanest conic section because every point on y2 = 4ax has the simple
+polynomial parameterization (at2, 2at)—turning focal chords, tangents, normals, and reflection proofs
+into effortless algebra!
+
+@@SECTION@@OVERVIEW@@Prerequisite Bridge & ISI Exam Strategy. Prerequisites: Quadratic discriminants and Vieta’s formulas
+(Chapter 6), perpendicular lines (Chapter 23), and T = 0 notation (Chapter 24).
+
+@@SECTION@@OVERVIEW@@ISI Exam Strategy: Always default to the parametric point P(at2, 2at) on y2 = 4ax! Tangent ty =
+x + at2 and normal y + tx = 2at + at3 eliminate all square roots. Memorize the two powerhouse Vieta
+facts: focal chords satisfy t1t2 = -1, and co-normal points from (h, k) satisfy t1 + t2 + t3 = 0 (zero
+t2-term in at3 + (2a - h)t - k = 0).
+
+@@SECTION@@THEOREM@@Theorem 25.1 (Master Formulas for y2 = 4ax). • Elements: Vertex (0, 0), Focus S(a, 0), Directrix
+x = -a, Latus Rectum = 4a, Parametric point P(at2, 2at).
+• Focal Chord: Chord P(t1)Q(t2) passes through S(a, 0) ⇐⇒ t1t2 = -1; Length = a
+(
+t + 1 t )2 ≥
+4a.
+• Tangents: Point yy1 = 2a(x + x1); Slope y = mx + a m; Parametric ty = x + at2. Tangents at t1, t2
+intersect at
+(
+at1t2, a(t1 + t2)
+)
+.
+• Normals: Parametric y + tx = 2at + at3; Slope y = mx - 2am - am3; Co-normal sum t1 + t2 +
+t3 = 0.
+
+@@SECTION@@INTUITION@@Plain-English Intuition. Notice the intersection of tangents at t1, t2:
+(
+at1t2, a(t1 + t2)
+)
+. The moment
+t1t2 = -1 (a focal chord!), the x-coordinate becomes a(-1) = -a (the directrix!) and the product of
+slopes is 1 t1 · 1 t2 = -1 (perpendicular!)—two classic theorems proved in ONE glance!
+Easy Warm-Up Example 25.1. Problem. Find the minimum length of a focal chord of y2 = 12x.
+Solution. Here 4a = 12 =⇒ a = 3. Focal chord length = a
+(
+t + 1 t )2 ≥ 4a = 12 (attained at t = ±1,
+the latus rectum!).
+-2 -1 0 1 2 3 4 5
+x
+-3
+-2
+-1
+y
+S(a; 0)
+P(at 2; 2at)
+Q(a=t 2; ¡ 2a=t)
+Standard Parabola: Focus–Directrix Property & Focal Chord
+y2 = 4ax
+Directrix x = ¡a
+Focal Chord (t1t2 = ¡1)
+Figure 25.1: Parabola y2 = 4ax: Focal Chord (t1t2 = -1) & Perpendicular Tangents on Directrix.
+Standard Example (UGA Level) 25.1. Problem. Find the equation of the common tangent to the parabola
+y2 = 4x and the circle x2 + y2 = 1 2 that has positive slope.
+Solution. For y2 = 4x, a = 1, so any tangent of slope m ̸= 0 is y = mx + 1 m , i.e., m2x - my + 1 = 0. For
+this line to touch x2 + y2 = 1 2 , its distance from (0, 0) equals r = 1√ 2 :
+1√
+m4 + m2 = 1√ 2 =⇒ m4 + m2 - 2 = 0 =⇒ (m2 + 2)(m2 - 1) = 0.
+Since m > 0, m = 1, giving the common tangent y = x + 1.
+Challenging Example (UGB Bridge) 25.1. Problem. If the normal at point P(at2 1, 2at1) on y2 = 4ax meets
+the parabola again at Q(at2 2, 2at2), prove that t2 = -t1 - 2 t1 , and deduce that the minimum length of a
+normal chord occurs when t2 1 = 2.
+Solution. The normal at t1 has slope -t1, whereas the chord P(t1)Q(t2) has slope 2 t1 + t2 . Equating
+slopes:
+t1 + t2
+= -t1 =⇒ t1 + t2 = - 2 t1 =⇒ t2 = -t1 - 2 t1 .
+For the length PQ: PQ2 = a2(t2 - t1)2[ (t2 + t1)2 + 4 ] . Substituting t1 + t2 = - 2 t1 and t2 - t1 =
+-2
+(
+t1 + 1 t1
+)
+gives
+PQ2 = 4a2
+(
+t1 + 1 t1
+)2 ( 4
+t2 1 + 4
+)
+= 16a2 (t2 1 + 1)3
+t4 1 .
+Let u = t2 1 > 0. By 3-variable AM–GM on { u 2 , u 2 , 1 } : ( u+1 3 )3 ≥ u2 4 =⇒ (u+1)3 u2 ≥ 27 4 , with equality iff
+u
+2 = 1 =⇒ t2 1 = 2 (giving PQmin = 6 √ 3 a).
+ISI Past-Year Pattern Master Problem 25.1 (ISI B.Stat/B.Math UGA Pattern — Harmonic Mean of Focal
+Chord Segments). Problem. Prove that for any focal chord PQ of the parabola y2 = 4ax through
+focus S(a, 0), the semi-latus rectum 2a is the harmonic mean of the focal segments SP and SQ, i.e.,
+SP + 1 SQ = 1 a .
+Solution. Let P = (at2 1, 2at1) and Q = (at2 2, 2at2) with t1t2 = -1. By the focus–directrix definition, the
+distance from S(a, 0) to P(at2 1, 2at1) equals its distance to the directrix x = -a, so SP = a(1 + t2 1) and
+SQ = a(1 + t2 2). Since t2 = -1/t1:
+SP + 1 SQ = 1 a(1 + t2 1) + 1 a(1 + 1/t2 1) = 1 a(1 + t2 1) + t2 1 a(t2 1 + 1) = 1 + t2 1 a(1 + t2 1) = 1 a.
+Hence 2 SP · SQ SP + SQ = 2a.
+ISI Past-Year Pattern Master Problem 25.2 (ISI B.Math UGB Pattern — Circle Through Co-Normal Points
+Passes Through Vertex). Problem. Three distinct normals drawn from a point P(h, k) to the parabola
+y2 = 4ax meet the parabola at A(t1), B(t2), C(t3). Prove that the circumcircle of △ABC passes through
+the vertex O(0, 0).
+Solution. Let the circumcircle of △ABC be x2 + y2 + 2gx + 2 f y + c = 0. Intersecting with the parabola
+P(at2, 2at) yields a quartic in t:
+a2t4 + 4a2t2 + 2gat2 + 4 f at + c = 0 =⇒ a2t4 + (4a2 + 2ga)t2 + 4 f at + c = 0.
+Notice the t3-coefficient is 0, so the four intersection parameters t1, t2, t3, t4 satisfy t1 + t2 + t3 + t4 = 0.
+On the other hand, since A, B, C are co-normal points from (h, k), t1, t2, t3 are the roots of at3 + (2a -
+h)t - k = 0, which has t1 + t2 + t3 = 0. Subtracting gives t4 = 0, meaning the fourth point of
+intersection is (a · 02, 2a · 0) = (0, 0), the vertex!
+
+@@SECTION@@PROOF@@UGB Proof 25.1 (Focal Chord Condition (t1t2 = -1)). 1. Let P(at2 1, 2at1) and Q(at2 2, 2at2) (t1 ̸= t2) be
+two points on y2 = 4ax.
+2. The slope of chord PQ is 2at2 - 2at1
+at2 2 - at2 1 = 2 t1 + t2 , giving the chord equation
+y - 2at1 = 2 t1 + t2 (x - at2 1) =⇒ (t1 + t2)y = 2x + 2at1t2.
+3. This chord passes through the focus S(a, 0) if and only if 0 = 2a + 2at1t2 ⇐⇒ t1t2 = -1.
+■
+
+@@SECTION@@PROOF@@UGB Proof 25.2 (Perpendicular Tangents at Ends of a Focal Chord Meet on the Directrix). 1. Let PQ
+be a focal chord with endpoints P(t1) and Q(t2), so t1t2 = -1 (by UGB Proof 25.1).
+2. The tangents at P and Q are t1y = x + at2 1 and t2y = x + at2 2. Subtracting them gives (t1 - t2)y =
+a(t2 1 - t2 2) =⇒ y = a(t1 + t2) (since t1 ̸= t2).
+3. Substituting back gives x = t1 · a(t1 + t2) - at2 1 = at1t2 = a(-1) = -a, so the intersection lies
+on the directrix x = -a.
+4. Moreover, the slopes of the two tangents are m1 = 1 t1 and m2 = 1 t2 , so m1m2 = 1 t1t2 = -1,
+proving the two tangents are perpendicular.
+■
+
+@@SECTION@@PROOF@@UGB Proof 25.3 (Foot of Perpendicular From Focus to Any Tangent Lies on x = 0). 1. The tangent at
+parameter t on y2 = 4ax is x - ty + at2 = 0, which has slope 1 t .
+2. The line through the focus S(a, 0) perpendicular to this tangent has slope -t:
+y = -t(x - a) =⇒ tx + y = at.
+3. Substituting y = at - tx into the tangent equation gives
+x - t(at - tx) + at2 = 0 =⇒ x(1 + t2) = 0 =⇒ x = 0,
+which is the tangent at the vertex!
+■
+
+@@SECTION@@PROOF@@UGB Proof 25.4 (Reflection Property of a Parabola). 1. The tangent at P(at2, 2at) (t ̸= 0) has equa-
+tion ty = x + at2, which cuts the x-axis (y = 0) at T(-at2, 0).
+2. Compute the two distances from focus S(a, 0):
+ST = a - (-at2) = a(1 + t2), SP = dist(P, directrix x = -a) = at2 + a = a(1 + t2).
+3. Since ST = SP, △STP is isosceles, so ∠SPT = ∠STP.
+4. Because any horizontal ray through P is parallel to the axis TS, alternate/corresponding interior
+angles show that ∠STP equals the angle between the tangent PT and the horizontal ray! Hence
+every ray parallel to the axis reflects directly through the focus S.
+■
+ISI Exam Trap 25.1 (Confusing Normal Slope With Parameter t). For the tangent ty = x + at2, the slope
+is m = 1 t ; for the normal y + tx = 2at + at3, the slope is m = -t! Keep the signs straight.
+
+@@SECTION@@EXERCISE@@Quick Practice 25.1. 1. If one end of a focal chord of y2 = 8x is (2, 4), find the other end.
+(Answer: a = 2, 2at1 = 4 =⇒ t1 = 1 =⇒ t2 = -1 =⇒ (2, -4).)
+
+@@SECTION@@THEOREM@@25.2 Chapter 25 Graded Exercises & Complete Solutions
+Easy
+1. Find the vertex, focus, directrix, and length of latus rectum of y2 - 4y - 8x + 12 = 0.
+2. Find the equation of the tangent to y2 = 16x parallel to the line 2x - y + 5 = 0.
+Medium (ISI UGA Level)
+3. Find the point of intersection of the tangents to y2 = 8x at the points (2, 4) and (8, -8).
+4. Find the condition on h for which three distinct real normals can be drawn from (h, 0) to
+y2 = 4ax.
+Hard (ISI UGB Level)
+5. Prove that the area of the triangle formed by three points t1, t2, t3 on y2 = 4ax is twice the area of
+the triangle formed by the tangents at those three points.
+6. Show that the locus of the midpoints of all focal chords of y2 = 4ax is the parabola y2 = 2a(x - a).
+
+@@SECTION@@EXERCISE@@Complete Solutions to Chapter 25 Exercises:
+1. Complete the square: (y - 2)2 = 8(x - 1) (a = 2). Vertex (1, 2), Focus (3, 2), Directrix x = -1,
+LR = 8.
+2. Here a = 4, slope m = 2: y = mx + a m = 2x + 2.
+3. Here a = 2; (2, 4) gives t1 = 1 and (8, -8) gives t2 = -2. Intersection is (at1t2, a(t1 + t2)) =
+(-4, -2).
+4. Normal from (h, 0): 0 + th = 2at + at3 =⇒ t ( at2 + (2a - h) ) = 0. For three distinct real roots
+(t = 0 and two non-zero opposites), we need h-2a a > 0 =⇒ h > 2a.
+5. Area of △P1P2P3 with Pi(at2 i , 2ati) is 1 2
+⏐⏐⏐⏐⏐⏐⏐ ⏐⏐⏐⏐⏐⏐⏐ at2 1 2at1 1 at2 2 2at2 1 at2 3 2at3 1 ⏐⏐⏐⏐⏐⏐⏐ ⏐⏐⏐⏐⏐⏐⏐ = a2 |(t1 - t2)(t2 - t3)(t3 - t1)| (by Van-
+dermonde). The tangent intersections are Q1(at2t3, a(t2 + t3)), etc., whose Shoelace determinant
+evaluates to a2 2 |(t1 - t2)(t2 - t3)(t3 - t1)|, exactly half of △P1P2P3.
+6. Let M(h, k) be the midpoint of a focal chord through S(a, 0). By T = S1, the chord is ky - 2a(x +
+h) = k2 - 4ah. Since (a, 0) lies on it: -2a(a + h) = k2 - 4ah =⇒ k2 = 2a(h - a). Replacing
+(h, k) → (x, y) gives y2 = 2a(x - a).
+
+@@SECTION@@EXERCISE@@Key Takeaways & Formula Summary
+• Core Formulas (y2 = 4ax): Parametric (at2, 2at); Focal chord t1t2 = -1, length a(t + 1/t)2 ≥ 4a;
+Tangent ty = x + at2 (meet at (at1t2, a(t1 + t2))); Normal y + tx = 2at + at3 (t1 + t2 + t3 = 0).
+• UGB Habit: Focal chords always trigger three instant geometric facts: t1t2 = -1, perpendicular
+tangents on x = -a, and 1 SP + 1 SQ = 1 a .
