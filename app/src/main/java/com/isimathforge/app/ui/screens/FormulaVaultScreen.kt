@@ -15,11 +15,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
-import androidx.compose.material3.Card
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -62,7 +60,12 @@ fun FormulaVaultScreen(state: ForgeProgressState) {
                         ch.title.contains(search, ignoreCase = true) ||
                         ch.keyFormulas.any { it.contains(search, ignoreCase = true) })
             }
-            Column(modifier = Modifier.fillMaxSize().padding(14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(14.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
                 OutlinedTextField(
                     value = search,
                     onValueChange = { search = it },
@@ -81,12 +84,12 @@ fun FormulaVaultScreen(state: ForgeProgressState) {
                     FilterChip(
                         selected = trackFilter == MathTrack.BASIC,
                         onClick = { trackFilter = MathTrack.BASIC },
-                        label = { Text("Basic Math (25)") }
+                        label = { Text("Basic (25)") }
                     )
                     FilterChip(
                         selected = trackFilter == MathTrack.ISI,
                         onClick = { trackFilter = MathTrack.ISI },
-                        label = { Text("ISI Math (37)") }
+                        label = { Text("ISI (37)") }
                     )
                 }
                 LazyColumn(
@@ -94,11 +97,22 @@ fun FormulaVaultScreen(state: ForgeProgressState) {
                     verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     items(filtered, key = { it.id }) { ch ->
-                        Card(shape = RoundedCornerShape(16.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+                        Card(
+                            shape = RoundedCornerShape(16.dp),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+                        ) {
                             Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                Text("${ch.track.badge} • Ch. ${ch.displayNumber}: ${ch.title}", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                                Text(
+                                    "${ch.track.badge} • Ch. ${ch.displayNumber}: ${ch.title}",
+                                    fontWeight = FontWeight.Bold,
+                                    color = MaterialTheme.colorScheme.primary
+                                )
                                 ch.keyFormulas.forEach { f ->
-                                    Surface(shape = RoundedCornerShape(8.dp), color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.65f), modifier = Modifier.fillMaxWidth()) {
+                                    Surface(
+                                        shape = RoundedCornerShape(8.dp),
+                                        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.65f),
+                                        modifier = Modifier.fillMaxWidth()
+                                    ) {
                                         Text(f, modifier = Modifier.padding(8.dp), fontSize = 12.sp, fontWeight = FontWeight.Medium)
                                     }
                                 }
@@ -109,7 +123,12 @@ fun FormulaVaultScreen(state: ForgeProgressState) {
             }
         } else {
             if (state.weakSpots.isEmpty()) {
-                Column(modifier = Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.Center) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(24.dp),
+                    verticalArrangement = Arrangement.Center
+                ) {
                     Text("No Weak Spots Yet!", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = Color(0xFF34D399))
                     Spacer(Modifier.height(6.dp))
                     Text(
@@ -125,11 +144,20 @@ fun FormulaVaultScreen(state: ForgeProgressState) {
                     verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     items(state.weakSpots, key = { it.id + it.prompt }) { ws ->
-                        Card(shape = RoundedCornerShape(16.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)) {
+                        val chLabel = if (ws.chapterId > 100) "ISI Ch. ${ws.chapterId - 100}" else "Basic Ch. ${ws.chapterId}"
+                        Card(
+                            shape = RoundedCornerShape(16.dp),
+                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+                        ) {
                             Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                                    Text("Ch. ${ws.chapterId}", fontWeight = FontWeight.Bold, color = Color(0xFFEF4444), fontSize = 12.sp)
-                                    Text("Correct: ${ws.options.getOrElse(ws.correctIndex) { "" }}", fontWeight = FontWeight.Bold, color = Color(0xFF34D399), fontSize = 12.sp)
+                                    Text(chLabel, fontWeight = FontWeight.Bold, color = Color(0xFFEF4444), fontSize = 12.sp)
+                                    Text(
+                                        "Correct: ${ws.options.getOrElse(ws.correctIndex) { "" }}",
+                                        fontWeight = FontWeight.Bold,
+                                        color = Color(0xFF34D399),
+                                        fontSize = 12.sp
+                                    )
                                 }
                                 Text(ws.prompt, fontWeight = FontWeight.SemiBold)
                                 Text(ws.explanation, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
